@@ -70,7 +70,8 @@ restriction. The largest slot count is **21,897**, at `p=13,n=406`; its
 actual degree is **21,896**. Thus removing 1,165 full coefficient spaces
 by dimension counting does not remove their compressed paired analogues.
 This is an admissibility statement, not a counterexample certificate:
-the separate sixth-pass padding improvement may exclude these candidates.
+the [sixth-pass Catalan padding proof](../boolean_padding/README.md)
+excludes all of these candidates, including their compressed analogues.
 
 The exact arithmetic is reproduced by `python
 research_log/sixth_pass/model_audit/audit.py`; the saved result is

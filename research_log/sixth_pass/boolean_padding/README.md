@@ -5,12 +5,14 @@ family and its diagonal-containing restrictions. It closes all 1,185 cases
 left by the fifth pass, even without a coefficient cap. The earlier bounds
 control the other parameters under matrix size `2^64`.
 
-The field assumption is prime characteristic greater than `2^250`, as in
-the retained three-site certificate. The argument only uses lower bounds
+Throughout, `N<=2^64`. The field assumption is prime characteristic greater
+than `2^250`, as in the retained three-site certificate. In particular the
+characteristic exceeds every Boolean degree used below. The argument only uses lower bounds
 on generic ranks. No sampled specialization supplies an upper bound.
 
 ## Statement and notation
 
+Assume `1<=a<=(n-1)/2`, as in the fifth-pass paired family.
 Let `m=2p+1`, `d=binom(m,p)`, and
 
     T = K_(p;m) tensor K_(a;n) tensor K_(n-a-1;n),
@@ -114,8 +116,8 @@ blocks to equal the common spectator block. The operator now factors as
 
     [sum_c (f_c wedge) tensor (y_c wedge)] tensor L_(B_k).
 
-The central map `L_(B_k):B_k^h -> B_k^(h+1)` is invertible: in every odd
-Lefschetz string it crosses the two central weights with a nonzero
+The central map `L_(B_k):B_k^h -> B_k^(h+1)` is invertible: in every string of odd highest
+weight it crosses the two central weights with a nonzero
 integer coefficient of size at most k. Its restriction to the invariant
 summand `B_3 tensor C` is therefore invertible as well. That summand's
 central dimension is `binom(k,h)-3 Cat_(h-1)`. This further specialization

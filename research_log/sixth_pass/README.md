@@ -50,17 +50,39 @@ and the [independent local-proof audit](model_audit/primitive_padding_audit.md).
 
 ## Other families
 
-The remaining families are being audited in this pass. The small coefficient
-budget does not automatically remove isotypic sectors or small odd
-derivative-Hankel factors. Primitive vector stacks admit a particularly
-cheap exhaustive coefficient-bounded scan; its completed results and
-precise unresolved scope will be linked here.
+The [other-family audit](small_coefficient_families/README.md) exhausts
+992,064 primitive symplectic vector-stack parameters with full coefficient
+space and the stated rectangular or zero-padded matrix presentation.
+It excludes **975,652**, including every admissible source degree `a>=4`
+and every case with ambient dimension `N>=5s`. A new quotient-cokernel
+lower bound handles cases outside the old exact-padding region. These
+exclusions hold for every spanning curve throughout `1.244<=c<=1.245`.
+
+The remaining 16,412 tuples have `a=1,2,3` and `N<5s`; the exact set is
+saved in 449 intervals. The unresolved rank concerns a generic linear
+quotient of the canonical padding module. The best exact admissible
+pure-curve threshold remains below the barrier, at 0.880983054969.
+The [independent audit](model_audit/primitive_vector_padding_audit.md)
+checks the lower-bound direction, dimension factors, and curve scope.
+
+Cubic isotypic examples survive both caps: the nonrectangular example
+has 2,925 coefficients and a degree-8,772 curve. Higher primitive and
+odd-form certificates weaken under the full-space coefficient cap.
+An available long spanning curve does not prove that a shorter one is
+impossible, so these are carefully separated from degree exclusions.
+
+The formal third-pass amplified examples have curves of degree vastly
+above 29,999 as well as matrices larger than 2^64. They remain results
+in the unrestricted model; they are not admissible examples for the
+original construction under the newly supplied bound. A possible smaller
+restriction would require its own rank and curve analysis.
 
 ## Reproduction
 
     python3 research_log/sixth_pass/coefficient_cap_screen/screen.py
     python3 research_log/sixth_pass/model_audit/audit.py
+    python3 research_log/sixth_pass/small_coefficient_families/coefficient_cap_scan.py
 
-Both use standard-library Python and finish in under a second on this
-machine. They construct no large tester matrices. The underlying three-site
+These use standard-library Python. The paired/model checks finish in under
+a second and the exhaustive primitive scan in about four seconds. They construct no large tester matrices. The underlying three-site
 certificate is retained in the fifth pass with its full regeneration code.

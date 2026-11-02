@@ -22,9 +22,12 @@ means actual degree at most 29,999. Dimension alone does not imply this
 degree bound. Arbitrary coefficient restrictions remain separate problems.
 
 No stronger practical-size necessary ratio is proved. The other fifth-pass
-families, including primitive symplectic stacks, isotypic sectors, and small
-odd derivative-Hankel factors, are being reassessed under the coefficient
-cap in the sixth-pass notes. The [fifth-pass index](fifth_pass/README.md)
+families are audited in the [coefficient-bounded scan](sixth_pass/small_coefficient_families/README.md).
+For primitive vector stacks it excludes 975,652 of 992,064 admissible
+parameters, including every source degree at least four, uniformly over
+spanning curves. The remaining 16,412 cases all have degree one, two,
+or three and fewer than five ambient directions per row. Cubic isotypic
+examples also remain admissible. The [fifth-pass index](fifth_pass/README.md)
 retains their constructions and the nonfree-kernel methods.
 
 The strongest established obstruction is still
@@ -38,7 +41,11 @@ Start with the [short construction guide](third_pass/odd_wedge_amplification/REA
 then the [main proof](third_pass/odd_wedge_amplification/amplification_derivation.md).
 The original single-form example defeats c=5 with curve degree below 2^234;
 the subsequent tensor-product variant certifies c=5.05 below 2^239.
-Degree admissibility and matrix-size feasibility are separate constraints.
+The new original-curve bound of 29,999 also excludes these displayed
+amplifiers as instances of the original construction. Their theorem remains
+valid in the unrestricted coefficient model; no claim that a smaller
+restriction retains its adverse ranks is made. Degree admissibility and
+matrix-size feasibility are separate constraints.
 
 ## Resumed fourth pass: practical matrix-size constraint
 

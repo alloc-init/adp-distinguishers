@@ -1,5 +1,12 @@
 # A short guide to odd-form amplification
 
+**Later scope clarification:** the original construction has at most about
+30,000 dense coefficient slots. The displayed amplifier curves exceed this
+bound as well as the practical matrix-size ceiling. The formal theorem
+below concerns the unrestricted coefficient model. See the
+[sixth-pass audit](../../sixth_pass/README.md) for the new exclusions and
+the distinction between full spaces and coefficient restrictions.
+
 This is a theoretical obstruction to the local rank budget. Its current
 finite certificates have matrix dimensions vastly beyond the practical
 `2^64` ceiling clarified at the end of this pass. A degree below a 256-bit
