@@ -1,0 +1,591 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+\geometry{paperwidth=200mm,paperheight=112.5mm}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,booktabs,array,tabularx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{ink}{HTML}{16324F}
+\definecolor{teal}{HTML}{087E8B}
+\definecolor{amber}{HTML}{A95A06}
+\definecolor{muted}{HTML}{526474}
+\definecolor{pale}{HTML}{EEF4F7}
+\setbeamercolor{normal text}{fg=ink,bg=white}
+\setbeamercolor{frametitle}{fg=ink}
+\setbeamercolor{structure}{fg=teal}
+\setbeamercolor{block title}{fg=white,bg=ink}
+\setbeamercolor{block body}{fg=ink,bg=pale}
+\setbeamercolor{alerted text}{fg=amber}
+\setbeamercolor{itemize item}{fg=teal}
+\setbeamerfont{frametitle}{size=\Large,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize items}[circle]
+\setbeamersize{text margin left=7mm,text margin right=7mm}
+\setbeamertemplate{footline}{\hspace{7mm}\color{muted}\scriptsize ADP tester families\hfill 2 November 2026\hspace{6mm}\insertframenumber/\inserttotalframenumber\hspace{7mm}\vspace{3mm}}
+\setbeamertemplate{frametitle}{\par\vspace{3mm}\insertframetitle\par\par\vspace{1mm}{\color{teal}\rule{\textwidth}{0.6pt}}}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={ADP tester families: constructions, profiles, and proof methods},pdfauthor={ADP research notes}}
+\newcommand{\K}{\mathcal K}
+\newcommand{\W}{\mathcal W}
+\newcommand{\T}{\mathcal T}
+\newcommand{\F}{\mathbb F}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Mat}{\operatorname{Mat}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\ad}{\operatorname{ad}}
+\newcommand{\sll}{\mathfrak{sl}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Cat}{\operatorname{Cat}}
+\newcommand{\cneed}{c_{\mathrm{nec}}}
+\newcommand{\csuff}{c_{\mathrm{suff}}}
+\newcommand{\status}[1]{\textcolor{teal}{\textbf{#1}}}
+\newcommand{\open}{\textcolor{amber}{\textbf{Open}}}
+\newcommand{\observed}{\textcolor{amber}{\textbf{Observed}}}
+\newcommand{\smallnote}[1]{\par{\scriptsize\color{muted}#1\par}}
+\newcommand{\local}[2]{\href{#1}{#2}}
+\newcommand{\source}[1]{\par\vfill\smallnote{Proof notes: #1.}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newenvironment{tightitems}{\begin{itemize}\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}}{\end{itemize}}
+\title{Families of curve-aware ADP testers}
+\subtitle{Constructions, performance profiles, and proof methods}
+\date{2 November 2026}
+
+\begin{document}
+
+\begin{frame}{Families of curve-aware ADP testers}
+\par\vspace{2mm}
+{\Large Seven research passes: what works, what is excluded, what remains open.}
+\par\vspace{5mm}
+\begin{columns}[T,onlytextwidth]
+\column{.48\textwidth}
+\begin{block}{Unrestricted theory}
+Odd-form constructions give exact limiting profiles. Central Koszul
+amplification forces \textbf{unbounded necessary padding ratios}.
+\end{block}
+\column{.48\textwidth}
+\begin{block}{The relevant finite range}
+No stronger obstruction is certified within both caps. Several broad
+families are excluded; small-coefficient quotient and cubic families remain.
+\end{block}
+\end{columns}
+\par\vspace{4mm}
+\[
+\boxed{\max\{\text{matrix sides}\}\le 2^{64},\qquad
+ \deg P\le29{,}999,\qquad \operatorname{char}\F\text{ is about }2^{256}.}
+\]
+\smallnote{Reference value $c_0\approx1.244374632$: the older concatenated-Koszul asymptotic benchmark,
+not a universal barrier or a proved optimum under these caps.}
+\source{\local{../SUMMARY.md}{research summary}; \local{../seventh_pass/RESEARCH_FRONTIER.md}{current frontier}}
+\end{frame}
+
+\begin{frame}{Read the profiles in the right direction}
+\begin{columns}[T,onlytextwidth]
+\column{.49\textwidth}
+\small
+For a coefficient space $\T$ and its actual spanning curve $P(t)$:
+\[
+b=\psi(\T),\quad \rho=\rho(\T),\quad r=\rk P(t).
+\]
+\[
+\gamma=\rk\begin{pmatrix}P(t)&Y\\0&P(t)\end{pmatrix},\qquad
+\tau=\rho(\K_{2;5}\otimes\T).
+\]
+$Y$ is a generic allowed mask. Set
+\[
+ (x,y,z)=\left(\frac\rho b,\frac\gamma b,\frac\tau b\right),
+ \qquad c=\frac gk.
+\]
+\smallnote{$\psi$ is nc rank; $\rho$ is generic scalar rank. The Koszul map is
+$\K_{p;n}(v)=v\wedge-:\Lambda^p\F^n\to\Lambda^{p+1}\F^n$.}
+\column{.47\textwidth}
+\begin{block}{Leading local budget}
+\[
+4\gamma+c\tau\ge(4+6c)b
+\]
+\[
+\Longleftrightarrow\quad 4(y-1)+c(z-6)\ge0.
+\]
+For $y<1$, $z>6$, the exact threshold is
+\[
+c_* = \frac{4(1-y)}{z-6}.
+\]
+\end{block}
+\small
+\textbf{Upper} response bounds give $\cneed$: a lower bound on required $c$.\\[2mm]
+\textbf{Lower} response bounds give $\csuff$: a value at which the family is safe.
+\end{columns}
+\par\vspace{3mm}
+\smallnote{Status language: \status{proved} = theorem; \status{certificate} = rigorous one-sided bound;
+\open\ = undetermined; \observed\ = numerical pattern only. The local budget is not the rank of the assembled ADP tensor.}
+\end{frame}
+
+\begin{frame}{Comparison I: constructions and formal limits}
+\small
+\renewcommand{\arraystretch}{1.23}
+\begin{tabularx}{\textwidth}{@{}L{.19\textwidth}L{.27\textwidth}L{.25\textwidth}Y@{}}
+\toprule
+\textbf{Family} & \textbf{Construction} & \textbf{Asymptotic profile} & \textbf{Meaning / method}\\
+\midrule
+Concatenated Koszul & $(\Lambda^p V)^s\to\Lambda^{p+1}V$;
+$\dim V=s(p+1)+p$ & $x,y\to1-e^{-1}$;
+$z\to10-\frac{8149}{144e^3}$ & $c_*\to c_0$; exterior ideals, actual Pieri/Casimir map.\\
+Symmetric stacks; mixed tensor gradings & $(\Sym^dV)^s\to\Sym^{d+1}V$;
+or insert vectors in tensor factors & Same benchmark recovered; symmetric padding is an \emph{upper bound} & No stronger regular-limit certificate; ideal quotients and characters.\\
+Single-cell Young/Pieri plateaux & $S_\lambda V\to S_{\lambda+\square}V$, vector coefficients & $x\to1$, $y=2x$;
+$z-6\sim A(1-x)^2$ & $A:16,128/9,\ldots\to4\pi$; padding result, not an adverse gate.\\
+Odd forms; multigraded / rectangular sectors & Wedge by odd degree $Q$;
+decomposable or pure-power curve & $(x,y,z)\to(\frac12,\frac12+2^{-Q},\frac{55}{8})$ & \status{Exact limits}; $c_*\to\frac{16}{7}$ as $Q\to\infty$.\\
+Central odd-form amplification & $\K_{p;2p+1}\otimes\W_{a,Q}$ & $1-y\gtrsim p^{-1/2}$;
+$z-6\sim4/p$ & Necessary ratios unbounded; free modules + Kostant cohomology.\\
+\bottomrule
+\end{tabularx}
+\par\vspace{2mm}
+\smallnote{Formal limits use characteristic zero or suitably growing fields, in the specified order (slides 6--8). None asserts an infinite sequence at fixed 256-bit characteristic, or attainment below both finite caps.}
+\source{\local{asymptotic_brief.md}{asymptotic source map}; \local{../fourth_pass/rectangular_sectors/exact_limit.md}{exact-limit theorem}}
+\end{frame}
+
+\begin{frame}{Comparison II: families excluded in the finite range}
+\scriptsize
+Write $K_p=\K_{p;2p+1}$. Every number below is a \textbf{sufficient} $c$, rounded upward;
+it is not the optimal threshold.
+\par\vspace{2mm}
+\renewcommand{\arraystretch}{1.24}
+\begin{tabularx}{\textwidth}{@{}L{.31\textwidth}L{.10\textwidth}Y L{.20\textwidth}@{}}
+\toprule
+\textbf{Construction / factor} & $\boldsymbol{\csuff}$ & \textbf{Scope} & \textbf{Main method}\\
+\midrule
+$K_p\otimes\pi_\ell(\sll_2)$ & $0.428851$ & All nontrivial irreducibles under size cap; every spanning curve & Weight blocks; nilpotent mark degeneration.\\
+$K_p\otimes\ad(\sll_n)$ & $0.722331$ & 960 capped pairs with $p\ge2$; $p=1$ scalar-full & Small Lie blocks; five-color padding.\\
+$K_p\otimes[\Lambda^a\!\xrightarrow{\wedge\phi_2}\!\Lambda^{a+2}]$ & $1.050460$ & 527 dimension/size-capped pairs; every full-space curve & Symplectic-pair Boolean blocks.\\
+$K_p\otimes\K_{a;n}\otimes\K_{n-a-1;n}$ & $<c_0$ & Full family and specified Hankel restrictions; old 1,185-case frontier has $\csuff\le1.098073$ & Lefschetz + Catalan gain.\\
+Primitive $T_d\otimes\Mat_n$ & $1.147679$ & 231 capped pairs; every spanning curve & $2\times2$ blowup; marked corner.\\
+$K_p\otimes$ higher Clifford forms & $1.173082$ & Canonical product-curve families & Anticommuting invertible directions.\\
+$K_p\otimes$ derivative-Hankel & $1.204341$ & Entire size-capped family; every spanning curve & Alternating core; convex degeneration.\\
+Primitive $T_d\otimes\K_{a;n}\otimes\K_{n-a-1;n}$ & $1.209475$ & All 1,337 capped pairs; 1,278 displayed gate deficits & Primitive padding + seven-direction gain.\\
+$K_p\otimes$ overlap-skew rank-two curves & $1.220951$ & All 25,159 capped pairs; every full-space curve & Degree-minimal curve; Hankel blocks.\\
+$K_p\otimes[A:X\mapsto AX+XA\text{ on }\Sym_n]$ & $1.241493$ & Product curves; all spanning curves for $n\ge5$ & Jordan block and minor certificates.\\
+\bottomrule
+\end{tabularx}
+\par\vspace{2mm}
+\smallnote{The displayed curves have low rank; their masks still force enough padding. Proper coefficient restrictions need their own proof. Exact unrestricted-size asymptotics are not claimed for these exclusion constants.}
+\source{\local{../seventh_pass/README.md}{seventh-pass index}; \local{../sixth_pass/README.md}{sixth-pass index}; \local{../fifth_pass/new_group_families/README.md}{classical-group families}}
+\end{frame}
+
+\begin{frame}{Comparison III: what is still open under the caps?}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{@{}L{.20\textwidth}L{.27\textwidth}L{.28\textwidth}Y@{}}
+\toprule
+\textbf{Family} & \textbf{Concrete size / degree} & \textbf{Proved performance} & \textbf{Missing quantity}\\
+\midrule
+Primitive vector row stacks & 5,403 remaining tuples;
+example: $b=84$, degree $83$ & Exact pure gate $\gamma=76$;
+$\tau\ge522$; this is \emph{not} an adverse padding certificate & Generic quotient of padding module.\\
+Odd products of primitive quotients & 24 constructed, 2 excluded;
+triple ambient-22: $b\approx3.49\cdot10^{16}$, degree $10{,}647$ & Ten gate deficits; example $y\le0.863115$;
+$\cneed\ge0.138662$ & Stronger generic padding kernels.\\
+Cubic Schur/isotypic sectors & Nonrectangular example:
+2,925 coefficient directions, degree $\le8{,}772$ & Necessary certificate $0.481243$;
+rectangular example $0.483510$ & Actual ranks; these are not exclusions.\\
+Short cubic restrictions & Cyclic ambient-23:
+$b=1{,}144{,}066$, degree $\le204$ & $\gamma\le1{,}094{,}684$;
+$\cneed\ge0.043174$ & Restricted padding response.\\
+Amplified short cubic restriction & $K_{23}\otimes S$:
+size just below $2^{64}$, degree $\le9{,}634$ & Full nc rank and actual curve proved;
+no adverse response certificate & Finite scalar, gate and padding ranks.\\
+\bottomrule
+\end{tabularx}
+\par\vspace{2mm}
+\smallnote{All rows are \open. A lower bound $\cneed\ge0.48$ neither proves safety at $1.24437$ nor proves a breach. No larger-parameter asymptotic profile is established for these particular restrictions.}
+\source{\local{../sixth_pass/small_coefficient_families/README.md}{capped older families}; \local{../seventh_pass/RESEARCH_FRONTIER.md}{new surviving sources}}
+\end{frame}
+
+\begin{frame}{The baseline and the Young families answer different questions}
+\begin{columns}[T,onlytextwidth]
+\column{.49\textwidth}
+\textbf{Concatenated Koszuls}\par\medskip
+\small
+\[
+\rho=b-\binom{n-s}{p+1},\quad
+r=\binom{n-1}{p},\quad \gamma=\rho+r.
+\]
+First $p\to\infty$ at fixed $s$, then $s\to\infty$:
+\[
+\frac rb\to0,\qquad
+\frac\gamma b\to1-e^{-1},\qquad c_*\to c_0.
+\]
+\begin{tightitems}
+\item Generic image: exterior ideal of an $s$-plane.
+\item Actual gate: induced mask on $\ker P\to\operatorname{coker}P$.
+\item Padding: actual five-color Pieri/Casimir calculation.
+\end{tightitems}
+\column{.47\textwidth}
+\textbf{Single-cell Young plateaux}\par\medskip
+\small
+Central square plateau: $\dim V=2k+1$,
+$\lambda=((2p+1)^k,p,0^k)\to\lambda+e_{k+1}$.
+Vector coefficients form a constant-rank orbit:
+\[
+r=\rho,\qquad \gamma=2\rho>\psi.
+\]
+First $p\to\infty$ at fixed $k$. With $\varepsilon=1-\rho/b$,
+\[
+\frac\tau b-6\sim A_k\varepsilon^2,
+\qquad A_k=\frac{4\cdot16^k}{k\binom{2k}{k}^2}
+\longrightarrow4\pi.
+\]
+\begin{tightitems}
+\item $A_1=16$, $A_2=128/9$.
+\item Improved padding-only surplus; no actual-gate deficit.
+\item Exact images / branching; higher dimensions use cohomology.
+\end{tightitems}
+\end{columns}
+\par\vspace{3mm}
+\smallnote{The general higher-plateau limits are characteristic-zero results, with iterated limits only.
+GL$_5$ has an explicit large-characteristic proof ($\ell>5p+5$ for $p\ge2$).
+No capped optimum for concatenated Koszuls was established.}
+\source{\local{../fifth_pass/new_group_families/row_casimir_exact.md}{row Casimir}; \local{../second_pass/young_and_stacked/plateau_joint_regimes.md}{plateau limits}; \local{../../literature/wu_2024_border_rank_gl_invariant.pdf}{Wu (2024)}; Sam--Weyman}
+\end{frame}
+
+\begin{frame}{Odd coefficients create the theoretical obstruction}
+\[
+\W_{a,Q}(\phi):\Lambda^a V\longrightarrow\Lambda^{a+Q}V,
+\quad u\mapsto\phi\wedge u,\qquad \dim V=2a+Q,\quad Q\text{ odd}.
+\]
+\begin{columns}[T,onlytextwidth]
+\column{.48\textwidth}
+\small
+\textbf{Curve and nc rank}
+\[
+b=\binom{2a+Q}{a},\qquad r=\binom{2a}{a}.
+\]
+Decomposable forms span the coefficient space; separated exponents give one spanning curve.
+Product-group symmetry proves full nc rank.
+\par\vspace{3mm}
+\textbf{Why odd degree matters}
+\[
+\phi_i\phi_j=-\phi_j\phi_i,\qquad \phi_i^2=0.
+\]
+Many free exterior-algebra modules are extracted using a product-rank bound and the socle.
+\column{.48\textwidth}
+\begin{block}{Exact limiting profile: fixed $Q$, then $a\to\infty$}
+\[
+(x,y,z)\longrightarrow
+\left(\frac12,\frac12+2^{-Q},\frac{55}{8}\right).
+\]
+\[
+c_Q=\frac{16}{7}-\frac{2^{5-Q}}7.
+\]
+\centering
+\begin{tabular}{ccc}
+$Q=3$ & $Q=5$ & $Q\to\infty$\\
+$12/7$ & $15/7$ & $16/7$
+\end{tabular}
+\end{block}
+\small Same exact limits for odd multigraded products and rectangular Schur sectors, in the stated field range.
+\end{columns}
+\par\vspace{3mm}
+\smallnote{Both upper and lower limits are proved. No conjectural Hilbert series for a generic odd-form ideal is assumed.
+The retained finite examples exceeding $c=2$ are far beyond the practical size cap.}
+\source{\local{../third_pass/odd_exterior_forms/theorem.md}{odd-form theorem}; \local{../fourth_pass/rectangular_sectors/exact_limit.md}{exact limits}; Lundqvist--Nicklasson (background)}
+\end{frame}
+
+\begin{frame}{Amplification separates gate deficit from padding surplus}
+\[
+\T=K_p\otimes\W_{a,Q},\qquad
+\delta_p=\frac{\binom{2p+2}{p+1}}{4^{p+1}}\sim\frac1{\sqrt{\pi p}},
+\quad\alpha_p=\frac{p+1}{2p+1}.
+\]
+\begin{columns}[T,onlytextwidth]
+\column{.48\textwidth}
+\begin{block}{Proved asymptotic bounds}
+For fixed $p,Q$, as $a\to\infty$:
+\[
+\begin{aligned}
+y&\le1-\delta_p+\alpha_p2^{-Q}+o(1),\\
+z&\le6+\frac4p+O(p^{-2})+o(1).
+\end{aligned}
+\]
+Choose $Q$ so the curve term is small:
+\[
+\cneed\gtrsim\frac{4\delta_p}{4/p}
+\sim\sqrt{\frac p\pi}\longrightarrow\infty.
+\]
+\end{block}
+\column{.48\textwidth}
+\small
+\textbf{Method.} Free modules reduce to a fixed canonical operator. Particle--hole duality identifies the actual padding complex with a GL$_6$ parabolic complex. Kostant cohomology and hook-content identities reduce it to a $5\times5$ determinant.
+\par\vspace{3mm}
+\textbf{Status.} Scalar and padding limits are exact when the canonical ranks survive in the characteristic. The amplified gate equality is \open; its upper bound suffices.
+\par\vspace{3mm}
+\textbf{Scale.} A finite certificate defeats $c=5.0549$, but its curve degree and matrix size exceed both practical caps.
+\end{columns}
+\par\vspace{2mm}
+\smallnote{Unbounded ratios allow the field to grow. The free-module top-product method already requires $N\ge10\binom{25}{12}^3>2^{64}$ for the core $p\ge2$, odd auxiliary degree $\ge3$ family. This limits the method, not every possible restricted amplifier. No single tester with $\tau<6b$ is proved.}
+\source{\local{../third_pass/odd_wedge_amplification/amplification_derivation.md}{amplification}; \local{../fourth_pass/amplification_size_barrier/README.md}{size obstruction}; Kostant (1961), Thm.~5.14}
+\end{frame}
+
+\begin{frame}{A reusable finite method: three sites plus Catalan spectators}
+\small
+The ordinary pair $\K_{a;n}\otimes\K_{n-a-1;n}$ contains an invertible Lefschetz coefficient.
+Diagonal coefficients split it into commuting square-zero \emph{Boolean} occupancy blocks.
+The same blocks occur for wedge multiplication by two-forms on $\F^{2a+2}$.
+\par\vspace{3mm}
+\begin{center}
+\begin{tikzpicture}[node distance=9mm, every node/.style={align=center,font=\small},box/.style={draw=teal,rounded corners,fill=pale,inner sep=7pt}]
+\node[box] (a) {$k=2h+1$ active sites\\middle Boolean map};
+\node[box,right=of a] (b) {three distinct sites\\$+$ common spectator block};
+\node[box,right=of b] (c) {$\Cat_{h-1}$ trivial strings\\$+$ invariant complement};
+\draw[-{Latex},thick,teal] (a)--(b);
+\draw[-{Latex},thick,teal] (b)--(c);
+\end{tikzpicture}
+\end{center}
+\[
+\boxed{\rk D_k\ \ge\ \binom{k}{h}\,q+
+\Cat_{h-1}\bigl(X_3-3q\bigr)}
+\]
+Here $k=2h+1\ge3$, $q$ is the outer tester's padding rank, and $X_3$ a certified three-site rank.
+Sufficient independent outer directions are required (the original $k\ge5$ Koszul proof uses $m\ge20$).
+\begin{tightitems}
+\item The trivial strings retain $X_3$; the complement retains the baseline $q$.
+\item Nonempty rank-open conditions intersect, so shared masks do not invalidate addition.
+\item Tiny exact or bounded-minor witnesses control testers close to $2^{64}$.
+\end{tightitems}
+\smallnote{Applications: all 1,185 old paired-frontier cases close; two-form amplification closes;
+a seven-direction primitive witness closes the last 22 mixed-primitive cases. Six primitive directions provably cannot give that last improvement.}
+\source{\local{../sixth_pass/boolean_padding/README.md}{Catalan proof}; \local{../seventh_pass/primitive_paired/three_site_gain.md}{seven-direction witness}}
+\end{frame}
+
+\begin{frame}{Primitive quotients: similar ingredients, different outcomes}
+\small
+Let $A=\Lambda(V)/(\omega)$ for a maximal-rank alternating two-form. Put
+\[
+P(N,j)=\max\!\left\{0,\binom Nj-\binom N{j-2}\right\},\qquad
+T_d(v):A_a\to A_{a+1},
+\quad N=d^2+2d-2,\quad a=\frac{d^2+d-2}{2}.
+\]
+Then $b=P(N,a)=P(N,a+1)$ and the displayed vector mark has rank $r=P(N-1,a)$.
+\par\vspace{2mm}
+\begin{tabularx}{\textwidth}{@{}L{.30\textwidth}Y L{.31\textwidth}@{}}
+\toprule
+\textbf{How the primitive factor is used} & \textbf{Performance} & \textbf{Proof / unresolved step}\\
+\midrule
+Row stacks $(A_a)^s\to A_{a+1}$; general even $N$, $1\le a<N/2$ & 986,661 of 992,064 capped tuples excluded;
+5,403 remain & Exact gate, quotient Casimir bounds; remaining $a=1,2$, $N<5s$.\\
+$T_d\otimes$ complementary ordinary Koszul pair & All 1,337 excluded at $1.209475$;
+1,278 displayed gate deficits & Exact primitive padding on active dimension 5 or 6; Catalan gain.\\
+Odd products $\bigotimes_iT_{d_i}$ & 22 of 24 remain open;
+ten proved gate deficits & Full nc rank + flat relation degeneration; padding upper bound too weak.\\
+\bottomrule
+\end{tabularx}
+\par\vspace{3mm}
+\textbf{A failed shortcut has a proof:} same-parity primitive pairs are scalar-singular.
+For $T_2\otimes T_2$, the generic scalar rank is exactly $169<196$.
+A residual product of SL$_2$ groups forces a missing target summand.
+\smallnote{For larger identical pairs, common-isotypic dimensions give upper bounds only; maximal rank on multiplicity spaces remains open. No asymptotic joint profile for the unresolved quotient-product family is claimed.}
+\source{\local{../seventh_pass/primitive_paired/README.md}{mixed family}; \local{../seventh_pass/quotient_exterior_families/even_pair_obstruction.md}{pair obstruction}; \local{../sixth_pass/small_coefficient_families/README.md}{row-stack scope}}
+\end{frame}
+
+\begin{frame}{Low-rank orbit curves: Lie and skew families}
+\begin{columns}[T,onlytextwidth]
+\column{.48\textwidth}
+\textbf{Lie-orbit sources}\par\medskip
+\small
+\begin{tightitems}
+\item $\pi_\ell(\sll_2)$: the nilpotent curve
+$E+tH-t^2F$ spans the three coefficient directions.
+\item $\ad(\sll_n)$: an explicit rank-one, square-zero curve spans $\sll_n$ in degree $n^2-2$;
+its adjoint rank is $2n-2$.
+\item Central amplification retains a small marked orbit but generic masks have many directions.
+\end{tightitems}
+\par\vspace{2mm}
+\textbf{Bounds.} Degenerate a generic curve mark to the minimal orbit; restrict masks to small representation blocks. Exact weight ranks and five-color certificates add on common nonempty open sets.
+\column{.48\textwidth}
+\textbf{Rank-two skew sources}\par\medskip
+\small
+\[
+P(t)=u(t)v(t)^T-v(t)u(t)^T.
+\]
+\begin{tightitems}
+\item Derivative-Hankel choice: $v=u'$; an alternating core controls padding.
+\item Overlap-skew choice in size $N=2n+1$ has exactly $N$ coefficients and degree $N-1$.
+\item That degree and coefficient count are minimal for a rank-two curve with full nc rank $N$.
+\end{tightitems}
+\par\vspace{2mm}
+\textbf{Bounds.} Overlap-skew has an explicit $2\times2$ nc-full blowup; derivative-Hankel uses its support graph. Convex Hankel degenerations and core padding exclude all capped amplifications.
+\end{columns}
+\par\vspace{3mm}
+\smallnote{The finite constants are on slide 4. These are exclusions of the full coefficient spaces, not claims that all small-rank curves or all proper subspaces are covered. Unrestricted joint limits were not optimized in this branch.}
+\source{\local{../seventh_pass/lie_orbit_families/README.md}{Lie families}; \local{../seventh_pass/overlap_skew_curves/README.md}{overlap-skew}; \local{../sixth_pass/derivative_hankel/README.md}{derivative-Hankel}; Ivanyos--Mittal--Qiao (background)}
+\end{frame}
+
+\begin{frame}{Short cubic curves preserve nc rank after restriction}
+\small
+At $n=2a+3$, use a decomposable curve
+\[
+\phi(t)=v_1(t)\wedge v_2(t)\wedge v_3(t),\qquad
+\phi(t)\wedge-:\Lambda^aV\to\Lambda^{a+3}V.
+\]
+Interpolate basis triples in cyclic windows of four coordinates. The curve's coefficient
+space contains their monomial wedge maps.
+\begin{columns}[T,onlytextwidth]
+\column{.49\textwidth}
+\begin{block}{Certified support, not assumed nc preservation}
+A diagonal torus makes the canonical shrunk subspace coordinate.
+Nc rank becomes a bipartite maximum-matching problem.
+Perfect matchings are verified for odd $5\le n\le23$.
+\end{block}
+At $n=23$:
+\[
+b=1{,}144{,}066,\quad \deg\phi\le204,
+\quad \gamma\le1{,}094{,}684.
+\]
+\column{.47\textwidth}
+\textbf{Two concrete continuations}
+\begin{tightitems}
+\item Amplify by $K_{23}$: full nc rank, size just below $2^{64}$,
+degree $\le9{,}634$. Generic responses remain open.
+\item Osculating curve $v\wedge v'\wedge v''$: degree $60$ at $n=23$.
+A monomial degeneration and Hall witness prove
+\[
+\psi\ge1{,}123{,}722>\gamma.
+\]
+Full nc rank of this restriction is not asserted.
+\end{tightitems}
+\end{columns}
+\par\vspace{3mm}
+\smallnote{The current unamplified necessary certificates are only $0.0431744$ (cyclic) and $0.0247280$ (osculating).
+Portable matching/Hall certificates are checked directly; no all-$n$ matching theorem or asymptotic profile is inferred.}
+\source{\local{../seventh_pass/restricted_curve_families/README.md}{short cubic constructions and certificates}}
+\end{frame}
+
+\begin{frame}{What makes a bound rigorous?}
+\small
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{@{}L{.18\textwidth}Y L{.31\textwidth}@{}}
+\toprule
+\textbf{Task} & \textbf{Method used} & \textbf{What it does not imply}\\
+\midrule
+Prove $\psi$ & Invariant maximally shrunk subspace; irreducible / weighted-summand analysis; explicit invertible blowup; torus--Hall matching & Scalar invertibility; nc preservation by an arbitrary restriction.\\
+Upper-bound $\rho,\gamma,\tau$ & Universal kernels, odd differentials, actual representation images, free-module / socle arguments; $\gamma\le\rho+r$ & A low rank at one sampled mask is not a generic upper bound.\\
+Lower-bound gate / padding & Retained mark degeneration; exact small blocks; Lefschetz strings; compatible rank-open conditions & Matching irreducibles alone do not prove the multiplicity map has full rank.\\
+Transfer to the intended field & Exact rational pivots; bounded nonzero integer minors; small-denominator splittings; determinant degree $<|\F|$ & A nonzero minor modulo one small prime need not survive at every other prime.\\
+Keep the actual degree & Explicit interpolation or mixed-radix curve; record its formal coefficient span & $\dim\T\le30{,}000$ alone does not prove $\deg P\le29{,}999$.\\
+\bottomrule
+\end{tabularx}
+\par\vspace{3mm}
+\textbf{General constraints proved in the early passes:}
+\[
+\psi(\T)\le r\left\lfloor\frac{m+1}{2}\right\rfloor
+\quad(m=\dim\T,\ \ell>\deg P),\qquad
+0\ne P,\ \deg P\le4\ \Longrightarrow\ \gamma\ge\psi+1.
+\]
+\smallnote{The coefficient bound is sharp. For $m\le4$ in the stated model, padding also satisfies $\tau\ge6\psi$.
+The unrestricted five-coefficient padding question remains open.}
+\source{\local{../second_pass/curve_geometry/coefficient_dimension_bound.md}{coefficient bound}; \local{../second_pass/small_coefficients/strict_passive_rank_and_gate.md}{strict gate}; \local{../sixth_pass/model_audit/README.md}{model audit}; Derksen--Makam}
+\end{frame}
+
+\begin{frame}{Approximate conclusions, with their limits}
+\begin{columns}[T,onlytextwidth]
+\column{.49\textwidth}
+\textbf{What the examples support}
+\begin{tightitems}
+\item A low-rank spanning curve is useful only if its deficit survives the generic mask.
+\item Even a proved gate deficit can be harmless: the mixed primitive family has 1,278 such examples, all excluded.
+\item Small local padding blocks can settle enormous finite testers without constructing them.
+\end{tightitems}
+\column{.47\textwidth}
+\textbf{Where a new result is needed}
+\begin{tightitems}
+\item Quantitative images of nonfree syzygies in quotient / isotypic modules.
+\item Generic padding quotients for the 5,403 remaining primitive stacks.
+\item Finite responses of short cubic restrictions and their amplifications.
+\end{tightitems}
+\end{columns}
+\par\vspace{4mm}
+\begin{block}{Current position}
+Unrestricted necessary ratios are unbounded. Under both practical caps,
+no stronger obstruction is certified than the historical comparison value.
+The surviving cases are concrete rank problems, not established counterexamples.
+\end{block}
+\smallnote{The cubic-only kernel certificate has a proved ceiling $1.122443$ on the 24 quotient products;
+another parameter sweep of that certificate cannot reach $c_0$. This limits that method, not the actual family.}
+\source{\local{../seventh_pass/RESEARCH_FRONTIER.md}{precise remaining gaps}; \local{../sixth_pass/README.md}{older unresolved cases}}
+\end{frame}
+
+\pdfstringdefDisableCommands{\def\translate#1{#1}}
+\appendix
+\begin{frame}{Additional families and conjectural profiles}
+\scriptsize
+These branches were considered as well; no omitted row below supplies a stronger proved capped obstruction.
+\par\vspace{2mm}
+\renewcommand{\arraystretch}{1.32}
+\begin{tabularx}{\textwidth}{@{}L{.20\textwidth}Y L{.37\textwidth}@{}}
+\toprule
+\textbf{Source} & \textbf{Construction and proved part} & \textbf{Profile / status / method}\\
+\midrule
+Symmetric-source Hankel & $A\mapsto H(z)A$ on $\Sym^2\F^{2a-1}$;
+$b=a(2a-1)$, $\gamma=(3a^2+3a-2)/2$ in characteristic zero & $y\to3/4$ proved in char.~0; sampled padding fits $z\to35/4$.
+Then $c_*\to4/11$ \emph{conditionally}. Generic padding formula unproved.\\
+Bigraded Sylvester & $(S\otimes W)\oplus(V\otimes R)\to V\otimes W$;
+$b=4s^2$, $\rho=3s^2$, $\gamma=3s^2+4s-1$ & $y\to3/4$ proved; $\tau=35s^2$ observed for $s=2,\ldots,5$.
+Same conditional $4/11$; no all-$s$ padding theorem.\\
+Quadratic row / hook maps & Multiply by quadratic forms, or take a kernel of an exterior contraction & Small exact kernels and rank witnesses; no improved ratio established.\\
+Stacked Schur maps & Row stacks of vector-coefficient Schur/Pieri maps; exact $(3,2)\to(3,3)$ family & Exact limiting threshold $31250/39197\approx0.797255$ in char.~0; other character screens give bounds, not equalities.\\
+Higher odd-form row stacks & $s$ independent odd-form coefficients on adjacent exterior stages & Canonical linear/cubic relations proved; finite necessary certificates weak.
+Formal profiles do not imply generic exactness after substitution.\\
+Higher shared interfaces & Coupled blocks with an actual low-rank flank curve & Rank-one flanks rigid; general higher-rank quantitative inequality open.\\
+Characteristic-driven even forms & Nilpotence at degrees comparable to the characteristic & Outside the stipulated degree model; not a viable counterexample here.\\
+\bottomrule
+\end{tabularx}
+\source{\local{../third_pass/README.md}{third-pass branches}; \local{../second_pass/young_and_stacked/area6_exact_family.md}{stacked Schur}; \local{../fifth_pass/new_quiver_families/stacked_universal_relations.md}{odd-form relations}}
+\end{frame}
+
+\begin{frame}{Proof-note reading map}
+\small
+The linked notes contain exact hypotheses, derivations, certificates, and independent audits.
+\par\vspace{3mm}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabularx}{\textwidth}{@{}L{.32\textwidth}Y@{}}
+\toprule
+\textbf{Question} & \textbf{Primary internal note}\\
+\midrule
+Why can the formal ratio grow without bound? & \local{../third_pass/odd_wedge_amplification/READING_GUIDE.md}{Odd-form amplification: reading guide}, then \local{../third_pass/odd_wedge_amplification/amplification_derivation.md}{derivation}.\\
+Which limiting profiles are equalities? & \local{../fourth_pass/rectangular_sectors/exact_limit.md}{Exact scalar, gate and padding limits}.\\
+Why does the size cap change the problem? & \local{../fourth_pass/amplification_size_barrier/README.md}{Free-module size obstruction}; \local{../sixth_pass/model_audit/README.md}{coefficient/degree audit}.\\
+How are nonfree kernels certified? & \local{../fifth_pass/nonfree_syzygies/README.md}{Universal cubic-syzygy maps}; \local{../fifth_pass/new_group_families/row_casimir_exact.md}{actual row Casimir calculation}.\\
+How do small witnesses close whole families? & \local{../sixth_pass/boolean_padding/README.md}{Catalan spectator proof}; \local{../seventh_pass/primitive_paired/three_site_gain.md}{seven-direction primitive gain}.\\
+Which restrictions are still viable? & \local{../seventh_pass/restricted_curve_families/README.md}{Short cubic curves}; \local{../seventh_pass/quotient_exterior_families/README.md}{balanced quotient products}; \local{../sixth_pass/small_coefficient_families/README.md}{remaining primitive stacks}.\\
+Where are all comparisons sourced? & \local{README.md}{Presentation source map and build instructions}; \local{../SUMMARY.md}{research summary}.\\
+\bottomrule
+\end{tabularx}
+\par\vspace{3mm}
+\smallnote{The original reports sometimes say ``barrier'' for $1.24437$; this presentation consistently treats it as a comparison benchmark. Internal results are attributed to these notes, not to the background papers.}
+\end{frame}
+
+\begin{frame}{Selected mathematical references}
+\small
+\begin{enumerate}\setlength{\itemsep}{7pt}
+\item H. Derksen and V. Makam, \emph{On non-commutative rank and tensor rank},
+\href{https://arxiv.org/abs/1606.06701}{arXiv:1606.06701} (2016).\\
+\smallnote{Nc rank, blowups and scalar/nc comparison.}
+\item S. V. Sam and J. Weyman, \emph{Pieri resolutions for classical groups},
+J. Algebra 329 (2011), 222--259; \href{https://arxiv.org/abs/0907.4505}{updated preprint}.\\
+\smallnote{Equivariant multiplication and actual Pieri maps; characters alone do not establish rank.}
+\item B. Kostant, \emph{Lie Algebra Cohomology and the Generalized Borel--Weil Theorem},
+Ann. Math. 74 (1961), 329--387, Thm.~5.14; \href{https://people.tamu.edu/~jml/kostant61.pdf}{PDF}.\\
+\smallnote{Direct theorem input for the canonical parabolic complex in amplification.}
+\item S. Lundqvist and L. Nicklasson, \emph{On generic principal ideals in the exterior algebra},
+\href{https://arxiv.org/abs/1803.03563}{arXiv:1803.03563} (2018).\\
+\smallnote{Odd-form background; its generic Hilbert-series conjectures are not assumptions here.}
+\item L.-S. Tseng and S.-T. Yau, \emph{Cohomology and Hodge Theory on Symplectic Manifolds: II},
+JDG 91 (2012), 417--444; \href{https://arxiv.org/abs/1011.1250}{preprint}.\\
+\smallnote{Primitive/Lefschetz background; the finite algebraic tester bounds are proved separately.}
+\item G. Ivanyos, T. Mittal and Y. Qiao, \emph{Symbolic determinant identity testing and non-commutative ranks of matrix Lie algebras},
+\href{https://arxiv.org/abs/2109.06403}{arXiv:2109.06403} (2021).\\
+\smallnote{Lie-family background; large-characteristic certificates are supplied in the research notes.}
+\end{enumerate}
+\smallnote{Downloaded PDFs and further references (Wu, K\"uronya, Doty, skew Howe duality) are indexed in \local{../../literature/README.md}{literature/README.md}.}
+\end{frame}
+
+\end{document}

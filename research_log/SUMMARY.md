@@ -1,5 +1,9 @@
 # ADP distinguisher research
 
+**Presentation:** [17-slide PDF](presentation/adp_families.pdf) — family constructions,
+practical and asymptotic comparisons, proof methods, and remaining gaps.
+[LaTeX source, build instructions, and source map](presentation/README.md).
+
 **Seventh-pass update:** the [new-family search](seventh_pass/README.md)
 constructs 24 balanced products of quotient exterior maps, ten with proved
 actual-curve gate deficits; 22 remain unresolved after two exclusions.
