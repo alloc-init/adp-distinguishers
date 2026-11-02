@@ -25,7 +25,7 @@ def one(p):
             co=nxt
         for j,c in enumerate(co):pol[j]+=c
     E=Q(sum(pol[:3]),normalizer)
-    pref=Q(32*(2*p+1),((p+1)*(p+2)*(p+3))**2)
+    pref=Q(32*(p+1),((p+1)*(p+2)*(p+3))**2)
     correction=-pref*E
     # Infinite products telescope exactly.
     R2=Q(p,p+2);R6=Q(p*(p-1),(p+2)*(p+3))

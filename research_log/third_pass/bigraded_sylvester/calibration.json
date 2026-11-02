@@ -1,0 +1,30 @@
+[
+  {
+    "s": 1,
+    "prime": 65521,
+    "seed": 723,
+    "b": 4,
+    "curve_rank": 3,
+    "scalar_rank": 3,
+    "gate": 6,
+    "sampled_tau": 31,
+    "gate_deficit": -2,
+    "padding_surplus": 7,
+    "ratio_if_tau_exact": -1.1428571428571428,
+    "seconds": 0.010867725999560207
+  },
+  {
+    "s": 2,
+    "prime": 65521,
+    "seed": 723,
+    "b": 16,
+    "curve_rank": 7,
+    "scalar_rank": 12,
+    "gate": 19,
+    "sampled_tau": 140,
+    "gate_deficit": -3,
+    "padding_surplus": 44,
+    "ratio_if_tau_exact": -0.2727272727272727,
+    "seconds": 0.022177750000082597
+  }
+]

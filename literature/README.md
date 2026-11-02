@@ -26,5 +26,8 @@ new deductions in `research_log/` are identified separately.
 | `samokhin_tilting_frobenius_0904.1235.pdf` | Samokhin, *Tilting bundles via the Frobenius morphism*. [arXiv:0904.1235](https://arxiv.org/abs/0904.1235). | Positive-characteristic cohomology background and the restricted BWB theorem. |
 | `schwein_2022_bwb_linkage_notes.pdf` | Schwein, *Reductive groups II: Borel–Weil–Bott, linkage, translation* (2022). [Author PDF](https://www.math.utah.edu/~schwein/documents/oberwolfach22.pdf). | Precise bottom-alcove BWB theorem and simplicity, used in the explicit characteristic check. |
 
+| `kostant_1961_lie_algebra_cohomology.pdf` | Kostant, *Lie Algebra Cohomology and the Generalized Borel–Weil Theorem*, Annals of Mathematics 74 (1961). [Hosted paper](https://people.tamu.edu/~jml/kostant61.pdf). | Theorem 5.14 computes the actual parabolic cohomology in the odd-form amplification. The positive-characteristic rank upper bound uses integer-matrix reduction, not a modular version of this theorem. |
+| `lundqvist_nicklasson_2018_generic_exterior_ideals.pdf` | Lundqvist and Nicklasson, *On generic principal ideals in the exterior algebra*. [arXiv:1803.03563](https://arxiv.org/abs/1803.03563). | Background on generic odd forms and their Hilbert series; the new free-module bound does not assume a conjectural generic Hilbert series. |
+
 Searchable PDF extractions are stored with the relevant research notes.
 Duplicate copies were removed after content checks.

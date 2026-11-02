@@ -82,5 +82,8 @@ identity. Arbitrary higher-rank shared interfaces still lack a proportional
 bound. The rank-one proofs use independent sampled outer factors, an input
 not supplied by conciseness alone for higher-rank block curves.
 
-No stronger necessary padding ratio than the supplied stacked-Koszul
-approximately 1.24437 has been established. Investigation is continuing.
+The subsequent [third-pass family search](../third_pass/README.md) supersedes
+this pass's padding-ratio frontier: odd-form amplification gives formally
+unbounded necessary ratios and exact finite certificates defeating c=5
+with degree below 2^234. The separate five-coefficient and interface
+questions above remain open.
