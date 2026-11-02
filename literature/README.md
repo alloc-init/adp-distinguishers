@@ -39,5 +39,10 @@ new deductions in `research_log/` are identified separately.
 
 | `eisenbud_weyman_fitting_supermodules_math0202227.pdf` | Eisenbud and Weyman, *A Fitting Lemma for Z/2-graded modules*. [arXiv:math/0202227](https://arxiv.org/abs/math/0202227). | Generic exterior-matrix annihilators and exterior minors; consulted for possible control of nonfree syzygy images, without assuming generic exactness after substitution. |
 
+| `landsberg_representation_theory_complexity_simonsclass.pdf` | Landsberg, representation-theory and complexity lecture notes. [Author PDF](https://people.tamu.edu/~jml/simonsclass.pdf). | Section 8 discusses generalized three-exterior-factor Koszul flattenings; background for the noncentral paired-factor investigation. |
+
+| `huszar_quiver_ncrank_semistability_2111.00039.pdf` | Huszár, *Non-commutative Rank and Semi-stability of Quiver Representations*. [arXiv:2111.00039](https://arxiv.org/abs/2111.00039). | Background consulted during the cyclic/block-graph family search; no new theorem here depends on it. |
+| `tseng_yau_primitive_cohomologies_2012.pdf` | Tseng and Yau, *Cohomology and Hodge Theory on Symplectic Manifolds: II*. [arXiv:1011.1250](https://arxiv.org/abs/1011.1250). | Primitive symplectic and Lefschetz background; the finite algebraic tester ranks are proved separately in the research notes. |
+
 Searchable PDF extractions are stored with the relevant research notes.
 Duplicate copies were removed after content checks.

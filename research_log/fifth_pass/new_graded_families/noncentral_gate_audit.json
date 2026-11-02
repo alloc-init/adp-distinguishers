@@ -1,0 +1,55 @@
+{
+  "scope": "Explicit modular consistency checks; exact rank and characteristic scope follow from the written local-complex proof.",
+  "prime": 65521,
+  "seconds": 0.0774186840008042,
+  "rows": [
+    {
+      "p": 1,
+      "a": 1,
+      "n": 3,
+      "tester_size": 27,
+      "gate_rank": 28,
+      "gate_formula": 28,
+      "central_rank": 20,
+      "central_formula": 20,
+      "previous_rank": 1,
+      "previous_formula": 1
+    },
+    {
+      "p": 2,
+      "a": 1,
+      "n": 3,
+      "tester_size": 90,
+      "gate_rank": 82,
+      "gate_formula": 82,
+      "central_rank": 58,
+      "central_formula": 58,
+      "previous_rank": 5,
+      "previous_formula": 5
+    },
+    {
+      "p": 2,
+      "a": 1,
+      "n": 4,
+      "tester_size": 240,
+      "gate_rank": 214,
+      "gate_formula": 214,
+      "central_rank": 160,
+      "central_formula": 160,
+      "previous_rank": 20,
+      "previous_formula": 20
+    },
+    {
+      "p": 3,
+      "a": 1,
+      "n": 3,
+      "tester_size": 315,
+      "gate_rank": 272,
+      "gate_formula": 272,
+      "central_rank": 192,
+      "central_formula": 192,
+      "previous_rank": 21,
+      "previous_formula": 21
+    }
+  ]
+}
