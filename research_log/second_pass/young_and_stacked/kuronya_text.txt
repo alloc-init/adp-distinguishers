@@ -1,0 +1,1870 @@
+                                                ASYMPTOTIC COHOMOLOGICAL FUNCTIONS ON PROJECTIVE
+                                                                   VARIETIES
+
+
+
+
+arXiv:math/0501491v1 [math.AG] 27 Jan 2005
+                                                                                     ALEX KÜRONYA
+
+
+
+
+                                                                                    1. Introduction
+                                                Our purpose here is to consider certain cohomological invariants associated to complete
+                                             linear systems on projective varieties. These invariants — called asymptotic cohomological
+                                             functions — are higher degree analogues of the volume of a divisor. We establish the con-
+                                             tinuity of asymptotic cohomological functions on the real Néron–Severi space and describe
+                                             several interesting connections which link them to classical phenomena, for example Zariski
+                                             decompositions of divisors, or Mumford’s index theorem for the cohomology of line bundles
+                                             on abelian varieties.
+                                                Our concepts have their origins in the Riemann–Roch problem. The classical version
+                                             asking how h0 (X, OX (mD)) changes as a function of m (where X is an irreducible complex
+                                             projective variety, and D is a Cartier divisor on X), has only been answered in dimensions
+                                             up to two, by Riemann and Roch for curves, and by Zariski [24], and Cutkosky and Srinivas
+                                             [5] for surfaces. The lack of a satisfactory answer in higher dimensions makes it important
+                                             to look at the question from an asymptotic point of view. For ample divisors, the by now
+                                             classical asymptotic Riemann–Roch theorem of Kleiman [17] and Snapper [23] settles the
+                                             issue. For arbitrary divisors, however, the question has only surfaced recently in the form of
+                                             the volume of a divisor, ie. the asymptotic rate of growth of the number of global sections
+                                             of its multiples.
+                                                The notion of the volume first arose implicitly in Cutkosky’s work [4], where he used
+                                             asymptotic computations to establish the non-existence of rational Zariski decompositions
+                                             on a certain threefold. It was then studied subsequently by Demailly, Ein, Fujita, Lazarsfeld,
+                                             and others, while pioneering efforts regarding other asymptotic invariants of linear systems
+                                             were made by Nakayama [21] and Tsuji. In this process the properties of the volume were
+                                             more fully explored, and instead of thinking of the volume as an invariant linked to a single
+                                             divisor, one started to consider it as a function on the Néron–Severi space, thus as an intrinsic
+                                             invariant of the underlying variety X.
+                                                More precisely, the volume of a Cartier divisor D on an irreducible projective variety X
+                                             of dimension n is defined to be
+                                                                                               h0 (X, OX (mD))
+                                                                          volX (D) = lim sup                     .
+                                                                                          m         mn /n!
+                                             For ample divisors, volX (D) = (Dn ), and considered as a function of the divisor D, it de-
+                                             scends to a degree n homogeneous continuous functions on the real Néron–Severi space. The
+                                             point of view that the volume should be defined on numerical equivalence classes originates
+                                             in [19], although it was also realized independently in [2].
+                                                The volume function is log-concave, which — according to the influential paper [22] of
+                                             Okounkov — is an indication that it is a ’good’ notion of multiplicity. In a different direction,
+                                             Demailly, Ein and Lazarsfeld in [8] show that the volume of a divisor is the normalized limsup
+                                                                                             1
+2                                       ALEX KÜRONYA
+
+
+of the moving self-intersection numbers of its multiples. The analogous notion on compact
+Kähler manifolds has been studied by Boucksom [2].
+   Asymptotic cohomological functions of divisors are direct generalizations of the volume
+function. Let X be an irreducible projective variety of dimension n, D an integral Cartier
+divisor on X. Then for every 0 ≤ i ≤ n, the ith asymptotic cohomological function associated
+to X is defined to be
+                            b         def       hi (X, OX (mD))
+                            hi (X, D) = lim sup                   .
+                                            m        mn /n!
+Note that by definition, bh0 (X, D) = volX (D). There is a pronounced difference between
+the case of the volume function and higher asymptotic cohomological functions: for a non-
+big divisor, the volume is zero, while this is not so in general for the higher asymptotic
+cohomological functions. Therefore, asymptotic cohomological functions of higher degree
+potentially carry information about non-effective divisors as well.
+   Probably the most striking property of the volume of divisors was that it defines a con-
+tinuous function on N 1 (X)R . Our main focus here is to prove the corresponding statement
+for asymptotic cohomological functions. More concretely, in Theorem 5.1, we establish the
+following (for its b
+                   h0 predecessor see [19, Theorem 2.2.44.]).
+Theorem (Continuity of asymptotic cohomological functions). Let X be an irreducible pro-
+jective variety of dimension n over C. Then for all 0 ≤ i ≤ n, the functions b
+                                                                             hi are invariant
+with respect to numerical equivalence of divisors, and
+                                     b
+                                     hi : N 1 (X)Q → R≥0
+defines a continuous function on N 1 (X)Q . These functions are homogeneous of degree n,
+and satisfy the following Lipschitz-type estimate: there exists a constant C such that for all
+pairs ξ, η ∈ N 1 (X)Q , one has
+                                               n
+                                               X
+              |b
+               hi (X, ξ) − b
+                           hi (X, η) | ≤ C ·         (max {kξk , kηk})n−k · kξ − ηkk
+                                               k=1
+
+for some fixed norm k k.
+
+Corollary. With notation as in the Theorem, the asymptotic cohomological functions b
+                                                                                   hi
+extend uniquely to continuous functions
+                                     b
+                                     hi : N 1 (X)R → R≥0 ,
+which are homogeneous of degree n.
+   The main ingredients of the proof are boundedness of numerically trivial divisors, and
+cohomological estimates coming from a Mayer–Vietoris-type exact sequence of sheaves.
+   On certain classes of varieties with additional structure, notable examples being complex
+abelian varieties and generalized flag varieties, the cohomology of line bundles exhibits an
+interesting chamber structure, in that Pic(X)R is divided into a set of open cones, and
+for the integral points in each such cone there is a single non-vanishing cohomology group.
+This behaviour manifests itself in the form of Mumford’s index theorem for complex abelian
+varieties, and the Borel–Weil–Bott theorem on generalized flag varieties.
+   These phenomena are suggestively similar to the behaviour of the volume function on
+smooth projective surfaces. As described in [1], the volume on a smooth projective surface
+is piecewise polynomial with respect to a locally finite, locally rational polyhedral chamber
+decomposition on the cone of big divisors.
+           ASYMPTOTIC COHOMOLOGICAL FUNCTIONS ON PROJECTIVE VARIETIES                        3
+
+
+   Surprisingly enough, there exists some sort of a generalization of these phenomena to
+arbitrary irreducible projective varieties, which rests upon the notion of asymptotic coho-
+mological functions. These are meaningful on any irreducible projective variety, and in a
+certain sense they give back the classical decompositions of Pic(X)R on abelian varieties,
+and generalized flag varieties.
+   In many cases — e.g. smooth projective surfaces, toric varieties (see [13]) — these in-
+variants lead to a chamber structure similar to that seen in the case of abelian varieties
+or generalized flag varieties, by considering the maximal regions in the Néron–Severi space
+where each asymptotic cohomological function is given by a single polynomial.
+   It is informative to have a look at a concrete example before exploring asymptotic coho-
+mological functions in more detail.
+Example. Consider the projective plane P2 blown up at a point, which we denote by X.
+The Néron–Severi space of X is generated by the exceptional divisor E of the blow-up and
+H, the pull-back of the class of a line in P2 .
+   The effective cone is spanned by the rays of E and H −E. A class α = xH −yE ∈ N 1 (X)R
+is nef in and only if α · E ≥ 0 and α · (H − E) ≥ 0, and the nef cone is generated by the rays
+spanned by H and H − E.
+                                         Σ     E      ΣH
+
+                                                       H
+
+                                                Σ      ΣA
+
+                                                H−E
+   With the notation of the picture, ΣA is the nef cone, the effective cone is generated by
+the rays of E and H − E, thus it is the union of the cones ΣA and ΣH .
+   We will describe the asymptotic cohomological functions in some of the regions. A direct
+computation shows that for D = xH − yE, both x, y > 0 (ie. when D is nef),
+                                      
+                                         2    2    2
+                                      α = x − y        if i = 0
+                           b i
+                           h (X, α) = 0                 if i = 1
+                                      
+                                      
+                                        0               if i = 2 .
+The asymptotic cohomological functions are more interesting in the cone ΣH , ie. in the
+part of Big(X), which consists of non-nef divisors. Consider D = xH + yE, where x, y > 0.
+Then the asymptotic cohomological functions on ΣL are
+                                                
+                                                   2
+                                                x     if i = 0
+                           b i
+                           h (X, xH + yE) = y       2
+                                                       if i = 1
+                                                
+                                                
+                                                  0    if i = 2 .
+For the part of N 1 (X)R between the lines of E and E − H, the asymptotic cohomological
+functions are given by                  
+                                        
+                                        0          if i = 0
+                             b
+                             hi (X, α) = y 2 − x2 if i = 1
+                                        
+                                        
+                                           0        if i = 2 .
+4                                     ALEX KÜRONYA
+
+
+  Results on ordinary coherent cohomology have natural implications for asymptotic coho-
+mological functions. Among these consequences, one obtains an asymptotic version of Serre
+duality: with notation as above, let D be an arbitrary Q-divisor. Then one has
+                                b
+                                hi (X, D) = b
+                                            hn−i (X, −D) .
+   The reason for which we obtain an asymptotic duality statement in this generality, is that
+asymptotic cohomological functions are invariant under pullbacks with respect to birational
+maps. More generally, if f : Y → X is a finite surjective map of n-dimensional irreducible
+projective varieties, D and integral Cartier divisor on X, then
+                                 b
+                                 hi (Y, f ∗ D) = d · b
+                                                     hi (X, D) ,
+where d is the degree of f .
+   Asymptotic cohomological functions yield a vanishing result, which generalizes the asymp-
+totic version of Serre vanishing for big divisors. In particular, a multiplier ideal argument
+(Proposition 2.15) shows that
+Proposition. If X is a smooth projective variety over the complex numbers, D a big Q-
+divisor on X with d-dimensional stable base locus, then
+                                      b
+                                      hi (X, D) = 0
+for all i > d.
+   Our investigation would not be complete without examples. More than just illustrations
+of the theory, they were the driving force behind many of the developments. We treat abelian
+varieties, homogeneous spaces, and smooth surfaces in detail. In the first two cases, we draw
+on earlier work of Mumford, and Borel–Weil–Bott, respectively.
+   In the case of surfaces, the computation of asymptotic cohomological functions does not
+rely on actual computations of ordinary cohomology groups, rather, it makes use of the
+approach in [1], where the authors use Zariski decomposition to determine the volume of
+divisors.
+   About the organization of this paper: the basic properties of asymptotic cohomological
+functions are given in Section 2. We illustrate these functions in a few concrete examples
+in Section 3. Section 4 hosts the technical basis for this work, it contains estimates on
+differences of dimensions of cohomology groups of Cartier divisors. Based on this, we prove
+our main result, the continuity of asymptotic cohomological functions in Section 5. The last
+section contains technical material, which is used in other parts of the paper, but does not
+essentially contribute to the understanding of our results.
+   Acknowledgments. I would like to thank Tommaso De Fernex, Katalin Friedl, Bill Ful-
+ton, Mel Hochster, Leonardo Mihalcea, Endre Szabó and Alex Wolfe for the many helpful
+discussions and comments on previous versions of this work. The observations of Lawrence
+Ein and Mihnea Popa were particularly useful, and influenced this paper considerably. I am
+indebted to Brian Conrad for sharing his technical expertise, which led to significant im-
+provements. Finally, I would like to express my gratitude towards my former thesis advisor,
+Rob Lazarsfeld, for his invaluable guidance during my graduate years.
+
+                                   2. Basic properties
+   This section develops the basic theory of asymptotic cohomological functions on projective
+varieties.
+   First let us fix notation. In what follows, X will be an irreducible projective variety
+over the complex numbers, unless otherwise mentioned. We will use line bundle and divisor
+           ASYMPTOTIC COHOMOLOGICAL FUNCTIONS ON PROJECTIVE VARIETIES                      5
+
+
+notation interchangeably, depending on the context. As we will be dealing with Q- and
+R-divisors frequently, there will be a preference for divisor language. If it does not cause
+confusion, we will use the shorthand notation H i (X, D) for H i (X, OX (D)), where D is a
+Cartier divisor, as it will often simplify the appearance of our formulas.
+   The Néron–Severi space N 1 (X) is the group of Cartier divisors modulo numerical equiv-
+alence. The rational Néron–Severi space is denoted by N 1 (X)Q , and similarly for divisor
+classes with real coefficients. The notations Nef(X) and Big(X) stand for the convex cones
+in N 1 (X)R generated by the classes of nef, and big divisors, respectively.
+   Once past the definition of asymptotic cohomological functions, we will present the as-
+ymptotic counterparts of some important properties of coherent cohomology (e.g. Serre
+vanishing, Serre duality, Künneth formula), and describe the behaviour of asymptotic co-
+homological functions with respect to pullbacks. The section ends with a generalization of
+asymptotic Serre vanishing to big divisors.
+Definition 2.1 (Asymptotic cohomological functions). Let X be an irreducible projective
+variety of dimension n, D a Cartier divisor on X. The value of the ith asymptotic cohomo-
+logical function associated to X at D is defined to be
+                                                       i
+                        b              def       h (X, OX (mD))
+                        hi (X, OX (D)) = lim sup                .
+                                            m        mn /n!
+   The case i = 0 is the volume of the divisor D, and has been studied in detail in [1],[8],
+[19, Section 2.2.C], Note that it is established in [19, Section 11.4.A], that
+                                                   0
+                           b                    h (X, OX (mD))
+                           h0 (X, OX (D)) = lim                .
+                                             m      mn /n!
+It is not known if the same holds for i ≥ 1, except in special cases.
+Remark 2.2. Let X be as above, F a coherent sheaf, D a Cartier divisor on X. Then there
+exists a constant C depending on X, D and F only, such that hi (X, F ⊗ OX (mD)) ≤ Cmn .
+If in addition D is nef then hi (X, F ⊗ OX (mD)) ≤ Cmn−1 for all i ≥ 1.
+    Consequently, on the one hand, the value of asymptotic cohomological functions is always
+finite. On the other hand, if D is nef, then
+                                      b
+                                      hi (X, OX (D)) = 0
+for all i ≥ 1. This latter statement can be considered as an asymptotic version of Serre
+vanishing. In this case, the asymptotic Riemann–Roch theorem implies that for a nef divisor
+D,
+                                  b
+                                  h0 (X, OX (D)) = (Dn ) .
+(For proofs of the cited statements see [19, Section 1.2.B.], or [18]).
+Example 2.3 (Asymptotic cohomological functions on curves). As a first example, consider
+the case of curves. Let C be an irreducible projective curve, L a line bundle on C. By the
+asymptotic Riemann–Roch theorem
+                                              
+                     h0 X, L⊗m − h1 X, L⊗m = m · degC L + O(1) .
+As L is ample if and only if degC (L) > 0, we obtain that
+                                      (
+                         b 0            degC (L) if degC (L) > 0
+                         h (X, L) =
+                                        0          otherwise.
+6                                         ALEX KÜRONYA
+
+
+Similarly,                                (
+                            b                 0           if degC (L) ≥ 0
+                            h1 (X, L) =
+                                              degC (L)    otherwise.
+Example 2.4 (Weak asymptotic holomorphic Morse inequalities). In [6, 7], Demailly estab-
+lished a set of inequalities for the dimensions of the cohomology groups of the difference of
+two nef divisors on smooth varieties. These so-called holomorphic Morse inequalities can be
+quickly extended to arbitrary projective varieties by appealing to resolution of singularities.
+   With notation as so far, let D = F − G be a difference of two nef Cartier divisors. Then
+Demailly’s weak holomorphic Morse inequality states that
+                                                     F n−i · Gi
+                           hi (X, OX (mD)) ≤ mn                  + o(mn ) ,
+                                                     (n − i)! i!
+hence                                                 
+                               b                      n
+                               hi (X, OX (D)) ≤         F n−i · Gi .
+                                                      i
+   Our next aim is to see how asymptotic cohomological functions behave under ’infinitesi-
+mal’ perturbations. Fix an arbitrary Cartier divisor D and a coherent sheaf F on X. Instead
+of considering the sequence hi (X, OX (mD)) for m ≥ 1, we consider hi (X, OX (mD) ⊗ F ),
+and ask what its properly normalized upper limit is.
+Proposition 2.5 (Invariance under infinitesimal perturbations). Let X be an n-dimensional
+irreducible projective variety, F a coherent sheaf, D a divisor on X. Then
+                           hi (X, OX (mD) ⊗ F )
+                 lim sup                        = rank F · b
+                                                           hi (X, OX (D)) .
+                    m              mn /n!
+Proof. We start with the case when F = OX (N ) is an invertible sheaf associated to the
+Cartier divisor N . Let us write N as the difference of two effective divisors N = E − F ,
+which do not contain D. This way, we obtain the following short exact sequences
+             0 → OX (mD + (E − F )) → OX (mD + E) → OF (mD + E) → 0
+                 0 → OX (mD) → OX (mD + E) → OE (mD + E) → 0 .
+By looking at the corresponding long exact sequences, we see that
+                                                  
+  hi (X, mD + (E − F )) − hi (X, mD + E) ≤ max hi−1 (F, mD + E) , hi (F, mD + E)
+and
+                                         
+        hi (X, mD + E) − hi (X, mD) ≤ max hi−1 (E, mD + E) , hi (E, mD + E)            .
+Observe that by Proposition 2.2 the right-hand side terms in both inequalities are at most
+C ′ · mn−1 for some positive constant C ′ independent of m. By the triangle inequality we
+obtain
+                        hi (X, mD + N ) − hi (X, mD)          ≤ C · mn−1
+for some constant C. After dividing both sides by mn /n! and taking limsups, we obtain by
+Lemma 6.1 that
+                                    hi (X, mD + N ) b i
+                            lim sup                 = h (X, D) .
+                               m         mn /n!
+   Next, consider a direct sum of invertible sheaves F = L1 ⊕ . . . ⊕ Lr . Then
+                                                r
+                                                X
+                   hi (X, OX (mD) ⊗ F ) =         hi (X, OX (mD) ⊗ Lj ) ,
+                                                    j=1
+              ASYMPTOTIC COHOMOLOGICAL FUNCTIONS ON PROJECTIVE VARIETIES                        7
+
+
+therefore,
+          hi (X, OX (mD) ⊗ F )       −   r · hi (X, OX (mD))
+                                         Xr
+                                     ≤        hi (X, OX (mD) ⊗ Lj ) − hi (X, OX (mD)) ,
+                                         j=1
+
+and consequently,
+          hi (X, OX (mD) ⊗ F )             hi (X, OX (mD))
+                                     −   r·
+                  mn /n!                        mn /n!
+                                         r
+                                         X hi (X, OX (mD) ⊗ Lj )            hi (X, OX (mD))
+                                     ≤                                  −                   .
+                                         j=1
+                                                            mn /n!               mn /n!
+
+By the case of line bundles, the right-hand side of the previous inequality converges to zero,
+hence by (3) of Lemma 6.1 we can conclude that
+             hi (X, OX (mD) ⊗ F )               hi (X, OX (mD))
+  lim sup             n
+                                  = lim sup r ·                 = rank F · b
+                                                                           hi (X, OX (D)) .
+      m              m /n!             m             mn /n!
+  For the general case, observe that for every coherent sheaf F of rank r on X there exists
+a map ϕ, line bundles L1 , . . . , Lr , and an exact sequence of coherent sheaves
+                                               r
+                                               M        ϕ
+                                 0→K→                Lj → F → C → 0 ,
+                                               j=1
+
+where dim supp K ≤ n − 1 and dim supp C ≤ n − 1. Split up this sequence into short exact
+sequences:
+                         Mr
+                0→K→        Lj → G → 0 and 0 → G → F → C → 0 ,
+                               j=1
+
+where G = Ker(F → C). It follows that the sequences
+                                         r
+                                         M
+                 0 → OX (mD) ⊗ K →             OX (mD) ⊗ Lj → OX (mD) ⊗ G → 0
+                                         j=1
+
+and
+                    0 → OX (mD) ⊗ G → OX (mD) ⊗ F → OX (mD) ⊗ C → 0
+are then exact. As dim supp K ≤ n − 1 and dim supp C ≤ n − 1, we can apply Lemma 6.3 to
+both sequences. Hence
+                                                                           
+                   hi (X, OX (mD) ⊗ G)            hi X, ⊕rj=1 OX (mD) ⊗ Lj
+           lim sup                      = lim sup                            ,
+              m           mn /n!             m              mn /n!
+and
+                           hi (X, OX (mD) ⊗ F )           hi (X, OX (mD) ⊗ G)
+                 lim sup                        = lim sup                     .
+                    m              mn /n!            m           mn /n!
+Consequently,
+                                                                                        
+                     hi (X, OX (mD) ⊗ F )                  hi X, ⊕rj=1 OX (mD) ⊗ Lj
+             lim sup                             = lim sup
+                m            mn /n!                   m              mn /n!
+                                                 = rank F · b
+                                                            hi (X, OX (D)) .
+                                                                                                
+8                                            ALEX KÜRONYA
+
+
+Corollary 2.6. With notation as above, if dim supp F < dim X, then
+                                            hi (X, OX (mD) ⊗ F )
+                                lim sup                          =0.
+                                  m                 mn /n!
+Proposition 2.7 (Homogeneity of asymptotic cohomological functions). Let X be an n-
+dimensional irreducible projective variety, D a divisor on X, a > 0 arbitrary integer. Then
+                                      b
+                                      hi (X, aD) = an · b
+                                                        hi (X, D)
+for all i ≥ 0.
+Proof. Homogeneity is a consequence of the following statement: if
+                                      def          hi (X, (ak + r)D)
+                                α(i)
+                                 r = lim sup                         ,
+                                              k       (ak + r)n /n!
+then
+                                             (i)          (i)
+                                            α0 = · · · = αa−1 .
+Grant this for the moment. Then
+                                  i                                i
+         b                    h (X, akD)              h (X, akD)
+         hi (X, aD) = lim sup      n /n!
+                                         = an lim sup            = an b
+                                                                      hi (X, D) ,
+                         k       k               k     (ak)n /n!
+as we wanted to show.
+                                  (i)               (i)
+   We are left with proving that α0 = · · · = αa−1 . But this follows immediately from
+Proposition 2.5 applied with N = 2D, . . . , (a − 1)D.                               
+
+Remark 2.8. Homogeneity of asymptotic cohomological functions allows us to extend them
+to Q-divisors. For an arbitrary Q-divisor D, set
+                                          def 1 i
+                                hi (X, D) = n b
+                                b               h (X, aD) ,
+                                              a
+where a is a positive integer with aD integral. It follows from Proposition 2.7 that the
+right-hand side is independent of the choice of a.
+   Our next goal is to describe how asymptotic cohomological functions behave with respect
+to pull-backs.
+Proposition 2.9 (Asymptotic cohomological functions of pullbacks). Let f : Y → X be a
+proper surjective map of irreducible projective varieties with dim X = n, D a divisor on X.
+    (1) If f is generically finite with deg f = d, then
+                              b
+                              hi (Y, f ∗ OX (D)) = d · b
+                                                       hi (X, OX (D)) .
+    (2) If dim Y > dim X = n, then
+                                          b
+                                          hi (Y, f ∗ OX (D)) = 0
+        for all i’s.
+Proof. Both cases follow from an analysis of the Leray spectral sequence
+                 E2pq (m) = H p (X, Rq f∗ (f ∗ OX (mD))) ⇒ H p+q (Y, f ∗ OX (mD)) .
+For (1), we show that
+                   hi (Y, f ∗ OX (mD)) = hi (X, (f∗ OY ) ⊗ OX (mD)) + C · mn−1
+             ASYMPTOTIC COHOMOLOGICAL FUNCTIONS ON PROJECTIVE VARIETIES                        9
+
+
+for a constant C depending on X, Y, f and D. The projection formula for direct images
+implies that
+             E2pq (m) = H p (X, Rq f∗ (f ∗ OX (mD))) ≃ H p (X, Rq f∗ OY ⊗ OX (mD))
+for all p, q ≥ 0. As f is generically finite, the higher direct image sheaves Rq f∗ OY are
+supported on proper subschemes of X. Hence by Corollary 2.6
+                              hp (X, Rq f∗ OY ⊗ OX (mD)) ≤ C · mn−1
+for some constant C (not depending on m) for all q’s except q = 0. Therefore, for every
+r ≥ 2 and every diagonal p + q = i all terms Erpq (m) — except possibly one — will grow in
+terms of m at most as C · mn−1 , and the only possible exception will be of the form
+                               hi (X, f∗ OY ⊗ OX (mD)) + O(mn−1 ) .
+Hence
+                  hi (Y, f ∗ OX (mD)) = hi (X, f∗ OY ⊗ OX (mD)) + O(mn−1 )
+as we wanted.
+   As f is generically finite of degree d, rank f∗ OY = d, therefore Proposition 2.5 implies
+                                            hi (X, f∗ OY ⊗ OX (mD))
+        b
+        hi (Y, f ∗ OX (D)) =      lim sup                           = d·b
+                                                                        hi (X, OX (D)) .
+                                    m                 mn /n!
+   For the case (2), consider again the Leray spectral sequence. We can see by induction on
+             pq,(m)
+r that dim Er       ≤ Cr · mn for constants Cr independent of m. Therefore,
+                                 hi (Y, f ∗ OX (mD)) ≤ n · Cn · mn ,
+from which the proposition follows as dim Y > dim X = n.                                       
+Corollary 2.10 (Birational invariance of asymptotic cohomological functions). Let f : Y →
+X be a proper surjective birational map of irreducible projective varieties of dimension n, let
+D be a divisor on X. Then
+                             bhi (Y, f ∗ OX (D)) = b
+                                                   hi (X, OX (D))
+for all i ≥ 0.
+Corollary 2.11 (Asymptotic Serre duality). Let X be an irreducible projective variety of
+dimension n, D a divisor on X. Then for every 0 ≤ i ≤ n
+                              b
+                              hi (X, D) = b
+                                          hn−i (X, −D) .
+Proof. Let f : Y → X a resolution of singularities of X. Then by Corollary 2.10 we have
+                          b
+                          hi (Y, f ∗ OX (D)) = b
+                                               hi (X, OX (D)) ,
+and
+                      b
+                      hn−i (Y, f ∗ OX (−D)) = b
+                                              hn−i (X, f ∗ OX (−D)) .
+Serre duality on the smooth variety Y gives
+                       hi (Y, f ∗ OX (mD)) = hn−i (Y, KY ⊗ f ∗ OX (−mD))
+for every m ≥ 1. By Proposition 2.5
+                           hn−i (Y, KY ⊗ f ∗ OX (−mD)) b n−i
+                 lim sup                              =h     (Y, f ∗ OX (−D)) ,
+                   m                  mn /n!
+therefore,
+                             b
+                             hi (Y, f ∗ OX (D)) = b
+                                                  hn−i (Y, f ∗ OX (−D)) .
+10                                      ALEX KÜRONYA
+
+
+This implies
+                          b
+                          hi (X, OX (D))    = b
+                                              hn−i (X, OX (−D)) .
+                                                                                               
+
+Remark 2.12. By homogeneity, the previous version of Serre duality remains valid for Q-
+divisors. Also, once having proven the continuity of asymptotic cohomological functions on
+N 1 (X)R in Corollary 5.3, we obtain
+                                   b
+                                   hi (X, ξ) = b
+                                               hn−i (X, −ξ)
+for every ξ ∈ N 1 (X)R and every 0 ≤ i ≤ n.
+Corollary 2.13. With notation as above, let D be a big Q-divisor on X. Then
+                                        b
+                                        hn (X, D) = 0 .
+
+Proof. As D is big, −D is not, therefore b
+                                         h0 (X, −D) = 0. Then the corollary follows by the
+asymptotic version of Serre duality.                                                    
+
+Remark 2.14 (Künneth formulas for asymptotic cohomological functions). Let X1 , X2 be
+irreducible projective varieties of dimensions n1 and n2 , D1 ,D2 Cartier divisors on X1 and
+X2 , respectively. Then
+                                                  
+                                            n1 + n2 X b j
+         hi (X1 × X2 , π1∗ D1 ⊗ π2∗ D2 ) ≤                 h (X1 , D1 ) · b
+                                                                          hk (X2 , D2 ) .
+                                               n1
+                                                      i=j+k
+
+for all i’s, where πl denotes the projection map to Xl (l = 1, 2). Furthermore, we have
+equality in the case i = 0, which follows from the observation that the lim sup in the definition
+of ĥ0 is a limit ([19, Section 11.4.A.]).
+   In the remainder of this section we discuss a connection between asymptotic cohomological
+functions and stable base loci of divisors. As a motivating example, consider a smooth
+projective surface X and a big divisor D on X.
+   In Section 3, we will prove the following fact: if D is a big divisor on a smooth surface X
+with Zariski decomposition D = PD + ND , then
+                                           
+                                                2
+                                           (PD )       if i = 0
+                               b i
+                               h (X, D) = −(ND     2
+                                                     ) if i = 1
+                                           
+                                           
+                                              0         if i = 2 .
+                                                          2
+As the intersection matrix of ND is negative definite, (ND  ) = 0 if and only if ND = 0.
+On the other hand, as pointed out in [9], supp N ⊆ B(D). Therefore, if i > dim B(D),
+the dimension of the stable base locus of D, then bhi (X, D) = 0. It turns out, that this
+phenomenon persists on varieties of higher dimension as well.
+Proposition 2.15 (Stable base loci and vanishing of asymptotic cohomological functions).
+Let D be a big divisor on a smooth variety X, and assume that the dimension of the stable
+base locus of D is d. Then
+                                   b
+                                   hi (X, OX (D)) = 0
+for all i > d.
+           ASYMPTOTIC COHOMOLOGICAL FUNCTIONS ON PROJECTIVE VARIETIES                     11
+
+
+Proof. Let Zm ⊆ X denote the subscheme defined by the asymptotic multiplier ideal sheaf
+J (kmDk). Then dim Zm ≤ d for m large. Consider the exact sequence
+     0 → J (kmDk) ⊗ OX (KX + mD) → OX (KX + mD) → OZm (KX + mD) → 0 .
+A form of Nadel vanishing for asymptotic multiplier ideals ([19], Section 11.2.B) says that
+for i > 0
+                         H i (X, J (kmDk) ⊗ OX (KX + mD)) = 0 .
+Therefore, if i > 0 then
+                  H i (X, OX (KX + mD)) = H i (X, OZm (KX + mD)) .
+But H i (X, OZm (KX + mD)) = 0 for m ≫ 0, as Zm is a d-dimensional scheme in this case.
+Hence
+                               hi (X, OX (KX + mD)) = 0
+for m ≫ 0. By Proposition 2.5, this implies
+                                                 i
+                  b                        h (X, OX (KX + mD))
+                  hi (X, OX (D)) = lim sup                     =0,
+                                      m           mn /n!
+as required.                                                                              
+
+                                         3. Examples
+   We aim to provide a pool of examples where asymptotic cohomological functions are
+worked out in detail. The ones presented here give evidence of interesting structures in the
+Néron–Severi space arising from the functions b
+                                               hi . Some of our examples — abelian varieties
+and generalized flag varieties — are classical in the sense that cohomology groups of line
+bundles on them have been described many years ago.
+   In the case of our other source of examples, smooth surfaces, the computation of as-
+ymptotic cohomological functions does not rely on information about individual cohomology
+groups of line bundles, but geometric data in the form of Zariski decompositions. The
+exposition here draws heavily on [1].
+   Although we do not discuss it here, toric varieties form another class where asymptotic
+cohomological functions can be computed explicitly. In addition, they provide interesting
+combinatorial information (see [13]).
+Remark 3.1. Although the examples we cover here might suggest that the asymptotic
+cohomological functions are piecewise polynomial, this is not the case in general. For a
+counterexample, we refer the reader to [1].
+3.1. Abelian varieties. Let X be a g-dimensional complex abelian variety, expressed as a
+quotient of a g-dimensional complex vector space V by a lattice L ⊆ V . Line bundles on
+X are given in terms of Appel–Humbert data, that is, pairs (α, H), where H is a Hermitian
+form on V such that its imaginary part E is integral on L × L, and
+                       α   : L → U (1) is a function for which
+                              α(l1 + l2 ) = α(l1 ) · α(l2 ) · (−1)E(l1 ,l2 ) .
+  By the Appel–Humbert theorem any pair (α, H) determines a unique line bundle L(α, H)
+on X, and every line bundle on X is isomorphic to one of the form L(α, H) for some (α, H).
+The Hermitian form H on V is the invariant two-form associated to c1 (L(α, H)).
+  Fix a line bundle L = L(α, H). It is called nondegenerate, if 0 is not an eigenvalue of
+H. For a nondegenerate line bundle L, the number of negative eigenvalues of H is referred
+12                                       ALEX KÜRONYA
+
+
+to as the index of L, which we denote by ind L. The case of a positive definite matrix H
+corresponds to the line bundle L(α, H) being ample.
+Theorem 3.2 (Mumford’s index theorem). [16] With notation as above, let L be a nonde-
+generate line bundle on X. Then
+                               (            √
+                     i          (−1)i χ(L) = detL E if i = ind(L)
+                    h (X, L) =
+                                0                   otherwise.
+
+   The first Chern class of line bundles is additive, therefore ind(L⊗m ) = ind(L) for all
+m ≥ 1.
+   Consider NonDeg(X) ⊆ Pic(X)R , the cone generated by all nondegenerate line bundles.
+Then NonDeg(X) is an open cone in Pic(X)R , and its complement has Lebesgue measure
+zero. For every 1 ≤ j ≤ g, define Cj to be the cone spanned by nondegenerate line bundles
+of index j. Then (apart from the origin) NonDeg(X) is the disjoint union of C1 , . . . , Cg . On
+each Cj , we have
+                                       (
+                           b i           (−1)i (ξ n ) if i = j
+                           h (X, ξ) =
+                                         0            otherwise.
+This way, we obtain a finite decomposition of N 1 (X)R into a set of cones, such that on each
+cone, the asymptotic cohomological functions are homogeneous polynomials of degree g.
+                                                                                      def
+Example 3.3. We will consider the following example in more detail. Consider X = E ×E,
+the product of an elliptic curve with itself. Fix a point P ∈ E. Then the three classes
+                         e1 = [{P } × E] , e2 = [E × {P }] , δ = [∆]
+in N (X)R are independent (∆ ⊆ E × E is the diagonal) and generate N 1 (X)R . The various
+     1
+
+intersection numbers among them are as follows:
+                      δ · e1 = δ · e2 = e1 · e2 = 1 and e21 = e22 = δ 2 = 0 .
+Any effective curve on X is nef, NE(X) = Nef(X), furthermore, a class α ∈ N 1 (X)R is nef
+if and only if α2 ≥ 0 and α · h ≥ 0 for some (any) ample class h.
+    In particular, if α = x · e1 + y · e2 + z · δ then α is nef if and only if
+                          xy + xz + yz     ≥    0 and x + y + z ≥ 0 .
+As a reference for these statements see [19], Section 1.5.B. One can see that the Nef(X) is
+a circular cone inside N 1 (X)R ≃ R3 . By continuity, define the index of a real divisor class
+α ∈ NonDeg(X) to be 0 if it is ample, 2 if −α is ample, and 1 otherwise. Then
+                       (
+           b i           (−1)ind(α) (α2 ) = (−1)ind(α) (xy + xz + yz) if i = ind(α)
+           h (X, α) =
+                         0                                            otherwise.
+3.2. Smooth surfaces. For a smooth projective surface X over C, we exhibit a locally finite
+decomposition of Big(X) ⊆ N 1 (X)R into locally polyhedral cones, such that on each chamber
+of the decomposition, the functions b  hi are given by homogeneous quadratic polynomials
+coming from intersection numbers of divisors on X.
+   The discussion is based on [1], where the authors work out theory of the volume function
+for surfaces, however, the issue of asymptotic cohomological functions was not raised. Here
+we treat the general case building on their results. Also, we will make use of the continuity
+of asymptotic cohomological functions, which we prove in Section 5.
+   First recall some important facts about our main tool, Zariski decompositions.
+           ASYMPTOTIC COHOMOLOGICAL FUNCTIONS ON PROJECTIVE VARIETIES                       13
+
+
+Theorem 3.4 (Existence and uniqueness of Zariski decompositions for R-divisors, [15],
+Theorem 7.3.1). Let D be a pseudo-effective R-divisor on a smooth projective surface. Then
+there exists a unique effective R-divisor
+                                              m
+                                              X
+                                       ND =         ai N i
+                                              i=1
+
+such that
+      (i) PD = D − ND is nef,
+     (ii) ND is either zero or its intersection matrix (Ni · Nj ) is negative definite,
+    (iii) PD · Ni = 0 for i = 1, . . . , m.
+Furthermore, ND is uniquely determined by the numerical equivalence class of D, and if D
+is a Q-divisor, then so are PD and ND . The decomposition
+                                       D = PD + ND
+is called the Zariski decomposition of D.
+  The connection between Zariski decompositions and asymptotic cohomological functions
+comes from the following result.
+Proposition 3.5 (Section 2.3.C., [19]). Let D be a big integral divisor, D = PD + ND the
+Zariski decomposition of D. Then
+    (i) H 0 (X, kD) = H 0 (X, kPD) for all k ≥ 1 such that kPD is integral, and
+                                2
+   (ii) vol (D) = vol (PD ) = PD   .
+   By homogeneity and continuity of the volume we obtain that for anarbitrary big R-divisor
+                                                                     2              2
+D with Zariski decomposition D = PD + ND we have vol(D) = PD            = (D − ND ) .
+   Let D be an R-divisor on X. In determining the asymptotic cohomological functions on X,
+we distinguish three cases, according to whether D is pseudo-effective, −D is pseudo-effective
+or none.
+Proposition 3.6. With notation as above, if D is pseudo-effective then
+                                      
+                                           2
+                                      (PD )       if i = 0
+                          b i                 2
+                          h (X, D) = −(ND ) if i = 1
+                                      
+                                      
+                                        0          if i = 2 .
+Proof. If D = PD+ ND is the Zariski decomposition of the pseudo-effective divisor D, then
+b
+h0 (X, D) = PD   2
+                   . Furthermore, if D is pseudo-effective then by Corollary 2.13 and the
+              b 2 b2
+continuity of h , h (X, D) = 0. In order to compute ĥ1 , consider the equality
+                    h1 (X, mD) = h0 (X, mD) + h2 (X, mD) − χ (X, mD) .
+This implies that
+                                    0                             
+             b                      h (X, mD) h2 (X, mD) χ (X, mD)
+             h1 (X, D) = lim sup             +          −            .
+                             m         m2 /2     m2 /2      m2 /2
+All three sequences on the right-hand side are convergent. The h0 sequence by the fact that
+the volume function is in general a limit. The h2 sequence converges by b    h2 (X, D) = 0.
+Finally, the convergence of the sequence of Euler characteristics follows from the Asymp-
+totic Riemann–Roch theorem. Therefore the lim sup on the right-hand side is a limit, and
+b
+h1 (X, D) = −(ND 2
+                   ).                                                                    
+14                                       ALEX KÜRONYA
+
+
+Corollary 3.7. If −D is pseudo-effective with Zariski decomposition −D = PD + ND then
+                                       
+                                       
+                                       0           if i = 0
+                          b
+                          hi (X, D) = −(N−D   2
+                                                ) if i = 1
+                                       
+                                        2
+                                         (P−D )     if i = 2 .
+When neither D nor −D are pseudo-effective, one has
+                                      
+                                      
+                                      0          if i = 0
+                         b
+                         hi (X, D) = −(D2 ) if i = 1
+                                      
+                                      
+                                        0         if i = 2 .
+   As in [1], with a careful examination of the variation of Zariski decompositions, one can
+give a geometric description of the volume, and hence all asymptotic cohomological functions
+on the big cone of a smooth surface. The main result is the following.
+Theorem 3.8. With notation as above, there exists a locally finite decomposition of Big(X)
+into rational locally polyhedral subcones such that on each of those the asymptotic cohomo-
+logical functions are given by a single homogeneous quadratic polynomial.
+Proof. Follows from our description of asymptotic cohomological functions on smooth pro-
+jective surfaces, and the main theorem of [1].                                        
+
+     In some cases, the locally finite chamber structure will turn out to be finite polyhedral.
+Proposition 3.9. Let X be a del Pezzo surface. Then there exists a finite decomposition
+of N 1 (X)R into rational polyhedral cones such that on each of these cones all asymptotic
+cohomological functions are given by homogeneous quadratic polynomials.
+Proof. The statement is proved by considering the effective cone, its negative and the re-
+maining part separately. Of these three the first two are convex rational polyhedral cones,
+the third one is not convex, nevertheless its finitely many boundary components are still
+rational polyhedral. By Proposition 3.6 and [1, Proposition 3.4.], the statement of the corol-
+lary holds for all asymptotic cohomological functions on the effective cone. Analogously,
+Corollary 3.7 implies the same on the negative of the effective cone, and for all classes α
+where neither α nor −α is effective.                                                        
+3.3. Generalized flag varieties. Let G denote a simply-connected semisimple complex Lie
+group, B ⊆ G a Borel subgroup, ∆, ∆+ the set of roots and positive roots, respectively. The
+factor space X = G/B is equipped with the structure of an irreducible projective variety
+over C, and there is a natural isomorphism
+                                        ΛW ≃ Pic(G/B)
+given by λ 7→ Lλ = G ×B Cλ , where ΛW is the associated weight lattice (cf. [10], Section
+23.3.). Set
+                                     def 1
+                                           X
+                                   ρ =        v.
+                                         2
+                                                v∈∆+
+
+The computation of the cohomology groups of the line bundles Lλ is a celebrated result of
+Borel–Weil and Bott.
+Theorem 3.10 (Borel–Weil–Bott, [3]). For a given weight λ the following (mutually exclu-
+sive) situations can happen.
+            ASYMPTOTIC COHOMOLOGICAL FUNCTIONS ON PROJECTIVE VARIETIES                              15
+
+
+    (1) λ + ρ is on the boundary of a fundamental chamber of W in ΛW . Then
+                                         H i (G/B, Lλ ) = 0
+        for all 0 ≤ i ≤ dim G/B .
+    (2) λ + ρ is in the interior of a chamber. Then there is a unique element w ∈ W such
+        that w(λ + ρ) is in the positive chamber. In this case
+                                     (                   
+                      i                H 0 G/B, Lw(λ+ρ)      if i = ind(λ)
+                    H (G/B, Lλ ) =
+                                       0                    otherwise .
+
+Here ind(λ) is the number of positive roots v such that (λ + ρ.v) < 0 with respect to the
+Killing form. This gives rise to a decomposition of N 1 (G/B)R into finitely many open
+polyhedral chambers, on each of which every bhi (G/B, L) is given by a single homogeneous
+polynomial. Let us describe this chamber structure in more detail.
+   To every v ∈ ∆+ we attach the the half-spaces
+           ±
+                                                    
+         Hv,ρ = {λ ∈ ΛW |(λ + ρ, v) ≷ 0} and Hv± = α ∈ N 1 (G/B)R |(α, v) ≷ 0 .
+For every choice of signs, the intersection Hv±1 ,ρ ∩ . . . Hv±n ,ρ — where v1 , . . . , vn are all the
+positive roots — is either empty or an open polyhedral cone, we will also refer to them as
+cohomology chambers.
+  On such a chamber ind(λ) is constant, hence by the Borel–Weil–Bott theorem
+                                     (                       
+                      i                h0 G/B, Lw(λ+ρ)             if i =ind(λ)
+                    h (G/B, Lλ ) =
+                                       0                          otherwise.
+If I ⊆ ∆+ is an arbitrary subset of positive roots, define CI to be the set of weights λ ∈ ΛW
+for which the sequences (mλ + ρ, v) are eventually positive (for m ≫ 0) if and only if v ∈ I.
+Then
+                                            \          \
+                               CI = ΛW ∩       Hv+ ∩      Hv− .
+                                               v∈I        v6∈I
+
+Corollary 3.11. With notation as above
+                                    (
+                     b                (−1)i (αn )           if i = ind(α)
+                     hi (G/B, α) =
+                                      0                     otherwise.
+
+where α ∈ N 1 (X)R and ind(α) is defined to be the number of positive roots v for which
+(α, v) > 0 holds.
+   The hyperplanes Hv (where v runs through ∆+ ) determine a finite rational polyhedral
+decomposition of N 1 (X)R , such that on each piece, the asymptotic cohomological functions
+are given by homogeneous polynomials. The self-intersection (α)n can be determined from
+the Weyl dimension formula (see [10], Section 24.1).
+   Let us illustrate the previous discussion on a concrete example.
+Example 3.12. Let G = SL(3, C). Then the upper triangular matrices in G form a Borel
+subgroup B. Consider the root system A2 attached to SL(3, C), let us denote the three
+positive roots by v1 , v√2 , v3 . Assuming√that the root vectors have unit length, they will be
+v1 = (1, 0), v2 = ( 12 , 23 ), v3 = (− 12 , 23 ). The cohomology chambers and the asymptotic
+cohomology chambers (in that order) look as follows.
+16                                                    ALEX KÜRONYA
+
+
+                             H1, ρ −    +
+                                                                             −   +
+
+                                                                         1                     +
+                                                                                   0
+                                                                                               −
+
+                                                                   2                       1
+                        H
+                             2, ρ            +                                                 +
+                                                      Η
+                                                 −        3, ρ
+                                                                                       2       −
+                                                                         3
+                                                      +
+                                                 −
+
+   For every chamber for the asymptotic cohomological functions, the number inscribed in
+it denotes the index of real divisor classes in the chamber in question.
+
+                                       4. Cohomological estimates
+   The content of this section is to establish the main technical tool in the proof of the
+continuity of asymptotic cohomological functions, the cohomological estimates based on the
+Mayer–Vietoris-type exact sequence of sheaves
+                                  
+                            Xm                       M
+(1)           0 → OX D −       Aj  → OX (D) →           OAi (D) →
+                                       j=1                             1≤i≤m
+                  M                                                    M
+                             OAi1 ∩Ai2 (D) → · · · →                               OAi1 ∩···∩Ain (D) → 0 ,
+               1≤i1 <i2 ≤m                                       1≤i1 <···<in ≤m
+
+where D is an arbitrary integral divisor, A, A1 , . . . , Am are general very ample divisors.
+The exactness of this sequence is established in Corollary 4.2. The cohomological estimates
+obtained via this sequence will have a predominant role in the proof of the continuity of
+asymptotic cohomological functions.
+   We start out by establishing a local version of the sequence (1) under suitable general
+position hypotheses.
+Lemma 4.1. Let R be a noetherian local ring, n a nonnegative integer, f1 , . . . , fm ∈ R
+elements such that
+    (1) any n element subset of f1 , . . . , fm forms a regular sequence in R,
+    (2) any n + 1 elements from f1 . . . , fm generate R.
+If m < n then the complex
+                                           M
+           0 → (f1 · . . . · fm ) → R →          R/(fi ) → · · · → R/(f1 , . . . , fm ) → 0
+                                                     1≤i≤m
+
+is exact. If m ≥ n then
+                                            M                                    M
+     0 → (f1 · . . . · fm ) → R →                    R/(fi ) → · · · →                         R/(fi1 , . . . , fin ) → 0
+                                        1≤i≤m                            1≤i1 <···<in ≤m
+
+is exact.
+  As this lemma is a dual version of Theorem 16.5 in [20], we only give an indication of the
+proof.
+
+Proof. For any 1 ≤ i ≤ m let M (i) be the complex
+                                                     R → R/(fi ) → 0
+           ASYMPTOTIC COHOMOLOGICAL FUNCTIONS ON PROJECTIVE VARIETIES                                     17
+
+                                                                                       def
+with R in degree 0 and R/(fi ) in degree 1. Define M (m) as M (m) = M (1) ⊗ · · · ⊗ M (m).
+In the case m ≤ n, M (m) is equal to
+                            M
+                    R→           R/(fi ) → · · · → R/(f1 , . . . , fm ) → 0 ,
+                                 1≤i≤m
+                           (m)
+while if m > n then M            is
+                           M                                   M
+                 R→                   R/(fi ) → · · · →                     R/(fi1 , . . . , fin ) → 0,
+                       1≤i≤m                              1≤i1 <···<in ≤m
+
+since all the quotients by ideals generated by at least n+ 1 of the fi ’s are zero by assumption.
+By induction on m and dim R one then proves that
+                                         (
+                              i    (m)     (f1 · . . . · fm ) if i = 0,
+                            H (M ) =
+                                           0                  if i ≥ 1 .
+                                                                                                          
+Corollary 4.2. Let X be a pure n-dimensional scheme of finite type over a field k, D an
+arbitrary Cartier divisor on X, A1 , . . . , Am effective Cartier divisors on X, such that
+    (1) in the local rings of any point in X, the local equations of any collection of at most
+        n elements form a regular sequence
+    (2) the intersection of any n + 1 of the Aj ’s is empty.
+If m ≤ n then the sequence
+                           
+                     Xm                         M
+     0 → OX D −         Aj  → OX (D) →              OAi (D) → · · · → OA1 ∩···∩Am (D) → 0
+                     j=1                             1≤i≤m
+
+is exact, while if m > n then
+                                  
+                             Xm                 M
+              0 → OX D −       Aj  → OX (D) →   OAi (D) →
+                                      j=1                        1≤i≤m
+                    M                                               M
+             →                   OAi1 ∩Ai2 (D) → · · · →                         OAi1 ∩...Ain (D) → 0
+                 1≤i1 <i2 ≤m                                   1≤i1 <···<in ≤m
+
+is exact. Moreover, in (1), it suffices to work with local rings at closed points.
+   Our goal is to provide a cohomology estimate for certain differences of divisors which will
+serve as the basis of all further results.
+Lemma 4.3. Let C. = C−1 → C0 → C1 → . . . be an exact sequence of coherent sheaves on
+a proper scheme X over a field. Then
+                                                                 i+1
+                                                                 X
+                      hi (X, C−1 ) − hi (X, C0 ) ≤ 2 ·                 hi+1−k (X, Ck ).
+                                                                 k=1
+
+Proof. Break up the exact sequence C. into a set of short exact sequences
+                                         0 → Ki → Ci → Ki+1 → 0 ,
+where 0 ≤ i and K0 = C−1 . Observe that for every r ≥ 0, a simple induction on r shows
+that
+                                       X r
+                         hr (X, Ks ) ≤     hr−k (X, Cs+k ) .
+                                                     k=0
+18                                          ALEX KÜRONYA
+
+
+The statement of the lemma then follows via
+             hi (X, C−1 ) − hi (X, C0 )      ≤   hi (X, K1 ) + hi−1 (X, K1 )
+                                                 i+1
+                                                 X                          i
+                                                                            X
+                                             ≤         hi+1−k (X, Ck ) +          hi−k (X, Ck )
+                                                 k=1                        k=1
+                                                       i+1
+                                                       X
+                                             ≤   2·          hi+1−k (X, Ck ) .
+                                                       k=1
+                                                                                                  
+Corollary 4.4 (Basic estimate). With notation as in Corollary 4.2, for any i ≥ 0 and
+m≥n
+                                                                                 
+            m
+            X                          i+1
+                                       X                   M
+ hi X, D −   Aj  − hi (X, D) ≤ 2 ·       hi+1−k X,               OAi1 ∩...Aik (D) .
+              j=1                                 k=1                  1≤i1 <···<ik ≤m
+
+Proof. Apply Lemma 4.3 to the long exact sequence in Corollary 4.2.                               
+
+              5. Continuity of Asymptotic Cohomological Functions
+   The aim of this section is to prove the continuity of asymptotic cohomological functions.
+We will establish continuity in the following form, which generalizes the result obtained for
+the volume function in [19], Section 2.2.C. Our proof loosely follows the one given there.
+Theorem 5.1 (Continuity of asymptotic cohomological functions). Let X be an irreducible
+projective variety of dimension n. Then for all 0 ≤ i ≤ n,
+                                      b
+                                      hi : N 1 (X)Q → R≥0
+defines a continuous function on N 1 (X)Q which is homogeneous of degree n, and satisfies
+the following Lipschitz-type estimate: there exists a constant C such that for all pairs ξ, η ∈
+N 1 (X)Q , one has
+                                                 n
+                                                 X
+               |b
+                hi (X, ξ) − b
+                                                                           n−k               k
+                            hi (X, η) | ≤ C ·          (max {kξk , kηk})         · kξ − ηk
+                                                 k=1
+
+for some fixed norm k k.
+Remark 5.2. As any two norms on a finite-dimensional real vector space are equivalent, it
+is indifferent which one we choose. However, the constant C will certainly depend on it.
+Corollary 5.3. With notation as in the Theorem, the asymptotic cohomological functions
+b
+hi extend uniquely to continuous functions
+                                      b
+                                      hi : N 1 (X)R → R≥0 ,
+which are homogeneous of degree n. Moreover, they satisfy the same Lipschitz-type estimates
+as on rational classes in the Theorem.
+Corollary 5.4. With notation as in the Theorem, there exists a positive constant C, such
+that for any real divisor class ξ ∈ N 1 (X)R on X,
+                                          b
+                                          hi (X, ξ) ≤ C · kξk
+                                                             n
+
+
+for all i.
+           ASYMPTOTIC COHOMOLOGICAL FUNCTIONS ON PROJECTIVE VARIETIES                        19
+
+
+   The proof of Theorem 5.1 will come as the conclusion of a series of results, many of
+which are of somewhat technical nature. Although some of them are probably well-known
+to experts, we will give proofs in cases when we were not able to find a suitable reference.
+Some statements which we need in the course of the proofs, but shed no further light to our
+original problem will be relegated to Section 6.
+   The cohomological machinery developed in the previous section is only able to deal with
+pairs ξ, η where
+                                         ξ = η + α,
+for some ample class α ∈ N 1 (X)Q , therefore we need some additional effort to pass to the
+general case. This will rest upon an observation about normed vector spaces (Proposition
+6.4).
+   We establish the following statements, which, when put together, will convey a proof of
+Theorem 5.1. As usual, X will denote an irreducible complex projective variety of dimension
+n, all divisors are Q-Cartier unless explicitly mentioned otherwise.
+Claim A (Invariance with respect to numerical equivalence) Let D be an arbitrary, and P
+a numerically trivial divisor. Then for all i, one has
+                                 b
+                                 hi (X, D + P ) = b
+                                                  hi (X, D) .
+
+
+Claim B (Local uniform continuity in ample directions) Assume that the continuity of
+asymptotic cohomological functions holds for varieties of dimension less than dim(X). Let
+D be an arbitrary, A an ample divisor on X. Fix an arbitrary norm on N 1 (X)Q . Then there
+exists a constant C independent of D for which
+                                                           n
+                                                           X
+                   b
+                   hi (X, D − bA) − b
+                                    hi (X, D) ≤ C ·             kDk
+                                                                      n−k            k
+                                                                            · bk kAk .
+                                                          k=1
+
+for every b ≥ 1.
+Claim C (Formal extension) Let V be an r-dimensional normed rational vector space,
+A1 , . . . , Ar a basis for V , f : V → R≥0 a homogeneous function on V . Assume further-
+more, that for every 1 ≤ i ≤ r there exists a constant Ci such that for all D ∈ V , and all
+natural numbers b ≥ 1,
+                                                          n
+                                                          X       n−k
+                        |f (D − bAi ) − f (D)| ≤ Ci ·           kDk         · bk .
+                                                          k=1
+
+Then there exists a constant C > 0, such that for every D, D′ ∈ V one has
+                                        n
+                                        X                             n−k                k
+              |f (D) − f (D′ )| ≤ C ·         (max { kDk , kD′ k })         · kD − D′ k .
+                                        k=1
+
+   These claims will appear below as Proposition 5.15, Proposition 5.16, and Proposition
+6.4, respectively. We now prove Theorem 5.1 based on these statements.
+Proof. According to Proposition 5.15 (Claim A), asymptotic cohomological functions are
+invariant with respect to numerical equivalence of divisors, therefore they are well-defined
+on N 1 (X). By their homogeneity property — established in Proposition 2.7 — they are
+also well-defined on N 1 (X)Q . Also, asymptotic cohomological functions are homogeneous
+functions of degree n = dim X on N 1 (X)Q .
+20                                           ALEX KÜRONYA
+
+
+   Observe that asymptotic cohomological functions are continuous on irreducible projective
+varieties of dimension 0. By induction on the dimension of X, Proposition 5.16 (Claim B)
+then implies that, for any Q-divisor D and any ample Q-divisor A,
+                                                    Xn
+                 b
+                 hi (X, D − bA) − bhi (X, D) ≤ CA ·     kDk
+                                                            n−k
+                                                                · bk · kAk
+                                                                           k
+
+                                                              k=1
+for some fixed constant CA , which is independent of D (but possibly depends on A, and
+certainly depends on the chosen norm) for all natural numbers b ≥ 1. Let A1 , . . . Ar be
+a basis for N 1 (X)Q consisting of ample divisors. Then the functions bhi on the rational
+               1
+vector space N (X)Q satisfy the assumptions in Proposition 6.4 (Claim C), and the theorem
+follows.                                                                                
+5.1. Rational continuity of asymptotic cohomological functions. The first step along
+the way is to establish a weak version of the rational continuity property of the volume.
+Proposition 5.5. Let X be a reduced projective scheme of pure dimension n, L an arbitrary
+line bundle, A1 , . . . , Ak very ample divisors on X, where k ≤ dim X. Then for every pair of
+ordered k-tuples (E1 , . . . , Ek ), (E1′ , . . . , Ek′ ) with Ej , Ej′ ∈ |Aj | (1 ≤ j ≤ k) in a dense open
+subset of |A1 | × . . . × |Ak |, one has
+                                                                                          
+               hi (E1 ∩ · · · ∩ Ek , L|E1 ∩···∩Ek ) = hi E1′ ∩ · · · ∩ Ek′ , L|E1′ ∩···∩Ek′ ,
+and the intersections E1 ∩ · · · ∩ Ek , E1′ ∩ · · · ∩ Ek′ are reduced.
+Proof. For every 1 ≤ j ≤ k let Vj = P(H 0 (X, Ai )∨ ) be the projective space parameterizing
+elements in |Aj |, let Tj = { (x, D) | x ∈ D } ⊆ X × Vi denote the total space of the flat family
+                                Tj      ⊆   X × Vj
+                                   φj
+                                 
+                                Vj
+with φ−1
+      j (v)∩(X × {v}) being the divisor in X corresponding to v ∈ Vj . Consider the family
+
+                        T1 ×X . . . ×X Tk     ⊆    X × (V1 × . . . × Vk )
+                                  φ1 ×...×φk =ψ
+                                  
+                          V1 × . . . × Vk
+which parametrizes ordered k-tuples of divisors (E1 , . . . , Ek ) with Ej ∈ |Aj | for 1 ≤ j ≤ k
+                                        Tk
+together with a specified point x ∈ j=1 Ej . As k ≤ dim X, the map ψ = φ1 × . . . × φk is
+surjective. Since V1 × . . . × Vk is integral, by generic flatness there exists a dense open set
+                                            U ⊆ V1 × . . . × Vk
+such that
+                                       ψ|ψ−1 (U) : ψ −1 (U ) → U
+is flat. The map ψ over U is a flat family whose fibres are closed subschemes of the form
+E1 ∩ . . . ∩ Ek , Ej ∈ |Aj | for 1 ≤ j ≤ k.
+    By possibly shrinking U one can arrange via a Bertini-type argument that all the sub-
+schemes E1 ∩ . . . ∩ Ek ⊆ X that are the fibres of ψ over U are actually (geometrically)
+reduced (this amounts to showing that the set of points in the base over which the fibres are
+geometrically reduced is constructible, dense, and has maximal dimension).
+            ASYMPTOTIC COHOMOLOGICAL FUNCTIONS ON PROJECTIVE VARIETIES                                21
+
+
+   Consider the line bundle
+                                               L = i∗ p∗1 L ,
+where
+                             i : T1 ×X . . . ×X Tk → X × (V1 × . . . × Vk )
+is the inclusion map and
+                                    p1 : X × (V1 × . . . × Vk ) → X
+is the first projection. For the line bundle L one has
+                                        L|ψ−1 (u) ≃ L|E1 ∩...∩Ek ,
+where ψ −1 (u) ∩ X × {u} = E1 ∩ . . . ∩ Ek inside X. Then the statement of the lemma follows
+from the semi continuity theorem [12], III.12. applied to L over the integral base U .
+                                                                                          
+
+Corollary 5.6. With notation as above, one has
+                                                                                            
+                b
+                hi (E1 ∩ · · · ∩ Ek , L|E1 ∩···∩Ek ) = b
+                                                       hi E1′ ∩ · · · ∩ Ek′ , L|E1′ ∩···∩Ek′
+
+for all i, 1 ≤ k ≤ n and for every pair of ordered k-tuples (E1 , . . . , Ek ), (E1′ , . . . , Ek′ ) with
+Ej , Ej′ ∈ |Aj | (1 ≤ j ≤ k) in a dense open subset of |A1 | × . . . × |Ak |, for all 1 ≤ j ≤ n.
+   In order to be able to use Corollary 4.4 to prove our rational continuity result, we need
+the following Bertini-type result on intersections of divisors in a very ample linear system.
+Lemma 5.7. Let X be a reduced projective variety of pure dimension n over an algebraically
+closed field, A a very ample divisor on X. Then for any m > n and any general (E1 , . . . Em )
+in |A|, we have that
+    (1) in the local ring of any point of X, the local equations defining any cardinality n
+        subset of E1 , . . . , Em form a regular sequence
+    (2) the intersection of any n + 1 of the Ei ’s is empty.
+In a similar vein, for every 1 ≤ m ≤ n and general ordered m-tuple (E1 , . . . Em ) in |A|, one
+has that in the local ring of any point of X, the local equations defining E1 , . . . , Em form a
+regular sequence. Moreover, in each case, we have that the scheme-theoretic intersections of
+the Ej ’s are geometrically reduced and equidimensional.
+Proof. The same principles of constructibility, fibration and flatness that were used in the
+previous lemma imply that in order to prove that the corresponding subset of the parameter
+space of ordered m-tuples of divisors is open and dense, it is enough to see that it is nonempty.
+We will proceed by induction. In the case m = 1 we will pick E1 ∈ |A| which is geometrically
+reduced and equidimensional (we can actually pick E1 to be irreducible).
+   Assume we have E1 , . . . , Em ∈ |A| as required. Take any reduced equidimensional Cartier
+divisor Em+1 that does not contain any of the associated primes of the reduced equidimen-
+sional (n − k)-dimensional scheme-theoretic intersections
+                                              Ei1 ∩ · · · ∩ Eik
+where 1 ≤ i1 < . . . < ik ≤ m and 1 ≤ k ≤ n. Then on one hand, Em+1 will avoid all of the
+n-fold intersections. On the other hand, Em+1 is not a zero divisor in any of intersections
+Ei1 ∩ · · · ∩ Ein−1 (where i1 , . . . , in−1 ≤ m) hence locally forms a regular sequence with them.
+This proves both statements.                                                                     
+22                                      ALEX KÜRONYA
+
+
+Remark 5.8. Although we imposed the hypothesis of equidimensionality on X and only
+obtained an equidimensional condition in the conclusion, when X is irreducible and we
+consider generic intersections
+                                    Ei1 ∩ . . . ∩ Eik
+with k < n in Lemma 5.7 (for m > n or m ≤ n), then these intersections are even irreducible
+by [14], Corollary 6.7.
+Lemma 5.9. Let X be an irreducible projective variety of dimension n, A a very ample, D
+an arbitrary divisor on X. Then for every r ≥ n, there exist divisors E1 , . . . , Er ∈ |A|, such
+that for every 1 ≤ k ≤ n and every choice 1 ≤ j1 < . . . jk ≤ r, the intersection
+                                        Ej1 ∩ . . . ∩ Ejk
+is reduced, irreducible if k < n (zero dimensional, if k = n). Furthermore, for all 0 ≤ i ≤ n
+and m ≥ 1, the values
+                                    hi (Ej1 ∩ . . . ∩ Ejk , mD)
+are minimal in the family parametrizing k-fold intersections of divisors.
+Proof. Pick the divisors E1 , . . . , En ∈ |A| in such a way that for any 1 ≤ k ≤ n and any
+1 ≤ j1 < · · · < jk ≤ r, the intersection
+                                        Ej1 ∩ · · · ∩ Ejk
+is reduced, irreducible if k < n (0-dimensional if k = n), and for all m ≥ 1, the values of
+                                                                    
+                             hi Ej1 ∩ · · · ∩ Ejk , mpD|Ej1 ∩···∩Ejk
+are all minimal, ie. they are equal to the value which is taken up over a nonempty open set
+of the variety parametrizing k-fold intersections in Proposition 5.5. Note that Proposition
+5.5 is applied separately for each m ≥ 1. Naturally, as m grows, the open locus may shrink.
+However, the Baire category theorem implies that there is a nonempty intersection of all the
+open loci.                                                                                
+Proposition 5.10 (Rational continuity). Let X be an irreducible projective variety of di-
+mension n over C, D an arbitrary divisor, A an ample divisor, i ≥ 0. Then
+                          1 bi
+                             h (X, pD − A) − bhi (X, pD) → 0
+                         pn
+as p → ∞.
+Proof. We first reduce to the case when A is very ample. Let m0 A be a fixed large integral
+multiple of A, which is very ample. By the homogeneity of the asymptotic cohomological
+functions we see that
+       1 bi                                       mn i
+        n
+          h (X, pm0 D − m0 A) − bhi (X, pm0 D) = n0 b h (X, pD − A) − bhi (X, pD) .
+      p                                            p
+The proposition for A very ample then implies that the right-hand side converges to 0 as
+p → ∞. Hence we can assume from now on that A is very ample.
+  Fix a positive integer p, and divisors E1 , . . . , En ∈ |A| as in Lemma 5.9, such that for all
+m ≥ 1, the values of                                                
+                            hi Ej1 ∩ · · · ∩ Ejk , mpD|Ej1 ∩···∩Ejk
+are all minimal. Next, fix a natural number m ≥ n. Then by Lemma 5.7 and Proposition
+5.5 we can find general divisors F1 , . . . , Fm ∈ |A| which satisfy the conditions of Corollary
+           ASYMPTOTIC COHOMOLOGICAL FUNCTIONS ON PROJECTIVE VARIETIES                              23
+
+
+4.4. Furthermore, by Lemma 5.9, we can assume that for all 1 ≤ k ≤ n and all 1 ≤ j1 <
+· · · < jk ≤ m
+                  hi (Fj1 ∩ · · · ∩ Fjk , mpD) = hi (E1 ∩ · · · ∩ Ek , mpD) .
+By putting mpD in place of D and F1 , . . . , Fm in place of A1 , . . . , Am in Corollary 4.4, we
+obtain that
+                                                                     
+                                                               Xm
+ hi (X, mpD − mA) − hi (X, mpD) = hi X, mpD −                     Fj  − hi (X, mpD)
+                                                                j=1
+                                               i+1
+                                               X           X
+                                        ≤ 2·                          hi+1−k (Fl1 ∩ · · · ∩ Flk , mpD)
+                                               k=1 1≤l1 <...<lk ≤m
+                                               i+1  
+                                               X    m i+1−k
+                                        = 2·          h     (E1 ∩ . . . ∩ Ek , mpD) .
+                                                    k
+                                               k=1
+                               mn
+Let us divide both sides by    n! and take upper limits. Note that the choice of the F ’s
+depends on m, therefore it is crucial that they got replaced by the E ′ s.
+   Using Corollary 6.2, Lemma 6.1, and the homogeneity of asymptotic cohomological func-
+tions, we arrive at
+                                             i+1
+                                             X            i+1−k                          
+    b                                                      h      (E1 ∩ · · · ∩ Ek , mpD)
+    hi (X, pD − A) − hi (X, pD) ≤ Cn ·           lim sup
+                                                    m            mn−k /(n − k)!
+                                               k=1
+                                              i+1
+                                              X
+                                       = Cn         b
+                                                    hi+1−k (E1 ∩ · · · ∩ Ek , pD)
+                                              k=1
+                                              i+1
+                                              X
+                                       = Cn         pn−k b
+                                                         hi+1−k (E1 ∩ · · · ∩ Ek , D) ,
+                                              k=1
+where Cn is a positive constant only depending on n. Upon dividing by pn we arrive at the
+statement of the proposition.                                                          
+5.2. Numerical invariance of asymptotic cohomological functions. The crucial in-
+gredient in the proof of the numerical invariance of asymptotic cohomological functions is
+the fact that numerically trivial divisors form a bounded family. The specific version of this
+theme which we employ is formulated in Proposition 5.12.
+   As a first step, we show that one can give uniform estimates on the cohomology of multiples
+of divisors in families. Note that this statement does not follow from the semicontinuity
+theorem in [12], Section III.12.
+Proposition 5.11 (Cohomology estimate in families). Let f : X → T be a projective map
+of noetherian schemes, F a coherent sheaf on X , L an invertible sheaf on X .
+   Then there exists a positive constant C depending only on f, T, L, F for which
+                                               
+                              hi Xt , Ft ⊗ L⊗m
+                                            t    ≤ C · mdim Xt
+for all m ≥ 1, i ≥ 0 and all t ∈ T .
+Proof. We will proceed by induction on the maximal fibre dimension of f and noetherian
+induction on T . The case dim X = 0 is straightforward to check.
+   For the inductive step, we can assume that the base is reduced and irreducible, as the fibres
+are unaffected by nilpotents in the base, and we can deal with the irreducible components
+one at a time.
+24                                           ALEX KÜRONYA
+
+
+   Our strategy is to find a non-empty open subset U1 ⊆ T over which the proposition holds
+with a certain constant C1 . Starting from there, we can (by noetherian induction) construct
+a stratification of T into finitely many irreducible subschemes Uq ⊆ T, 1 ≤ q ≤ r, such that
+the proposition holds over Uq with a constant Cq . Then we reach the desired conclusion by
+setting
+                                       def
+                                    C = max { C1 , . . . , Cr } .
+   Let η denote the generic point of T and consider Xη , the fibre over the generic point.
+Since Xη is projective, we are able to find very ample Cartier divisors Aη , Bη on Xη such
+that
+                               Lη = OXη (Aη ) ⊗ OXη (−Bη ) ,
+and Aη , Bη have the properties that
+   (1) none of Aη , Bη contain any of the associated subvarieties of Fη on Xη ,
+   (2) the local equation of Dη in Xη is not a zero-divisor in Aη , Bη ⊆ Xη .
+  This way, we obtain the short exact sequences
+            0 → Fη ⊗ L⊗m
+                      η  ⊗ OXη (−Bη ) → Fη ⊗ L⊗(m+1)
+                                              η      → Fη ⊗ L(m+1)
+                                                             η     |Aη → 0
+              0 → Fη ⊗ L⊗m
+                        η  ⊗ OXη (−Bη ) → Fη ⊗ L⊗m
+                                                η  → Fη ⊗ L⊗m
+                                                           η |B η → 0 .
+   By generic flatness and denominator chasing, it is possible to extend Aη and Bη to U -
+ample U -flat divisors A, B over a non-empty open neighbourhood U ⊆ T of η in such a way
+that F |U is U -flat, the divisors Au , Bu are very ample for every u ∈ U ,
+                                   Lu = OXu (Au ) ⊗ OXu (−Bu )
+and Au , Bu do not contain the associated primes of Fu . Here U -flatness ensures that forma-
+tion of the ideals of A, B respects base change on U . Moreover, it follows from Proposition
+9.4.2. in [11] that (by possibly shrinking the open subset U ⊆ T ) the following sequences
+are exact for all u ∈ U :
+          0 → Fu ⊗ L⊗m
+                    u  ⊗ OXu (−Bu ) → Fu ⊗ L⊗(m+1)
+                                            u      → Fu ⊗ L⊗(m+1)
+                                                           u      |Au → 0
+              0 → Fu ⊗ L⊗m
+                        u  ⊗ OXu (−Bu ) → Fu ⊗ L⊗m
+                                                u  → Fu ⊗ L⊗m
+                                                           u |B u → 0 .
+From the corresponding long exact sequences we obtain that
+                                                                 
+                 hi Xu , Fu ⊗ L⊗(m+1)
+                                u       − hi Xu , Fu ⊗ Lu⊗m ≤
+                                                                                  
+                                                                       ⊗(m+1)
+               hi−1 Au , Fu ⊗ L⊗(m+1)
+                                  u     | Au   + h i−1
+                                                         B u , F u  ⊗ Lu       | B u   +
+                                                                          
+                hi Au , Fu ⊗ L⊗(m+1)
+                               u     |Au + hi Bu , Fu ⊗ L⊗(m+1)   u      |B u .
+The schemes A, B are over U , whose fibre dimension is strictly less than the maximal fibre
+dimension of XU → U , F |A , F |B are coherent sheaves on the respective schemes, and L|A ,
+L|B are both relative (U -flat) Cartier divisors on A, B, respectively. This latter fact follows
+from the U -flatness of A, B. Hence we can apply the induction hypothesis to the projective
+families A → U , B → U , and obtain that
+                                                   
+                         hj Au , Fu ⊗ L⊗(m+1) |Au ≤ C ′ mdim Xu −1
+
+for all j ≥ 0, where the constant C ′ is independent of u (it only depends on AU → U, F |AU
+and L|AU ), and similarly
+                                                  
+                         hj Bu , Fu ⊗ L⊗(m+1) |Au ≤ C ′′ mdim Xu −1
+           ASYMPTOTIC COHOMOLOGICAL FUNCTIONS ON PROJECTIVE VARIETIES                       25
+
+
+Consequently,
+                                               
+                              hi Xu , Fu ⊗ L⊗m
+                                            Xu   ≤ C · mdim Xu
+for all i ≥ 0 and all u ∈ U , where the positive constant C is again independent of u.      
+
+  The uniform behaviour of numerically trivial divisors enters the picture in the form of a
+vanishing theorem of Fujita (see the reference in the proof).
+Proposition 5.12. Let X be an irreducible projective variety of dimension n. Then there
+exists a family
+
+                            V         ⊆   X ×T
+                                  φ
+                              
+                             T
+with T a quasi-projective variety (not necessarily irreducible), V ⊆ X × T a closed subscheme
+and φ flat, together with a very ample divisor A on X, such that
+   (1) A + N is very ample for every numerically trivial divisor N on X,
+   (2) if D ∈ |A + N | for some N ∼num 0, then D = Vt for some t ∈ T .
+Proof. We start by showing that there exists a very ample line bundle A on X such that
+A + N is very ample for every numerically trivial divisor N .
+  According to Fujita’s vanishing theorem ([19] Section 1.4.D.), for any fixed ample divisor
+B there exists m0 > 0 such that
+                                      H i (X, OX (mB + E)) = 0
+for all m ≥ m0 , i ≥ 1 and all nef divisors E. In particular, vanishing holds for every
+numerically trivial divisor. Take any very ample divisor B, let m0 be as in Fujita’s vanishing
+theorem. Consider A′ = (m0 + n)B + N where N is an arbitrary numerically trivial divisor.
+Then by Fujita’s theorem,
+                H i (X, OX (A′ − iB)) = H i (X, OX (N + (m0 + n − i)B)) = 0
+for all i ≥ 0 hence A is 0-regular with respect to B. By Theorem 1.8.3 in [19], A′ is globally
+generated. But then A′ + B = (m0 + n + 1)B + N is very ample. Observe that the coefficient
+of B is independent of N hence the choice
+                                           def
+                                          A = (m0 + n + 1)B
+will satisfy the requirements for A.
+   To prove the Proposition, pick A as above to begin with. According to 1.4.36 in [19],
+Section 1.4.D, there exists a scheme Q of finite type over C, and a line bundle L on X × Q,
+with the property that for every line bundle OX (A + N ) with N numerically trivial, there
+exists q ∈ Q for which
+                                 OX×q (A + N ) = L|X×{ q } .
+Let p,π denote that projection maps from Q × X to Q and X, respectively. We can arrange
+by possibly twisting L further by π ∗ OX (mA), that Rj p∗ L = 0 for j > 0, and that the
+natural map ρ : p∗ p∗ L → L is surjective.
+  By the theorem on cohomology and base change ([12], Section III.12)
+                                                  def
+                                                 E = p∗ L
+26                                       ALEX KÜRONYA
+
+
+is a vector bundle on Q whose formation commutes with base change over Q. As E(q) =
+H 0 (X, L|X×q ), its projectivization P(E) will parametrize the divisors D ∈ |N + A|, with N
+numerically trivial.
+   The universal divisor over P(E) is constructed as follows. The kernel M of the natural
+map ρ (which is surjective in our case) is a vector bundle whose formation respects base
+change on Q. By restricting to the fibre of p over q, one has an exact sequence
+                     0 → (MX )q → H 0 ({ q } × X, L) ⊗C OX → L → 0
+                                                    
+where L = L|{ q }×X and (MX )q = H 0 X, M|{ q }×X . Hence we see that
+                             
+                 Psub (MX ) = (s, x) | x ∈ X, s ∈ H 0 (X, L) , s(x) = 0 ,
+ie. V = Psub (M) and T = P(E) will satisfy the requirements of the proposition.                  
+Corollary 5.13. With notation as above, fix a positive integer 1 ≤ k ≤ n, and a very ample
+divisor A as in Proposition 5.12. Then there exists a projective family
+                                           f : X → T′
+which parametrizes (possibly with repetitions) k-fold intersections E1 ∩ · · · ∩ Ek of all divisors
+such that OX (Ej − A) is numerically trivial for 1 ≤ j ≤ k.
+Proof. Consider the family V → T constructed in the Proposition, and proceed as in the
+proof of Proposition 5.5 using the same principles of flatness, fibration and constructibility.
+                                                                                             
+Lemma 5.14. With notation as above, let P, A, D be divisors on X, with P numerically
+trivial, A a very ample divisor for which A + P ′ is also very ample for any choice of a
+numerically trivial divisor P ′ , D arbitrary. Fix 1 ≤ k ≤ n, and take E1 , . . . Ek ∈ |A + P |
+such that E1 ∩ . . . ∩ Ek is geometrically reduced and of pure dimension n − k. Then there
+exists a positive constant C only depending on D and A, such that
+                              hi (E1 ∩ · · · ∩ Ek , mD) ≤ C · mn−k
+for all m ≥ 1.
+Proof. As we saw in Corollary 5.13, there exists a projective family
+                                               f :X →T
+which parametrizes k-fold intersections of divisors E1 ∩· · ·∩Ek , with OX (Ej −A) numerically
+trivial for 1 ≤ j ≤ k. In particular, all the intersections which occur in the lemma are fibres
+of this family. By restricting f to the inverse image of those points in the base whose fibres
+have pure dimension n − k, we obtain an equidimensional family. Note that by [11] 9.9.3.
+applied to [11] 9.9.2 (1),(3) and (4), the set of points in the base whose fibres are of pure
+dimension n − k is constructible, hence can be stratified by locally closed subsets.
+   The claim of the lemma then follows from Proposition 5.11 applied to the line bundle
+                                         def
+                                      L = i∗ prX
+                                               ∗
+                                                 OX (D) ,
+where prX is the projection map X → X, and i is the inclusion of X into T × X.                   
+Proposition 5.15 (Invariance with respect to numerical equivalence). Let X be an n-
+dimensional irreducible projective variety, D an arbitrary, P a numerically trivial divisor on
+X. Then
+                                 b
+                                 hi (X, D + P ) = b
+                                                  hi (X, D) .
+In particular, the functions b
+                             hi are well-defined on both N 1 (X), and N 1 (X)Q .
+              ASYMPTOTIC COHOMOLOGICAL FUNCTIONS ON PROJECTIVE VARIETIES                     27
+
+
+Proof. Fix a very ample divisor A as in Lemma 5.12, and fix a positive integer p. In partic-
+ular, for such A, the divisor A + N is very ample for any numerically trivial divisor N . We
+want to estimate the difference
+                                 hi (X, m(p(D + P ) − A)) − hi (X, mpD)
+in order to prove that
+                                      1 bi
+(2)                                     h (X, p(D + P ) − A) → b
+                                                               hi (X, D)
+                                     pn
+as p → ∞. We know from Proposition 5.10 that
+                                 1 bi
+                                   · h (X, p(D + P ) − A) → b
+                                                            hi (X, D + P )
+                                pn
+as p → ∞. By the uniqueness of limits, (2) then implies b
+                                                        hi (X, D + P ) = bhi (X, D).
+   Observe that
+                                                                         
+                                                                Xm
+                                                                      (p)
+ hi (X, m(p(D + P ) − A)) − hi (X, mpD) = hi X, mpD −             Ej  − hi (X, mpD)
+                                                                           j=1
+
+        (p)
+where Ej      ∈ |A − pP | for every 1 ≤ j ≤ m are general divisors. From Corollary 4.4 we
+obtain
+                                                       
+                                              m
+                                              X      (p)
+                           hi X, mpD −             Ej  − hi (X, mpD)
+                                              j=1
+                                i+1
+                                X         X                                        
+                                                              (p)           (p)
+                   ≤       2·                         hi+1−k Ej1 ∩ . . . ∩ Ejk , mpD .
+                                k=1 1≤j1 <...<jk ≤m
+
+Lemma 5.14 ensures the existence of a positive constant CA,D , for which
+                                               
+                           (p)         (p)
+                     hs Ej1 ∩ · · · ∩ Ejk , mpD ≤ CA,D (mp)n−k ,
+
+and which might depend on D and A, but is independent of pP , and the particular choices
+                 (p)
+of the divisors Ejl . Therefore,
+                              
+                      Xm                               i+1
+                                                       X         X
+                           (p)
+       hi X, mpD −      Ej  − hi (X, mpD) ≤ CA,D                       (mp)n−k
+                           j=1                                       k=1 1≤j1 <...<jk ≤m
+                                                                     i+1  
+                                                                     X    m
+                                                            = CA,D               · (mp)n−k
+                                                                            k
+                                                                     k=1
+
+hence
+                   hi (X, m(p(D + P ) − A)) − hi (X, mpD) ≤ C ′ mn pn−1 .
+                       n
+After dividing by mn! and taking upper limits we arrive at
+
+                            b
+                            hi (X, p(D + P ) − A) − b
+                                                    hi (X, pD) ≤ C ′′ pn−1
+
+which, upon dividing by pn gives the desired conclusion.                                     
+28                                        ALEX KÜRONYA
+
+
+5.3. Local uniform continuity in ample directions. The subsection serves to prove the
+estimate of Theorem 5.1 in ample directions. This forms the basis for the proof of the general
+case.
+Proposition 5.16. Let X be an irreducible projective variety of dimension n, D an arbitrary,
+A an ample Q-divisor. Assume that the continuity of asymptotic cohomological functions
+holds for varieties of dimension less than n. Fix an arbitrary norm on N 1 (X)Q . Then there
+exists a constant CA independent of D and such that
+                                                             n
+                                                             X
+                  b
+                  hi (X, D − bA) − b
+                                   hi (X, D) ≤ CA ·                kDkn−k · bk · kAkk .
+                                                             k=1
+
+for all integers b ≥ 1.
+Proof. Both sides of the inequality are homogeneous of degree n, therefore we can assume
+that both D and A are integral and A is very ample. Also, assume without loss of generality
+that kAk = 1.
+   Fix divisors E1 , . . . , En , as in Lemma 5.9, and choose norms on N 1 (Y )Q where Y runs
+through all the possible intersections of the Ej ’s, 1 ≤ j ≤ n, such that for any choice of Y
+and any divisor E on X
+                                           kE|Y k ≤ kEk .
+As restriction of divisors induces a map of vector spaces N 1 (X)Q → N 1 (Y )Q , it is possible
+to choose norms as required.
+   Next, fix a natural number m ≥ n, and pick divisors F1 , . . . , Fm as in Lemmas 5.7 and
+5.9, such that for all choices 1 ≤ k ≤ n and 1 ≤ j1 < · · · < jk ≤ m
+                      hi (Fj1 ∩ . . . ∩ Fjk , mD) = hi (E1 ∩ . . . ∩ Ek , mD) .
+Then by Corollary 4.4, one has
+                                                                          
+                                                                   mb
+                                                                   X
+     hi (X, mD − mA) − hi (X, mD)       =    hi X, mD −                 Fj  − hi (X, mD)
+                                                                   j=1
+                                                  i+1
+                                                  X            X
+                                        ≤    2·                            hi−k+1 (Fl1 ∩ · · · ∩ Flk , mD)
+                                                  k=1 1≤l1 <...<lk ≤mb
+                                                  i+1 
+                                                  X       
+                                                       mb i−k+1
+                                        =    2·            h    (E1 ∩ · · · ∩ Ek , mD) .
+                                                        k
+                                                  k=1
+                                 n
+Let us divide both sides by mn! and take upper limits. Then by Corollary 6.2 and Lemma
+6.1, one has
+                                                 i+1
+                                                 X
+         b                                                            hi−k+1 (E1 ∩ · · · ∩ Ek , mD)
+         hi (X, D − A) − b
+                         hi (X, D)    ≤     2·         bk · lim sup
+                                                                            mn−k /(n − k)!
+                                                 k=1
+                                                 i+1
+                                                 X
+                                      =     Cn          bk b
+                                                           hi−k+1 (E1 ∩ · · · ∩ Ek , D) .
+                                                 k=1
+
+The hypothesis of the Proposition — in the form of Corollary 5.4 — implies that
+                    b
+                    hi−k+1 (E1 ∩ · · · ∩ Ek , mD) ≤ Ck · kD|E1 ∩···∩Ek k
+                                                                        n−k
+                                                                            .
+           ASYMPTOTIC COHOMOLOGICAL FUNCTIONS ON PROJECTIVE VARIETIES                                     29
+
+
+We remark that the k-fold intersections of the divisors Ej are reduced of the expected
+dimension, and either irreducible or zero-dimensional, hence the induction hypothesis indeed
+applies to them. Hence
+                                           i+1
+                                           X                                           n
+                                                                                       X
+ b
+ hi (X, D − bA) − b
+                  hi (X, D)      ≤    C·          k
+                                                 b · Ck · kD|E1 ∩···∩Ek k
+                                                                          n−k
+                                                                                = CA         bk · kDk
+                                                                                                        n−k
+
+                                           k=1                                         k=1
+as required.                                                                                              
+
+                                     6. Auxiliary results
+  First we collect some simple properties of upper limits that we need.
+Lemma 6.1 (Properties of lim sup). Let an , bn , cn be sequences of nonnegative real numbers.
+Then
+   (1) lim sup (an + bn ) ≤ lim sup an + lim sup bn .
+   (2) lim sup (an bn ) ≤ (lim sup an )(lim sup bn ).
+   (3) If |an − bn | ≤ cn then
+                             | lim sup an − lim sup bn | ≤ lim sup cn .
+Proof. The first two statements are well-known. As for the third one, we observe that
+|an − bn | ≤ cn is equivalent to an − bn ≤ cn and bn − an ≤ cn , that is, an ≤ bn + cn and
+bn ≤ an + cn . But (1) implies that
+        lim sup an ≤ lim sup bn + lim sup cn and lim sup bn ≤ lim sup an + lim sup cn
+hence
+                             | lim sup an − lim sup bn | ≤ lim sup cn .
+                                                                                                          
+Corollary 6.2. Let X be an irreducible projective variety on dimension n, D, D′ arbitrary
+divisors on X, such that
+                          hi (X, OX (mD)) − hi (X, OX (mD′ )) ≤ am
+for a sequence am of nonnegative real numbers. Then
+                    b                                                    am
+                    hi (X, OX (D)) − b
+                                     hi (X, OX (D′ )) ≤ lim sup                .
+                                                                  m     mn /n!
+   Although a short exact sequence of sheaves does not give rise to anything similar to a
+long exact sequence for the asymptotic cohomological functions, one typical usage of the
+cohomology long exact sequence can to some extent be simulated. Namely, there is a substi-
+tute for the principle that the vanishings of certain cohomology groups give extra relations
+between others.
+Lemma 6.3. Let X be an irreducible variety,
+                                      0→A→B→C→0
+be a short exact sequence of coherent sheaves on X, L a line bundle on X. Then if
+                                      dim supp A ≤ n − 1 ,
+then
+                             hi (X, B ⊗ L⊗m )           hi (X, C ⊗ L⊗m )
+                   lim sup                    = lim sup                  ,
+                      m           mn /n!           m         mn /n!
+30                                            ALEX KÜRONYA
+
+
+while if
+                                          dim supp C ≤ n − 1 ,
+then
+                                  hi (X, A ⊗ L⊗m )           hi (X, B ⊗ L⊗m )
+                        lim sup          n
+                                                   = lim sup                  .
+                          m            m /n!            m         mn /n!
+Proof. We will treat the case when dim supp A ≤ n − 1, the other case can be dealt with the
+exact same way. Consider the short exact sequence
+                           0 → A ⊗ L⊗m → B ⊗ L⊗m → C ⊗ L⊗m → 0 .
+From the corresponding long exact sequence, we obtain
+                                                                 
+     hi X, B ⊗ L⊗m − hi X, C ⊗ L⊗m ≤ hi−1 X, A ⊗ L⊗m + hi X, A ⊗ L⊗m .
+As dim supp A ≤ n − 1, we have that
+                                                       
+            hi−1 X, A ⊗ L⊗m ≤ C · mn−1 and hi X, A ⊗ L⊗m ≤ C · mn−1
+for some positive constant C. Then Corollary 6.2 implies
+                  hi (X, B ⊗ L⊗m )           hi (X, C ⊗ L⊗m )           2 · C · mn−1
+        lim sup          n
+                                   − lim sup        n
+                                                              ≤ lim sup              =0.
+           m           m /n!            m         m /n!            m        mn /n!
+                                                                                                 
+     The following result forms a part of the proof of the main theorem of this paper.
+Proposition 6.4. Let V be an r-dimensional normed rational vector space, A1 , . . . , Ar a
+basis for V , f : V → R≥0 a homogeneous function on V . Assume furthermore, that for every
+1 ≤ i ≤ r there exists a constant Ci such that for all D ∈ V , and all natural numbers b ≥ 1,
+                                                               n
+                                                               X       n−k
+                           |f (D − bAi ) − f (D)| ≤ Ci ·             kDk         · bk .
+                                                               k=1
+
+Then there exists a constant C > 0, such that for every D, D′ ∈ V one has
+                                            n
+                                            X                              n−k              k
+                  |f (D) − f (D′ )| ≤ C ·         (max { kDk , kD′ k })          · kD − D′ k .
+                                            k=1
+
+Proof. Assume that the given norm is the maximum norm with respect to the basis A1 , . . . , Ar
+of V . Let
+                                             Xr
+                                   D − D′ =     bj Aj ,
+                                                        j=1
+where by the homogeneity of both sides of the inequality in the proposition, we can assume
+that for all 1 ≤ j ≤ r, the coordinates bj are integers (not necessarily nonnegative).
+   We will show that
+                                                n
+                                                X       n−k            k
+                        |f (D′ ) − f (D)| ≤ C ·   kD′ k     · kD − D′ k
+                                                      k=1
+
+with some constant C independent of D and D′ , from which the proposition follows by
+kD′ k ≤ max { kDk , kD′ k }. Write
+                      !                                                 
+              Xr                   r
+                                   X         Xl                   l−1
+                                                                  X
+      f D−       bj Aj − f (D) =     f D −     bj Aj  − f D −     bj Aj  ,
+                  i=1                       l=1               j=1                         j=1
+               ASYMPTOTIC COHOMOLOGICAL FUNCTIONS ON PROJECTIVE VARIETIES                                                                       31
+
+
+ie. as a telescoping sum of terms, where each summand is a difference of two terms by a
+nonnegative multiple of a basis vector Aj . By the triangle inequality and the assumption of
+the lemma,
+                                                                                        
+                Xr                    Xr              l−1
+                                                      X                              l−1
+                                                                                     X
+       f D −       bj Aj  − f (D) ≤       f D −       bj Aj  − bl Al  − f D −     bj Aj 
+                        j=1                             l=1                 j=1                                                      j=1
+                                                                                                
+                                                         n−k                                n−k 
+        r
+        X           n
+                    X                      l−1
+                                            X                             l
+                                                                          X                      
+                                                                                                                        k
+  ≤           C·          max        D−           bj Aj           , D−           bj Aj               · kbl Al k .
+                                
+                                                                                                
+                                                                                                 
+        l=1         k=1                     j=1                           j=1
+
+   Applying the triangle inequality again, we obtain that
+                                    l−1
+                                    X                              r
+                                                                   X                     r
+                                                                                         X
+                              D−          bj Aj     ≤         D−         bj Aj +               bj Aj        ,
+                                    j=1                            j=1                   j=l
+
+                                    l
+                                    X                              r
+                                                                   X                         r
+                                                                                             X
+                              D−          bj Aj     ≤         D−         bj Aj +                    bj Aj       ,
+                                    j=1                            j=1                   j=l+1
+
+therefore, by Newton’s binomial theorem and collecting terms, one has
+                                                                                              n−k−s                           s
+                                     r X
+                                     X   X n − k
+                                       n n−k                                r
+                                                                            X                           r
+                                                                                                        X
+|f (D − A) − f (D)| ≤ C ·                                              D−         bj Aj                             bj Aj         · kbl Al kk .
+                                                              s
+                                     l=1 k=1 s=0                            j=1                             j=l
+
+  Observe, that as we chose the maximum norm relative to the basis A1 , . . . , Ar on N 1 (X)Q ,
+one has
+                    s                                                                                                                     k+s
+      r
+      X                                                                           r
+                                                                                  X
+                                                                         
+            bj Aj       = max {bsl , . . . , bsr } and bkl · max bsj ≤ max bk+s
+                                                                            j   ≤   bj Aj
+                                                                  l≤j≤r              l≤j≤r
+      j=l                                                                                                               j=1
+
+for every 1 ≤ l ≤ r and 1 ≤ k ≤ n and 1 ≤ s ≤ n − k. This implies
+                                                                                                      n−k−s                               k+s
+                                             r X
+                                             X   X n − k 
+                                               n n−k                                r
+                                                                                    X                                       r
+                                                                                                                            X
+  |f (D − A) − f (D)| ≤ C ·                                                 D−               bj Aj                  ·             bj Aj
+                                                                   s
+                                              l=1 k=1 s=0                           j=1                                     j=1
+                                                                                  n−p                           p
+                                                    n
+                                                    X              r
+                                                                   X                          r
+                                                                                              X
+                                    ≤ Crn(n!)                 D−         bj Aj           ·          bj Aj
+                                                    p=1            j=1                        j=1
+                                                    n
+                                                    X             n−k                    k
+                                    = Crn(n!)             kD′ k         · kD − D′ k .
+                                                    k=1
+
+                                                                                                                                                
+
+                                                          References
+ [1] Bauer, Thomas, Küronya, Alex, Szemberg, Tomasz: Zariski chambers, volumes and stable base loci.
+     Journal für die reine und angewandte Mathematik 576 (2004), 209-233.
+ [2] Boucksom, Sébastien: On the volume of a line bundle. Internat. J. Math. 13 (2002), no. 10, 1043–1063.
+ [3] Bott, Raoul: On induced representations. The mathematical heritage of Hermann Weyl (Durham, NC,
+     1987), 1–13, Proc. Sympos. Pure Math., 48, Amer. Math. Soc., Providence, RI, 1988.
+32                                            ALEX KÜRONYA
+
+
+ [4] Cutkosky, Steven Dale: Zariski decomposition of divisors on algebraic varieties. Duke Math. Journal 53
+     (1986), no.1., 149–156.
+ [5] Cutkosky, Steven Dale; Srinivas, V.: On a problem of Zariski on dimensions of linear systems. Ann. of
+     Math. (2) 137 (1993), no. 3, 531–559.
+ [6] Demailly, Jean-Pierre: Champs magnétiques et inégalités de Morse pour la d”-cohomologie. (French)
+     [Magnetic fields and Morse inequalities for d′′ -cohomology] C. R. Acad. Sci. Paris Sér. I Math. 301
+     (1985), no. 4, 119–122.
+ [7] Demailly, Jean-Pierre: Holomorphic Morse inequalities. Several complex variables and complex geome-
+     try, Part 2 (Santa Cruz, CA, 1989), 93–114, Proc. Sympos. Pure Math., 52, Part 2, Amer. Math. Soc.,
+     Providence, RI, 1991.
+ [8] Demailly, Jean-Pierre, Ein, Lawrence, Lazarsfeld, Robert: A subadditivity property of multiplier ideals.
+     Dedicated to William Fulton on the occasion of his 60th birthday. Michigan Math. J. 48 (2000), 137–156.
+ [9] Ein, Lawrence, Lazarsfeld, Robert, Mustaţǎ, Mircea, Nakamaye, Michael, Popa, Mihnea: Asymptotic
+     invariants of base loci. Preprint, math.AG/0308116.
+[10] Fulton, William, Harris, Joseph: Representation Theory: A First Course. Graduate Texts in Mathe-
+     matics, 129. Readings in Mathematics. Springer-Verlag, New York, 1991.
+[11] Grothendieck, Alexandre: Éléments de géométrie algébrique. IV. Étude locale des schémas et des mor-
+     phismes de schémas. III. Inst. Hautes Études Sci. Publ. Math. No. 28, 1966.
+[12] Hartshorne, Robin: Algebraic Geometry. Graduate Texts in Mathematics, No. 52., Springer, New York–
+     Heidelberg, 1977.
+[13] Hering, Milena, Küronya, Alex, Payne, Samuel: Asymptotic cohomological functions of toric divisors.
+     Preprint, math.AG/0501104
+[14] Jouanolou, Jean-Pierre: Théorémes de Bertini et applications. Progress in Mathematics 42., Birkhäuser
+     Boston, Boston, MA, 1983.
+[15] Kawamata, Yujiro, Matsuda, Katsumi, Matsuki, Kenji: Introduction to the minimal model problem.
+     Algebraic geometry, Sendai, 1985, 283–360, Adv. Stud. Pure Math., 10, North-Holland, Amsterdam,
+     1987.
+[16] Kempf, George: Complex Abelian Varieties and Theta Functions. Universitext. Springer-Verlag, Berlin,
+     1991.
+[17] Kleiman, Steven L.: Toward a numerical theory of ampleness. Ann. of Math. (2) 84 (1966), 293–344.
+[18] Kollár, János: Rational curves on algebraic varieties. Ergebnisse der Mathematik und ihrer Grenzgebiete.
+     3. Folge. A Series of Modern Surveys in Mathematics [Results in Mathematics and Related Areas. 3rd
+     Series. A Series of Modern Surveys in Mathematics], 32. Springer-Verlag, Berlin, 1996.
+[19] Lazarsfeld, Robert: Positivity in Algebraic Geometry I.-II. Ergebnisse der Mathematik und ihrer Gren-
+     zgebiete, Vols. 48-49., Springer Verlag, Berlin, 2004.
+[20] Matsumura, Hideyuki: Commutative ring theory. Second edition. Cambridge Studies in Advanced Math-
+     ematics, 8. Cambridge University Press, Cambridge, 1989.
+[21] Nakayama, Noboru: Zariski-decomposition and abundance. RIMS preprint No. 1142., June 1997
+[22] Okounkov, Andrei: Why would multiplicities be log-concave? The orbit method in geometry and physics
+     (Marseille, 2000), 329–347, Progr. Math., 213, Birkhäuser Boston, Boston, MA, 2003.
+[23] Snapper, Ernst: Polynomials associated with divisors. J. Math. Mech. 9 (1960), 123–139.
+[24] Zariski, Oscar: The theorem of Riemann-Roch for high multiples of an effective divisor on an algebraic
+     surface. Ann. of Math. (2) 76 (1962), 560–615.
+
+Universität Duisburg-Essen
+Campus Essen, Fachbereich 6 Mathematik
+D-45117 Essen, Germany
+email address: alex.kueronya@uni-duisburg-essen.de
+

@@ -17,5 +17,14 @@ new deductions in `research_log/` are identified separately.
 | `quiver_moduli_projectivity_arbitrary_characteristic.pdf` | Belmans, Damiolini, Franzen, Hoskins, Makarova, and Tajakka, *Projectivity and effective global generation of determinantal line bundles on quiver moduli*. [Author PDF](https://www.math.ru.nl/~vhoskins/GMS_quivers.pdf). | Projectivity and adequate quotients in arbitrary characteristic; Theorem A / 6.2.1. |
 | `sam_weyman_2011_pieri_resolutions.pdf` | Sam and Weyman, *Pieri resolutions for classical groups*. [arXiv:0907.4505](https://arxiv.org/abs/0907.4505). | Actual Pieri multiplicity maps must be checked; common irreducibles alone do not prove rank. |
 
+| `derksen_makam_noncommutative_rank_tensor_rank_1606.06701.pdf` | Derksen and Makam, *On non-commutative rank and tensor rank*. [arXiv:1606.06701](https://arxiv.org/abs/1606.06701). | Tensor blowups, strict scalar/nc comparison, and exterior examples. |
+| `kuronya_2005_asymptotic_cohomology.pdf` | Küronya, *Asymptotic cohomological functions on projective varieties*. [arXiv:math/0501491](https://arxiv.org/abs/math/0501491). | Polynomial growth of all cohomology groups for powers of a fixed line bundle; controls the higher-dimensional Pieri correction. |
+
+| `cuenca_2018_orbital_beta_corners.pdf` | Cuenca, *Universal behavior of the corners of orbital beta processes*. [arXiv:1807.06134](https://arxiv.org/abs/1807.06134). | Orbital/interlacing measures used to interpret the scalar-corank asymptotic; the needed Jacobian is proved in the research note. |
+| `geelen_iwata_matroid_matching_mixed_skew_2005.pdf` | Geelen and Iwata, *Matroid matching via mixed skew-symmetric matrices*. [Author PDF](https://www.math.uwaterloo.ca/~jfgeelen/Publications/iwata.pdf). | Background for the rank-two subspace investigation; the resulting bounded-curve-rank interface proof is elementary. |
+| `haas_ikenmeyer_2021_young_flattenings.pdf` | Haas and Ikenmeyer, *Young Flattenings in the Schur module basis*. [arXiv:2104.02363](https://arxiv.org/abs/2104.02363). | Correct equivariant Pieri constructions and basis conventions. |
+| `samokhin_tilting_frobenius_0904.1235.pdf` | Samokhin, *Tilting bundles via the Frobenius morphism*. [arXiv:0904.1235](https://arxiv.org/abs/0904.1235). | Positive-characteristic cohomology background and the restricted BWB theorem. |
+| `schwein_2022_bwb_linkage_notes.pdf` | Schwein, *Reductive groups II: Borel–Weil–Bott, linkage, translation* (2022). [Author PDF](https://www.math.utah.edu/~schwein/documents/oberwolfach22.pdf). | Precise bottom-alcove BWB theorem and simplicity, used in the explicit characteristic check. |
+
 Searchable PDF extractions are stored with the relevant research notes.
 Duplicate copies were removed after content checks.

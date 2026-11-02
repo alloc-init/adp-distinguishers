@@ -1,0 +1,1023 @@
+{
+  "theorem": "tau >= 6 min(source_dimension,target_dimension) + 5 for all inner-cell GL5 Pieri pairs",
+  "characteristic": "zero",
+  "normalizing_denominator": 288,
+  "certified_chambers": 72,
+  "independent_dimension_checks": 288,
+  "seconds": 1.2209841579997374,
+  "code_sha256": {
+    "gl5_all_pieri_certificate.py": "a07cca015e975ea03ace91a15eaaf947ab51dadae89d361c0b3f2439374bf37d",
+    "gl5_positive_probe.py": "598fc5756214472fe05df9ba4ae7314c9f311efb02dd195d038aff3ba166047d",
+    "pieri_scan.py": "9d40655055544e09e4e19cdd1e62ab0bbed189e3e5a1c11f33c6fa6ccc265db7"
+  },
+  "chambers": [
+    {
+      "row": 2,
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "weight_choice": "equal",
+      "monomials": 454,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 8,
+      "residual_sha256": "a24d7bb538f98f8a028cad880f61d1259ec24be6690f4ae8a7dada7d1684b2da"
+    },
+    {
+      "row": 2,
+      "order": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "weight_choice": "equal",
+      "monomials": 482,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 8,
+      "residual_sha256": "0aeac3dcaacbcc5bcc6ee429d5df1e1d14ea7ec7e4b5e7133d4a33b27ec17f8b"
+    },
+    {
+      "row": 2,
+      "order": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "weight_choice": "equal",
+      "monomials": 454,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 16,
+      "residual_sha256": "3c0c32be88e493c1219b9adc81dfd179e97c410f79d0996d0b94caf12873013b"
+    },
+    {
+      "row": 2,
+      "order": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "weight_choice": "equal",
+      "monomials": 473,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 24,
+      "residual_sha256": "8abfb63151108f42401425d62e891b3ddf666be5017ba6edb03c047f61b002d6"
+    },
+    {
+      "row": 2,
+      "order": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "weight_choice": "equal",
+      "monomials": 482,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 8,
+      "residual_sha256": "8a57c04ff2eddf107a971c1e18dbaad645a2702354a523ecc860e1506896cb2a"
+    },
+    {
+      "row": 2,
+      "order": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "weight_choice": "equal",
+      "monomials": 473,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 24,
+      "residual_sha256": "a03429693fd6e0773ffc52ae6b14f6f023ab5d8cdbcf1b8881784c9cbc4711f6"
+    },
+    {
+      "row": 2,
+      "order": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "weight_choice": "source",
+      "monomials": 620,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 3,
+      "residual_sha256": "9bfefe1965b76dc6dae83166e963952612646ab991f7ccefeccc6c92e0fb9fb8"
+    },
+    {
+      "row": 2,
+      "order": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "weight_choice": "source",
+      "monomials": 664,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 3,
+      "residual_sha256": "8bbc9aa88fc49313ccf3e840bf8b7921172a71bf7e12fd986e77d476cd5f7cc6"
+    },
+    {
+      "row": 2,
+      "order": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "weight_choice": "source",
+      "monomials": 625,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 3,
+      "residual_sha256": "06845308d4a89f701e932490b17818f32e0e2b63043aa615540cabb6a6e39368"
+    },
+    {
+      "row": 2,
+      "order": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "weight_choice": "source",
+      "monomials": 625,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 3,
+      "residual_sha256": "c4fabcf0644ce36e70f290d3ace8703f75adbdf8de4a5a54c1e98ce86d2c9f94"
+    },
+    {
+      "row": 2,
+      "order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "weight_choice": "source",
+      "monomials": 692,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 3,
+      "residual_sha256": "7e8ca483280630f1fe0362c55beb2d6eaf164e60bccfaeaa63136ea19b90a944"
+    },
+    {
+      "row": 2,
+      "order": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "weight_choice": "source",
+      "monomials": 640,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 3,
+      "residual_sha256": "4fc3a47a398145c4ddc52cf2a56a9229c113a379a6798d9884b1c05fa9ce9857"
+    },
+    {
+      "row": 2,
+      "order": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "weight_choice": "equal",
+      "monomials": 424,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 16,
+      "residual_sha256": "5419ee36b6522d76e7700800ea0cac4491bfac8a2cd08c7db1da807ee6938472"
+    },
+    {
+      "row": 2,
+      "order": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "weight_choice": "equal",
+      "monomials": 440,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 24,
+      "residual_sha256": "2e60fb280f8bcbad57ac77b9f84c0ab2a980cae9d8e5e14ba14a961d0b616e2e"
+    },
+    {
+      "row": 2,
+      "order": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "weight_choice": "source",
+      "monomials": 595,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 6,
+      "residual_sha256": "e4a826c3df67d1fb7f1a012221475b5ae67037924ced13391c2444f5fcce1054"
+    },
+    {
+      "row": 2,
+      "order": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "weight_choice": "source",
+      "monomials": 595,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 6,
+      "residual_sha256": "f6e9ae9321f317d3730d4ba1e262049abe01e7eac62e54fdd78462268a87cc8b"
+    },
+    {
+      "row": 2,
+      "order": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "weight_choice": "equal",
+      "monomials": 389,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 24,
+      "residual_sha256": "9a66ede1719195950c612e9da0da86a47b41f5532777264d1bf47e5eda382bc6"
+    },
+    {
+      "row": 2,
+      "order": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "weight_choice": "source",
+      "monomials": 570,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 9,
+      "residual_sha256": "d88785e9a6cf6bdabff870baaa93de739aceae09b5a2b428e64bf0b121948ddc"
+    },
+    {
+      "row": 2,
+      "order": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "weight_choice": "equal",
+      "monomials": 447,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 8,
+      "residual_sha256": "05069f7f69435d56a34a503d57c6e385db28b58dc4362ba1bd937bdc4bf07511"
+    },
+    {
+      "row": 2,
+      "order": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "weight_choice": "equal",
+      "monomials": 440,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 24,
+      "residual_sha256": "131e6dc16ab4741a4e220c8e0b59e9e8f55aba9870f60d84eb8bb184843c7780"
+    },
+    {
+      "row": 2,
+      "order": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "weight_choice": "source",
+      "monomials": 647,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 3,
+      "residual_sha256": "b107b25f9a6fc66f7afeec301ea7d43022072ea2e1a6bb6c4eb751af776dc271"
+    },
+    {
+      "row": 2,
+      "order": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "weight_choice": "source",
+      "monomials": 605,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 3,
+      "residual_sha256": "dcb07be30347280deb1e2dc68185a6fa6b5e9faa339d4abe53a209400d7bb4a3"
+    },
+    {
+      "row": 2,
+      "order": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "weight_choice": "equal",
+      "monomials": 389,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 24,
+      "residual_sha256": "8ea01edf57895fc086cdc090b1e62c986359dec0d0fa7ccca9b4d7ec9cd78075"
+    },
+    {
+      "row": 2,
+      "order": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "weight_choice": "source",
+      "monomials": 570,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 9,
+      "residual_sha256": "5f7ec5f111fb330dae7358957b140b1a89081180752278ed61a78cdda9f74598"
+    },
+    {
+      "row": 3,
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "weight_choice": "target",
+      "monomials": 594,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 6,
+      "residual_sha256": "5a43dc8be5efcc967d73d074d5950f47a217dd4d73a9b05b89ed94cfc59ee31e"
+    },
+    {
+      "row": 3,
+      "order": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "weight_choice": "target",
+      "monomials": 636,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 6,
+      "residual_sha256": "822655b16492b79bc172f6e50a4d24d0598078f5b8e8d966abf6c80183184f7d"
+    },
+    {
+      "row": 3,
+      "order": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "weight_choice": "equal",
+      "monomials": 425,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 16,
+      "residual_sha256": "6e028dbcc7984f171315b1c3f502d79ec611513586b5d603e4197bfa5b42ec62"
+    },
+    {
+      "row": 3,
+      "order": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "weight_choice": "source_weighted",
+      "monomials": 650,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 1,
+      "residual_sha256": "cfef1053f96743afdb985c234924edee3a22ad33cf17af2f763af28659e0ac69"
+    },
+    {
+      "row": 3,
+      "order": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "weight_choice": "target",
+      "monomials": 625,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 6,
+      "residual_sha256": "1494829ee0178a0131aacaafc892fd5cc42b91feb73f338ce94fe9bc8c81a59b"
+    },
+    {
+      "row": 3,
+      "order": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "weight_choice": "source_weighted",
+      "monomials": 625,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 1,
+      "residual_sha256": "1fc5935a58da8b68b8e13a7fdcc65c81bf7c96b50546db00c72e124d759e646e"
+    },
+    {
+      "row": 3,
+      "order": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "weight_choice": "target",
+      "monomials": 624,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 3,
+      "residual_sha256": "db2434d74f7cf172273041e7b3dc007f1a4fcc0bc867b1f991cf0b6810512ecd"
+    },
+    {
+      "row": 3,
+      "order": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "weight_choice": "target",
+      "monomials": 671,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 3,
+      "residual_sha256": "343287906a28fbabaeb2cd5e5c59663c140a78f16ed3a363c4e40b38ab1447cc"
+    },
+    {
+      "row": 3,
+      "order": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "weight_choice": "target",
+      "monomials": 613,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 3,
+      "residual_sha256": "7c66aeeb9731ea1a0cddad39b87060f9e5185814e32d0412562828287c6fe964"
+    },
+    {
+      "row": 3,
+      "order": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "weight_choice": "equal",
+      "monomials": 455,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 8,
+      "residual_sha256": "919d0b36bed4f0731618370cdb07a769283eb357210825983792b257494cf836"
+    },
+    {
+      "row": 3,
+      "order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "weight_choice": "target",
+      "monomials": 692,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 3,
+      "residual_sha256": "d4ce4778f4cd1e6e7715a28ec953a91022cbd635eb217ca2ac53428977bf676a"
+    },
+    {
+      "row": 3,
+      "order": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "weight_choice": "equal",
+      "monomials": 455,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 16,
+      "residual_sha256": "2c1212caf60101765af16f5582ffad237edd28ce0869cf0e366071b85610469d"
+    },
+    {
+      "row": 3,
+      "order": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "weight_choice": "equal",
+      "monomials": 455,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 16,
+      "residual_sha256": "2c1212caf60101765af16f5582ffad237edd28ce0869cf0e366071b85610469d"
+    },
+    {
+      "row": 3,
+      "order": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "weight_choice": "source",
+      "monomials": 692,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 3,
+      "residual_sha256": "d4ce4778f4cd1e6e7715a28ec953a91022cbd635eb217ca2ac53428977bf676a"
+    },
+    {
+      "row": 3,
+      "order": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "weight_choice": "equal",
+      "monomials": 455,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 8,
+      "residual_sha256": "919d0b36bed4f0731618370cdb07a769283eb357210825983792b257494cf836"
+    },
+    {
+      "row": 3,
+      "order": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "weight_choice": "source",
+      "monomials": 613,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 3,
+      "residual_sha256": "7c66aeeb9731ea1a0cddad39b87060f9e5185814e32d0412562828287c6fe964"
+    },
+    {
+      "row": 3,
+      "order": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "weight_choice": "source",
+      "monomials": 671,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 3,
+      "residual_sha256": "343287906a28fbabaeb2cd5e5c59663c140a78f16ed3a363c4e40b38ab1447cc"
+    },
+    {
+      "row": 3,
+      "order": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "weight_choice": "source",
+      "monomials": 624,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 3,
+      "residual_sha256": "db2434d74f7cf172273041e7b3dc007f1a4fcc0bc867b1f991cf0b6810512ecd"
+    },
+    {
+      "row": 3,
+      "order": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "weight_choice": "target_weighted",
+      "monomials": 625,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 1,
+      "residual_sha256": "1fc5935a58da8b68b8e13a7fdcc65c81bf7c96b50546db00c72e124d759e646e"
+    },
+    {
+      "row": 3,
+      "order": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "weight_choice": "source",
+      "monomials": 625,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 6,
+      "residual_sha256": "1494829ee0178a0131aacaafc892fd5cc42b91feb73f338ce94fe9bc8c81a59b"
+    },
+    {
+      "row": 3,
+      "order": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "weight_choice": "target_weighted",
+      "monomials": 650,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 1,
+      "residual_sha256": "cfef1053f96743afdb985c234924edee3a22ad33cf17af2f763af28659e0ac69"
+    },
+    {
+      "row": 3,
+      "order": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "weight_choice": "equal",
+      "monomials": 425,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 16,
+      "residual_sha256": "6e028dbcc7984f171315b1c3f502d79ec611513586b5d603e4197bfa5b42ec62"
+    },
+    {
+      "row": 3,
+      "order": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "weight_choice": "source",
+      "monomials": 636,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 6,
+      "residual_sha256": "822655b16492b79bc172f6e50a4d24d0598078f5b8e8d966abf6c80183184f7d"
+    },
+    {
+      "row": 3,
+      "order": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "weight_choice": "source",
+      "monomials": 594,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 6,
+      "residual_sha256": "5a43dc8be5efcc967d73d074d5950f47a217dd4d73a9b05b89ed94cfc59ee31e"
+    },
+    {
+      "row": 4,
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "weight_choice": "target",
+      "monomials": 570,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 9,
+      "residual_sha256": "5f7ec5f111fb330dae7358957b140b1a89081180752278ed61a78cdda9f74598"
+    },
+    {
+      "row": 4,
+      "order": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "weight_choice": "equal",
+      "monomials": 389,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 24,
+      "residual_sha256": "8ea01edf57895fc086cdc090b1e62c986359dec0d0fa7ccca9b4d7ec9cd78075"
+    },
+    {
+      "row": 4,
+      "order": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "weight_choice": "target",
+      "monomials": 605,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 3,
+      "residual_sha256": "dcb07be30347280deb1e2dc68185a6fa6b5e9faa339d4abe53a209400d7bb4a3"
+    },
+    {
+      "row": 4,
+      "order": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "weight_choice": "target",
+      "monomials": 647,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 3,
+      "residual_sha256": "b107b25f9a6fc66f7afeec301ea7d43022072ea2e1a6bb6c4eb751af776dc271"
+    },
+    {
+      "row": 4,
+      "order": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "weight_choice": "equal",
+      "monomials": 440,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 24,
+      "residual_sha256": "131e6dc16ab4741a4e220c8e0b59e9e8f55aba9870f60d84eb8bb184843c7780"
+    },
+    {
+      "row": 4,
+      "order": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "weight_choice": "equal",
+      "monomials": 447,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 8,
+      "residual_sha256": "05069f7f69435d56a34a503d57c6e385db28b58dc4362ba1bd937bdc4bf07511"
+    },
+    {
+      "row": 4,
+      "order": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "weight_choice": "target",
+      "monomials": 570,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 9,
+      "residual_sha256": "d88785e9a6cf6bdabff870baaa93de739aceae09b5a2b428e64bf0b121948ddc"
+    },
+    {
+      "row": 4,
+      "order": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "weight_choice": "equal",
+      "monomials": 389,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 24,
+      "residual_sha256": "9a66ede1719195950c612e9da0da86a47b41f5532777264d1bf47e5eda382bc6"
+    },
+    {
+      "row": 4,
+      "order": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "weight_choice": "target",
+      "monomials": 595,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 6,
+      "residual_sha256": "f6e9ae9321f317d3730d4ba1e262049abe01e7eac62e54fdd78462268a87cc8b"
+    },
+    {
+      "row": 4,
+      "order": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "weight_choice": "target",
+      "monomials": 595,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 6,
+      "residual_sha256": "e4a826c3df67d1fb7f1a012221475b5ae67037924ced13391c2444f5fcce1054"
+    },
+    {
+      "row": 4,
+      "order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "weight_choice": "equal",
+      "monomials": 440,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 24,
+      "residual_sha256": "2e60fb280f8bcbad57ac77b9f84c0ab2a980cae9d8e5e14ba14a961d0b616e2e"
+    },
+    {
+      "row": 4,
+      "order": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "weight_choice": "equal",
+      "monomials": 424,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 16,
+      "residual_sha256": "5419ee36b6522d76e7700800ea0cac4491bfac8a2cd08c7db1da807ee6938472"
+    },
+    {
+      "row": 4,
+      "order": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "weight_choice": "target",
+      "monomials": 640,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 3,
+      "residual_sha256": "4fc3a47a398145c4ddc52cf2a56a9229c113a379a6798d9884b1c05fa9ce9857"
+    },
+    {
+      "row": 4,
+      "order": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "weight_choice": "target",
+      "monomials": 692,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 3,
+      "residual_sha256": "7e8ca483280630f1fe0362c55beb2d6eaf164e60bccfaeaa63136ea19b90a944"
+    },
+    {
+      "row": 4,
+      "order": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "weight_choice": "target",
+      "monomials": 625,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 3,
+      "residual_sha256": "c4fabcf0644ce36e70f290d3ace8703f75adbdf8de4a5a54c1e98ce86d2c9f94"
+    },
+    {
+      "row": 4,
+      "order": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "weight_choice": "target",
+      "monomials": 625,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 3,
+      "residual_sha256": "06845308d4a89f701e932490b17818f32e0e2b63043aa615540cabb6a6e39368"
+    },
+    {
+      "row": 4,
+      "order": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "weight_choice": "target",
+      "monomials": 664,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 3,
+      "residual_sha256": "8bbc9aa88fc49313ccf3e840bf8b7921172a71bf7e12fd986e77d476cd5f7cc6"
+    },
+    {
+      "row": 4,
+      "order": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "weight_choice": "target",
+      "monomials": 620,
+      "degree": 9,
+      "minimum_nonzero_coefficient": 3,
+      "residual_sha256": "9bfefe1965b76dc6dae83166e963952612646ab991f7ccefeccc6c92e0fb9fb8"
+    },
+    {
+      "row": 4,
+      "order": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "weight_choice": "equal",
+      "monomials": 473,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 24,
+      "residual_sha256": "a03429693fd6e0773ffc52ae6b14f6f023ab5d8cdbcf1b8881784c9cbc4711f6"
+    },
+    {
+      "row": 4,
+      "order": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "weight_choice": "equal",
+      "monomials": 482,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 8,
+      "residual_sha256": "8a57c04ff2eddf107a971c1e18dbaad645a2702354a523ecc860e1506896cb2a"
+    },
+    {
+      "row": 4,
+      "order": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "weight_choice": "equal",
+      "monomials": 473,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 24,
+      "residual_sha256": "8abfb63151108f42401425d62e891b3ddf666be5017ba6edb03c047f61b002d6"
+    },
+    {
+      "row": 4,
+      "order": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "weight_choice": "equal",
+      "monomials": 454,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 16,
+      "residual_sha256": "3c0c32be88e493c1219b9adc81dfd179e97c410f79d0996d0b94caf12873013b"
+    },
+    {
+      "row": 4,
+      "order": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "weight_choice": "equal",
+      "monomials": 482,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 8,
+      "residual_sha256": "0aeac3dcaacbcc5bcc6ee429d5df1e1d14ea7ec7e4b5e7133d4a33b27ec17f8b"
+    },
+    {
+      "row": 4,
+      "order": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "weight_choice": "equal",
+      "monomials": 454,
+      "degree": 8,
+      "minimum_nonzero_coefficient": 8,
+      "residual_sha256": "a24d7bb538f98f8a028cad880f61d1259ec24be6690f4ae8a7dada7d1684b2da"
+    }
+  ]
+}

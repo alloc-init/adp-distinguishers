@@ -1,0 +1,50 @@
+{
+  "base_size": 6,
+  "coefficient_dimension": 4,
+  "blowup_size": 2,
+  "substitutions": [
+    [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ]
+  ],
+  "determinant": -64,
+  "conclusion": "Full noncommutative rank six in every odd characteristic and characteristic zero.",
+  "elapsed_seconds": 9.1e-05
+}

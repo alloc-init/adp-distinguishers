@@ -1,0 +1,160 @@
+{
+  "p": 2,
+  "seconds": 0.0049348989996360615,
+  "rows": [
+    {
+      "k": 3,
+      "p": 2,
+      "psi": 415800,
+      "tau": 2792124,
+      "homology": [
+        0,
+        0,
+        27000
+      ],
+      "beta_count": 7,
+      "nonsingular_relevant": 3,
+      "epsilon": "50/231",
+      "epsilon_float": 0.21645021645021645,
+      "surplus": "2753/3850",
+      "surplus_float": 0.7150649350649351,
+      "quadratic_ratio": "1907829/125000",
+      "quadratic_ratio_float": 15.262632,
+      "euler_surplus": 0.78,
+      "homology_correction_ratio": -0.06493506493506493,
+      "seconds": 0.00013914800001657568
+    },
+    {
+      "k": 4,
+      "p": 2,
+      "psi": 70077150,
+      "tau": 475268516,
+      "homology": [
+        0,
+        9500,
+        8740500
+      ],
+      "beta_count": 84,
+      "nonsingular_relevant": 28,
+      "epsilon": "100/429",
+      "epsilon_float": 0.2331002331002331,
+      "surplus": "27402808/35038575",
+      "surplus_float": 0.7820754125988286,
+      "quadratic_ratio": "44529563/3093750",
+      "quadratic_ratio_float": 14.3933941010101,
+      "euler_surplus": 0.9066666666666666,
+      "homology_correction_ratio": -0.1245912540678381,
+      "seconds": 0.0002916390003520064
+    },
+    {
+      "k": 5,
+      "p": 2,
+      "psi": 14860819974,
+      "tau": 101408721562,
+      "homology": [
+        1,
+        4537747,
+        2621556002
+      ],
+      "beta_count": 462,
+      "nonsingular_relevant": 126,
+      "epsilon": "35/143",
+      "epsilon_float": 0.24475524475524477,
+      "surplus": "6121900859/7430409987",
+      "surplus_float": 0.8238981253673318,
+      "quadratic_ratio": "6121900859/445119675",
+      "quadratic_ratio_float": 13.753381849499238,
+      "euler_surplus": 1.0,
+      "homology_correction_ratio": -0.17610187463266824,
+      "seconds": 0.0006675220001852722
+    },
+    {
+      "k": 6,
+      "p": 2,
+      "psi": 3763758526528,
+      "tau": 25788529953504,
+      "homology": [
+        792,
+        1755858528,
+        828375484680
+      ],
+      "beta_count": 462,
+      "nonsingular_relevant": 126,
+      "epsilon": "56/221",
+      "epsilon_float": 0.25339366515837103,
+      "surplus": "100186837323/117617453954",
+      "surplus_float": 0.8518024660029022,
+      "quadratic_ratio": "1703176234491/128384384128",
+      "quadratic_ratio_float": 13.266225842489716,
+      "euler_surplus": 1.0714285714285714,
+      "homology_correction_ratio": -0.21962610542566924,
+      "seconds": 0.00034785899970302125
+    },
+    {
+      "k": 8,
+      "p": 2,
+      "psi": 359455181586664800,
+      "tau": 2475121317636743776,
+      "homology": [
+        208416208,
+        262937286083472,
+        103633455355932320
+      ],
+      "beta_count": 462,
+      "nonsingular_relevant": 126,
+      "epsilon": "600/2261",
+      "epsilon_float": 0.26536930561698363,
+      "surplus": "8410561816271/9495329183925",
+      "surplus_float": 0.8857577924217263,
+      "quadratic_ratio": "412117528997279/32764797000000",
+      "quadratic_ratio_float": 12.5780583654243,
+      "euler_surplus": 1.1733333333333333,
+      "homology_correction_ratio": -0.28757554091160703,
+      "seconds": 0.0005559490000450751
+    },
+    {
+      "k": 10,
+      "p": 2,
+      "psi": 50591558766530997304320,
+      "tau": 349336169523067043439616,
+      "homology": [
+        46960429261824,
+        46950956500362390528,
+        17116313059227688347648
+      ],
+      "beta_count": 462,
+      "nonsingular_relevant": 126,
+      "epsilon": "44/161",
+      "epsilon_float": 0.2732919254658385,
+      "surplus": "1482987903559/1638608549655",
+      "surplus_float": 0.9050287842518794,
+      "quadratic_ratio": "10380915324913/856696233360",
+      "quadratic_ratio_float": 12.117381775099673,
+      "euler_surplus": 1.2424242424242424,
+      "homology_correction_ratio": -0.33739545817236305,
+      "seconds": 0.0007746510000288254
+    },
+    {
+      "k": 20,
+      "p": 2,
+      "psi": 62539835036555876830027850490094239232037539752000,
+      "tau": 433941943435169822269060506766032444483948381360000,
+      "homology": [
+        118531964373869465650443305198646272160000,
+        88319324365408235357207372592735171233069520000,
+        29103596171142190334191842480191223959565658320000
+      ],
+      "beta_count": 462,
+      "nonsingular_relevant": 126,
+      "epsilon": "1540/5289",
+      "epsilon_float": 0.2911703535640008,
+      "surplus": "54119057842919365704/57656351470305058471",
+      "surplus_float": 0.938648673785619,
+      "quadratic_ratio": "60883940073284286417/5499130000129315550",
+      "quadratic_ratio_float": 11.07155860506163,
+      "euler_surplus": 1.4025974025974026,
+      "homology_correction_ratio": -0.4639487288117836,
+      "seconds": 0.00206775300011941
+    }
+  ]
+}

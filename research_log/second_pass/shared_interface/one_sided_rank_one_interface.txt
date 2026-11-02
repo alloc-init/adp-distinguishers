@@ -111,3 +111,17 @@ bound. It is a local interface bound; connecting it to a particular assembled
 q=0 tester still requires the corresponding interface to appear as a lower
 bound for the exact exterior residual with the appropriate rank bookkeeping.
 It does not prove the unrestricted gate/curve inequality for arbitrary ranks.
+
+AUDIT FAMILY WITH SCALAR-SINGULAR C.
+verify_one_sided.py tests B(t)=u(t)u(t)^T for the Delta-dimensional monomial
+vector u, while C(t) is a direct sum of Delta/3 copies of the 3-by-3
+alternating space evaluated at (1,t,t^2). These are shared linear images of
+the single coefficient curve (1,t,...,t^(2Delta-2)). The C space has full
+nc rank Delta but scalar and actual curve rank 2Delta/3, so this audit does
+not assume a scalar-invertible C coefficient. The direct-sum nc-rank claim
+follows from the standard full-nc 3-by-3 alternating space.
+
+Twelve exact-field cases, Delta=3,6,...,18 over 65521 and 65537, verified the
+projected-rank witness and the actual interface-rank lower bound. Runtime
+was about 0.01 seconds. The JSON is one_sided_verification.json. These
+calculations audit the construction, not the universal proof above.

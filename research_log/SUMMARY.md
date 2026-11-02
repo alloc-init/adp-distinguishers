@@ -20,7 +20,7 @@ determinant coordinate in the finite construction.
 
 This session obtained new bounds relative to the supplied checkpoint. The
 continued investigation **improves the Young-family quadratic surplus
-coefficient from 16 to 128/9**, but has not increased the known necessary
+coefficient from 16 to values approaching 4π**, but has not increased the known necessary
 padding ratio approximately 1.24437 or resolved arbitrary shared coefficients.
 No claim of priority over the literature is made.
 
@@ -35,14 +35,15 @@ superseded intermediate bounds, exact certificates, and unsuccessful probes.
    `psi <= r floor((m+1)/2)`. This is sharp. The proof preserves coefficient
    dimension in an affine fixed-point replacement; the replacement has degree
    at most `m-1`. [Proof and field scope](second_pass/curve_geometry/coefficient_dimension_bound.md).
-2. **All curves of degree at most four satisfy `gamma>=psi`, in every
+2. **All nonzero curves of degree at most four satisfy `gamma>=psi+1`, in every
    characteristic.** Retaining the gate upper bound in the replacement proves
    the same for every curve with at most five coefficient directions, under
    the preceding characteristic hypothesis. Together with the four-direction
    Koszul theorem, this settles the entire leading joint inequality for
-   `m<=4` and every `c>=0`, with additive margin `min(4,2c)` when `c>0` and
+   `m<=4` and every `c>=0`, with additive margin at least `4` when
    `psi>0`. The five-direction padding bound remains open.
    [Degree-four proof](second_pass/small_coefficients/degree_four_gate_theorem.md);
+   [strict passive rank and gate margin](second_pass/small_coefficients/strict_passive_rank_and_gate.md);
    [general degree-sensitive gate bound](second_pass/small_coefficients/general_degree_gate_bound.md).
 3. **A GL_5 single-cell family improves the quadratic comparison.** For
    `S_(2p+1,2p+1,p,0,0) -> S_(2p+1,2p+1,p+1,0,0)`, write
@@ -75,6 +76,48 @@ Koszul surplus below by that constant times scalar corank. The central GL_3
 family has surplus linear in its parameter and corank quadratic. Thus the
 actual curve information cannot be discarded in a joint-budget argument.
 [Exact counterexamples to proposed kernel bounds](second_pass/small_coefficients/kernel_bound_obstructions.md).
+
+## Further results after the second checkpoint
+
+- **The Young quadratic constant approaches `4π`.** For fixed `k`, the
+  single-cell pair `((2p+1)^k,p,0^k) -> ((2p+1)^k,p+1,0^k)` has
+  `(tau/psi-6)/epsilon^2 -> 4*16^k/(k*binom(2k,k)^2)` as `p` tends to
+  infinity. These constants tend to `4π` as `k` grows. The proof computes
+  the actual five-direction response using a geometric Koszul complex;
+  it does not substitute a larger exterior tester. Independent review
+  checked the cohomology and map identification. The limits are iterated,
+  and the characteristic-zero scope remains essential.
+  [Proof, including an exact GL_7 correction](second_pass/young_and_stacked/higher_plateau_asymptotic.md).
+- **Every GL_5 single-cell Pieri space has `tau>=6psi`.** For the three
+  inner rows, the stronger `tau>=6psi+5` follows from 72 exact positive
+  polynomial certificates covering all legal partitions. The entire
+  certificate reconstructs in approximately 1.2 seconds. This replaces
+  the earlier finite scan with a universal result for this class.
+  [Proof and certificate](second_pass/young_and_stacked/gl5_all_pieri_theorem.md).
+- **The low-degree gate bound is strict:** `gamma>=psi+1` for a nonzero
+  curve of degree at most four, or at most five coefficient directions
+  under the affine-replacement field condition. The new general input is
+  `psi(T)<2r+psi(D_t)` for the actual passive mask at a generic curve mark.
+  For coefficient dimension at most four, the joint margin is therefore
+  at least **4 for every `c>=0`**, leaving **`4k-psi`** after the extra
+  finite determinant coordinate.
+  [Strict passive inequality and equality exclusion](second_pass/small_coefficients/strict_passive_rank_and_gate.md).
+
+The shape comparison has also advanced. The equal-gap plateau minimizes the
+leading quadratic coefficient among the analyzed fixed regular self-dual
+profiles in every odd dimension. In GL_5, an exact formula proves the
+uniform bound `(tau/psi-6) > (128/9) epsilon^2` for the entire self-dual
+middle-cell family, including unequal gaps and boundary scalings.
+[General shape proof](second_pass/young_and_stacked/selfdual_shape_optimality.md);
+[exact GL_5 envelope](second_pass/shared_interface/gl5_slope_optimization/theorem.md).
+
+A new [bounded-curve-rank interface theorem](second_pass/shared_interface/bounded_curve_rank_interface.md)
+gives `Delta <= r(r+1)(2s+1)/2` when one full-nc flank curve has actual
+rank `r`. In particular, **if either actual flank rank is at most two**,
+`kappa >= (Delta-u-v)/3`. This handles a further shared-coefficient class
+without an algebra-closure or independence assumption. The constants in the
+general-rank statement grow quadratically with `r`, so it does not settle
+the unrestricted dimension-independent target.
 
 ## Results and where to read them
 

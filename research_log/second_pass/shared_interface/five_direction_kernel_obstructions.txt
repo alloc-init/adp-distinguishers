@@ -1,0 +1,100 @@
+FIVE-DIRECTION MIDDLE KERNEL: TWO ROUTES THAT DO NOT CLOSE THE GAP
+2 November 2026. This note records exact obstructions to intermediate
+arguments, not a counterexample to rho(K_{2;5} tensor T)>=6psi(T).
+
+1. FREE CONTRACTION HAS FIVE, NOT FOUR, UNRESTRICTED ROW RANKS
+
+For a square full-nc tuple T_1,...,T_5 on a b-space, let W be the kernel of
+the correlated K_{2;5} map, with coordinate maps X_ij:W->F^b,
+X_ji=-X_ij. The cocycle equations are
+
+    T_i X_jk-T_j X_ik+T_k X_ij=0.
+
+Let x_i be free variables and put
+
+    T(x)=sum_i T_i x_i,     Y_i(x)=sum_j X_ij x_j.
+
+Summing the cocycle relation against x_k gives
+
+    T_i Y_j-T_j Y_i = -T(x) X_ij
+
+with this sign convention. Because T(x) is invertible, the vertical map
+Y(x)=(Y_1,...,Y_5) is injective: if Y_i(x)v=0 for all i, then every
+X_ij v=0, and the coordinate embedding of W is injective. This proves only
+
+    dim W<=5b,      rho(K_{2;5} tensor T)>=5b.
+
+The latter bound is weaker than the archive's general estimates, but explains
+the limitation of the direct contraction argument.
+
+It is INVALID to assert an automatic additional free-field row relation
+from skew symmetry of X_ij alone. The universal contraction
+
+    i_x: Lambda^2 F^5 -> F^5,
+    e_i wedge e_j -> -x_j e_i+x_i e_j
+
+has full noncommutative row rank five. Here is an explicit size-two blowup
+witness, valid in every characteristic:
+
+    X_1=I_2, X_2=E_12, X_3=E_21, X_4=X_5=0.
+
+The four columns indexed (1,j), 2<=j<=5, provide identity pivots on rows
+2,...,5. Eliminating those rows from column (2,3) leaves the first-row
+block [E_12,E_21]=diag(1,-1), up to an overall sign. It is invertible,
+including in characteristic two. Hence this 10-by-20 contraction blowup has
+rank ten, proving noncommutative rank five.
+
+Over commuting scalars the contraction has rank four; transferring that
+rank bound to the free field is exactly the invalid step. In particular
+sum_i x_i Y_i is not identically zero: its expansion contains commutators
+of free variables. The cocycle equations involving T_i would have to supply
+additional information beyond antisymmetry to prove dim W<=4b.
+
+2. A TEMPTING ALTERNATING-RANK INEQUALITY FAILS WITHOUT SEMISTABILITY
+
+Write R_p=rank(K_{p;5}(T_1,...,T_5)), 0<=p<=4. A sufficient inequality for
+the desired full-nc result would be
+
+    R_2 >= R_1+R_3-R_0-R_4,                                  (A)
+
+because the new first-exterior theorem gives R_1,R_3>=4b and R_0=R_4=b
+for a full-nc square tuple. This is the nonnegativity of
+R_0-R_1+R_2-R_3+R_4.
+
+However (A) is not an unconditional Hilbert-function fact for linear maps
+over an exterior algebra. The exact-field screen in koszul_euler_probe.py
+finds 5-by-5 tuples supported on the first two rows and the first column
+with ranks
+
+    (R_0,R_1,R_2,R_3,R_4)=(5,25,30,19,5),
+
+and alternating sum -4. The negative sign is certified without treating
+sample ranks as upper bounds: support alone gives R_2<=30 (at most 20
+output rows in the two-row part, plus 10 source columns in the one-column
+part), while the displayed witnesses give R_1>=25 and R_3>=19; always
+R_0,R_4<=5. Thus the alternating sum is at most -4.
+
+These tuples have nc rank at most three by their fixed compression. They
+therefore do not refute (A) under the full-nc hypothesis. A proof using
+exterior modules or BGG must explicitly use that hypothesis; an arbitrary
+linear-presentation Hilbert-series argument is insufficient.
+
+The 90-case screen took about 0.20 seconds. It included dense, skew,
+compression, strictly upper-triangular, and rank-two-generated coefficient
+tuples in sizes 2 through 7. It is an exploratory screen; only the preceding
+structural compression example is used as a certified obstruction.
+
+3. SOURCE CHECK
+
+Downloaded and consulted Harm Derksen and Visu Makam, "On non-commutative
+rank and tensor rank", arXiv:1606.06701, Linear and Multilinear Algebra
+66 (2018), 1069-1084.
+
+    https://arxiv.org/abs/1606.06701
+    literature/derksen_makam_noncommutative_rank_tensor_rank_1606.06701.pdf
+
+Proposition 1.11 proves the strict scalar/nc rank comparison. The paper also
+proves full nc rank for central exterior spaces and discusses ordinary
+matrix blowups and their concavity. It does not establish the proposed
+five-coefficient tester inequality (A) or supply the missing extra free-field
+relation. The local extracted text is derksen_makam_rank.txt.

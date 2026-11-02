@@ -1,0 +1,4158 @@
+UNIVERSAL BEHAVIOR OF THE CORNERS OF ORBITAL BETA PROCESSES
+
+arXiv:1807.06134v2 [math.PR] 29 Jul 2019
+
+CESAR CUENCA
+Abstract. There is a unique unitarily-invariant ensemble of N × N Hermitian matrices with a fixed set
+of real eigenvalues a1 > · · · > aN . The joint eigenvalue distribution of the (N − 1) top-left principal
+submatrices of a random matrix from this ensemble is called the orbital unitary process. There are analogous
+matrix ensembles of symmetric and quaternionic Hermitian matrices that lead to the orbital orthogonal and
+symplectic processes, respectively. By extrapolation, on the dimension of the base field, of the explicit density
+formulas, we define the orbital beta processes. We prove the universal behavior of the virtual eigenvalues
+of the smallest m principal submatrices, when m is independent of N and the eigenvalues a1 > · · · > aN
+grow linearly in N and in such a way that the rescaled empirical measures converge weakly. The limiting
+object is the Gaussian beta corners process. As a byproduct of our approach, we prove a theorem on the
+asymptotics of multivariate Bessel functions.
+
+1. Introduction
+1.1. Preface. A beta ensemble (of rank N ) is a probability measure on N -tuples (x1 ≥ x2 ≥ . . . ≥ xN ) of
+non-increasing real numbers with density, with respect to the Lebesgue measure,
+(1.1)
+
+1
+Z
+
+Y
+
+1≤i<j≤N
+
+|xi − xj |β
+
+N
+Y
+
+w(xk ),
+
+k=1
+
+where β > 0 is a parameter, w : R → [0, ∞) is a weight function, and Z is a normalization constant,
+typically called the partition function. The weight function has to decay sufficiently fast at infinity for the
+partition function to be finite. An example is w(x) = exp(−x2 /2): the Gaussian weight. When w is the
+Gaussian weight and β = 1, 2, 4, the beta ensemble (1.1) is the eigenvalue distribution for the Gaussian
+Orthogonal/Unitary/Symplectic ensemble (GOE/GUE/GSE) from random matrix theory, respectively; see
+the books [2], [26], [48]. In a different direction, beta ensembles are related to the mean field theory of
+physical systems with log-gas interactions, and β is the inverse temperature of the model. Furthermore, beta
+ensembles with a general β > 0 are intimately related to Selberg-type integrals, e.g. see the survey [25].
+These considerations show the importance of considering the most general case β > 0 of beta ensembles.
+Our interest is in robust (or universal ) limits of beta ensembles as N tends to infinity, where by robust
+we mean that the limit measures depend very little on the specific features of the ensembles in question
+(for example, limiting behavior of (1.1) should not depend much on the choice of weight function w). In
+some special cases, for instance β = 2 and w(x) = exp(−x2 /2), very explicit formulas for the correlation
+measures of (1.1) allow limit transitions as N → ∞ that yield the Sine process and Airy process in the bulk
+and the edge, respectively. Of course, the general case β > 0 (and general w) is more complicated and finer
+techniques are required to obtain limits, and to prove they are robust. Nevertheless, in recent history there
+has been spectacular progress in understanding the local bulk and edge limits of general beta ensembles, see
+for example [20], [23], [59], [64], etc. The universality of the resulting limits has also been highly studied, e.g.
+[60], [6], [12], [36]. Likewise, global Gaussian asymptotics (and the appearance of the Gaussian Free Field)
+is of recent interest and many articles are devoted to it: see [40], [11], [10], [34], [13], [23], etc.
+In this paper we study a different kind of beta ensemble which is not of the form (1.1), but is still an
+extrapolation of eigenvalue densities of certain random matrix ensembles called the orbit measures; e.g.,
+see [18] and references therein. An orbit measure is the pushforward of the Haar measure of a (locally
+compact) Lie group G to an adjoint orbit of its Lie algebra g, hence the name. We shall be interested in
+G = U (N ), O(N ), Sp(N ), as we can have the rank N tend to infinity. When G = U (N ), then g is isomorphic
+to the Lie algebra of N × N Hermitian matrices, denoted Herm(N ), and any orbit measure is supported
+by Hermitian matrices M = [Mi,j ]N
+i,j=1 with a fixed set of eigenvalues. By projecting the orbit measure on
+the set of eigenvalues of the top-left principal submatrices M (k) = [Mi,j ]ki,j=1 , 1 ≤ k ≤ N − 1, we obtain
+1
+
+2
+
+CESAR CUENCA
+(k)
+
+a random triangular array {xi }1≤i≤k≤N −1 whose distribution we call the orbital unitary process. Similar
+considerations lead us to the orbital orthogonal/symplectic processes and, by analytic continuation, we arrive
+at the definition of orbital beta processes in Definition 1.1.
+Starting with the GUE/GOE/GSE, the same procedure of projecting to the eigenvalues of the top-left
+principal submatrices gives the Gaussian orthogonal/unitary/symplectic corners processes. Again there is a
+one-parameter extrapolation called the Gaussian beta corners process that has already been considered (see
+[4], [42]) and has found several nice applications, e.g. [31], [33]. The Gaussian beta corners processes are
+convex combinations of orbital beta processes, so the latter are the more fundamental objects. Thus one
+would imagine that the limits and universality results for Gaussian beta ensembles (and corners processes)
+are also present, in some form, for the orbital beta processes, but to the author’s knowledge, there have been
+no such results in the literature.
+We study the universality of the m(m + 1)/2–dimensional corners process of the orbital beta process;
+(k)
+in the setting above, the corners process is the distribution of the particles {xi }1≤i≤k≤m . The regime of
+interest is when m is fixed and independent of N ; we show that the universal limit is the Gaussian beta
+corners process. The universality in this scenario means that the limit is always the same, regardless of how
+the orbits tend to infinity. Even though this is the first article where the universality in this limit regime
+is studied, in the special case β = 2, corner processes and their Gaussian limits are ubiquitous in both the
+discrete and continuous settings, for example in connection to: last-passage percolation [4], GUE minors [42],
+lozenge tilings [55], [32], and the 6-vertex model [30], [19].
+We proceed with a more detailed account on the setting and results of this paper.
+1.2. Orthogonal/Unitary/Symplectic orbital processes. Let F be the field R, C or the skew-field of
+quaternions H. Let MN ×N (F) be the set of N × N matrices with entries in F. Given A ∈ MN ×N (F), denote
+
+if F = R;
+
+ transpose of A
+∗
+if F = C;
+A := Hemitian transpose of A
+
+ quaternionic conjugate transpose of A if F = H.
+
+A matrix A ∈ MN ×N (F) with A = A∗ is said to be self-adjoint; in all three cases, self-adjoint matrices have
+real spectra. We want to consider ensembles of self-adjoint matrices {MN }N ≥1 of growing size, such that
+each MN has fixed eigenvalues and random eigenvectors.
+Consider the groups
+
+if F = R;
+
+ O(N, R) (orthogonal group)
+if F = C;
+U (N, F) := U (N, C) (unitary group)
+
+
+Sp(N ) (compact symplectic group) if F = H.
+
+Each one of them is a compact Lie group with a unique left- and right-translation invariant probability
+measure called the Haar distribution on U (N, F).
+Define
+PN := {a(N ) = (a1 , . . . , aN ) ∈ RN | a1 > a2 > · · · > aN }
+
+as the set of ordered eigenvalues of a generic N ×N self-adjoint matrix. Given a(N ) = (a1 > . . . > aN ) ∈ PN ,
+let D(a(N )) be the diagonal N × N matrix whose diagonal entries D(a(N ))i,i are the entries ai of the N ∗
+is a random,
+tuple a(N ). If UN ∈ U (N, F) is a random Haar-distributed matrix, then MN := UN D(a(N ))UN
+self-adjoint matrix, with fixed real eigenvalues a1 > · · · > aN .
+(k)
+∗
+= [mi,j ]N
+For k = 1, 2, . . . , N , let MN be the top-left k × k corner of MN = UN D(a(N ))UN
+i,j=1 , i.e.,
+(k)
+
+(k)
+
+(k)
+
+(k)
+
+MN = [mi,j ]ki,j=1 . The matrices MN are self-adjoint and have random real eigenvalues a1 ≥ · · · ≥ ak .
+The well-known Rayleigh’s theorem (see [8], [28]) asserts that the eigenvalues of different corners interlace:
+(k+1)
+
+a1
+
+(k)
+
+(k+1)
+
+≥ a1 ≥ a2
+
+(k+1)
+
+≥ · · · ≥ ak
+
+(k)
+
+(k+1)
+
+≥ ak ≥ ak+1 , for all 1 ≤ k ≤ N − 1.
+
+∗
+}
+This theorem holds for deterministic matrices. For our random ensemble of matrices {MN = UN D(a(N ))UN
+(N )
+(2)
+(1)
+all inequalities are strict, almost surely. We can arrange the eigenvalues of all corners MN , MN , . . . , MN =
+
+UNIVERSAL BEHAVIOR OF THE CORNERS OF ORBITAL BETA PROCESSES
+
+3
+
+MN in a triangular array:
+a1
+
+a2
+
+a3
+
+(N −1)
+a1
+
+(N −1)
+a2
+
+···
+
+aN −1
+···
+
+(2)
+
+a1
+
+(N −1)
+aN −2
+(2)
+
+···
+
+aN
+
+(N −1)
+aN −1
+
+a2
+(1)
+
+a1
+
+Following [50], we say that an arrangement as the one above is a Rayleigh triangle if each number is smaller
+(k)
+(k)
+than its top-left neighbor, but larger than its top-right neighbor. The k-tuple a(k) = (a1 , . . . , ak ) is said to
+be the k-th level of the Rayleigh triangle, while a = (a1 , . . . , aN ) is the top level. The probability distribution
+N (N −1)
+(k)
+of the eigenvalues {aj }1≤j≤k≤N −1 in R 2
+will be called orbital orthogonal/unitary/symplectic process
+when F = R/C/H, respectively.
+A natural question is to study the (probabilistic) features of the Rayleigh triangles as N goes to infinity
+and the top level a(N ) = (a1 > a2 > · · · > aN ) grows in a certain specific way. In this article, we focus on
+(k)
+the bottom m levels of the random Rayleigh triangles, i.e., on the eigenvalues {aj }1≤j≤k≤m , when m is
+independent of N . We show that, under certain conditions on the growth of the top levels a(N ), a proper
+(m)
+(m)
+re-scaling of the random eigenvalues a1 > · · · > am converges weakly to the Gaussian beta ensemble
+with β = dim(F); see Theorem 1.5 for the precise statement. A slight extension of this result shows that
+(k)
+the re-scaled set of eigenvalues aj , 1 ≤ j ≤ k ≤ m, of the bottom m levels, converges to the Gaussian beta
+corners process with β = dim(F): see Theorem 2.5 in the text.
+Our results prove the universality of the eigenvalues of orbital orthogonal/unitary/symplectic ensembles,
+and identifies the Gaussian beta ensemble as the limiting object (the parameter β takes values in {1, 2, 4} in
+this random matrix theory setting). In fact, we go further and study a natural one-parameter generalization
+of the orbital processes above, that we call the orbital beta processes. The additional parameter is denoted
+θ and takes values in (0, ∞); when θ = 12 , 1, 2, we recover the orbital orthogonal, unitary and symplectic
+processes, respectively1. The orbital beta processes are also probability measures on Rayleigh triangles
+(k)
+(k)
+{aj }1≤j≤k≤N −1 with a fixed top level a = (a1 > · · · > aN ). One can think of the values {aj }1≤j≤k as
+“virtual eigenvalues” of the k × k corner, however the random matrix picture is lost for general values of
+θ > 0. We prove that the virtual eigenvalues of the bottom m levels of the orbital beta processes still display
+a universal behavior and the limiting object is the general Gaussian beta corners process.
+1.3. Orbital beta processes. Let a = (a1 > a2 > · · · > aN ) ∈ PN be an ordered N -tuple. The interlacing
+scheme P(a) ⊂ RN −1 × RN −2 × · · · × R is the convex polytope defined by
+P(a) := {(a(N −1) , . . . , a(1) ) | a(k) ∈ Pk for k = 1, 2, . . . , N − 1,
+(k+1)
+
+aj
+
+(k)
+
+> aj
+
+(k+1)
+
+> aj+1
+
+for all 1 ≤ j ≤ k ≤ N − 2, and
+(N −1)
+
+aj > aj
+
+> aj+1 for all 1 ≤ j ≤ N − 1}.
+
+In other words, P(a) is an embedding of the space of Rayleigh triangles with top level a into RN −1 × RN −2 ×
+· · · × R. The orbital orthogonal/unitary/symplectic processes with top level a are probability distributions
+on P(a). They are absolutely continuous and their densities were calculated in [50]2 for all three cases
+θ ∈ { 21 , 1, 2}; see also [4] for θ = 1. The formulae in [50] can be extrapolated in the dimension of the base
+field, i.e., there is a formula depending continuously on a parameter θ that reduces to the densities for orbital
+orthogonal/unitary/symplectic processes when θ = 21 /1/2, respectively. This is the base of our definition of
+orbital beta processes.
+1To conform with traditional “beta” random matrix theory, it would make sense to use the parameter β = 2θ instead. We
+prefer the parameter θ that conforms with the theory of special functions (Jack polynomials and multivariate Bessel functions)
+which lie at the heart of our proofs.
+2In [50], the author remarks that the proof is essentially within the calculations of [29, II.9].
+
+4
+
+CESAR CUENCA
+
+Definition 1.1. Given a = (a1 > · · · > aN ) ∈ PN , the orbital beta process with top level a is the probability
+measure ma,θ on the interlacing scheme P(a) with density
+
+
+k
+k
+k+1
+N
+−1  Y
+
+Y
+Y
+Y
+Y
+(k)
+(k)
+(k)
+θ−1
+,
+daj
+|a(k+1)
+− a(k)
+|ai − aj |2−2θ
+(1.2)
+ma,θ {(a(N −1) , . . . , a(1) )} ∝
+s
+r |
+
+
+k=1
+
+s=1 r=1
+
+1≤i<j≤k
+
+j=1
+
+(N )
+
+for any (a(N −1) , . . . , a(1) ) ∈ P(a). In the formula above, we set as := as for all 1 ≤ s ≤ N . Also, ∝ means
+that we are omitting a normalization constant that is chosen in such a way that the total weight of (1.2) is
+1. The value of the normalization constant admits a closed form expression, as shown in Lemma 2.1.
+
+One obvious but important property of the orbital beta process is the following: conditioned on the k-th
+level a(k) , the joint distribution of a(1) , . . . , a(k−1) (the levels 1, . . . , k − 1) is independent from the joint
+distribution of a(k+1) , . . . , a(N −1) (the levels k + 1, . . . , N − 1). Moreover, conditioned on a(k) , the joint
+(k)
+distribution of a(1) , . . . , a(k−1) is ma ,θ .
+The density in (1.2) is identically equal to one when θ = 1. This means that ma,θ=1 is the uniform
+probability distribution on the interlacing scheme P(a). Moreover, conditioned on the k-th level a(k) , the
+distribution of the lower levels 1, . . . , k − 1 is uniform on P(a(k) ). This is called the Gibbs property. Because
+of this property, the occurrence of the Gaussian unitary corners process in the limit of Theorem 1.5 is not
+surprising: the Gibbs measures were classified in [56], and [55] gives heuristics arguing why the Gaussian
+unitary corners process is the only plausible candidate out of all Gibbs measures to be the limit in the regime
+of Theorem 1.5. Similarly, one could make a heuristical argument explaining the occurrence of the Gaussian
+orthogonal/symplectic corners processes in Theorem 1.5 when θ = 12 , 2. Indeed, the necessary classification
+of probability measures with the θ-Gibbs property (as in Definition 2.3 below) was recently obtained in [51],
+when θ = 12 , 2. All these articles motivated us to ask whether similar results hold for general θ > 0, and to
+make the statements precise.
+1.4. Main result. Let us recall the definition of the Gaussian beta ensemble, see e.g. [2], [26], [48], which
+will play the role of a universal object in our main theorem.
+Definition 1.2. The Gaussian (or Hermite) beta ensemble (of rank m) is the absolutely continuous proba(θ)
+bility measure mm on the Weyl chamber
+Wm := {(x1 , . . . , xm ) ∈ Rm : x1 ≥ . . . ≥ xm },
+whose density is
+m(θ)
+m (x1 , . . . , xm ) :=
+
+1
+Zm,θ
+
+Y
+
+1≤i<j≤m
+
+m
+
+|xi − xj |
+
+2θ
+
+θX 2
+x
+exp −
+2 i=1 i
+
+!
+
+,
+
+and Zm,θ is an appropriate normalization constant. The value of Zm,θ admits a closed form expression by
+Selberg’s integral.
+Remark 1.3. The normalization exp(−θx2 /2) in Definition 1.2 was chosen so that the formulas in (1.3) are
+independent of θ.
+Definition 1.4. A sequence of ordered tuples {a(N ) ∈ PN }N ≥1 is said to be regular if
+(a) |a(N )1 |, |a(N )N | = O(N ), as N → ∞;
+(b) let µN be the empirical measure of the points {a(N )i /N }1≤i≤N , i.e.
+N
+
+µN :=
+
+1 X
+δa(N )i /N .
+N i=1
+
+There exists a (compactly supported) probability measure µ on R such that
+µN → µ weakly, as N → ∞.
+We say that µ is the limiting measure of the ordered tuples {a(N )}N ≥1 .
+The following is the main theorem of this article.
+
+UNIVERSAL BEHAVIOR OF THE CORNERS OF ORBITAL BETA PROCESSES
+
+5
+
+Theorem 1.5. Let m ∈ N+ . Let {a(N ) ∈ PN }N ≥1 be a regular sequence of ordered tuples with limiting
+(k,N )
+}1≤j≤k≤N −1 be a random element from P(a(N )), which is distributed by the orbital
+measure µ. Let {aj
+(m,N )
+
+beta process with top level a(N ), as in (1.2); in particular, the m-th level of this element is {ai
+Then, as N → ∞, the m-dimensional vectors
+!
+(m,N )
+(m,N )
+a1
+− N E[µN ]
+− N E[µN ]
+am
+p
+p
+,
+,...,
+N Var[µ]
+N Var[µ]
+
+}1≤i≤m .
+
+converge weakly to the Gaussian beta ensemble of Definition 1.2.
+Above, for any probability measure ν on R, we have used the notations
+Z
+Z
+t2 ν(dt) − E[ν]2 .
+tν(dt), Var[ν] :=
+(1.3)
+E[ν] :=
+R
+
+R
+
+(k)
+
+We can actually say even more and give the limit joint distribution of the triangular array {aj }1≤j≤k≤m
+consisting of the bottom m levels. It turns out that, with the same normalization as in Theorem 1.5, the
+triangular array converges in distribution to the Gaussian beta corners process; see Theorem 2.5 below.
+Remark 1.6. In an earlier version of this paper, condition (b) in Definition 1.4 was replaced by the condition
+(b’) there exists a function f : [0, 1] → R such that
+ 
+N
+X
+√
+i
+a(N )i
+= o( N ), N → ∞.
+−f
+N
+N
+i=1
+
+The old hypotheses on f for Theorem 1.5 were that f had to be weakly decreasing, piecewise C 1 function
+and f ′ had to have left and right limits at points of discontinuity. Then the old conclusion was that the
+vectors
+!
+(m,N )
+(m,N )
+a1
+− N E[f ]
+am
+− N E[f ]
+p
+,
+,..., p
+N Var[f ]
+N Var[f ]
+Z 1
+Z 1
+where E[f ] :=
+f (t)dt, Var[f ] :=
+f (t)2 dt − E[f ]2 ,
+0
+
+0
+
+converge weakly to the Gaussian beta ensemble, as N → ∞. The proof of this version of the theorem
+is essentially the same, with the only differences being minor technical estimates — see Step 3 in Section
+8.2. The current versions of Definition 1.4 and Theorem 1.5 are more in line with the language used in the
+random matrix theory literature. Besides, condition (b) is less restrictive than (b’). I am grateful to one of
+the referees for suggesting to work with the current version of Definition 1.4.
+
+1.5. Methodology. The first step towards the study of orbital beta processes is to relate them to the
+multivariate Bessel functions (MBFs). The MBFs are certain analytic functions on 2N variables
+CN × CN → C
+
+((a1 , . . . , aN ), (x1 , . . . , xN )) 7→ B(a1 ,...,aN ) (x1 , . . . , xN ; θ)
+
+that further depend on an additional complex parameter θ. Each MBF B(a1 ,...,aN ) (x1 , . . . , xN ; θ) is symmetric
+with respect to the variables a1 , . . . , aN and, independently, with respect to the variables x1 , . . . , xN . They
+are defined as the common eigenfunctions of a system of differential equations related to the rational CalogeroMoser integrable system; see [21], [58], [17], [35], and Section 3 for more details. The MBFs are part of a
+large family of special functions associated to root systems, whose initial purpose was to create a theory of
+Fourier analysis on symmetric spaces without any group structure behind it; e.g., consult the recent survey
+[3].
+It turns out that the density of the orbital beta process, in Definition 1.1, is present in an integral
+representation of the multivariate Bessel functions, see Proposition 3.3 in the text. This connection between
+orbital beta processes and MBFs will be key in our approach. The study of limits of statistical mechanical
+models and random matrices via special functions (Schur and Macdonald polynomials, Heckman-Opdam
+functions, etc.) has been very fruitful; for example, see [54], [9], [10], [41], [32].
+The relationship between orbital beta processes and Bessel functions allows to compute observables for
+the orbital beta process; the remaining task is to compare them to similar observables for the Gaussian
+
+6
+
+CESAR CUENCA
+
+beta ensemble. The problem is reduced to the study of asymptotics for multivariate Bessel functions, in a
+specific limit regime. The asymptotic study of special functions (e.g. classical univariate Bessel functions)
+is a subject with a long history; see, e.g., [14], [5], [57]. However, the limit regime of our interest appears to
+be unexplored: given any m ∈ N+ , a sequence {a(N ) = (a(N )1 , . . . , a(N )N ) ∈ RN }N of ordered tuples and
+a probability measure µ on R satisfying the same conditions as in Theorem 1.5, our main result on limits of
+Bessel functions is
+!
+!
+
+
+m
+m
+X
+√
+Var[µ] X 2
+y1
+ym N −m
+yi = exp
+y .
+lim Ba(N ) √ , . . . , √ , 0
+; θ exp − N · E[µN ]
+N →∞
+2θ i=1 i
+N
+N
+i=1
+
+We show that the limit is uniform for (y1 , . . . , ym ) belonging to compact subsets of Cm , though for the proof
+of Theorem 1.5, only pointwise convergence would suffice; see Theorem 5.4 and Section 8 for the details.
+The asymptotics of multivariate Bessel functions in this regime are studied with (degenerations of) recent
+formulas proved by the author in [16], [15]; see also [32] for the θ = 1 case.
+∗
+, where D is a fixed real diagonal matrix and
+1.6. Related literature. The matrix ensembles UN DUN
+UN is a Haar-distributed orthogonal/unitary matrix, were studied recently in [47]. That paper shows that
+the marginals of these matrix ensembles coincide in the limit with the marginals of GOE/GUE. Our main
+theorem, in the special cases θ ∈ { 21 , 1}, might follow from the results of [MM], although the limit regime
+there is not the same as ours.
+In [37], the authors studied the asymptotics of spherical orthogonal/unitary integrals. As mentioned in the
+third remark in Section 3.2, these spherical integrals are special cases of the multivariate Bessel functions,
+whose asymptotics we study. The limit regime considered in [37] is very similar to the limit regime in
+Theorem 5.4; however, neither their result nor ours is a consequence of the other. It is possible that the
+results from [37] (and in fact, a one-parameter generalization) can be obtained from the formulas in Section
+5.
+In a different direction, Gorin and Panova studied a statistical mechanical model which should be thought
+of as the discrete, θ = 1 version of the orbital beta process (see [32, Theorem 5.1]). Roughly speaking, they
+studied a lozenge tilings model which yields a Rayleigh triangle with integral coordinates if we focus only on
+lozenges of a specific type. They proved the universality of the positions for a specific type of lozenges near
+the turning point of the limit shape, and identified the Gaussian unitary corners process as the universal
+limit. The same result was proved in [52], though the author there uses different methods. A q-deformation
+of this result was also proved in [49]; the main tool there was the theory of determinantal point processes.
+
+1.7. Organization of the article. In Section 2, we compute the normalization constant of the orbital beta
+process and extend Theorem 1.5 to a multilevel version. We introduce the multivariate Bessel functions in
+Section 3 and calculate some Bessel function observables in Section 4. Then in Section 5, we summarize
+several new results on multivariate Bessel functions. These results include new formulas and an asymptotic
+statement for the Bessel functions when their number of arguments tends to infinity but almost all of them
+are specialized to zero. The proofs of the results in this section are postponed until the technical Sections 7
+and 8. In Section 6, we prove the main Theorem 1.5, by using the Dunkl transform theory (generalizing the
+Fourier transform).
+1.8. Notation.
+• N+ := {1, 2, . . . } is the set of positive integers. The variable N always denotes a positive integer.
+• We use a fixed parameter θ > 0 throughout the paper. In the random matrix literature, the parameter
+β > 0 is more common; they are related by β = 2θ.
+• An N -tuple of real numbers a = (a1 , . . . , aN ) such that a1 > · · · > aN is called an N -ordered tuple.
+The set of all N -ordered tuples is denoted PN .
+• Given a ∈ PN , denote |a| := a1 + · · · + aN .
+• Given b ∈ PN +1 and a ∈ PN , we write a ≺ b, or b ≻ a, if b1 > a1 > b2 > · · · > bN > aN > bN +1 .
+• For m ∈ N+ ,
+Wm := {(x1 , . . . , xm ) ∈ Rm : x1 ≥ · · · ≥ xm }
+is called the Weyl chamber, whereas
+(k)
+
+Wm,corners := {(xi )1≤i≤k≤m ∈ R
+
+m(m+1)
+2
+
+(k+1)
+
+: xi
+
+(k)
+
+≥ xi
+
+(k+1)
+
+≥ xi+1
+
+for all 1 ≤ i ≤ k ≤ m − 1}
+
+UNIVERSAL BEHAVIOR OF THE CORNERS OF ORBITAL BETA PROCESSES
+
+7
+
+(k)
+
+is called the Gelfand-Tsetlin polytope. Let 1 ≤ p ≤ m. For any element (xi )1≤i≤k≤m ∈ Wm,corners,
+(p)
+we say that x(p) := (xj )1≤j≤p ∈ Wp is its p-th level.
+k
+• Denote (0k ) = (0, . . . , 0) (string of k zeroes) for any k ≥ 1; if k = 0, then
+√ (0 ) is the empty string.
+• Oftentimes i is the index of a sum or product, so we use the bold i = −1 for the imaginary unit.
+Acknowledgments. This text is part of a larger project which includes an article [7] in preparation. Some
+of the statements appear in both texts, for instance Theorems 5.1–5.3. I am grateful to Florent BenaychGeorges, Alexei Borodin and Yi Sun for useful conversations, and a special thanks to Vadim Gorin for
+suggesting the project and for several helpful discussions. I am also grateful to the referees for their careful
+reading of the first version and for their suggestions, which helped to greatly improve the exposition and
+content of this article. The author was partially supported by NSF Grant DMS-1664619.
+2. Orbital beta processes and limits to Gaussian beta corners processes
+2.1. Normalization of the orbital beta processes. The partition function for the orbital beta process
+ma,θ of Definition 1.1 admits a closed product form.
+Lemma 2.1. Given a fixed a = (a1 > a2 > · · · > aN ) ∈ PN ,
+
+
+Z
+N
+−1 
+k+1
+k
+k
+
+Y
+Y
+Y
+Y
+Y
+(k)
+(k)
+(k)
+(k) θ−1
+da
+|ai − aj |2−2θ
+|
+−
+a
+|a(k+1)
+s
+r
+j
+
+
+a=a(N ) ≻a(N −1) ≻···≻a(1)
+k=1
+
+s=1 r=1
+
+1≤i<j≤k
+
+Γ(θ)
+= QN
+
+N (N +1)
+2
+
+Y
+
+k=1 Γ(kθ) 1≤i<j≤N
+
+j=1
+
+|ai − aj |2θ−1 ,
+
+(k)
+
+where a(N ) := a, and the integration is over the N (N − 1)/2 coordinates {aj }1≤j≤k≤N −1 , satisfying (denote
+(k)
+
+(k)
+
+a(k) = (a1 , . . . , ak ) for all k and recall that ≺ was defined in Section 1.8): a(1) ≺ · · · ≺ a(N −1) ≺ a(N ) = a.
+
+Proof. Let us denote by I the N (N − 1)/2-dimensional integral in the left hand side of the identity. We
+evaluate I in (N − 1) steps, integrating over a(1) , a(2) , . . . , a(N −1) in that order.
+First fix a(N −1) , . . . , a(2) ; the resulting integral over a(1) can be computed from (a very special case of)
+Anderson’s integral, [1], [25, (2.24)]:
+Z
+Γ(θ)2
+(2)
+(2)
+(2)
+(1)
+(2)
+(1)
+(1)
+· |a1 − a2 |2θ−1 .
+|a1 − a1 |θ−1 |a2 − a1 |θ−1 da1 =
+Γ(2θ)
+a(2) ≻a(1)
+
+We can replace this into I, so that we are left with an integral over a(2) , a(3) , . . . , a(N −1) . To proceed, fix
+a(N −1) , . . . , a(3) and integrate over a(2) by using again Anderson’s integral:
+Z
+3 Y
+2
+Y
+Γ(θ)3 Y
+(2)
+(2)
+(2)
+(2)
+(3)
+(3)
+(2) θ−1
+(a1 − a2 )
+|a(3)
+−
+a
+|
+da
+da
+=
+|ai − aj |2θ−1 .
+s
+r
+1
+2
+Γ(3θ)
+a(3) ≻a(2)
+s=1 r=1
+1≤i<j≤3
+
+Iterating this step (N −1) times in total yields the final result. We remark that the special case of Anderson’s
+integral that we are using (in the notation of [25, (2.24)]) is when all parameters s1 , s2 , . . . equal θ.
+
+
+2.2. Gaussian beta corners process. The definition of the Gaussian beta corners process is a oneparameter θ–interpolation of the Gaussian unitary corners process studied in [4], [42] (corresponding to
+θ = 1) and the analogous orthogonal/symplectic processes studied in [50] (corresponding to θ = 12 , 2). The
+author of [50] claims that all his calculations were already contained in [29].
+(θ)
+
+Definition 2.2. The Gaussian (or Hermite) beta corners process (with m levels) mm,corners is the absolutely
+continuous probability measure on the Gelfand-Tsetlin polytope Wm,corners with density
+!
+m
+(m)
+
+
+Y
+Y
+1
+θ(xi )2
+(k)
+(m)
+(m)
+(θ)
+(2.1) mm,corners (xi )1≤i<k≤m := corners
+exp −
+(xi − xj )
+Zm,θ
+2
+i=1
+1≤i<j≤m
+
+
+k+1
+m−1 
+YY
+Y
+Y
+2−2θ k
+θ−1 
+(k+1)
+(k)
+(k)
+x(k)
+,
+xi − xj
+×
+a − xb
+
+
+k=1
+
+1≤i<j≤k
+
+a=1 b=1
+
+8
+
+CESAR CUENCA
+(θ)
+
+corners
+where Zm,θ
+is an appropriate normalization chosen so that the total weight of mm,corners is equal to 1. A
+corners
+closed form expression for Zm,θ
+can be calculated from Lemma 2.1 and Selberg’s integral formula.
+(θ)
+
+(θ)
+
+(ℓ)
+
+(k)
+
+Let 1 ≤ p ≤ m. The projection (xi )1≤i≤k≤m 7→ (xj )1≤j≤ℓ≤p maps mm,corners to mp,corners . This result
+follows from a special case of the integral identity [50, Sec. 2.2, B)]. As a consequence of this fact and Lemma
+(θ)
+(p)
+(k)
+2.1, for any 1 ≤ p ≤ m, the projection (xi )1≤i≤k≤m 7→ (xj )1≤j≤p maps mm,corners to the Gaussian beta
+(θ)
+
+ensemble mp of rank p, as in Definition 1.2.
+
+Definition
+2.3. A probability measure m on Wm,corners , which is absolutely continuous with density
+
+(k)
+m (xi )1≤i≤k≤m , is said to have the θ–Gibbs property if:
+(n)
+
+• For any 1 < n < m and conditioned on the n-th level x(n) = (xi )1≤i≤n , the joint distribution of
+the bottom (n − 1) levels x(1) , . . . , x(n−1) is independent of the joint distribution of the top (m − n)
+levels x(n+1) , . . . , x(m) .
+(n+1)
+)1≤i≤n+1 , the joint
+• For any 1 ≤ n < m, and conditioned on the (n + 1)-st level x(n+1) = (xi
+(1)
+(n)
+distribution of the first n levels x , . . . , x
+is given by the density
+Q
+n+1
+
+
+
+1−2θ
+Y
+(n+1)
+(n+1)
+k=1 Γ(kθ)
+(2.2) m x(1) , . . . , x(n) x(n+1) =
+−
+x
+x
+j
+i
+Γ(θ)(n+1)(n+2)/2 1≤i<j≤n+1
+
+
+k k+1
+n 
+2−2θ Y
+Y
+Y
+Y  (k)
+θ−1 
+(k)
+(k+1)
+x(k)
+xi − xj
+×
+.
+a − xb
+
+
+k=1
+
+a=1 b=1
+
+1≤i<j≤k
+(θ)
+
+Lemma 2.4. The Gaussian beta corners process mm,corners has the θ–Gibbs property. Also, for any a ∈ Pm ,
+the orbital beta process ma,θ has the θ–Gibbs property.
+(θ)
+
+Proof. Both mm,corners and ma,θ trivially satisfy the first condition in the definition of θ–Gibbs property, because if x(n) is fixed then their densities (2.1) and (1.2) can be written as products of the form f (x(1) , . . . , x(n−1) )·
+g(x(n+1) , . . . , x(m) ).
+(θ)
+As for the second property, we need to do the same calculations for both mm,corners and ma,θ ; for concreteness, let us concentrate on ma,θ . The distribution of x(1) , . . . , x(n) , conditioned on x(n+1) , . . . , x(m) , is given
+by the ratio with numerator (1.2) and denominator being the integral of (1.2) with respect to the variables
+x(1) , . . . , x(n) on the domain x(1) ≺ · · · ≺ x(n) ≺ x(n+1) (x(n+1) is fixed). The integral can be calculated by
+using Lemma 2.1. The result is
+!
+(2.3)
+
+ma,θ
+
+x(1) , . . . , x(n) x(n+1) , . . . , x(m)
+
+= the right hand side of (2.2).
+
+Next, by the first condition of the θ-Gibbs property and a general property of conditional probability,
+!
+!
+
+(2.4)
+
+ma,θ
+
+x(1) , . . . , x(n) x(n+1) , . . . , x(m)
+
+= ma,θ
+
+x(1) , . . . , x(n) x(n+1)
+
+Both (2.3) and (2.4) prove the second condition of the θ–Gibbs property for ma,θ .
+
+.
+
+
+
+2.3. Multilevel extension of Theorem 1.5. We can strengthen Theorem 1.5 by studying, simultaneously,
+the levels 1, 2, . . . , m of a random element of P(a(N )), distributed according to the orbital beta process.
+Theorem 2.5. Assume we are in the setting of Theorem 1.5. Let a(m,N ) , . . . , a(1,N ) be the levels m, . . . , 1 in a
+(k,N )
+}1≤i≤k≤m
+random element from P(a(N )), distributed by the orbital beta process. In particular, each {ai
+belongs to the Gelfand-Tsetlin polytope Wm,corners . Then, as N → ∞, the m(m + 1)/2–dimensional vectors
+!
+(k,N )
+− N E[µN ]
+ai
+p
+(2.5)
+N Var[µ]
+1≤i≤k≤m
+converge weakly to the Gaussian beta corners process of Definition 2.2.
+
+UNIVERSAL BEHAVIOR OF THE CORNERS OF ORBITAL BETA PROCESSES
+
+9
+
+Deduction of Theorem 2.5 from Theorem 1.5. From Lemma 2.4, the measure ma(N ),θ has the θ-Gibbs prop(k,N )
+)1≤i≤k≤m also has the
+erty. By the very definition of θ-Gibbs property, the distribution of the vector (ai
+θ-Gibbs property and so does the distribution of the rescaled vector (2.5). Assuming that Theorem 1.5 holds,
+the distribution of the m-th level
+!
+(m,N )
+− N E[µN ]
+ai
+p
+N Var[µ]
+1≤i≤m
+(θ)
+
+converges weakly to the Gaussian beta ensemble mm of rank m, as N → ∞. As a result, the m(m + 1)/2–
+dimensional vectors (2.5) converge weakly, as N → ∞, to a measure m on Wm,corners such that (1) it satisfies
+(θ)
+(m)
+(k)
+the θ-Gibbs property, and (2) the projection (xi )1≤i≤k≤m 7→ (xi )1≤i≤m maps m to mm . It is not hard
+to see that there is a unique measure on Wm,corners satisfying both (1) and (2). In fact, Lemma 2.4 shows
+(θ)
+(θ)
+that mm,corners is the unique measure satisfying (1) and (2); thus m = mm,corners, concluding the proof. 
+
+Remark 2.6. Definition 2.3 of the θ-Gibbs property is equivalent to the definition given in [33, Def. 2.15].
+It is also a continuous analogue of the definition of the Jack-Gibbs property in [33, Def. 2.10]. Likewise, the
+proof of our Theorem 2.5 is the continuous version of the proof of [33, Prop. 2.16].
+3. Multivariate Bessel functions
+3.1. Dunkl operators. Consider the space of smooth, complex-valued functions on N variables x1 , . . . , xN .
+The Dunkl operators (of type A) are defined by
+X
+1
+∂
++θ
+(1 − sij ), i = 1, 2, . . . , N,
+ξi :=
+∂xi
+xj − xi
+j6=i
+
+where sij permutes the variables xi and xj . The key property of these operators is their pairwise commutativity.
+Theorem 3.1. [21] For any i 6= j, we have ξi ξj = ξj ξi .
+Because of Theorem 3.1, for any polynomial P (x1 , . . . , xN ) the operator P (ξ1 , . . . , ξN ) is unambiguously
+defined. Moreover if P is a symmetric polynomial on N variables, and we restrict P (ξ1 , . . . , ξN ) to the space
+of symmetric, smooth N -variate functions, then P (ξ1 , . . . , ξN ) is a differential operator, i.e., the action of
+the symmetric group (given by the operators sij ) can be removed.
+3.2. Definition of the Bessel functions. Given fixed a1 , . . . , aN ∈ C, we can now consider the following
+system of hypergeometric differential equations:
+(3.1)
+
+P (ξ1 , . . . , ξN )F (x) = P (a1 , . . . , aN )F (x), for all symmetric polynomial P.
+
+A theorem of [58] gives the unique solution to the system of hypergeometric differential equations above.
+The theorem (admittedly a simpler version of it) is the following:
+Theorem 3.2. ([58]) For fixed and arbitrary a1 , . . . , aN ∈ C, there exists a unique solution F (x) =
+F (x1 , . . . , xN ) to (3.1), symmetric with respect to its variables, and normalized by
+F (0, . . . , 0) = 1.
+We denote this solution by B(a1 ,...,aN ) (x1 , . . . , xN ; θ). The map (a, x) 7→ Ba (x; θ) admits an extension to a
+holomorphic function on 2N variables:
+CN × CN → C
+
+(a, x) 7→ Ba (x; θ).
+
+Some remarks are in order:
+1. From the uniqueness in Theorem 3.2, it follows that B(a1 ,...,aN ) (x1 , . . . , xN ; θ) is not only symmetric
+with respect to x1 , . . . , xN , but it is also symmetric with respect to the variables a1 , . . . , aN .
+
+10
+
+CESAR CUENCA
+
+2. The considerations above actually define multivariate Bessel functions for more general values of θ,
+including all points of the region {θ ∈ C : ℜθ ≥ 0}. For instance, when θ = 0, the Dunkl operators are
+ξi = ∂/∂xi , and the multivariate Bessel function is
+1 X
+B(a1 ,...,aN ) (x1 , . . . , xN ; 0) =
+exp(a1 xσ(1) + . . . + aN xσ(N ) ).
+N!
+σ∈SN
+
+3. When θ ∈ { 21 , 1, 2}, the multivariate Bessel function B(a1 ,...,aN ) (x1 , . . . , xN ; θ) can be identified with a
+spherical transform [62]. For example, when θ = 1,
+Z
+B(a1 ,...,aN ) (x1 , . . . , xN ; 1) ∼
+exp (Tr(U AU ∗ X)) dU ,
+U(N )
+
+where ∼ means equality up to a constant of proportionality, dU denotes the Haar measure on U (N ), and
+A, X are diagonal matrices with diagonal entries a1 , . . . , aN and x1 , . . . , xN , respectively. This is already an
+indication of the non-trivial relation between Bessel functions and random matrices. One can also obtain
+determinantal formulas for the spherical integrals by using the so-called Harish-Chandra-Itzykson-Zuber
+formula [38], [39], and its relatives; see [27] and references therein.
+4. The Dunkl operators and Bessel functions above are associated to the root system of type A. The theory
+of Dunkl operators and multivariate Bessel functions has been developed for more general root systems.
+3.3. Properties of the Bessel functions. The relation between the multivariate Bessel functions and the
+orbital beta processes is given by the following combinatorial formula.
+Proposition 3.3. Let y1 , . . . , yN ∈ C be arbitrary, and a = (a1 > · · · > aN ) ∈ PN . Then
+
+
+
+
+k−1
+N
+k
+X
+X
+X
+(k−1) 
+(k)
+,
+aj
+Ba (y1 , . . . , yN ; θ) = E{a(k) } exp 
+ai −
+yk 
+i
+
+k=1
+
+j=1
+
+i=1
+
+where the expectation is taken with respect to the orbital beta process with top level a = (a1 , . . . , aN ).
+Equivalently,
+QN
+Γ(kθ) Y
+|ai − aj |1−2θ
+Ba (y1 , . . . , yN ; θ) = k=1N (N +1)
+2
+Γ(θ)
+1≤i<j≤N
+
+
+
+Z
+N
+k
+X (k−1)
+X
+X (k) k−1
+
+aj
+exp 
+×
+ai −
+yk 
+a(1) ≺a(2) ≺···≺a(N ) =a
+N
+−1
+Y
+k=1
+
+
+
+
+k=1
+
+Y
+
+1≤i<j≤k
+
+(k)
+
+|ai
+
+i=1
+(k)
+
+− aj |2−2θ
+
+j=1
+
+k+1
+Y k
+Y
+
+s=1 r=1
+
+θ−1
+|a(k+1)
+− a(k)
+s
+r |
+
+k
+Y
+
+j=1
+
+
+
+(k)
+daj  .
+
+The equivalence between the two formulas for the Bessel function Ba (y1 , . . . , yN ; θ) comes from the definition of the orbital beta process and Lemma 2.1.
+The proposition shows that Ba (y1 , . . . , yN ; θ) is a partial Fourier transform for the orbital beta process
+with top level a. In the form stated above, the proposition was taken from [31]. It had appeared before
+in [35]; see also [24]. It is also a degeneration of the combinatorial formula for Jack polynomials, see [45,
+VI.10.10–VI.10.11] and Theorem 7.5 below. When y1 = . . . = yN = 0, the identity in the proposition is
+equivalent to the identity in Lemma 2.1.
+Corollary 3.4. If a = (a1 > . . . > aN ) ∈ PN and y1 , . . . , yN ∈ C, then
+|Ba (y1 , . . . , yN ; θ)| ≤ Ba (ℜy1 , . . . , ℜyN ; θ)
+Proof. Using | exp(z)| = exp(ℜz), we have
+
+
+
+
+
+
+N
+k
+N
+k
+X
+X (k−1)
+X (k) k−1
+X
+X (k−1)
+X (k) k−1
+ = exp 
+ ,
+exp 
+yk 
+aj
+ai −
+ℜyk 
+aj
+ai −
+k=1
+
+i=1
+
+j=1
+
+k=1
+
+i=1
+
+j=1
+
+UNIVERSAL BEHAVIOR OF THE CORNERS OF ORBITAL BETA PROCESSES
+(k)
+
+whenever ai
+inequality.
+
+11
+
+∈ R, for any 1 ≤ i ≤ k ≤ N . The result then follows from Proposition 3.3 and Jensen’s
+
+
+Corollary 3.5. If a = (a1 > . . . > aN ) ∈ PN and y1 , . . . , yN ∈ R, then
+|Ba (iy1 , . . . , iyN ; θ)| ≤ 1.
+Proof. This is a special case of Corollary 3.4; simply use the normalization Ba (0, . . . , 0; θ) = 1.
+
+
+
+Corollary 3.6. Let a1 , . . . , aN , y1 , . . . , yN , r be 2N + 1 arbitrary complex numbers. Then
+B(a1 +r,a2 +r,...,aN +r) (y1 , . . . , yN ; θ) = exp(r(y1 + . . . + yN ))B(a1 ,a2 ,...,aN ) (y1 , . . . , yN ; θ).
+Proof. When (a1 > · · · > aN ) ∈ PN and r ∈ R, the result follows from Proposition 3.3. Both sides of our
+desired identity are holomorphic on the (N + 1) variables a1 , . . . , aN , r, so the result extends by analytic
+continuation.
+
+Corollary 3.7. Let a1 , . . . , aN , y1 , . . . , yN , c be 2N + 1 arbitrary complex numbers. Then
+B(ca1 ,...,caN ) (y1 , . . . , yN ; θ) = B(a1 ,...,aN ) (cy1 , . . . , cyN ; θ).
+Proof. Same proof as for Corollary 3.6.
+
+
+
+4. Observables for the orbital beta process and the Gaussian beta ensemble
+Recall that ma(N ),θ is the beta orbital process with top level a(N ) ∈ PN . Let 1 ≤ m ≤ N − 1 be an
+a(N ),θ
+the pushforward of ma(N ),θ under the map
+integer. Denote by mm
+(m)
+
+(k)
+
+(ai )1≤i≤k≤N −1 7→ (aj
+
+)1≤j≤m ,
+
+i.e., under the map that sends an element of P(a(N )) to its m-th level. Clearly the probability measure
+a(N ),θ
+mm
+lives on the Weyl chamber Wm .
+Proposition 4.1. For any a(N ) ∈ PN , complex numbers y1 , . . . , ym ∈ C, and integers N > m ≥ 1, we have
+
+a(N ),θ 
+B(a1 ,...,am ) (y1 , . . . , ym ; θ) = Ba(N ) (y1 , . . . , ym , 0N −m ; θ),
+Emm
+a(N ),θ
+
+where the expectation is taken with respect to the probability measure mm
+and a = (a1 > . . . > am ) ∈ Wm is the random vector.
+
+on the Weyl chamber Wm ,
+a(N ),θ
+
+Proof. It is convenient to denote a(N ) by a(N ) sometimes. Also denote the expectation Em
+with respect
+to ma(N ),θ simply by E. We have the following chain of equalities, for any complex numbers y1 , . . . , yN :
+"
+!#
+N
+X
+(k)
+(k−1)
+Ba(N ) (y1 , . . . , yN ; θ) = E exp
+yk (|a | − |a
+|)
+),θ
+ma(N
+m
+
+=E
+
+),θ
+ma(N
+m
+
+=E
+
+),θ
+ma(N
+m
+
+=E
+
+" "
+
+E exp
+
+" "
+
+E exp
+
+"
+
+k=1
+
+N
+X
+
+k=1
+
+m
+X
+
+k=1
+
+!
+
+yk (|a(k) | − |a(k−1) |)
+yk (|a
+
+(k)
+
+| − |a
+"
+
+(k−1)
+
+Ba(m) (y1 , . . . , ym ; θ) · E exp
+
+!
+
+|)
+
+a(m)
+
+a
+
+N
+X
+
+(m)
+
+k=m+1
+
+##
+
+# "
+
+E exp
+
+yk (|a
+
+(k)
+
+N
+X
+
+yk (|a
+
+k=m+1
+
+| − |a
+
+(k−1)
+
+|)
+
+!
+
+a
+
+(k)
+
+(m)
+
+| − |a
+
+##
+
+(k−1)
+
+!
+
+|)
+
+a
+
+(m)
+
+##
+
+.
+
+The first equality is simply Proposition 3.3. The second equality is a general property of conditional expectation. The third equality follows from the fact that, under ma(N ),θ , the distribution of a(1) , . . . , a(m−1)
+and the distribution of a(m+1) , . . . , a(N −1) are independent, if we condition on any value of a(m) ∈ Pm . The
+fourth and final equality is a consequence of Proposition 3.3 and the fact that, under ma(N ),θ , if a(m) is fixed,
+(m)
+then the joint distribution of a(1) , . . . , a(m−1) is given by ma ,θ . Finally, we obtain the desired result by
+setting ym+1 = · · · = yN = 0
+
+
+12
+
+CESAR CUENCA
+
+ℑz
+aN
+•
+
+aN −1 · · · · · ·
+•
+
+a1
+•
+
+ℜz
+
+Figure 1. Contour for Theorem 5.1
+ℑz
+aN
+•
+
+aN −1
+•
+
+···
+
+···
+
+a1
+•
+
+ℜz
+
+Figure 2. Contour for Theorem 5.2
+Proposition 4.2. For any y1 , . . . , ym ∈ C, we have
+m(θ)
+m
+
+E
+
+
+
+
+B(a1 ,...,am ) (y1 , . . . , ym ; θ) = exp
+
+!
+m
+1 X 2
+y ,
+2θ i=1 i
+(θ)
+
+where the expectation is taken with respect to the Gaussian beta ensemble mm of Definition 1.2 on the Weyl
+chamber Wm , and a = (a1 > . . . > am ) ∈ Wm is the random vector.
+Proof. This is the so-called Macdonald-Mehta integral, conjectured by Macdonald, [44], and proved by
+Opdam, [58], in greater generality (for more general root systems). The statement is also a degeneration of
+Kadell’s extension to Selberg’s integral formula, see [43] and Section 7.2.
+
+5. Summary of asymptotic results for multivariate Bessel functions
+The explicit formulas for the study of asymptotics of multivariate Bessel functions are stated below. They
+are degenerations of analogous formulas for normalized Jack polynomials in [15]; we defer their proofs to
+Section 7.
+First we need some terminology for the multivariate Bessel functions with all but a fixed number of
+variables set to zero: for integers 1 ≤ m ≤ N and any a ∈ CN , denote
+Ba (y1 , . . . , ym ; N ; θ) := Ba (y1 , . . . , ym , 0N −m ; θ).
+
+Theorem 5.1. Let a = (a1 > . . . > aN ) ∈ PN and y ∈ C, ℜy > 0. Then the integral below converges
+absolutely and the identity holds
+Z −∞
+N
+Y
+Γ(θN ) 1
+(5.1)
+Ba (y; N ; θ) = θN −1
+(z − ai )−θ dz,
+exp(yz)
+y
+2πi (0+ )
+i=1
+
+where the counter-clockwise oriented contour consists of the segment [M + ri, M − ri] and horizontal lines
+[M + ri, −∞ + ri), [M − ri, −∞ − ri), for any fixed M > a1 , r > 0; see Figure 1.
+
+Theorem 5.2. Let a = (a1 > . . . > aN ) ∈ PN and y ∈ C, ℜy > 0. Then the integral below converges
+absolutely and the identity holds
+Z +∞
+N
+Y
+Γ(θN ) 1
+(5.2)
+Ba (−y; N ; θ) = − θN −1
+(ai − z)−θ dz,
+exp(−yz)
+y
+2πi (0− )
+i=1
+
+where the counter-clockwise oriented contour consists of the segment [M + ri, M − ri] and horizontal lines
+[M + ri, +∞ + ri), [M − ri, +∞ − ri), for any fixed aN > M , r > 0; see Figure 2.
+
+UNIVERSAL BEHAVIOR OF THE CORNERS OF ORBITAL BETA PROCESSES
+
+13
+
+In both of the theorems above, the natural logarithm (needed to define x−θ for complex values of x) is
+defined on C \ (−∞, 0]. The branch of the logarithm does not allow us to close the contours and this is why
+we need infinite contours.
+Theorem 5.3. Let a ∈ PN and let m, N ∈ N+ be such that 1 ≤ m ≤ N − 1. Consider also any real numbers
+y1 > y2 > · · · > ym > y > 0,
+min
+
+i=1,2,...,m−1
+
+(yi − yi+1 ) > y.
+
+Then
+Q
+1−2θ
+Γ(N θ)
+1≤i<j≤m (yi − yj )
+Ba (−y1 , . . . , −ym ; N ; θ)Ba (−y; N ; θ) =
+Γ((N − m)θ)Γ(θ)m
+y mθ (y1 · · · ym )θ
+Z
+Z
+× · · · Gθ,y1 ,...,ym ,y (z1 , . . . , zm )Fy1 ,...,ym ,y (z1 , . . . , zm )θ(N −m)−1
+Ba (−(y1 + z1 ), . . . , −(ym + zm ), −y + (z1 + · · · + zm ); N ; θ)
+
+m
+Y
+
+(ziθ−1 dzi ),
+
+i=1
+
+where the domain of integration Vy in the integral is the compact subset of Rm defined by the inequalities
+
+z1 , . . . , zm ≥ 0,
+y ≥ z1 + · · · + zm .
+
+Moreover, the functions Gθ,y1 ,...,ym ,y (z1 , . . . , zm ) and Fy1 ,...,ym ,y (z1 , . . . , zm ) are defined as follows (we
+denote ym+1 := y − (z1 + · · · + zm ) and zm+1 := 0 to simplify notation):
+Y
+Y
+Gθ,y1 ,...,ym ,y (z1 , . . . , zm ) :=
+(yi − yj + zi )θ−1
+(yi − yj + zi − zj )(yi − yj − zj )θ−1 ,
+
+(5.3)
+
+1≤i<j≤m
+
+Fy1 ,...,ym ,y (z1 , . . . , zm ) := (1 − (z1 + · · · + zm )/y)
+
+1≤i<j≤m+1
+m
+Y
+
+(1 + zi /yi ).
+
+i=1
+
+The three theorems above will be used to prove the following limit for multivariate Bessel functions when
+all but a fixed number of arguments are set to zero. The proof is in Section 8.
+Theorem 5.4. Let m ∈ N+ and {a(N ) ∈ PN }N ≥1 be a regular sequence (in the sense of Definition 1.4) of
+ordered tuples with limiting measure µ. Then
+!
+!
+
+
+m
+m
+X
+√
+y1
+ym
+Var[µ] X 2
+y ,
+lim Ba(N ) √ , . . . , √ ; N ; θ exp − N · E[µN ]
+yi = exp
+N →∞
+2θ i=1 i
+N
+N
+i=1
+uniformly for y1 , . . . , ym belonging to compact subsets of C.
+P
+As usual, µN := N1 N
+i=1 δa(N )i /N and the notations E[ν], Var[ν] were defined in (1.3).
+6. Proof of the main theorem
+
+We prove Theorem 1.5, assuming the validity of Theorem 5.4. In fact, we shall see that the uniform
+convergence of Theorem 5.4 is stronger than we need: pointwise convergence would be enough.
+6.1. The Dunkl transform and the Inversion theorem. In this subsection, let m ≥ 1 be fixed; we
+consider spaces of functions on m variables.
+We work with the “symmetrized” version of the Dunkl transform in [17]. All spaces of functions on Rm
+have a symmetric analogue. For instance, we denote by S sym the space of Schwarz functions on Rm which
+are symmetric with respect to its m arguments. Similarly, denote by (C0∞ )sym the space of smooth, compactly
+supported and symmetric functions on Rm .
+Let wθ : Rm → [0, ∞) be the weight function
+Y
+wθ (x1 , . . . , xm ) :=
+|xi − xj |2θ .
+1≤i<j≤m
+
+We use both x = (x1 , . . . , xm ) and λ = (λ1 , . . . , λm ) to denote vectors in Rm .
+
+14
+
+CESAR CUENCA
+
+For a symmetric function f on Rm such that f ∈ L1 (Rm , |wθ (x)|dx), define the action of the operators
+Dθ , Eθ on f by
+Z
+f (x)B−iλ (x; θ)wθ (x)dx, λ ∈ Rm ,
+(Dθ f )(λ) :=
+Rm
+Z
+(Eθ f )(x) :=
+f (λ)Biλ (x; θ)wθ (λ)dλ, x ∈ Rm ,
+Rm
+
+where ±iλ := (±iλ1 , . . . , ±iλm ). Because of Corollary 3.5, the integrals above are absolutely convergent, so
+Dθ f, Eθ f are well-defined. Observe also that the functions Dθ f, Eθ f on Rm are symmetric.
+Each of the operators Dθ , Eθ is called the Dunkl transform. When θ = 0, they are simply (constant
+multiples of) the Fourier transform and its inverse. It is proved in [17] that if f ∈ S sym , then Dθ f, Eθ f ∈
+S sym . Even more is true, as the next theorem shows.
+Theorem 6.1 (Inversion Theorem [17]). Both Dθ , Eθ are homeomorphisms of S sym and Eθ ◦Dθ = Dθ ◦Eθ =
+c2θ 1S sym , where the constant is
+m
+Y Γ(jθ)
+m
+cθ = (2π) 2 m!
+.
+Γ(θ)
+j=1
+6.2. Proof of the main theorem. We begin with the following lemma.
+Lemma 6.2. Let {mN }N ≥1 , m be probability distributions on the Weyl chamber Wm such that
+N →∞
+
+EmN [f (x1 , . . . , xm )] −−−−→ Em [f (x1 , . . . , xm )]
+
+(6.1)
+
+for all functions f on Wm which admit an extension F to Rm such that F ∈ (C0∞ )sym . Then mN → m
+weakly.
+Proof. Let g be any bounded, continuous function on Wm ; say supx∈Wm |g(x)| < M . Clearly g is the
+restriction of a bounded, continuous and symmetric function G on Rm ; also supx∈Rm |G(x)| < M .
+Let ǫ > 0 be arbitrary. For any r > 0, let B(0, r) (resp. B[0, r]) be the open (resp. closed) ball of radius
+r in Rm . Let R > 0 be large enough so that
+m(Wm \ B(0, R)) < ǫ/M.
+Then for large enough N , we also have
+mN (Wm \ B(0, R)) < ǫ/M.
+(Use the hypothesis (6.1) for nonnegative functions in (C0∞ )sym which are 1 in B(0, R) and are 0 outside a
+slightly larger ball.)
+Find a function F ∈ C0∞ on Rm such that supx∈B[0,R] |F (x) − G(x)| < ǫ and supx∈Rm |F (x)| < 2M . By
+symmetrizing, we can actually find F ∈ (C0∞ )sym with these properties. Thus its restriction f to Wm satisfies
+(6.1), by assumption. Moreover it satisfies supx∈Wm |f (x)| < 2M and supx∈B[0,R]∩Wm |f (x) − g(x)| < ǫ. We
+can bound:
+|EmN [g] − Em [g]| ≤ |EmN [g − f ]| + |Em [g − f ]| + |EmN [f ] − Em [f ]|.
+Also,
+|EmN [g − f ]| ≤ |EmN [(g − f )1B[0,R] ]| + (M + 2M )mN (Wm \ B(0, R)) < ǫ + 3M ·
+|Em [g − f ]| ≤ |Em [(g − f )1B[0,R] ]| + (M + 2M )m(Wm \ B(0, R)) < ǫ + 3M ·
+
+ǫ
+= 4ǫ;
+M
+
+ǫ
+= 4ǫ.
+M
+
+It follows that
+|EmN [g] − Em [g]| ≤ 8ǫ + |EmN [f ] − Em [f ]|.
+N →∞
+
+Since ǫ > 0 was arbitrary, this finally shows that EmN [g] −−−−→ Em [g], and we are done.
+
+
+
+UNIVERSAL BEHAVIOR OF THE CORNERS OF ORBITAL BETA PROCESSES
+
+15
+
+Proof of Theorem 1.5. Step 1. Let m ≥ 1 be an integer and let {a(N ) ∈ PN }N ≥1 be a regular sequence of
+(k,N )
+)1≤i≤k≤N −1 be a vector distributed according to the orbital beta corners process
+ordered tuples. Let (ai
+a(N ),θ
+(k,N )
+)1≤i≤k≤N −1
+ma(N ),θ with top level a(N ). Also let mm
+be the pushforward of the distribution of (ai
+under the map
+(m,N )
+(k,N )
+)1≤j≤m .
+)1≤i≤k≤N −1 7→ (aj
+(ai
+a(N ),θ
+
+Denote by mN the pushforward of mm
+
+under the map
+x1 − N E[µN ]
+xm − N E[µN ]
+p
+,..., p
+N Var[µ]
+N Var[µ]
+
+(x1 , . . . , xm ) 7→
+
+!
+
+and denote by m the Gaussian beta ensemble of Definition 1.2. We shall prove the weak convergence
+N →∞
+mN −−−−→ m, which is the statement of Theorem 1.5. Because of Lemma 6.2, it suffices to prove
+N →∞
+
+EmN [f (x1 , . . . , xm )] −−−−→ Em [f (x1 , . . . , xm )]
+
+(6.2)
+
+for functions f on Wm that admit extensions to Rm that belong to (C0∞ )sym . We will in fact prove (6.2)
+more generally for all functions f that admit extensions to Rm that belong to S sym .
+Step 2. Proposition 4.1 shows
+
+a(N ),θ 
+B(a1 ,...,am ) (y1 , . . . , ym ; θ) = Ba(N ) (y1 , . . . , ym , 0N −m ; θ),
+Emm
+
+for any y1 , . . . , ym ∈ C. On the other hand, Corollaries 3.6 and 3.7 show
+B a1 −N E[µN ]
+√
+
+N Var[µ]
+
+a −N E[µN ]
+√
+,..., m
+N Var[µ]
+
+ (y , . . . , y ; θ)
+1
+m
+
+= B(a1 ,...,am )
+
+ym
+y
+p 1
+,..., p
+N Var[µ]
+N Var[µ]
+
+!
+
+!
+√
+N E[µN ]
+exp − p
+(y1 + . . . + ym ) .
+Var[µ]
+
+Combining the last two displays, and by our definition of mN , we have
+#
+"
+
+
+),θ
+ma(N
+mN
+
+
+m
+B a1 −N E[µN ] am −N E[µN ] (y1 , . . . , ym ; θ)
+B(a1 ,...,am ) (y1 , . . . , ym ; θ) = E
+E
+√
+
+y1
+
+N Var[µ]
+
+ym
+
+,..., √
+
+p
+,..., p
+,0
+N Var[µ]
+N Var[µ]
+
+= Ba(N )
+
+N −m
+
+Proposition 4.2 gives the analogous observable for m:
+
+E [B(a1 ,...,am ) (y1 , . . . , ym ; θ)] = exp
+m
+
+N Var[µ]
+
+!
+
+!
+√
+N E[µN ]
+; θ exp − p
+(y1 + . . . + ym ) .
+Var[µ]
+!
+m
+1 X 2
+y .
+2θ i=1 i
+
+Then, by taking into account the last two displays, Theorem 5.4 implies the limit
+(6.3)
+
+N →∞
+
+EmN [B(a1 ,...,am ) (y1 , . . . , ym ; θ)] −−−−→ Em [B(a1 ,...,am ) (y1 , . . . , ym ; θ)].
+
+Note that (6.3) is exactly the desired (6.2), but for f (a1 , . . . , am ) = B(a1 ,...,am ) (y1 , . . . , ym ; θ). It remains to
+extend it for all f ∈ S sym .
+Step 3. Let f ∈ S sym , so that f = c−2
+θ · Dθ (Eθ f ) by Theorem 6.1. This means
+Z
+(Eθ f )(x)B−ia (x; θ)wθ (x)dx,
+f (a) = c−2
+θ
+Rm
+
+where a = (a1 , . . . , am ) ∈ R
+Ba (−ix; θ), therefore
+(6.4)
+
+m
+
+and we denote −ia := (−ia1 , . . . , −iam ). Corollary 3.7 shows B−ia (x; θ) =
+f (a) = c−2
+θ
+
+Z
+
+(Eθ f )(x)Ba (−ix; θ)wθ (x)dx.
+
+Rm
+
+By virtue of Corollary 3.5, the modulus of the integrand in (6.4) is upper bounded by C(1 + |x1 |)2mθ · · · (1 +
+|xm |)2mθ |Eθ f (x)|, for some constant C > 0. Since Eθ f ∈ S sym , it follows that the integral in (6.4) converges
+
+16
+
+CESAR CUENCA
+
+absolutely, and uniformly on a. As a result, we can apply Fubini’s theorem and the dominated convergence
+theorem as follows:
+Z
+
+−2
+mN
+mN
+E [f (a)] = cθ · E
+(Eθ f )(x)Ba (−ix; θ)wθ (x)dx
+Rm
+Z
+= cθ−2 ·
+(Eθ f )(x)EmN [Ba (−ix; θ)]wθ (x)dx
+m
+ZR
+−2
+→ cθ ·
+(Eθ f )(x)Em [Ba (−ix; θ)]wθ (x)dx
+Rm
+Z
+
+−2
+m
+= cθ · E
+(Eθ f )(x)Ba (−ix; θ)wθ (x)dx
+Rm
+
+= Em [f (a)].
+
+The last equation above uses (6.4) again. We are done.
+
+
+
+7. Proof of the formulas in Section 5
+7.1. Formulas for normalized Jack polynomials. Given a weakly decreasing sequence of integers λ =
+(λ1 ≥ · · · ≥ λN ) ∈ ZN , the Jack polynomial Jλ (x1 , . . . , xN ; θ) is a symmetric, homogeneous Laurent polynomial of degree |λ| with coefficients being rational functions of θ. We refer the reader to [45, Chapter VI.10]
+or [61] for details on their definition, and also to [15, Section 2] for a short summary of their properties.
+For two integers 1 ≤ m ≤ N , a sequence λ = (λ1 ≥ · · · ≥ λN ) ∈ ZN , and the variables x1 , . . . , xm , let us
+have a special notation for a certain normalization of Jack polynomials:
+Jλ (x1 , . . . , xm ; N ; θ) :=
+
+Jλ (x1 , . . . , xm , 1N −m ; θ)
+.
+Jλ (1N ; θ)
+
+The denominator Jλ (1N ; θ) is nonzero whenever θ > 0, see [45, VI.10].
+Theorem 7.1 ([15], Theorem 2.8). Let λ = (λ1 ≥ · · · ≥ λN ) ∈ ZN and y ∈ C, ℜy > 0. Then the integral
+below converges absolutely and the identity holds:
+Jλ (ey ; N ; θ) =
+
+1
+Γ(θN )
+−y
+θN
+−1
+(1 − e )
+2πi
+
+Z −∞
+
+exp(yz)
+
+(0+ )
+
+N
+Y
+Γ(z − (λi − θi + θ))
+i=1
+
+Γ(z − (λi − θi))
+
+dz.
+
+The contour above is counter-clockwise oriented and consists of the segment [M + ri, M − ri] and horizontal
+lines [M + ri, −∞ + ri), [M − ri, −∞ − ri), for any fixed M > λ1 , r > 0.
+Theorem 7.2 ([15], Theorem 2.7). Let λ = (λ1 ≥ · · · ≥ λN ) ∈ ZN and y ∈ C, ℜy > 0. Then the integral
+below converges absolutely and the identity holds:
+Jλ e
+
+−y
+
+
+
+Γ(θN )
+1
+; N; θ = −
+(1 − e−y )θN −1 2πi
+
+Z +∞
+(0− )
+
+exp(−yz)
+
+N
+Y
+
+Γ(λi + θ(N − i) − z)
+dz.
+Γ(λ
+i + θ(N − i + 1) − z)
+i=1
+
+The contour above is counter-clockwise oriented and consists of the segment [M + ri, M − ri] and horizontal
+lines [M + ri, +∞ + ri), [M − ri, +∞ − ri), for any fixed λN > M , r > 0.
+Theorem 7.3 ([15], Theorem 3.1). Let λ = (λ1 ≥ · · · ≥ λN ) ∈ ZN , and let m, N ∈ N+ be such that
+1 ≤ m ≤ N − 1. Consider also any real numbers y1 , . . . , ym , y satisfying
+y1 > y2 > · · · > ym > y > 0,
+min
+
+i=1,2,...,m−1
+
+(yi − yi+1 ) > y.
+
+UNIVERSAL BEHAVIOR OF THE CORNERS OF ORBITAL BETA PROCESSES
+
+17
+
+Then
+
+Q
+−yi +yj 1−2θ
+)
+Γ(N θ)
+1≤i<j≤m (1 − e
+; N ; θ)Jλ (e ; N ; θ) =
+(7.1) Jλ (e , . . . , e
+m
+ymθ
+−y
+mθ
+Γ((N − m)θ)Γ(θ)
+e
+(1 − e )
+Z
+Z
+1
+trig
+θ(N −m)−1
+× Qm
+· · · Gtrig
+θ,y1 ,...,ym ,y (z1 , . . . , zm )Fy1 ,...,ym ,y (z1 , . . . , zm )
+−yi )θ
+i=1 (1 − e
+m
+
+Y
+
+−(y1 +z1 )
+−(ym +zm ) −y+(z1 +···+zm )
+,...,e
+,e
+; N; θ
+(1 − e−zi )θ−1 dzi ,
+Jλ e
+−y1
+
+−ym
+
+−y
+
+i=1
+
+trig
+where the functions Gtrig
+θ,y1 ,...,ym ,y and Fy1 ,...,ym ,y are (denote zm+1 := y − (z1 + · · · + zm ) and ym+1 := 0 to
+
+simplify notation):
+
+Gtrig
+θ,y1 ,...,ym ,y (z1 , . . . , zm ) := exp (θ(mz1 + (m − 1)z2 · · · + zm ))
+(7.2)
+
+×
+
+Y
+
+1≤i<j≤m+1
+
+Fytrig
+(z1 , . . . , zm ) :=(1 − e−y )−1
+1 ,...,ym ,y
+
+(1 − e
+
+m
+Y
+
+j=1
+
+−yi −zi +yj +zj
+
+(1 − e
+
+−yj −1
+
+)
+
+1≤i<j≤m
+
+1 − e−yi +yj −zi
+
+)(1 − e−yi +yj +zj )θ−1 ,
+
+m+1
+Y
+i=1
+
+Y
+
+θ−1
+
+(1 − e−yi −zi ),
+
+and the domain of integration Vy in the integral of (7.1) is the compact subset of Rm defined by the inequalities
+
+z1 , . . . , zm ≥ 0,
+y ≥ z1 + · · · + zm .
+Remark 7.4. The three theorems above are mild reformulations of the corresponding theorems in [15]: the
+arguments x, xi in that paper have been replaced by ey , eyi (or e−y , e−yi ), and also the change of variables
+wi = e−zi was needed to obtain the integral (7.1) (the corresponding theorem in [15] involved variables
+w1 , . . . , wm ).
+7.2. Limit from Jack polynomials to Bessel functions. The multivariate Bessel functions are degenerations of Jack polynomials in the following limit regime.
+Theorem 7.5 ([53], Section 4). If a = (a1 > · · · > aN ) ∈ PN and x = (x1 , . . . , xN ) ∈ CN , then
+J⌊ǫ−1 a⌋ (eǫx ; θ)
+= Ba (x; θ),
+ǫ→0+ J⌊ǫ−1 a⌋ (1N ; θ)
+lim
+
+where we denoted ⌊ǫ−1 a⌋ := (⌊ǫ−1 a1 ⌋, . . . , ⌊ǫ−1 aN ⌋) and eǫx := (eǫx1 , . . . , eǫxN ). The limit is uniform for x
+belonging to compact subsets of CN .
+7.3. Proofs of Theorems 5.1–5.3. The proofs of Theorems 5.1 and 5.2 are almost identical, therefore we
+shall omit the proof of Theorem 5.1, but give the proof of Theorem 5.2.
+Proof of Theorem 5.2. In the formula of Theorem 7.2, set λi = ⌊ǫ−1 ai ⌋, i = 1, 2, . . . , N , y 7→ ǫy, and make
+the change of variables z 7→ ǫ−1 z; the result is:
+Z
+N
+Y
+
+Γ(⌊ǫ−1 ai ⌋ + θ(N − i) − ǫ−1 z)
+ǫ−1 +∞
+Γ(θN )
+dz.
+exp(−yz)
+(7.3)
+Jλ e−ǫy ; N ; θ = −
+−ǫy
+θN
+−1
+(1 − e )
+2πi (0− )
+Γ(⌊ǫ−1 ai ⌋ + θ(N − i + 1) − ǫ−1 z)
+i=1
+
+The contour in the integral above is of the same form as the desired one in Theorem 5.2. The only important
+point is that the contour does not depend on ǫ, as we want to take limits when this variable tends to zero.
+A well-known result about Gamma functions is the uniform limit
+Γ(x + a)
+= xa−b (1 + O(1/x)), |x| → ∞,
+Γ(x + b)
+for x avoiding the points −a, −a − 1, . . . and −b, −b − 1, . . . , e.g. see [63]. As a result, for any i = 1, 2, . . . , N ,
+we have the limit
+Γ(⌊ǫ−1 ai ⌋ + θ(N − i) − ǫ−1 z)
+= (ai − z)−θ .
+(7.4)
+lim+ ǫ−θ
+Γ(⌊ǫ−1 ai ⌋ + θ(N − i + 1) − ǫ−1 z)
+ǫ→0
+
+18
+
+CESAR CUENCA
+
+Moreover,
+ǫθN −1
+1
+= θN −1 .
+y
+ǫ→0+ (1 − e−ǫy )θN −1
+The previous limits show that the integrand in the right hand side of (7.3) converges to the integrand in
+the right hand side of (5.2), as ǫ → 0+ . Moreover, Theorem 7.5 shows also that the left hand side of (7.3)
+converges to the left hand side of (5.2), as ǫ → 0+ . Therefore it remains to apply the dominated convergence
+theorem and show that the integrands in (7.3) are uniformly bounded when ǫ is a small positive real number,
+and when z is in the contour with |z| large. But this is a consequence of the fact that exp(−yz) is uniformly
+bounded for z in the contour, that the limit (7.4) is uniform for z in the contour, and that the modulus of
+lim
+
+N
+Y
+
+i=1
+
+goes to zero as |z| tends to infinity.
+
+(ai − z)−θ
+
+
+In the proof below, we use bold letters to denote tuples: y := (y1 , . . . , ym , y), z := (z1 , . . . , zm ), ǫy :=
+(ǫy1 , . . . , ǫym , ǫy), etc.
+Proof of Theorem 5.3. In the formula of Theorem 7.3, set λi = ⌊ǫ−1 ai ⌋, i = 1, . . . , N ; yj 7→ ǫyj , j = 1, . . . , m;
+y 7→ ǫy; finally make the change of variables zk 7→ ǫzk , k = 1, 2, . . . , m:
+(7.5) J⌊ǫ−1 a⌋ (e−ǫy1 , . . . , e−ǫym ; N ; θ)J⌊ǫ−1 a⌋ (e−ǫy ; N ; θ) =
+Q
+−ǫ(yi −yj ) 1−2θ
+)
+Γ(N θ)
+1≤i<j≤m (1 − e
+Q
+m
+m
+−ǫyi )θ
+ǫymθ
+−ǫy
+mθ
+Γ((N − m)θ)Γ(θ) e
+(1 − e )
+i=1 (1 − e
+Z
+Z
+trig
+θ(N −m)−1
+× · · · Gtrig
+θ,ǫy (ǫz)Fǫy (ǫz)
+
+m
+
+Y
+
+J⌊ǫ−1 a⌋ e−ǫ(y1 +z1 ) , . . . , e−ǫ(ym +zm ) , e−ǫ(y−(z1 +···+zm )) ; N ; θ
+(1 − e−ǫzi )θ−1 ǫdzi ,
+i=1
+
+The resulting domain of integration Vy remains exactly the same after the re-scaling of variables yj ’s and
+zk ’s; in particular, it does not depend on ǫ. We only have to take the limit of the resulting equation as
+ǫ → 0+ .
+Theorem 7.5 shows that the limit of the left hand side of (7.5), as ǫ → 0+ , equals
+Ba (−y1 , . . . , −ym ; N ; θ)Ba (−y; N ; θ).
+Next we look at the right hand side. We frequently use (without further mention):
+1 − e−ǫA = ǫA(1 + O(ǫ)), eǫB = 1 + O(ǫ),
+for any fixed A, B ∈ C. The second line of (7.5) equals
+m
+Γ(N θ)
+· ǫ( 2 )(1−2θ)−2mθ ·
+m
+Γ((N − m)θ)Γ(θ)
+
+Q
+
+Now from (5.3) and (7.2), we obtain
+
+1−2θ
+1≤i<j≤m (yi − yj )
+(1 + O(ǫ)).
+y mθ (y1 · · · ym )θ
+
+m+1
+
+( 2 )(θ−1)+( 2 )θ · G (z)(1 + O(ǫ));
+Gtrig
+θ,y
+θ,ǫy (ǫz) = ǫ
+m
+
+trig
+Fǫy
+(ǫz) = Fy (z)(1 + O(ǫ)).
+
+The third line of (7.5) becomes
+m
+
+m+1
+
+ǫ( 2 )(θ−1)+( 2 )θ · Gθ,y (z)Fy (z)(1 + O(ǫ)).
+Finally, from Theorem 7.5, the fourth line of (7.5) is equal to
+Ba (−(y1 + z1 ), . . . , −(ym + zm ), −(y − z1 − · · · − zm ); N ; θ) · ǫmθ ·
+Combining the estimates above, we obtain Theorem 5.3.
+
+m
+Y
+
+ziθ−1 (1 + o(1)).
+
+i=1
+
+
+
+UNIVERSAL BEHAVIOR OF THE CORNERS OF ORBITAL BETA PROCESSES
+
+19
+
+8. Proof of the asymptotic theorem in Section 5
+In this section, we prove Theorem 5.4.
+8.1. A preliminary lemma.
+Lemma 8.1. If Theorem 5.4 holds in the special case that the regular sequence {a(N )}N ≥1 satisfies
+PN
+i=1 a(N )i = 0 for all N ∈ N+ , then it also holds in full generality.
+
+Proof. Let m ∈ N+ and {a(N ) ∈ PN }N ≥1 be a regular sequence of ordered tuples with a limiting meaure µ,
+satisfying the conditions in the statement of Theorem 5.4. Let
+a(N )1 + · · · + a(N )N
+rN :=
+, N ≥ 1.
+N
+PN
+If we let µN := N1
+i=1 δa(N )i /N , observe that rN = N E[µN ]. Since µN → µ weakly, in particular we have
+rN /N → E[µ], as N → ∞.
+Define
+b(N ) := (a(N )1 − rN , . . . , a(N )N − rN ) ∈ PN , N ≥ 1.
+PN
+It is clear that {b(N )}N ≥1 is a regular sequence of ordered tuples such that i=1 b(N )i = 0; moreover, one
+can verify that its limiting measure ν is the pushforward of µ under the map x 7→ x − E[µ] (this uses the
+limit rN /N → E[µ]). The first two moments of ν are related to those of µ by
+E[ν] = 0,
+
+Var[ν] = Var[µ].
+
+By the assumption, we have the limit
+
+
+y1
+ym
+(8.1)
+lim Bb(N ) √ , . . . , √ ; N ; θ = exp
+N →∞
+N
+N
+
+m
+
+Var[ν] X 2
+y
+2θ i=1 i
+
+!
+
+= exp
+
+!
+m
+Var[µ] X 2
+y .
+2θ i=1 i
+
+From Corollary 3.6, it follows that
+!
+
+
+
+
+m
+ym
+ym
+rN X
+y1
+y1
+yi
+Bb(N ) √ , . . . , √ ; N ; θ = Ba(N ) √ , . . . , √ ; N ; θ exp − √
+N
+N
+N
+N
+N i=1
+!
+
+
+m
+X
+√
+y1
+ym
+= Ba(N ) √ , . . . , √ ; N ; θ exp − N · E[µN ]
+(8.2)
+yi
+N
+N
+i=1
+
+The general conclusion of Theorem 5.4 then follows from (8.1) and (8.2).
+
+
+
+8.2. Proof of Theorem 5.4 for m = 1. Let {a(N ) ∈ PN }N ≥1 be a regular sequence of ordered tuples with
+limiting measure µ that satisfies the conditions in the statement of Theorem 5.4. Because of Lemma 8.1, we
+PN
+do not lose any generality by assuming E[µN ] = i=1 a(N )i /N 2 = 0, for all N ∈ N+ , so let us assume this.
+Since µN → µ weakly, then also E[µ] = 0.
+In this subsection, we finish the proof of Theorem 5.4 by showing
+ 2
+
+ √
+
+y Var[µ]
+(8.3)
+lim Ba(N ) y/ N ; N ; θ = exp
+N →∞
+2θ
+
+uniformly for y belonging to compact subsets of C. We proceed in several steps.
+
+Step 1. Let us assume that (8.3) holds uniformly for y belonging to compact subsets of R∗ = R \ {0}, and
+moreover that the sequence
+o
+n
+ √
+(8.4)
+Ba(N ) y/ N ; N ; θ
+N ≥1
+
+is uniformly bounded in a real neighborhood of zero. Under these assumptions, we claim that (8.3) holds
+uniformly for y belonging to compact subsets of C.
+From Corollary 3.4, we have
+
+
+
+ √
+√
+(8.5)
+Ba(N ) y/ N ; N ; θ ≤ Ba(N ) ℜy/ N ; N ; θ .
+
+Our assumptions imply that the right hand side of (8.5) is uniformly bounded for y on compact subsets of
+C, and therefore so is the sequence (8.4). As a consequence of Montel’s theorem, any subsequence of (8.4)
+
+20
+
+CESAR CUENCA
+
+has a sub-subsequence which converges uniformly (on compact subsets of C) to an entire function. But
+each such entire function must coincide with exp(y 2 /(2θVar[µ])) on R∗ because of the assumption. Since
+exp(y 2 /(2θVar[µ])) is an entire function, analytic continuation shows that all subsequential limits of (8.4)
+coincide and are equal to exp(y 2 /(2θVar[µ])). Our claim is proved.
+Thus the problem is reduced to proving (8.3) uniformly for y on compact subsets of R∗ and the uniform
+boundedness of (8.4) in a real neighborhood of the origin. They are proved in the next steps: Steps 2–7 show
+the uniform limit (8.3) for y on compact subsets of R∗ , while Step 8 shows the uniform boundedness of (8.4)
+near the origin.
+Before moving on, let us fix a large enough interval J = [−s, s] ⊂ R, s > 0, such that
+supp(µ) ⊆ J
+
+and
+
+{a(N )i /N : 1 ≤ i ≤ N, N ∈ N+ } ⊆ J.
+
+Step 2. With the integral representation in Theorem 5.1 and the method of steepest descent, we will prove
+the desired limit (8.3) uniformly for y belonging to compact subsets of (0, ∞). A similar analysis, by using
+instead Theorem 5.2, shows that (8.3) also holds uniformly for y belonging to compact subsets of (−∞, 0).
+We only prove (8.3) uniformly for y belonging to compact subsets of (0, ∞), as the case of (−∞, 0) is very
+similar.
+Let y > 0 be a real variable and N be large enough so that N θ > 1. In this situation, the contour in
+Theorem 5.1 can be deformed to a vertical line to the right of the poles (and directed upwards), by virtue of
+Cauchy’s theorem. The key point is that the exponential exp(yz) has a bounded √
+modulus, so the integrand
+−N θ
+in (5.1) grows as z
+, when |z| is large. After the change of variables y 7→ y/ N and z 7→ N z, we can
+write
+√ 1−θN Z x +i∞
+
+
+0
+y
+Γ(θN ) N
+exp (N HN (z; µ, θ)) φN (z; a(N ); θ)dz,
+(8.6)
+Ba(N ) √ ; N ; θ =
+θN
+−1
+y
+· 2πi
+N
+x0 −i∞
+where
+
+(8.7)
+
+yz
+HN (z; µ, θ) := √ − w(z),
+N
+φN (z; a(N ); θ) := e
+
+N w(z)
+
+w(z) := θ
+
+Z
+
+R
+
+ln (z − t)µ(dt),
+
+−θ
+N 
+Y
+a(N )i
+z−
+.
+N
+i=1
+
+The point x0 ∈ R is arbitrary, as long as it is far enough to the right; it suffices to have x0 > s. The
+logarithms (in w(z) and the one needed for x−θ in φ(z; a(N ); θ)) are defined on C \ (−∞, 0]. This choice
+poses no problem because inf t∈supp(µ) ℜ(z − t) > ℜz − supx∈supp(µ) x ≥ ℜz − supx∈J x = x0 − supx∈J x > 0,
+for all z in our contour. Similarly, ℜ(z − a(N )i /N ) > 0, for i = 1, . . . , N , N ∈ N+ .
+In all that follows, we will assume N > 1/θ so that we can use (8.6).
+Step 3. Here we prove
+(8.8)
+
+| ln φN (z; a(N ), θ)| = o(1), N → ∞;
+√
+the bound is uniform over z ∈ C such that ℜz ≥ c N , for any fixed constant c > 0.
+P
+N
+Recall µN = N1
+i=1 δa(N )i /N . From (8.7), we need to bound the absolute value of
+
+
+Z
+
+
+Z
+a(N )i
+= Nθ
+ln (z − t)µ(dt) − ln (z − t)µN (dt)
+ln z −
+ln φN (z; a(N ), θ) = N w(z) − θ
+N
+R
+R
+i=1
+
+
+
+
+Z
+
+Z
+t
+t
+µ(dt) − ln 1 −
+µN (dt)
+= Nθ
+ln 1 −
+z
+z
+R
+( R
+)
+∞
+m2 (µN ) − m2 (µ) X mk (µN ) − mk (µ)
+= Nθ
+.
++
+2z 2
+kz k
+N
+X
+
+k=3
+
+Above we denoted the k-th moment of a measure ν by mk (ν). We also used our assumption that m1 (µN ) =
+m1 (µ) = 0.
+
+UNIVERSAL BEHAVIOR OF THE CORNERS OF ORBITAL BETA PROCESSES
+
+21
+
+By condition, all measures µ, µN (N ∈ N+ ) are supported on J = [−s, s], and µN → µ weakly
+as N → ∞.
+√
+k
+The former
+fact
+implies
+|m
+(µ
+)
+−
+m
+(µ)|
+≤
+2s
+,
+for
+any
+k
+≥
+1.
+Therefore,
+for
+ℜz
+>
+c
+N
+(so
+that also
+k
+N
+k √
+√
+|z| > c N ) and N large enough so that c N > 2s, we have
+(
+)
+∞
+|m2 (µN ) − m2 (µ)| X 2sk
+(8.9) |ln φN (z; a(N ), θ)| ≤ N θ
++
+2|z|2
+k|z|k
+k=3
+)
+(
+k
+
+
+∞ 
+|m2 (µN ) − m2 (µ)|
+s3
+|m2 (µN ) − m2 (µ)| X s
+≤ Nθ
++
++ 2
+≤ Nθ
+2|z|2
+|z|
+2|z|2
+|z| (|z| − s)
+k=3
+
+
+|m2 (µN ) − m2 (µ)|
+2θs3
+2s3
+θ|m2 (µN ) − m2 (µ)|
+√ .
+≤ Nθ
++
++
+=
+2c2 N
+2c2
+c3 N 3/2
+c3 N
+Since µN → µ weakly, then |m2 (µN ) − m2 (µ)| → 0 as N → ∞. Then (8.8) follows from (8.9).
+
+Step 4. We next study the asymptotics of the integral in (8.6) for a specific choice of x0 : we let x0 be
+the critical point of HN (z; µ, θ) that we will denote by z0 henceforth. The critical point is the solution to
+′
+HN
+(z; µ, θ) = 0, i.e., it satisfies:
+Z
+µ(dt)
+y
+√ =
+(8.10)
+.
+z
+θ N
+R 0−t
+
+We claim that there is a unique real solution z0 such that z0 > supx∈supp(µ) x for the equation (8.10). When
+z0 is very close to a+ := supx∈supp(µ) x, but larger than it, the right hand side of (8.10) is close to +∞. Also,
+the right hand side of (8.10) monotonically decreases as z0 increases, and it tends to zero when z0 tends to
++∞. This argument proves the claim that there is a unique real solution z0 to (8.10) such that z0 > a+ .
+After expanding the right hand side of (8.10), we have:
+Z
+m2
+m3
+1
+µ(dt)
+y
+√ =
++ 3 + 4 + ...,
+=
+(8.11)
+z0
+z0
+z0
+θ N
+R z0 − t
+where
+mk :=
+
+Z
+
+R
+
+in particular, we have
+(8.12)
+
+z0 =
+
+tk µ(dt), k ≥ 1;
+
+√
+θ N
+(1 + o(1)).
+y
+
+The bound o(1) is uniform over y belonging to compact subsets of (0, ∞). Note that we used m1 = E[µ] = 0.
+Step 5. We estimate the integral in (8.6) by reducing the contour to an ǫ-neighborhood of z0 :
+Z z0 +iǫ
+(8.13)
+(8.6) ≈
+exp (N HN (z; µ, θ)) φN (z; a(N ); θ)dz.
+z0 −iǫ
+
+1/7
+
+It is convenient to choose ǫ = N , so ǫ grows to infinity with N . Since z0 is the same order as N 1/2 , see
+(8.12), then the quantities ln (z − t), t ∈ supp(µ), and ln (z − a(N )i /N ), i = 1, 2, . . . , N , are defined for all z
+in the complex ǫ-neighborhood of z0 .
+We want to prove that the relative error of this approximation is o(1). This is a consequence of the
+following facts that we will prove:
+Z z0 +i∞ Z z0 −iǫ !
+C1
+| exp(N HN (z0 ))|,
++
+exp(N HN (z))φN (z)dz ≤
+N
+z0 +iǫ
+z0 −i∞
+Z z0 +iǫ
+exp(N HN (z))φN (z)dz ≥ C2 | exp(N HN (z0 ))|;
+z0 −iǫ
+
+above, C1 , C2 > 0 are constants independent of N , and we denoted HN (z; µ, θ) and φN (z; a(N ); θ) simply
+by HN (z) and φ(z), respectively. Observe that φN (z) = 1 + o(1) for all z in the contour {ℜz = ℜz0 } — this
+
+22
+
+CESAR CUENCA
+
+is because of (8.12) and (8.8). As a result, one can check that the two previous inequalities would follow if
+we proved the estimate
+Z z0 +i∞ Z z0 −iǫ !
+C1
+|exp{N (HN (z) − HN (z0 ))}| dz ≤
++
+(8.14)
+,
+N
+z0 +iǫ
+z0 −i∞
+and also showed the existence of two constants C2′ , C2′′ > 0 such that
+Z z0 +iǫ
+(8.15)
+exp{N (HN (z) − HN (z0 ))}dz ≥ C2′ ,
+z0 −iǫ
+
+Z z0 +iǫ
+
+(8.16)
+
+z0 −iǫ
+
+|exp{N (HN (z) − HN (z0 ))}| dz ≤ C2′′ .
+
+√
+First we prove (8.14). From (8.12), z0 is of the same order of magnitude as N , so 2z02 > (z0 − t)2 , for
+all t ∈ supp(µ), as long as N is large enough. Then we obtain for any h ∈ R:
+
+
+
+
+Z
+h2
+h2
+θ
+θ
+ln 1 +
+µ(dt) ≤ − ln 1 + 2 .
+(8.17)
+ℜHN (z0 + ih) − ℜHN (z0 ) = −
+2 R
+(z0 − t)2
+2
+2z0
+It follows that
+(8.18)
+
+LHS of (8.14) ≤
+
+
+
+
+
+
+
+Z ∞
+θN
+θN
+h2
+h2
+exp −
+dh = 2
+exp −
+dh.
+ln 1 + 2
+ln 1 + 2
+2
+2z0
+2
+2z0
+|h|≥ǫ
+ǫ
+
+Z
+
+We will break the last integral into two. It is easy to verify that ln(1 + x) ≥ x/2, for all x ∈ [0, 2]. Then one
+of the integrals will be from h = ǫ to h = 2z0 ; we can estimate:
+
+
+
+
+
+
+
+Z 2z0
+Z 2z0
+θN h2
+θN ǫ2
+h2
+θN
+exp −
+dh ≤
+dh
+≤
+2z
+exp
+−
+ln 1 + 2
+exp −
+(8.19)
+0
+2
+2z0
+8z02
+8z02
+ǫ
+ǫ
+√
+
+and this is exponentially small as a function of N because z0 = θ yN (1 + o(1)) and ǫ = N 1/7 . The second
+integral will be from h = 2z0 to h = ∞; we simply use ln(1 + x) ≥ ln x, for x ≥ 0, to get
+√ 2−θN
+
+
+
+Z ∞
+Z ∞  2 −θN/2
+Z ∞
+√
+θN
+z0 2
+h
+h2
+−θN
+exp −
+(8.20)
+dh =
+dh ≤
+ln 1 + 2
+dh = 2z0 √ h
+2
+2z0
+2z02
+θN − 1
+2z0
+2
+2z0
+
+and the latter is also exponentially small as a function of N . Putting together (8.18), (8.19) and (8.20), we
+obtain (8.14); the constant C1 > 0 can be any positive real number.
+√
+√
+Next we show the existence of C2′′ > 0 satisfying (8.16). From (8.17), the bound z0 = θ yN (1+o(1)) ≤ 2θ y N
+for large N , and the same estimate used to obtain (8.19) (namely ln(1 + x) ≥ x/2), we deduce
+
+
+
+
+
+
+Z ǫ
+Z ∞
+Z ǫ
+θN h2
+y2
+y2
+2
+2
+LHS of (8.16) ≤
+exp −
+dh
+≤
+exp
+−
+dh.
+dh
+≤
+exp
+−
+·
+h
+·
+h
+8z02
+32θ
+32θ
+−ǫ
+−∞
+−ǫ
+R∞
+2
+Hence we can set C2′′ := −∞ e−kh dh with k := y 2 /(32θ).
+Finally we verify (8.15). From Taylor’s expansion, we have for any h ∈ R with |h| ≤ ǫ:
+HN (z0 + ih) − HN (z0 ) =
+
+h2 ′′
+w (z0 ) + h3 δ;
+2
+
+|δ| ≤
+
+1
+sup
+|w′′′ (z)|.
+6 z∈[z0 −iǫ,z0 +iǫ]
+
+The exact form of the function w(z), and (8.12), give
+Z
+Z
+µ(dt)
+y2
+µ(dt)
+′′′
+w′′ (z0 ) = −θ
+=
+−
+≤ CN −3/2 ,
+(1
++
+o(1)),
+sup
+|w
+(z)|
+≤
+2θ
+2
+3
+θN
+z∈[z0 −iǫ,z0 +iǫ]
+R (z0 − t)
+R (z0 − t)
+3
+
+for some constant C > 0. Therefore, whenever |h| ≤ ǫ = N 1/7 , we have |N h3 δ| ≤ CN −1/14 and eN h δ =
+1 + o(1). As a result,
+
+ 2 2
+ 2 2
+Z
+Z
+Z ǫ
+1 1 −y2 h2 /θ
+1 ǫ
+y h
+y h
+dh ≥
+(1 + o(1)) (1 + o(1))dh ≥
+exp −
+e
+dh
+LHS of (8.15) =
+exp −
+2θ
+2 −ǫ
+θ
+2 −1
+−ǫ
+R1
+2 2
+and this proves (8.15), as we can set C2′ := 21 −1 e−y h /θ dh.
+
+UNIVERSAL BEHAVIOR OF THE CORNERS OF ORBITAL BETA PROCESSES
+
+23
+
+Step 6. We proceed to estimate the formula (8.13) from the last step (recall ǫ = N 1/7 ). One can easily
+check that w′′ (z0 ) < 0, so we can make the following change of variables:
+p
+√
+√
+t
+u = i −w′′ (z0 ); z = z0 − √ , t ∈ [− N |u|ǫ, N |u|ǫ].
+u N
+We also need the Taylor expansion in the complex ǫ-neighborhood of z0 :
+HN (z0 + h) = HN (z0 ) −
+
+h2 ′′
+w (z0 ) + h3 δ;
+2
+
+|δ| ≤
+
+1
+sup
+|w′′′ (z)|.
+6 z∈[z0 ,z0 +h]
+
+Then the integral (8.13) can be estimated as follows:
+
+ 
+
+
+
+
+Z √N |u|ǫ
+exp (N HN (z0 ))
+t
+t
+√
+(8.13) =
+exp N HN z0 − √
+− HN (z0 )
+φN z0 − √
+dt
+√
+−u N
+u N
+u N
+− N |u|ǫ
+!
+
+
+Z √N |u|ǫ
+t2
+exp (N HN (z0 ))
+t
+t3 δe
+√
+exp − + 1/2 φN z0 − √
+=
+dt
+√
+2
+N
+−u N
+u N
+− N |u|ǫ
+!
+Z √N |u|ǫ
+t2
+t3 δe
+exp (N HN (z0 ))
+√
+exp − + 1/2 dt
+≈
+(8.21)
+√
+2
+N
+−u N
+− N |u|ǫ
+ 2
+Z √N |u|ǫ
+t
+exp (N HN (z0 ))
+√
+exp −
+(8.22)
+dt
+≈
+√
+2
+−u N
+− N |u|ǫ
+√
+ 2
+Z
+exp (N HN (z0 )) +∞
+exp (N HN (z0 )) 2π
+t
+√
+√
+≈
+dt =
+(8.23)
+,
+exp −
+2
+−u N
+−u N
+−∞
+where above we denoted
+δe := −δ/u3 .
+Plugging the last estimate into (8.6), and by Stirling’s approximation (which leaves a relative error of
+order O(1/N )), we obtain
+
+
+θN −1 −θN
+1√
+e
+exp (N HN (z0 ))
+y
+θθN − 2 N
+p
+(8.24)
+Ba(N ) √ ; N ; θ ≈
+.
+N
+y θN −1 −w′′ (z0 )
+In (8.21), we used Step 3 and (8.12), which show that φN (z0 + h) = 1 + o(1), for all |h| ≤ ǫ = N 1/7 . The
+relative error in this approximation is o(1).
+√
+For (8.22), using the estimate for |δ| in Step 5, we obtain for all t ∈ R with |t| ≤ N |u|ǫ:
+N 3/2 |u|3 ǫ3 |e
+δ|
+t3 δe
+≤
+= N ǫ3 |δ| ≤ N ǫ3 (CN −3/2 ) = CN −1/14 ,
+1/2
+1/2
+N
+N
+
+where C > 0 is a constant. Therefore
+
+exp
+
+t3 δe
+N 1/2
+
+!
+
+= 1 + o(1),
+
+which shows the relative error in the approximation (8.22) is o(1).
+√
+Finally, Step 5 also shows that |u| = |w′′ (z0 )|1/2 is of order N −1/2 . Then N |u|ǫ is of order ǫ = N 1/7 ,
+and therefore it is clear that the estimate (8.23) also gives a relative error of order o(1).
+Consequently, the estimation (8.24) is off by a negligible relative error of o(1).
+Step 7. We still have to take the limit of the right hand side of (8.24), as N → ∞, but this is a simple
+task. We will use the approximation ln (1 + x) = x − x2 /2 + O(x3 ), when x → 0, without further mention.
+The definition of w(z) and (8.12) give
+y2
+(1 + o(1)).
+θN
+Next we need to estimate HN (z0 ); by replacing (8.12) into (8.11), we have
+1
+m2
+y
+√ =
++ 3 + O(N −2 ).
+(8.26)
+z0
+z0
+θ N
+(8.25)
+
+− w′′ (z0 ) =
+
+24
+
+CESAR CUENCA
+
+Therefore
+
+(8.27)
+
+
+
+
+
+Z
+θm2
+t
+θ + 2 + O(N −3/2 ) − θ ln z0 − θ ln 1 −
+µ(dt)
+z0
+z0
+R
+3θm2
++ O(N −3/2 ).
+= θ − θ ln z0 +
+2z02
+
+yz0
+HN (z0 ) = √ − w(z0 ) =
+N
+
+Now we can replace (8.25), (8.26) and (8.27) into (8.24), which gives
+ 
+
+
+
+√ θN
+3θm2
+y
+× (1 + o(1))
+(8.28) Ba(N ) √ ; N ; θ = N (θe−1 y −1 )θN exp N θ − θ ln z0 +
+2z02
+N
+ 
+
+√ θN
+3θm2
+= N exp N θ ln θ − θ ln (yz0 ) +
+× (1 + o(1)).
+2z02
+From (8.26), we have
+√
+yz0 = θ N
+then
+
+
+
+m2
+1 + 2 × (1 + O(N −3/2 )),
+z0
+
+ln(yz0 ) = ln θ +
+
+1
+2m2
++ O(N −3/2 ).
+ln N +
+2
+2z02
+
+Back into (8.28), it follows that
+
+
+
+
+
+√ θN
+ln N
+m2
+y
+√
+× (1 + o(1)).
++ 2
+; N ; θ = N exp θN −
+(8.29)
+Ba(N )
+2
+2z0
+N
+Finally because of (8.26) and (8.12), we obtain
+ 2 
+m2 y 2
+y
+m2
+m2
+−3/2
++
+O(N
+)
+=
+=
++ O(N −3/2 )
+2z02
+2
+θ2 N
+2θ2 N
+and back into (8.29) gives
+
+
+
+
+
+
+√ θN
+θN ln N
+m2 y 2
+m2 y 2
+y
+(1 + o(1)) = exp
+(1 + o(1)).
+Ba(N ) √ ; N ; θ = N exp −
++
+2
+2θ
+2θ
+N
+R
+Since m2 = R t2 µ(dt) = Var[µ], the uniform limit (8.3) is now proved for y in compact subsets of (0, ∞),
+concluding one of the tasks laid out in Step 1.
+Step 8. It remains to complete the second task laid out in Step 1, which is to prove the uniform boundedness
+of (8.4) in a real neighborhood of the origin. Given x, R ∈ R with |x| ≤ R and b ∈ R, we have the obvious
+inequalities
+exb ≤ e|xb| ≤ eR|b| ≤ eRb + e−Rb .
+
+(8.30)
+
+On the other hand, Proposition 3.3 gives
+h (1) i
+Ba(N ) (x; N ; θ) = E{a(k) } exa1 ,
+
+(8.31)
+
+i
+
+(k)
+where the expectation is over the orbital beta process {ai }1≤i≤k≤N −1 with top level a(N ); in particular,
+(1)
+this implies that Ba (x; N ; θ) is a positive real when x ∈ R. Apply (8.30) to b = a1 ; then applying (8.31)
+
+several times yields the bound
+
+h (1) i
+sup |Ba(N ) (x; N ; θ)| = sup Ba(N ) (x; N ; θ) = sup E{a(k) } exa1
+
+|x|≤R
+
+|x|≤R
+
+|x|≤R
+
+i
+
+i
+h
+i
+h
+(1)
+(1)
+≤ E{a(k) } eRa1 + E{a(k) } e−Ra1 = Ba(N ) (R; N ; θ) + Ba(N ) (−R; N ; θ).
+i
+
+i
+
+But both sequences {Ba(N ) (R; N ; θ)}N ≥1 , {Ba(N ) (−R; N ; θ)}N ≥1 are bounded because they both converge
+to exp(Var[µ]R2 /2θ). It follows that the sequence (8.4) is uniformly bounded on the compact set [−R, R],
+thus completing the second task left in Step 1. We have finished the proof of Theorem 5.4 for m = 1.
+
+
+UNIVERSAL BEHAVIOR OF THE CORNERS OF ORBITAL BETA PROCESSES
+
+25
+
+8.3. Proof of Theorem 5.4 for general m.
+Lemma 8.2. Let K ⊆ Rm be any compact set, and {a(N ) ∈ PN }N ≥1 be a regular sequence of ordered
+PN
+tuples and such that i=1 a(N )i = 0 for all N ∈ N+ , then
+
+
+ym
+y1
+√
+√
+,...,
+; N ; θ < ∞.
+Ba(N )
+sup
+sup
+N
+N
+N ≥m (y1 ,...,ym )∈K
+Proof. We can (and do) assume K = B[0, R] := {(x1 , . . . , xm ) ∈ Rm : x21 + . . . + x2m ≤ R2 }, for some R > 0.
+Step 1. Let a1 , . . . , am , b1 , . . . , bm be any 2m real numbers. We will need the following bound:
+!
+!
+m
+m
+X
+X
+max(ai , −ai ) max(|b1 |, . . . , |bm |)
+ai bi ≤ exp
+exp
+i=1
+
+i=1
+
+≤
+≤
+
+X
+
+exp
+
+ǫi ∈{±1}
+
+X
+X m
+
+m
+X
+i=1
+
+exp
+
+ǫi ∈{±1} r=1
+
+!
+
+ǫi ai max(|b1 |, . . . , |bm |)
+m
+X
+i=1
+
+ǫi ai |br |
+
+!
+
+=
+
+m
+X X
+
+exp
+
+ǫi ∈{±1} r=1
+
+m
+X
+
+ǫ i ai b r
+
+i=1
+
+!
+
+.
+
+Step 2. Let z1 , . . . , zm ∈ C be arbitrary. From Corollary 3.4 and Proposition 3.3, we obtain
+
+
+
+
+i−1
+i
+m
+X
+X
+X
+(i−1) 
+(i)
+,
+aj
+aj −
+|Ba(N ) (z1 , . . . , zm ; N ; θ)| ≤ E{a(i) } exp 
+ℜzi 
+j
+
+j=1
+
+j=1
+
+i=1
+
+where the expectation is taken over the orbital beta corners process with top level a(N ). From the inequality
+Pi−1 (i−1)
+Pi
+(i)
+, we deduce
+in step 1, applied to ai := ℜzi and bi := j=1 aj − j=1 aj
+
+
+
+
+r−1
+m
+r
+m
+X
+X X
+X
+X
+(r−1) 
+(r)
+aj
+aj −
+|Ba(N ) (z1 , . . . , zm ; N ; θ)| ≤
+E (i) exp 
+ǫi ℜzi 
+ǫi ∈{±1} r=1
+
+=
+
+X
+
+m
+X
+
+ǫi ∈{±1} r=1
+
+{aj }
+
+i=1
+
+j=1
+
+j=1
+
+Ba(N ) ( 0, . . . , 0 , ǫ1 ℜz1 + . . . + ǫm ℜzm ; N ; θ);
+| {z }
+r−1 times
+
+the latter equality comes from Proposition 3.3.
+But since the Bessel function Ba(N ) (; θ) is symmetric on its arguments, we have
+
+Ba(N ) ( 0, . . . , 0 , ǫ1 ℜz1 + . . . + ǫm ℜzm ; N ; θ) = Ba(N ) (ǫ1 ℜz1 + . . . + ǫm ℜzm ; N ; θ).
+| {z }
+r−1 times
+
+The conclusion is that
+
+|Ba(N ) (z1 , . . . , zm ; N ; θ)| ≤ m2m sup Ba(N ) (ǫ1 ℜz1 + . . . + ǫm ℜzm ; N ; θ).
+ǫi ∈{±1}
+
+√
+Step 3. Use the inequality just obtained for zi := yi / N , i = 1, . . . , m:
+
+
+
+
+ym
+ǫ1 ℜy1 + . . . + ǫm ℜym
+y1
+√
+; N; θ .
+Ba(N ) √ , . . . , √ ; N ; θ ≤ m2m sup Ba(N )
+N
+N
+N
+ǫi ∈{±1}
+Therefore, using also Theorem 5.4 for m = 1 (which was proved in the previous subsection):
+
+
+
+
+ym
+y
+y1
+sup Ba(N ) √ ; N ; θ < ∞.
+Ba(N ) √ , . . . , √ ; N ; θ ≤ m2m sup
+sup
+sup
+N
+N
+N
+N ≥m y∈B[0,mR]
+N ≥m (y1 ,...,ym )∈B[0,R]
+
+Corollary 8.3. Let K ⊆ Cm be any compact set, and {a(N ) ∈ PN }N ≥1 be a regular sequence of ordered
+PN
+tuples and such that i=1 a(N )i = 0, for all N ∈ N+ , then
+
+
+y1
+ym
+Ba(N ) √ , . . . , √ ; N ; θ < ∞.
+sup
+sup
+N
+N
+N ≥m (y1 ,...,ym )∈K
+
+26
+
+CESAR CUENCA
+
+Proof. The only difference between the statement of this corollary and that of Lemma 8.2 is that now K is
+a compact subset of Cm+1 (and not of Rm+1 ). The result follows from Lemma 8.2 and Corollary 3.4.
+
+First we prove the pointwise limit in the statement of Theorem 5.4, and later we obtain the general result
+by analytic continuation.
+Proposition 8.4. Let y1 , y2 , . . . , ym be real numbers such that
+y1 > y2 > · · · > ym > 0,
+
+y1 − y2 > y3 , y2 − y3 > y4 , . . . , ym−2 − ym−1 > ym .
+Let {a(N ) ∈ PN }N ≥1 be a regular sequence of ordered tuples with limiting measure µ and such that
+PN
+i=1 a(N )i = 0, for all N ∈ N+ . Then
+!
+
+
+m
+ym
+Var[µ] X 2
+y1
+lim Ba(N ) √ , . . . , √ ; N ; θ = exp
+y .
+N →∞
+2θ i=1 i
+N
+N
+Proof. The proof of the proposition goes by induction on m; the base case m = 1 is proved in Section 8.2.
+Assume the proposition holds up to some value m ≥ 1, and let us prove it for (m + 1). Consider real numbers
+y1 , . . . , ym , y such that
+(8.32)
+
+y1 > · · · > ym > y > 0,
+
+y1 − y2 > y3 , . . . , ym−2 − ym−1 > ym , ym−1 − ym > y.
+
+The main tool will be Theorem 5.3. We will use bold letters to denote vectors, e.g.,
+y := (y1 , . . . , ym , y), z := (z1 , . . . , zm ).
+√
+√
+√
+We want to replace yk 7→ yk / N , k = 1, . . . , m, y 7→ y/ N , and make the change of variables zk 7→ zk / N ,
+k = 1, . . . , m, in Theorem 5.3. From formulas (5.3) for the functions Gθ,y (z) and Fy (z), we have
+√ (m)−θm2
+√
+√
+Gθ,y (z), Fy/√N (z/ N ) = Fy (z).
+Gθ,y/√N (z/ N ) = N 2
+√
+√
+√
+√
+√
+√
+√
+(We are denoting y/ N := (y1 / N , . . . , ym / N , y/ N ) and z/ N := (z1 / N , . . . , zm / N ).)
+Then we have
+
+
+
+
+y1
+ym
+y
+Γ(N θ)
+(8.33) Ba(N ) − √ , . . . , − √ ; N ; θ Ba(N ) − √ ; N ; θ =
+Γ((N − m)θ)Γ(θ)m
+N
+N
+N
+Q
+Z
+Z
+1−2θ
+1≤i<j≤m (yi − yj )
+×
+× · · · Gθ,y (z)Fy (z)θ(N −m)−1
+y mθ (y1 · · · ym )θ
+Y
+
+m
+ym + zm
+y − (z1 + · · · + zm )
+y1 + z1
+√
+(ziθ−1 dzi ),
+,...,− √
+,−
+; N; θ
+Ba(N ) − √
+N
+N
+N
+i=1
+
+where Gθ,y (z), Fy (z) are defined in (5.3) and the domain of integration Vy ⊂ Rm is the set of points
+(z1 , . . . , zm ) given by the inequalities
+
+z1 , . . . , zm ≥ 0,
+y ≥ z1 + · · · + zm .
+
+We want to take the limit of the right hand side of (8.33) as N tends to infinity. The factor before the
+integral is easy because of a well-known asymptotic result for the Gamma function; it gives
+(8.34)
+
+Γ(N θ)
+= (N θ)mθ (1 + O(N −1 )).
+Γ((N − m)θ)
+
+Let us now focus on studying the asymptotics of the integral as N goes to infinity. Denote the integrand
+of (8.33) by Hθ,y,a(N )(z). Fix any 1/2 < ǫ < 1; it will be convenient to break up the integration domain of
+the integral of (8.33) into two parts:
+[0, N −ǫ ]m and Vy \ [0, N −ǫ]m .
+
+UNIVERSAL BEHAVIOR OF THE CORNERS OF ORBITAL BETA PROCESSES
+
+Claim 1.
+
+Z
+
+···
+
+Z
+
+27
+
+Hθ,y,a(N )(z)dz = o(N −mθ ).
+
+Vy \[0,N −ǫ ]m
+
+Claim 2.
+Qm θ
+Z N −ǫ Z N −ǫ
+m mθ
+−mθ Q Γ(θ) y
+i=1 yi
+(8.35)
+···
+Hθ,y,a(N )(z)dz = (N θ)
+(y
+−
+yj )1−2θ
+0
+0
+1≤i<j≤m i
+
+
+
+
+√
+× (1 + O(N 1−2ǫ )) × Ba(N ) −y/ N ; N ; θ + O(N −ǫ ) .
+
+Let us complete the inductive step assuming the claims are true. From the claims, (8.33) and (8.34):
+√
+√
+√
+(8.36) Ba(N ) (−y1 / N , . . . , −ym / N ; N ; θ)Ba(N ) (−y/ N ; N ; θ) = o(1)
+
+
+√
+√
+√
++ (1 + O(N 1−2ǫ )) × Ba(N ) (−y1 / N , . . . , −ym / N , −y/ N ; N ; θ) + O(N −ǫ ) .
+From Lemma 8.2, we know
+
+
+
+√
+√
+√
+Ba(N ) −y1 / N , . . . , −ym / N , −y/ N ; N ; θ = O(1).
+
+Therefore, recalling that 1/2 < ǫ < 1, (8.36) yields
+√
+√
+√
+(8.37) Ba(N ) (−y1 / N , . . . , −ym / N ; N ; θ)Ba(N ) (−y/ N ; N ; θ)
+√
+√
+√
+= Ba(N ) (−y1 / N , . . . , −ym / N , −y/ N ; N ; θ) + o(1).
+With (8.37), our desired result can be proved for (m + 1), completing the inductive hypothesis and the proof.
+It remains to prove the claims above.
+Proof of Claim 1. From the definition (5.3) of Gθ,y (z) and the inequalities (8.32) for y1 , . . . , ym , y, the
+function Gθ,y (z) is continuous on the compact set Vy . As a result,
+sup |Gθ,y (z)| < ∞.
+
+z∈Vy
+
+From Lemma 8.2, one also has
+
+
+ym + zm
+y − (z1 + · · · + zm )
+y1 + z1
+√
+,...,− √
+,−
+; N ; θ < ∞.
+sup sup Ba(N )) − √
+N
+N
+N
+N ≥m+1 z∈Vy
+From the estimates above, the claim is reduced to prove
+Z
+Z
+m
+Y
+(ziθ−1 dzi ) = o(N −mθ ),
+(8.38)
+· · · |Fy (z)|θ(N −m)−1
+i=1
+
+−ǫ m
+
+where the domain of integration is Vy \ [0, N ] . The function Fy (z) takes positive real values for z ∈ Vy ,
+so we can drop the absolute value in (8.38). Next, for i = 1, 2, . . . , m, one can verify
+∂
+1
+1
+ln(Fy (z)) = −
+−
+< 0.
+∂zi
+y − z1 − . . . − zm
+yi + zi
+
+Therefore, Fy (z) is monotone decreasing with respect to its variables z1 , . . . , zm . For any z ∈ Vy \ [0, N −ǫ ]m ,
+there exists some i ∈ {1, . . . , m} such that zi > N −ǫ . In this case, let ei be the vector in Rm with a 1 in the
+i-th position and zeroes elsewhere; we then have
+Fy (z) ≤ Fy (N −ǫ ei ) = (1 − N −ǫ y −1 )(1 + N −ǫ yi−1 ).
+Then (8.38) would follow if we proved
+m
+X
+i=1
+
+((1 − N −ǫ y −1 )(1 + N −ǫ yi−1 ))θ(N −m)−1
+
+Z
+
+···
+
+Z Y
+m
+
+j=1
+
+(zjθ−1 dzj ) = o(N −mθ ),
+
+28
+
+CESAR CUENCA
+
+−ǫ
+where the domain of integration for the i-th summand is Vy ∩ {z ∈ Rm
+}. But this bound is
+≥0 | zi ≥ N
+obvious in view of the fact that each of the m integrals is bounded by
+Z y
+Z yY
+m
+(zjθ−1 dzj ) = (y θ /θ)m = O(1),
+···
+0
+
+0 j=1
+
+and that each equantity
+θ(N −m)−1
+θ(N −m)−1
+(1 − N −ǫ y −1 )(1 + N −ǫ yi−1 )
+= 1 − N −ǫ y −1 yi−1 (yi − y) + O(N −2ǫ )
+
+is exponentially small in N . Thus claim 1 is proved.
+Proof of Claim 2. We estimate the integrand of (8.35) when 0 ≤ zi ≤ N −ǫ , for i = 1, . . . , m. Denote
+
+
+x1
+xm+1
+(8.39)
+fN (x1 , . . . , xm+1 ) := Ba(N ) − √ , . . . , − √ ; N, θ .
+N
+N
+Corollary 8.3 shows that |fN (x1 , . . . , xm+1 )| has a uniform upper bound for large N and for (x1 , . . . , xm+1 )
+varying over an arbitrary compact subset of Cm+1 . As a result, the moduli of the partial derivatives
+|(∂j fN )(x1 , . . . , xm+1 )|, 1 ≤ j ≤ m + 1, are also uniformly bounded for N ≥ m + 1 and for (x1 , . . . , xm+1 )
+varying over an arbitrary compact subset of Cm+1 (as a result of Cauchy’s integral formula for derivatives).
+From the mean value’s theorem, one has
+(8.40) |fN (y1 + z1 , . . . , ym + zm , y − (z1 + · · · + zm )) − fN (y1 , . . . , ym , y)|
+X
+≤
+|zi | sup |∂j fN (y1 + tz1 , . . . , ym + tzm , y − t(z1 + · · · + zm ))|.
+1≤i≤m
+1≤j≤m+1
+
+t∈[0,1]
+
+As mentioned above, the moduli |(∂j fN )(x1 , . . . , xm+1 )| are uniformly bounded for (x1 , . . . , xm+1 ) varying
+over the compact set {(y1 +tz1 , . . . , ym +tzm , y −t(z1 +· · ·+zm )) : t, z1 , . . . , zm ∈ [0, 1]}. Then we can replace
+the right-hand side of (8.40) by O(|z1 | + · · · + |zm |) — the constant in the big–O notation would depend
+on y1 , . . . , ym , y, but not on z1 , . . . , zm , as long as they are small enough and positive (and N ≥ m + 1).
+Plugging (8.39) into (8.40), we deduce
+
+
+ym + zm
+y − (z1 + . . . + zm )
+y1 + z1
+√
+√
+√
+,...,−
+,−
+; N; θ =
+(8.41) Ba(N ) −
+N
+N
+N
+
+
+y1
+ym
+y
+√
+√
+√
+Ba(N ) −
+,...,−
+,−
+; N ; θ + O(N −ǫ ), as N → ∞,
+N
+N
+N
+
+whenever (z1 , . . . , zm ) ∈ [0, N −ǫ ]m .
+On the other hand, from the definitions (5.3) for Gθ,y (z) and Fy (z), we have
+(8.42)
+
+Gθ,y (z) =
+
+m
+Y
+
+i=1
+
+(yi − y)θ
+
+Y
+
+1≤i<j≤m
+
+(yi − yj )2θ−1 · (1 + O(N −ǫ )),
+
+Fy (z)−θm−1 = 1 + O(N −ǫ );
+
+both bounds are over (z1 , . . . , zm ) ∈ [0, N −ǫ ]m .
+Due to (8.41) and (8.42), Claim 2 is reduced to
+Z N −ǫ Z N −ǫ
+m
+Y
+
+Γ(θ)m y mθ (y1 · · · ym )θ
+Qm
+(ziθ−1 dzi ) =
+(8.43)
+···
+Fy (z)N θ
+· 1 + O(N 1−2ǫ ) .
+θ
+mθ
+(N θ)
+0
+0
+i=1 (yi − y)
+i=1
+
+Begin with the Taylor expansion around z = (0m ):
+
+
+
+
+m
+
+
+X
+X
+∂
+ln
+F
+(z)
+y
+|zi zj |  .
++O
+zi
+Fy (z)N θ = exp (N θ ln Fy (z)) = exp N θ ln Fy (0m ) +
+
+
+∂zi
+z=(0m )
+i=1
+
+i,j
+
+We now calculate Fy (0m ) = 1 and
+
+
+1
+yi − y
+1
+∂ ln Fy (z)
+=
+, for i = 1, . . . , m.
++
+=−
+∂zi
+z
++
+.
+.
+.
++
+z
+−
+y
+z
++
+y
+yyi
+1
+m
+i
+i
+z=(0m )
+z=(0m )
+
+UNIVERSAL BEHAVIOR OF THE CORNERS OF ORBITAL BETA PROCESSES
+
+29
+
+Therefore, when 0 ≤ zi ≤ N −ǫ for i = 1, 2, . . . , m, we have
+
+
+m
+Y
+N θ(yi − y)
+exp −
+Fy (z)N θ =
+zi × (1 + O(N 1−2ǫ )).
+yyi
+i=1
+
+Back into (8.43), we see that its left hand side is the product
+
+
+m Z N −ǫ
+Y
+N θ(yi − y)
+exp −
+zi ziθ−1 dzi × (1 + O(N 1−2ǫ )).
+yy
+i
+0
+i=1
+
+In the i-th integral above, make the change of variables zi = cwi /N , for c = (yyi )/(θ(yi − y)), so that wi
+now ranges from 0 to cN 1−ǫ . Thus the i-th integral above is estimated by
+Z cN 1−ǫ
+Z ∞
+Γ(θ)(yyi )θ
+cθ
+cθ
+cθ
+−wi θ−1
+−wi θ−1
+Γ(θ)
+=
+.
+w
+dw
+≈
+w
+dw
+=
+e
+e
+i
+i
+i
+i
+Nθ 0
+Nθ 0
+Nθ
+(N θ)θ (yi − y)θ
+
+The estimate we just made leaves an exponentially small relative error. Then (8.43) is proved.
+
+
+
+Proof of Theorem 5.4. Let {a(N ) ∈ PN }N ≥1 be a regular sequence of ordered tuples with limiting measure
+P
+µ. Because of Lemma 8.1, we can assume without loss of generality that N
+i=1 a(N )i = 0 for all N ∈ N+ .
+We are going to prove
+!
+
+
+m
+ym
+Var[µ] X 2
+y1
+y ,
+(8.44)
+lim Ba(N ) √ , . . . , √ ; N ; θ = exp
+N →∞
+2θ i=1 i
+N
+N
+uniformly for (y1 , . . . , ym ) belonging to compact subsets of Cm .
+The proof is by induction on m. For m = 1, (8.44) is proved in Subsection 8.2. Now assume that (8.44)
+holds for some m ∈ N+ (and uniformly on y1 , . . . , ym ), then we prove that it also holds for (m + 1). Let
+K = B[0, R] ⊂ Rm+1 be the closed ball of radius R inside Rm+1 . From Lemma 8.2, we have
+
+
+y1
+ym+1
+Ba(N ) √ , . . . , √ ; N ; θ < ∞.
+lim sup
+sup
+N
+N
+N →∞ (y1 ,...,ym+1 )∈K
+By Montel’s theorem, each subsequence of
+
+
+
+y1
+ym+1
+Ba(N ) √ , . . . , √ ; N ; θ
+N
+N
+N ≥m+1
+has a sub-subsequence that converges uniformly on K to some function Φ(y1 , . . . , ym+1 ). The limit Φ should
+be an analytic function on the open ball B(0, R). Moreover, because of Proposition 8.4, each such limit should
+be equal to the right hand side of (8.44) in the subdomain of B(0, R) that is defined by the inequalities
+
+y1 > · · · > ym > ym+1 > 0,
+y1 − y2 > y3 , . . . , ym−2 − ym−1 > ym , ym−1 − ym > ym+1 .
+Since the right hand side of (8.44) is an entire function, analytic continuation shows that each function
+Φ(y1 , . . . , ym+1 ) must be equal to the right hand side of (8.44) in the open ball B(0, R). Since the radius
+R > 0 was arbitrary, the result follows.
+
+References
+[1] G. W. Anderson. A short proof of Selberg’s generalized beta formula. In Forum Math., vol. 3, no. 3, pp. 415-418. Walter de
+Gruyter, Berlin/New York, 1991.
+[2] G. W. Anderson, A. Guionnet, O. Zeitouni. An Introduction to Random Matrices. Cambridge University Press, 2010.
+[3] J-P Anker. An introduction to Dunkl theory and its analytic aspects. Analytic, Algebraic and Geometric Aspects of Differential Equations. Birkhäuser, Cham, 2017, pp. 3-58.
+[4] Y. Baryshnikov. GUEs and queues. Probab. Theory Related Fields 119, no. 2 (2001), pp. 256-274.
+[5] H. Bateman, and A. Erdelyi. Higher transcendental functions. Vol. 1. No. 2. New York: McGraw-Hill, 1953.
+[6] F. Bekerman, A. Figalli, and A. Guionnet. Transport Maps for β-Matrix Models and Universality. Comm. Math. Phys. 338,
+no. 2 (2015), pp. 589-619.
+[7] F. Benaych-Georges, C. Cuenca and V. Gorin. In preparation.
+[8] R. Bhatia. Matrix analysis, volume 169 of Graduate Texts in Mathematics, 1997.
+[9] A. Borodin, and I. Corwin. Macdonald processes. Probab. Theory Related Fields 158, no. 1-2 (2014), pp. 225-400.
+
+30
+
+CESAR CUENCA
+
+[10] A. Borodin, and V. Gorin. General β-Jacobi Corners Process and the Gaussian Free Field. Comm. Pure Appl. Math. 68,
+no. 10 (2015), pp. 1774-1844.
+[11] G. Borot, and A. Guionnet. Asymptotic expansion of β matrix models in the one-cut regime. Comm. Math. Phys. 317, no.
+2 (2013), pp. 447-483.
+[12] P. Bourgade, L. Erdös, and H. T. Yau. Universality of general β-ensembles. Duke Math. J. 163, no.6 (2014), pp. 1127-1190.
+[13] G. Cipolloni, and L. Erdös. Fluctuations for linear eigenvalue statistics of sample covariance random matrices. Preprint,
+arXiv:1806.08751 (2018).
+[14] E. T. Copson. Asymptotic expansions. No. 55. Cambridge University Press, 2004.
+[15] C. Cuenca. Pieri integral formula and asymptotics of Jack unitary characters. Selecta Math. (N.S.) (2017), pp. 1-53.
+[16] C. Cuenca. Asymptotic Formulas for Macdonald Polynomials and the Boundary of the (q, t)–Gelfand-Tsetlin Graph. SIGMA
+Symmetry Integrability Geom. Methods Appl. 12 (2018), 001.
+[17] M. FE. de Jeu. The dunkl transform. Invent. Math. 113, no. 1 (1993), pp. 147-162.
+[18] M. Defosseux. Orbit measures, random matrix theory and interlaced determinantal processes. Ann. Inst. Henri Poincaré
+Probab. Stat. Vol. 46. No. 1. Institut Henri Poincaré, 2010.
+[19] E. Dimitrov. Six-vertex models and the GUE-corners process. Int. Math. Res. Not. IMRN (2016).
+[20] I. Dumitriu, and Alan Edelman. Global spectrum fluctuations for the β-Hermite and β-Laguerre ensembles via matrix
+models. J. Math. Phys. 47, no. 6 (2006): 063302.
+[21] C. F. Dunkl. Differential-difference operators associated to reflection groups. Trans. Amer. Math. Soc. 311, no. 1 (1989),
+pp. 167-183.
+[22] A. Edelman, and B. D. Sutton. From random matrices to stochastic operators. J. Stat. Phys. 127, no. 6 (2007), pp.
+1121-1165.
+[23] L. Erdös, and D. Schröder. Fluctuations of rectangular Young diagrams of interlacing Wigner eigenvalues. Int. Math. Res.
+Not. IMRN 2018, no. 10 (2017), pp. 3255-3298.
+[24] P. J. Forrester, and E. M. Rains. Interpretations of some parameter dependent generalizations of classical matrix ensembles.
+Probab. Theory Related Fields 131, no. 1 (2005), pp. 1-61.
+[25] P. Forrester , and S. V. E. N. Warnaar. The importance of the Selberg integral. Bull. Amer. Math. Soc. (N.S.) 45, no. 4
+(2008), pp. 489-534.
+[26] P. J. Forrester. Log-gases and random matrices (LMS-34). Princeton University Press, 2010.
+[27] P. J. Forrester, J. R. Ipsen, D. Z, and L. Zhang. Orthogonal and symplectic Harish-Chandra integrals and matrix product
+ensembles. Random Matrices Theory Appl. (2019): 1950015.
+[28] F. R. Gantmakher. Lectures in analytical mechanics. Moscow, Nauka, 1966.
+[29] I. M. Gelfand, and M. A. Naimark. Unitary representations of the classical groups. Tr. Mat. Inst. Steklova 36 (1950), pp.
+3-288.
+[30] V. Gorin. From alternating sign matrices to the gaussian unitary ensemble. Comm. Math. Phys. 332, no. 1 (2014), pp.
+437-447.
+[31] V. Gorin, and A. W. Marcus. Crystallization of random matrix orbits. Int. Math. Res. Not. IMRN (2018).
+[32] V. Gorin, and G. Panova. Asymptotics of symmetric polynomials with applications to statistical mechanics and representation theory. Ann. Probab. 43, no. 6 (2015), pp. 3052-3132.
+[33] V. Gorin, and M. Shkolnikov. Multilevel Dyson Brownian motions via Jack polynomials. Probab. Theory Related Fields
+163, no. 3-4 (2015), pp. 413-463.
+[34] V. Gorin, and L. Zhang. Interlacing adjacent levels of β–Jacobi corners processes. Probab. Theory Related Fields (2016),
+pp. 1-67.
+[35] T. Guhr, and H. Kohler. Recursive construction for a class of radial functions. I. Ordinary space. J. Math. Phys. 43, no. 5
+(2002), pp. 2707-2740.
+[36] A. Guionnet, and J. Huang. Rigidity and Edge Universality of Discrete β-Ensembles. Comm. Pure Appl. Math. (2017).
+[37] A. Guionnet, and M. Maıda. A Fourier view on the R-transform and related asymptotics of spherical integrals. J. Funct.
+Anal. 222, no. 2 (2005), pp. 435-490.
+[38] Harish-Chandra. Differential operators on a semisimple Lie algebra. Amer. J. Math. (1957), pp. 87-120.
+[39] C. Itzykson, and J-B. Zuber. The planar approximation. II. J. Math. Phys. 21, no. 3 (1980), pp. 411-421.
+[40] K. Johansson. On fluctuations of eigenvalues of random Hermitian matrices. Duke Math. J. 91, no. 1 (1998), pp. 151-204.
+[41] K. Johansson. Non-intersecting paths, random tilings and random matrices. Probab. Theory Related Fields 123, no. 2
+(2002), pp. 225-280.
+[42] K. Johansson, and E. Nordenstam. Eigenvalues of GUE minors. Electron. J. Probab. 11 (2006), pp. 1342-1371.
+[43] K. WJ Kadell. The Selberg–Jack symmetric functions. Adv. Math. 130, no. 1 (1997), pp. 33-102.
+[44] I. G. Macdonald. Some conjectures for root systems. SIAM J. Math. Anal. 13, no. 6 (1982), pp. 988-1007.
+[45] I. Macdonald. Symmetric Functions and Hall Polynomials. Oxford University Press, Oxford, second edition, 1999.
+[46] I. G. Macdonald. Hypergeometric functions I. Preprint, arXiv:1309.4568 (2013).
+[47] E. S. Meckes, and M. W. Meckes. Random matrices with prescribed eigenvalues and expectation values for random quantum
+states. Preprint, arXiv:1711.02710 (2017).
+[48] M. L. Mehta. Random Matrices (3rd ed.). Amsterdam: Elsevier/Academic Press, 2004.
+[49] S. Mkrtchyan, and L. Petrov. GUE corners limit of q–distributed lozenge tilings. Electron. J. Probab. 22 (2017).
+[50] A. Yu. Neretin. Rayleigh triangles and non-matrix interpolation of matrix beta integrals. Sb. Math. 194, no. 4 (2003): 515.
+[51] P. P. Nikitin. O(∞)– and Sp(∞)–invariant ergodic measures on the spaces of infinite antisymmetric and quaternionic
+antihermitian matrices. Zap. Nauchn. Sem. S.-Peterburg. Otdel. Mat. Inst. Steklov. (POMI) 437 (2015), pp. 207-220.
+[52] J. Novak. Lozenge tilings and Hurwitz numbers. J. Stat. Phys. 161, no. 2 (2015), pp. 509-517.
+
+UNIVERSAL BEHAVIOR OF THE CORNERS OF ORBITAL BETA PROCESSES
+
+31
+
+[53] A. Okounkov, and G. Olshanski. Shifted Jack Polynomials, Binomial Formula, and Applications. Math. Res. Lett. 4 (1997),
+pp. 69-78.
+[54] A. Okounkov, and N. Reshetikhin. Correlation function of Schur process with application to local geometry of a random
+3-dimensional Young diagram. J. Amer. Math. Soc. 16, no. 3 (2003), pp. 581-603.
+[55] A. Y. Okounkov, and N. Y. Reshetikhin. The birth of a random matrix. Mosc. Math. J. 6, no. 3 (2006), pp. 553-566.
+[56] G. Olshanski, and A. Vershik. Ergodic unitarily invariant measures on the space of infinite Hermitian matrices. Amer.
+Math. Soc. Transl. Ser 2 175 (1996), pp. 137-176.
+[57] F. Olver. Asymptotics and special functions. AK Peters/CRC Press, 1997.
+[58] E. M. Opdam. Dunkl operators, Bessel functions and the discriminant of a finite Coxeter group. Compos. Math. 85, no. 3
+(1993), pp. 333-373.
+[59] J. Ramirez, B. Rider, and B. Virág. Beta ensembles, stochastic Airy spectrum, and a diffusion. J. Amer. Math. Soc. 24,
+no. 4 (2011), pp. 919-944.
+[60] M. Shcherbina. Change of variables as a method to study general β-models: bulk universality. J. Math. Phys. 55, no. 4
+(2014): 043504.
+[61] R. P. Stanley. Some combinatorial properties of Jack symmetric functions. Adv. Math. 77, no. 1 (1989), pp. 76-115.
+[62] Y. Sun. Matrix models for multilevel Heckman-Opdam and multivariate Bessel measures. Preprint, arXiv:1609.09096
+(2016).
+[63] F. Tricomi, and A. Erdélyi. The asymptotic expansion of a ratio of gamma functions. Pacific J. Math. 1, no. 1 (1951), pp.
+133-142.
+[64] B. Valkó, and B. Virág. Continuum limits of random matrices and the Brownian carousel. Invent. Math. 177, no. 3 (2009),
+pp. 463-508.
+Department of Mathematics, MIT, Cambridge, MA, USA
+E-mail address: cuenca@mit.edu
+
+

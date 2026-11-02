@@ -1,0 +1,1922 @@
+                                                        TILTING BUNDLES VIA THE FROBENIUS MORPHISM
+
+                                                                                     ALEXANDER SAMOKHIN
+
+
+
+
+arXiv:0904.1235v2 [math.AG] 24 Jan 2010
+                                                 Abstract. Let X be a smooth algebraic variety over an algebraically closed field k of characteristic
+                                                 p > 0, and F : X → X the absolute Frobenius morphism. In this paper we compute the cohomology
+                                                 groups Hi (X, E nd(F∗ OX )) and show that these groups vanish for i > 0 in a number of cases that
+                                                 include some toric Fano varieties, blowups of the projective plane (e.g., Del Pezzo surfaces), and the
+                                                 homogeneous spaces G/P of groups of type A2 and B2 . The reason to consider such cohomology
+                                                 groups is that if the higher cohomology vanishing holds, then the sheaf F∗ OX gives a tilting bundle
+                                                 on X, provided that it is a generator in Db (X), the bounded derived category of coherent sheaves
+                                                 on X. For homogeneous spaces G/P the derived localization theorem [10] implies that the sheaf
+                                                 F∗ OG/P is a generator if p > h, the Coxeter number of the group G, thus producing a tilting
+                                                 bundle on G/P for the group G of type A2 and B2 . We also verify that F∗ OX is a generator for
+                                                 several non-homogeneous cases.
+
+
+                                                                                          Introduction
+                                            Let X be a smooth algebraic variety and Db (X) its bounded derived category of coherent sheaves.
+                                          The now classical theorem of Beilinson [6] states that if X = Pn , then there is an equivalence of
+                                          categories:
+                                                                                   Φ : Db (X) ≃ Db (A − mod),
+                                          where Db (A − mod) is the bounded derived category of finitely generated left modules over a
+                                          non-commutative algebra A, the path algebra of Beilinson’s quiver. The proof consists of finding a
+                                          vector bundle E on Pn such that the bundle of endomorphisms of E does not have higher cohomology
+                                          groups and the direct summands of E generate the whole Db (Pn ). Such a bundle is called a tilting
+                                          generator, and equivalences of the above type are called tilting equivalences. The direct summands
+                                          of E form a so-called full strong exceptional collection [11]. Therefore, given a variety X, one way
+                                          to construct a tilting equivalence is to find such a collection on X.
+                                             Some time later tilting equivalences appeared in the proof of the derived McKay correspon-
+                                          dence [14] and were subsequently interpreted, for a broader class of examples, as non-commutative
+                                          resolutions of singularities [44]. In particular, tilting equivalences were shown to exist for small
+                                          contractions of 3-folds (loc.cit.) and, more recently, for more general contractions [43].
+                                             Recent advances in representation theory in positive characteristic [7] provide us with another
+                                          rich source of tilting equivalences for varieties equipped with a non-degenerate algebraic symplectic
+                                          2-form. On one hand, these examples fit into the framework of non-commutative resolution of
+                                          singularities. On the other hand, in the core of these equivalences are specific features of positive
+                                          characteristic. In a nutshell, tilting bundles obtained this way arise as splitting bundles of some
+                                          Azumaya algebras. The latter turn out to be non-commutative deformations (quantizations) of
+                                          the sheaf of functions on the Frobenius twist of a symplectic variety in positive characteristic. This
+                                          was used, for instance, in [8] to prove the derived McKay correspondence in the symplectic case.
+                                                                                                   1
+                          TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                   2
+
+The general framework of quantization of symplectic varieties in positive characteristic was laid
+down in [9]. Applications of this theory to tilting equivalences for general symplectic resolutions
+were given in [26].
+   Cotangent bundles of flag varieties G/B are a prominent example of this theory. Their quan-
+tization in positive characteristic leads to the derived Beilinson–Bernstein localization theorem –
+the subject of the influential work [10]. The non-commutative sheaf of algebras that one obtains
+quantizing the cotangent bundle of an algebraic variety X is the sheaf of PD-differential operators,
+whose central reduction is the sheaf of small differential operators End(F∗ OX ) (a split Azumaya
+algebra), F being the Frobenius morphism. An immediate consequence of the derived localization
+theorem [10] is that, for sufficiently large p, the bundle F∗ OG/B generates the derived category of
+coherent sheaves on G/B. More generally, under similar assumptions on p, the bundle F∗ OG/P
+generates the derived category of G/P for a parabolic subgroup P ⊂ G (see Corollary 1.1).
+   Inspired by these results, we would like to apply the characteristic p methods to find tilting
+bundles. In the present paper, however, we are mostly interested in the proper and non-symplectic
+case, while the quantization theory in positive characteristic works well for non-compact symplectic
+varieties [26]. In the realm of smooth proper varieties, the most classical examples from the point
+of view of tilting equivalences are homogeneous spaces G/P and toric varieties. Strong exceptional
+collections (hence, tilting bundles) on some homogeneous spaces have been known since the seminal
+work of Kapranov [28]. It has since been conjectured by various authors that homogeneous spaces
+of any semisimple algebraic group should have full – possibly, strong – exceptional collections
+(see [32] for a recent progress via the theory of exceptional collections). Similarly, King, in the
+well-known unpublished preprint [30], has conjectured that a smooth complete toric variety should
+have a tilting bundle, whose summands would have been line bundles. In such a generality this
+conjecture has turned out to be false, as was recently shown by Hille and Perling [22]. On the other
+hand, many examples of toric varieties that have strong exceptional collections of line bundles [23]
+indicate that a refinement of King’s conjecture could still be true.
+   Thus, given a variety X that conjecturally has a tilting bundle, let us reduce X to positive
+characteristic and consider the sheaf F∗ OX (more generally, the sheaf Fn∗ L for a line bundle L on
+X for iterated Frobenius morphism). If X = G/P is a homogeneous space and p is large enough,
+then, by Corollary 1.1, the vanishing of higher cohomology groups Hi (G/P, End(F∗ OG/P )) implies
+that the bundle F∗ OG/P is tilting on G/P. Independently, such a vanishing appeared earlier in a
+different context, namely in the study of D-affinity of flag varieties in positive characteristic [17],
+[3] (in the next paragraph we elaborate on these results). Hence, there is evidence showing that it
+may be sensible to compute the Frobenius pushforward of the structure sheaf on G/P. This was
+the motivation to also consider the Frobenius pushforwards of line bundles on non-homogeneous
+varieties in hope to get tilting bundles – for example, for toric varieties from the previous paragraph.
+Considering the Frobenius pushforwards of line bundles on toric varieties seems to be relevant to
+our problem thanks to Thomsen’s theorem [42] that asserts that the Frobenius pushforward of a
+line bundle on a toric variety is the direct sum of line bundles. Though it is not true in general that
+the Frobenius pushforward of the structure sheaf of a toric variety is tilting, quite a few examples
+of tilting bundles can be obtained along this way (see Section 4). Note that, in characteristic zero,
+multiplication maps on toric varieties were used in [13] to relate the derived category of coherent
+sheaves and the derived category of constructible sheaves on corresponding real tori, as predicted
+                          TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                  3
+
+by the homological mirror symmetry. The desired equivalence of categories was established in [15].
+From the D–affinity perspective, it is known, however, that the only D-affine smooth toric varieties
+are products of projective spaces [41].
+   The paper is organized as follows. We begin with introductory Section 1 where we recall the
+necessary facts about the Frobenius morphism, differential operators, vanishing theorems for line
+bundles on flag varieties, and tilting bundles and derived equivalences. We formulate the derived
+localization theorem [10] that implies that the bundle F∗ OG/P is a generator in the derived category
+(Corollary 1.1). Section 2 contains a few technical statements that are needed to compute the
+groups Exti (F∗ OX , F∗ OX ). In particular, we prove short exact sequences that help to compute
+these groups when the variety in question is either a P1 -bundle over a smooth base or the blow-
+up of a smooth surface at a number of points in general position. In Section 3 we give first
+applications of the techniques developed in the previous sections. We prove in Theorems 3.1 and
+3.2 that Hi (G/B, End(F∗ OG/B )) = 0, if G is of type A2 or B2 (in the latter case p is odd). Note
+that the above vanishing has previously been known in both cases: in type A2 this was proved by
+Haastert in [17] and in type B2 by Andersen and Kaneda in [3] (for the case p = 2 as well, while
+we have to restrict ourselves to odd p to be able to use the Kumar–Lauritzen–Thomsen vanishing
+theorem; however, to obtain a tilting bundle out of F∗ OG/B the characteristic of k must anyway
+be greater than 3). The method used in [17] and [3] was to identify the sheaf End(F∗ OG/B ) with
+                                                                               G1 B
+an equivariant vector bundle on G/B associated to the induced module IndB           (2(p − 1)ρ) (called
+the Humphreys–Verma module in [27]), where G1 is the first Frobenius kernel, and to study an
+appropriate filtration on such a module to find the weights of composition factors. Our proof is
+different and based on the properties of the algebra of crystalline differential operators, one of the
+main ingredients in [10], that help to reduce the problem to the cohomology groups of the Frobenius
+pullback of a certain Koszul complex. These groups can be computed using vanishing theorems
+for line bundles on G/B (and on the total spaces of cotangent bundles of these) and techniques
+developed in Section 2. In a subsequent version of the paper we show, using the above methods,
+that for sufficiently large p the Frobenius pushforward of the structure sheaf is tilting on the flag
+variety G/B, where the root system of G is of type G2 .
+   In a companion paper [37] we apply similar arguments to quadrics and some partial flag varieties
+of type An to prove that the Frobenius pushforward of the structure sheaf gives a tilting bundle
+on these varieties. Further examples will appear in [39]. We hope that this approach can help to
+compute the higher Frobenius pushforwards of structure sheaves and to give an insight into the
+D-affinity of flag varieties in positive characteristic. For instance, the argument used in the proof
+of Theorem 3.1 can easily be extended to show the D-affinity of the flag variety in type B2 (see
+[38]).
+   In Section 4 we work out several examples of toric Fano varieties. In particular, we study the
+vanishing behaviour of the groups Exti (F∗ OX , F∗ OX ) for twelve out of a total of eighteen smooth
+toric Fano 3-folds [5]; it turns out that these groups vanish for i > 0 except for two cases. On the
+other hand, it is easy to check, in the case when the vanishing holds, that the bundle F∗ OX is a
+generator, hence tilting. Using [42], it should be possible to compute these groups for all smooth
+toric Fano 3-folds. Finally, in Section 5 we study the bundle F∗ OXk , where Xk is the blow-up of
+P2 at k points in general position, and show that Exti (F∗ OXk , F∗ OXk ) = 0 for i > 0.
+                         TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                4
+
+Acknowledgements. The first draft of this paper with most of the results presented here was
+written in the spring of 2005. The present work was done during the author’s stays at the MPI
+Bonn in the spring of 2007 (see [36]), and at the IHES and the Institute of Mathematics of Jussieu
+in the spring of 2009. He gratefully acknowledges their hospitality and support.
+
+Notation. Throughout the paper the ground field is an algebraically closed field k of characteristic
+p > 0. A variety means an integral separated scheme of finite type over k. For a variety X its
+bounded derived category of coherent sheaves is denoted Db (X), and [1] denotes the shift functor.
+For an object E of Db (X) denote E ∨ the dual to E, that is the object RHom• (E, OX ). The symbol
+⊠ denotes external tensor product.
+
+                                            Contents
+  Introduction                                                                                    1
+  Acknowledgements                                                                                4
+  Notation                                                                                        4
+  1. Preliminaries                                                                                4
+  1.1. The Frobenius morphism ([24])                                                              4
+  1.2. Koszul resolutions                                                                         6
+  1.3. Differential operators ([16], [17])                                                        6
+  1.4. Vanishing theorems for line bundles                                                        8
+  1.5. Frobenius splitting and F-amplitude ([4], [40])                                           10
+  1.6. Derived categories of coherent sheaves ([34])                                             12
+  1.7. Derived localization theorem ([10])                                                       13
+  1.8. Frobenius descent                                                                         14
+  2. A few lemmas                                                                                15
+  2.1. Ext-groups                                                                                15
+  2.2. P1 - bundles                                                                              17
+  2.3. Blowups of surfaces                                                                       20
+  2.4. Cohomology of the Frobenius neighborhoods                                                 21
+  3. Flag varieties                                                                              23
+  3.1. Flag variety in type A2                                                                   23
+  3.2. Flag variety in type B2                                                                   25
+  4. Toric Fano varieties                                                                        30
+  4.1. Toric Fano 3-folds.                                                                       31
+  5. Blowups of P2                                                                               32
+  References                                                                                     36
+
+
+
+                                        1. Preliminaries
+1.1. The Frobenius morphism ([24]). Let X be a smooth variety over k. The absolute Frobenius
+morphism FX is an endomorphism of X that acts identically on the topological space of X and
+raises functions on X to the p-th power:
+(1.1)                         FX : X → X,       f ∈ OX → f p ∈ OX .
+  Let π : X → S be a morphism of k-schemes. Then there is a commutative square:
+                         TILTING BUNDLES VIA THE FROBENIUS MORPHISM                              5
+
+
+                                                     FX
+                                          X                /X
+
+
+                                               π             π
+
+                                                    FS     
+                                          S                /S
+
+
+
+  Denote X ′ the scheme (S, FS )×S X obtained by the base change under FS from X. The morphism
+FX defines a unique S-morphism F = FX/S : X → X ′ , such that there is a commutative diagram:
+
+
+                                         FX/S               φ
+                                XE                  / X′             /X
+                                    EE
+                                      EE
+                                        EE
+                                          EEπ         ′              π
+                                              EE π
+                                            EE
+                                                EE
+                                                  EE                  
+                                                    "       FS
+                                                     S               /S
+
+
+
+   The composition of upper arrows φ◦F is equal to FX , and the square is cartesian. The morphism
+F is said to be the relative Frobenius morphism of X over S. The morphism FX is not a morphism
+of S-schemes. On the contrary, the morphism FX/S is a morphism of S-schemes.
+
+Proposition 1.1. Let S be a scheme over k, and π : X → S a smooth morphism of relative
+dimension n. Then the relative Frobenius morphism F : X → X ′ is a finite flat morphism, and the
+OX′ -algebra F O                           n
+              ∗ X is locally free of rank p .
+
+  Let π : X → S be a smooth morphism as above, and F a coherent sheaf (a complex of coherent
+sheaves) on X. Proposition 1.1 implies:
+
+(1.2)                                 Ri π∗ FX ∗ F = FS ∗ Ri π∗ F.
+
+  Indeed, it follows from the spectral sequence for the composition of two functors:
+
+(1.3)               Ri π∗ FX ∗ F = Ri (π ◦ FX )∗ F = Ri (FS ◦ π)∗ F = FS ∗ Ri π∗ F.
+
+   Let S = Spec(k). In this case the schemes X and X ′ are isomorphic as abstract schemes (but
+not as k-schemes). By slightly abusing the notation, we will skip the subscript at the absolute
+Frobenius morphism and denote it simply F, as the relative Frobenius morphism. More generally,
+for any m ≥ 1 one defines m-th Frobenius twists X (m) and there is a morphism Fm : X → X (m) ,
+where Fm = F ◦ · · · ◦ F (m times). Let ωX be the canonical invertible sheaf on X. Recall that
+the duality theory for finite flat morphisms [19] yields that a right adjoint functor Fm! to Fm
+                                                                                              ∗ is
+isomorphic to
+
+                                                                   1−p     m
+(1.4)                    Fm! (?) = Fm∗ (?) ⊗ ωX/X (m) = Fm∗ (?) ⊗ ωX   .
+                           TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                   6
+
+1.2. Koszul resolutions. We recall here some basics of linear algebra. Let V be a finite dimen-
+sional vector space over k with a basis {e1 , . . . , en }. Recall that the r-th exterior power ∧r V of V
+is defined to be the r-th tensor power V⊗r of V divided by the vector subspace spanned by the
+elements:
+                             u1 ⊗ · · · ⊗ ur − (−1)sgnσ uσ1 ⊗ · · · ⊗ uσ(r)
+   for all the permutations σ ∈ Σr and u1 , . . . , ur ∈ V. Similarly, the r-th symmetric power Sr V of
+V is defined to be the r-th tensor power V⊗r of V divided by the vector subspace spanned by the
+elements
+                                 u1 ⊗ · · · ⊗ ur − uσ1 ⊗ · · · ⊗ uσ(r)
+  for all the permutations σ ∈ Σr and u1 , . . . , ur ∈ V. Finally, the r-th divided power Dr V of V is
+defined to be the dual of the symmetric power:
+                                            Dr V = (Sr V∗ )∗ .
+  Let
+(1.5)                                   0 → V′ → V → V′′ → 0
+   be a short exact sequence of vector spaces. For any n > 0 there is a functorial exact sequence
+(the Koszul resolution, ([25], II.12.12))
+
+
+(1.6)              · · · → Sn−i V ⊗ ∧i V′ → · · · → Sn−1 V ⊗ V′ → Sn V → Sn V′′ → 0.
+  Another fact about symmetric and exterior powers is the following ([19], Exercise 5.16). For a
+short exact sequence as (1.5) one has for each n the filtrations
+
+                                                              n
+                                                              ^
+                       n
+(1.7)                 S V = Fn ⊃ Fn−1 ⊃ . . .         and          V = F′n ⊃ F′n−1 ⊃ . . .
+
+  such that
+
+
+(1.8)                                  Fi /Fi−1 ≃ Sn−i V′ ⊗ Si V′′
+  and
+                                                      n−i
+                                                      ^            i
+                                                                   ^
+(1.9)                                  F′i /F′i−1 ≃         V′ ⊗       V′′
+
+  When either V′ or V′′ is a one-dimensional vector space, these filtrations on exterior powers of
+V degenerate into short exact sequences. If V′′ is one-dimensional, then one obtains:
+
+
+(1.10)                          0 → ∧r V′ → ∧r V → ∧r−1 V′ ⊗ V′′ → 0.
+
+  Similarly, if V′ is one-dimensional, the filtration above degenerates to give a short exact sequence:
+
+
+(1.11)                         0 → ∧r−1 V′′ ⊗ V′ → ∧r V → ∧r V′′ → 0.
+
+1.3. Differential operators ([16], [17]).
+                           TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                    7
+
+1.3.1. True differential operators. Let X be a smooth scheme over k. Consider the product X × X
+and the diagonal ∆ ⊂ X × X. Let J∆ be the sheaf of ideals of ∆.
+Definition 1.1. An element φ ∈ Endk (OX ) is called a differential operator if there exists some
+integer n ≥ 0 such that
+(1.12)                                             J∆n · φ = 0.
+                                                                                   (n)
+  One obtains a sheaf DX , the sheaf of differential operators on X. Denote J∆ the sheaf of ideals
+generated by elements an , where a ∈ J∆ . There is a filtration on the sheaf DX given by
+                                  (n)                             (n)
+(1.13)                          DX = {φ ∈ Endk (OX ) : J∆ · φ = 0}.
+  Since k has characteristic p, one checks:
+                                           (pn )
+(1.14)                                   DX        = EndOpn (OX ).
+                                                            X
+
+  Indeed, the sheaf J∆ is generated by elements a ⊗ 1 − 1 ⊗ a, where a ∈ OX , hence the sheaf
+ (pn )                          n            n
+J∆ is generated by elements ap ⊗ 1 − 1 ⊗ ap . This implies (1.15). One also checks that this
+filtration exhausts the whole DX , so one has (Theorem 1.2.4, [17]):
+                                            [
+(1.15)                                DX =      EndOpn (OX ).
+                                                             X
+                                                   n≥1
+
+  The filtration from (1.15) was called the p–filtration in loc.cit. By definition of the Frobenius
+morphism one has Hi (X, EndOpn (OX )) = Hi (X (n) , End(Fn∗ OX )). The sheaf DX contains divided
+                                 X
+
+powers of vector fields (hence the name “true”) as opposed to the sheaf of PD-differential operators
+DX that is discussed in the next section.
+1.3.2. Crystalline differential operators. The material of this subsection is taken from [10]. We
+recall, following loc.cit. the basic properties of crystalline differential operators (differential opera-
+tors without divided powers, or PD-differential operators in the terminology of Berthelot and Ogus).
+
+  Let X be a smooth variety, TX∗ the cotangent bundle, and T∗ (X) the total space of TX∗ .
+
+Definition 1.2. The sheaf DX of crystalline differential operators on X is defined as the enveloping
+algebra of the tangent Lie algebroid, i.e., for an affine open U ⊂ X the algebra D(U ) contains
+the subalgebra O of functions, has an O-submodule identified with the Lie algebra of vector fields
+V ect(U ) on U , and these subspaces generate D(U ) subject to relations ξ1 ξ2 − ξ2 ξ1 = [ξ1 , ξ2 ] ∈
+V ect(U ) for ξ1 , ξ2 ∈ V ect(U ), and ξ · f − f · ξ = ξ(f ) for ξ ∈ V ect(U ) and f ∈ O(U ).
+
+  Let us list the basic properties of the sheaf DX [10]:
+     • The sheaf of non-commutative algebras F∗ DX has a center, which is isomorphic to OT∗ (X ′ ) ,
+       the sheaf of functions on the cotangent bundle to the Frobenius twist of X. The sheaf F∗ DX
+       is finite over its center.
+     • This makes F∗ DX a coherent sheaf on T∗ (X ′ ). Thus, there exists a sheaf of algebras
+       DX on T∗ (X ′ ) such that π∗ DX = F∗ DX (by abuse of notation we denote the projection
+       T∗ (X ′ ) → X ′ by the same letter π). The sheaf DX is an Azumaya algebra over T∗ (X ′ ) of
+         rank p2dim(X) .
+                         TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                 8
+
+     • There is a filtration on the sheaf F∗ DX such that the associated graded ring gr(F∗ DX ) is
+       isomorphic to F∗ π∗ OT∗ (X) = F∗ S• TX .
+     • Let i : X ′ ֒→ T∗ (X ′ ) be the zero section embedding. Then i∗ DX splits as an Azumaya
+       algebra, the splitting bundle being F∗ OX . In other words, i∗ DX = End(F∗ OX ).
+  Finally, recall that the sheaf DX acts on OX and that this action is not faithful. It gives rise to
+a map DX → DX ; its image is the sheaf of “small differential operators” EndOp (OX ).
+                                                                                 X
+
+
+1.4. Vanishing theorems for line bundles. Let G be a connected, simply connected, semisim-
+ple algebraic group over k, B a Borel subgroup of G, and T a maximal torus. Let R(T, G) be
+the root system of G with respect to T, R+ the subset of positive roots, S ⊂ R+ the simple
+                                                       P
+roots, and h the Coxeter number of G that is equal to      mi , where mi are the coefficients of the
+highest root of G written in terms of the simple roots αi . By h·, ·i we denote the natural pairing
+X(T) × Y (T) → Z, where X(T) is the group of characters (also identified with the weight lattice)
+and Y (T) the group of one parameter subgroups of T (also identified with the coroot lattice). For
+a subset I ⊂ S let P = PI denote the associated parabolic subgroup. Recall that the group of
+characters X(P) of P can be identified with {λ ∈ X(T)|hλ, α∨ i = 0, for all α ∈ I}. In particular,
+X(B) = X(T). A weight λ ∈ X(B) is called dominant if hλ, α∨ i ≥ 0 for all α ∈ S. A dominant
+weight λ ∈ X(P) is called P-regular if hλ, α∨ i > 0 for all α ∈ / I, where P = PI is a parabolic
+subgroup. A weight λ defines a line bundle Lλ on G/B. Line bundles on G/B that correspond
+to dominant weights are ample. If a weight λ is P-regular, then the corresponding line bundle is
+ample on G/P. Finally, denote W the Weyl group of the root system R(T, G).
+
+1.4.1. Cohomology of line bundles on flag varieties. Recall first the Borel–Weil–Bott theorem in
+the characteristic zero case. For w ∈ W denote l(w) the length of w. Let χ be a weight. For an
+element w ∈ W define the dot action of w on a weight χ ∈ X(T) by the rule w · χ = w(χ + ρ) − ρ.
+If χ + ρ ∈ X+ (T) and the ground field k has characteristic zero, then the Borel–Weil–Bott theorem
+asserts that Hi (G/B, Lw·χ ) = 0 for i 6= l(w) and Hl(w) (G/B, Lw·χ ) = H0 (G/B, Lχ ). Let now the
+field k is of characteristic p > 0. Recall that the dominant bottom p–alcove is defined to be
+(1.16)                   C = {λ ∈ X(T) | 0 < hλ + ρ, α∨ i < p, ∀ α ∈ R+ },
+  and its closure
+(1.17)                   C̄ = {λ ∈ X(T) | 0 ≤ hλ + ρ, α∨ i ≤ p, ∀ α ∈ R+ }.
+  First, one has ([2], Theorem 2.3):
+
+Theorem 1.1. If χ ∈ C̄, then
+
+(1.18)                          Hi (G/B, Lχ ) = Hi+1 (G/B, Lsα ·χ ).
+
+  More generally,
+
+Theorem 1.2. ([2]) If χ ∈ C̄ and w ∈ W, then Hl(w) (G/B, Lw·χ ) = Lλ and zero otherwise. Here
+Lλ is the simple G-module with highest weight χ.
+
+Definition 1.3. A weight χ ∈ X(T) is called generic if the Borel–Weil–Bott theorem holds for
+Lχ , that is if j = l(w) is the sole degree of cohomology for which Hj (G/B, Lχ ) does not vanish.
+                           TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                9
+
+1.4.2. First cohomology group of a line bundle. Consider a simple root α ∈ S. It defines a reflection
+sα in W. One has sα · χ = sα (χ) − α. Recall Andersen’s theorem [1] on the first cohomology group
+of a line bundle on G/B. Let χ ∈ X(T) be a weight and Lχ the corresponding line bundle on
+G/B.
+
+Theorem 1.3. The group H1 (G/B, Lχ ) is non–vanishing if and only if there exist a simple root
+α such that one of the following conditions is satisfied:
+     • −p ≤ hχ, α∨ i ≤ −2 and sα · χ = sα (χ) − α is dominant.
+     • hχ, α∨ i = −apn − 1 for some a, n ∈ N with a < p and sα (χ) − α is dominant.
+     • −(a + 1)pn ≤ hχ, α∨ i ≤ −apn − 2 for some a, n ∈ N with a < p and χ + apn α is dominant.
+
+  Further, Corollary 3.2 of [1] states:
+
+Theorem 1.4. Let χ be a weight. If either hχ, α∨ i ≥ −p or hχ, α∨ i = −apn − 1 for some a, n ∈ N
+and a < p, then
+(1.19)                           Hi (G/B, Lχ ) = Hi−1 (G/B, Lsα ·χ ).
+
+1.4.3. Line bundles on the cotangent bundles of flag varieties. In this section we follow [31]. Recall
+that the prime p is a good prime for G if p is coprime to all the coefficients of the highest root of
+G written in terms of the simple roots. In particular, if G is a simple group of type A, then all
+primes are good for G; if G is either of the type B or D, then good primes are p ≥ 3; if G is of
+type G2 , then p is a good prime for G if p ≥ 6.
+
+  Recall first the Kempf vanishing theorem [18]:
+
+Theorem 1.5. Let λ ∈ X(T) be a dominant weight, and Lλ the associated line bundle on G/B.
+Then
+(1.20)                                    Hi (G/B, Lλ ) = 0
+  for i > 0.
+  The next theorem concerns with the vanishing of cohomology groups of line bundles on the total
+spaces of cotangent bundles ([31], Theorem 5):
+
+Theorem 1.6. Let T∗ (G/B) be the total space of the cotangent bundle of the flag variety G/B,
+and π : T∗ (G/B) → G/B the projection. Assume that char k is a good prime for G. Let λ ∈ X(B)
+be a weight such that hλ, α∨ i ≥ −1 for ∀α ∈ R+ . Then
+
+(1.21)                    Hi (T∗ (G/B), L(λ)) = Hi (G/B, Lλ ⊗ S• TG/B ) = 0
+for i > 0.
+In particular, one has:
+(1.22)                    Hi (T∗ (G/B), OT∗ (G/B) ) = Hi (G/B, S• TG/B ) = 0
+for i > 0.
+
+  The tangent bundle TG/B is a homogeneous bundle associated with the B-module g/b under
+the adjoint action. There is an isomorphism (g/b)∗ ≃ u of B-modules in good characteristic.
+                         TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                10
+
+The following lemma is a straightforward modification of an argument used in [31] in the proof
+of Theorem 1.6); for convenience of the reader we give the proof. To simplify the notation, we
+will drop the superscript that denotes the Frobenius twist of a scheme, and will use the absolute
+Frobenius morphism (it does not affect the cohomology groups).
+Lemma 1.1. Let λ be a weight and Lλ is the line bundle associated to λ. Then for any fixed i > 0
+one has:
+(1.23)       Hi+j (G/B, F∗ ΩjG/B ⊗ Lλ ) = 0 for all j ≥ 0 ⇒ Hi (G/B, F∗ S• TG/B ⊗ Lλ ) = 0
+
+Proof. Consider the short exact sequence of B-modules:
+(1.24)                              0 → (b/u)∗ → b∗ → u∗ → 0.
+  The B-module (b/u)∗ is trivial, hence induces a trivial bundle on G/B. The Koszul resolution
+associated to this sequence reads:
+(1.25)       · · · → ∧j (b/u)∗ ⊗ Sk−j b∗ → · · · → (b/u)∗ ⊗ Sk−1 b∗ → Sk b∗ → Sk u∗ → 0.
+  Apply F∗ to this resolution and tensor the obtained complex with Lλ . For a fixed l ≥ 0 the
+vanishing of the groups Hi (G/B, F∗ Sk b∗ ⊗ Lλ ) for all k ≥ 0 and i > l implies the vanishing of the
+group Hi (G/B, F∗ Sk u∗ ⊗ Lλ ) for all k ≥ 0 and i > l. Consider now the short exact sequence
+(1.26)                              0 → (g/b)∗ → g∗ → b∗ → 0,
+  and associated Koszul complex:
+
+(1.27)       · · · → ∧j (g/b)∗ ⊗ Sk−j g∗ → · · · → (g/b)∗ ⊗ Sk−1 g∗ → Sk g∗ → Sk b∗ → 0.
+   Again apply F∗ to this resolution and tensor the obtained complex with Lλ . The B-module
+∧ (g/b)∗ induces the bundle of j-forms ΩjG/B on G/B. Therefore, for a fixed i we have an impli-
+ j
+
+cation:
+(1.28)        Hi+j (G/B, F∗ ΩjG/B ⊗ Lλ ) = 0 for all j ≥ 0 ⇒ Hi (G/B, F∗ S• b∗ ⊗ Lλ ) = 0,
+
+  which in turn implies Hi (G/B, F∗ S• u∗ ⊗ Lλ ) = 0.                                              
+
+1.5. Frobenius splitting and F-amplitude ([4], [40]). We first recall several well-known defi-
+nitions concerning Frobenius splitting and F-regularity [40].
+
+Definition 1.4. A variety X is called Frobenius split if the natural map OX → F∗ OX is split (as
+a map of OX -modules).
+   We will need a refinement of the previous definition, which is the Frobenius splitting along a
+divisor. Let D be an effective Cartier divisor, and s be a section of OX (D) vanishing precisely
+along D. Consider the map OX → OX (D) sending 1 → s. This induces a map of OX -modules
+(1.29)                              OX → F∗ OX → F∗ OX (D),
+   where the first arrow is the Frobenius map and the second arrow is (the pushforward of ) the map
+1 → s. Denote by 1 s the element s considered as an element of F∗ OX (D). The variety X is said
+to be Frobenius D-split if this composition map splits, that is, if there is a map F∗ OX (D) → OX
+sending 1 s → 1.
+                          TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                  11
+
+   There is a stronger notion of F-regular varieties. One of the equivalent formulations is that X
+is F-regular if it is stably Frobenius split along every effective Cartier divisor ([40], Theorem 3.10).
+In loc.cit. it is also proved that smooth Fano varieties are F-regular (for p ≫ 0).
+
+Definition 1.5. The F-amplitude φ(E) of a coherent sheaf E is the smallest integer l such that,
+for any locally free sheaf F, there exists an integer N such that Hi (X, F∗m (E) ⊗ F) = 0 for i > l
+and m > N .
+  A sheaf E is called F-ample if its F-amplitude φ(E) is equal to zero.
+
+Proposition 1.2. ([4], Proposition 8.1) Let X be a Frobenius split variety, and let G be a coherent
+sheaf on X. Then
+    (i) Hi (X, G) = 0 for i > φ(G).
+   (ii) If G is locally free, then Hi (X, G ⊗ ωX ) = 0 for i > φ(G).
+  For convenience of the reader let us give the proof.
+
+Proof. (i): For any m ≥ 0 one has embeddings of cohomology groups:
+
+(1.30)                                 Hk (X, G) ֒→ Hk (X, F∗m G)
+By definition of the F-amplitude the right-hand side group is equal to zero for k > φ(G) and m
+large enough, hence the statement of (i).
+
+(ii): If G is locally free, then by Serre duality one has:
+
+(1.31)                              Hl (X, G ⊗ ωX ) = Hn−l (X, G ∗ )∗
+Taking the dual of (1.30) for G ∗ and k = n − l, for any m we get a surjection
+
+(1.32)                             Hn−l (X, F∗m G ∗ )∗ ։ Hn−l (X, G ∗ )∗
+Applying again Serre duality to the right-hand side group in (1.32) and taking into account (1.31)
+we get a surjection
+
+(1.33)                           Hl (X, F∗m G ⊗ ωX ) ։ Hl (X, G ⊗ ωX )
+By definition of the F-amplitude the left-hand side group is equal to zero for l > φ(G) and m large
+enough, hence the statement of (ii).
+                                                                                                 
+  Assume X is Frobenius split.
+                                −p      m
+Proposition 1.3. Let l = φ(Fm∗ ωX  ). Then Extk (Fm∗ OX , Fm∗ OX ) = 0 for k > l.
+
+Proof. Recall that according to (2.1) one has
+                                                                        1−p    m
+(1.34)                  ExtkX (Fm∗ OX , Fm∗ OX ) = Hk (X, F∗m Fm∗ OX ⊗ ωX   )
+                                           1−p      m                                −p         m
+                                                                −1
+  The isomorphism of sheaves F∗m Fm∗ OX ⊗ ωX   = F∗m (Fm∗ OX ⊗ ωX  ) ⊗ ωX = F∗m Fm∗ ωX  ⊗ ωX
+implies
+                                                                   −p      m
+(1.35)                  ExtkX (Fm∗ OX , Fm∗ OX ) = Hk (X, F∗m Fm∗ ωX  ⊗ ωX )
+                           TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                12
+
+  Note that for a coherent sheaf E on X and n ≥ 1 one has φ(F∗n E) = φ(E). Indeed, denote
+φn = φ(F∗n E). If k > φn and F is a coherent sheaf, then, by definition, for sufficiently large l one
+has Hk (X, F∗l F∗n E ⊗ F) = Hk (X, F∗l+n E ⊗ F) = 0. Thus, φn ≤ φ. The inverse inequality is similar.
+                                    −p          m −p             m
+Now by Lemma 1.2 for k > φ(F∗m Fm∗ ωX  ) = φ(Fm∗ ωX  ) the right-hand side in (1.35) is equal
+to zero, hence the statement.
+                                                                                           
+                           −p   m
+  In particular, if φ(Fm∗ ωX                  −1
+                              ) = φ(Fm∗ OX ⊗ ωX  ) = 0, then ExtkX (Fm∗ OX , Fm∗ OX ) = 0 for
+                                                                                     −1
+k > 0. In general, the F–ampleness is too strong a property for the bundle Fm∗ OX ⊗ ωX  (for
+                                             −1
+example, the F-amplitude of Fm∗ OX ⊗ ωX         is zero in the simplest example of Pn and greater than
+zero already in the case of 3-dimensional quadrics Q3 , while higher Ext-groups from (1.35) vanish
+in this case [35], [38]). However, if the variety has additional properties, apart from being Frobenius
+split (e.g., being a toric variety), then one can derive some vanishing statements from Proposition
+1.3 (see Section 4).
+
+1.6. Derived categories of coherent sheaves ([34]). In this section we recall some facts about
+semiorthogonal decompositions in derived categories of coherent sheaves and tilting equivalences.
+We refer the reader to loc.cit. for the definition of semiorthogonal decompositions in derived
+categories.
+1.6.1. Semiorthogonal decompositions. Let S be a smooth scheme, and E a vector bundle of rank n
+over S. Denote X = PS (E) the projectivization of the bundle E. Let π : X → S be the projection,
+and Oπ (−1) the relative invertible sheaf on X.
+
+Theorem 1.7. The category Db (X) admits a semiorthogonal decomposition:
+
+(1.36)       Db (X) = hπ ∗ Db (S) ⊗ Oπ (−n + 1), π ∗ Db (S) ⊗ Oπ (−n + 2), . . . , π ∗ Db (S)i.
+
+  Further, we need a particular case of another Orlov’s theorem (loc.cit.) Consider a smooth
+scheme X and a closed smooth subscheme i : Y ⊂ X of codimension two. Let X̃ be the blowup of
+X along Y . There is a cartesian square:
+
+
+                                                     j
+                                                            /
+                                           Ỹ                   X̃
+
+                                                p                π
+
+                                                    i       
+                                           Y                /X
+
+
+  Here Ỹ is the exceptional divisor. If NY /X is normal bundle to Y in X, then the projection p
+is the projectivization of the bundle NY /X . Denote Op (−1) be the relative invertible sheaf with
+respect to p.
+
+Theorem 1.8. The category Db (X̃) admits a semiorthogonal decomposition:
+
+(1.37)                      Db (X̃) = hj∗ (p∗ Db (X) ⊗ Op (−1)), π ∗ Db (X)i.
+                          TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                13
+
+1.6.2. Tilting equivalences.
+Definition 1.6. A coherent sheaf E on a smooth variety X over an algebraically closed field k is
+called a tilting generator of the bounded derived category D b (X) of coherent sheaves on X if the
+following holds:
+   (1) The sheaf E is a tilting object in D b (X), that is, for any i ≥ 1 one has Exti (E, E) = 0.
+   (2) The sheaf E generates the derived category D − (X) of complexes bounded from above, that
+       is, if for some object F ∈ D − (X) one has RHom• (F, E) = 0, then F = 0.
+
+  Tilting generators are a tool to construct derived equivalences. One has:
+
+Lemma 1.2. ([26], Lemma 1.2) Let X be a smooth scheme, E a tilting generator of the derived
+category D b (X), and denote R = End(E). Then the algebra R is left-Noetherian, and the corre-
+spondence F 7→ RHom• (E, F) extends to an equivalence
+
+(1.38)                                D b (X) → D b (R − modfg )
+
+between the bounded derived category D b (X) of coherent sheaves on X and the bounded derived
+category D b (R − modfg ) of finitely generated left R-modules.
+
+  One can drop the condition (2) in Definition 1.6 and only require the vanishing of groups
+Exti (E, E) = 0 for i > 0. Lemma 1.2 claims in this case that there is a full faithful embed-
+ding of the category D b (R-modfg ) into D b (X). If E is such a bundle, then we will call it partial
+tilting. The goal of this paper is to study when the bundle F∗ OX gives a (partial) tilting bundle
+on X.
+    Clearly, given a pair of smooth varieties X and Y such that both F∗ OX and F∗ OY are (partial)
+tiltng bundles, the bundle F∗ OX×Y is also a (partial) tilting bundle on X × Y . Indeed, OX×Y =
+OX ⊠k OY . Therefore F∗ OX×Y = F∗ OX ⊠k F∗ OY . Hence,
+
+(1.39)   Exti (F∗ OX×Y , F∗ OX×Y ) = Hi (X × Y, ((F∗ OX )∨ ⊗ F∗ OX ) ⊠k ((F∗ OY )∨ ⊗ F∗ OY )) = 0
+
+  for i > 0 by the Künneth formula. If both F∗ OX and F∗ OY are generators in Db (X) and Db (Y ),
+respectively, then F∗ OX ⊠k F∗ OY is a generator in Db (X × Y ). This is a particular case of Lemma
+3.4.1 in [12].
+
+1.7. Derived localization theorem ([10]). We need to recall the derived Beilinson–Bernstein
+localization theorem ([10]). Let G be a semisimple algebraic group over k, G/B the flag variety, and
+U (g) the universal enveloping algebra of the corresponding Lie algebra. The center of U (g) contains
+the “Harish–Chandra part” ZHC = U (g)G . Denote U (g)0 the central reduction U (g) ⊗ZHC k, where
+k is the trivial g-module. Consider the category DG/B -mod of coherent DG/B -modules and the
+category U (g)0 -mod of finitely generated modules over U (g)0 . The derived localization theorem
+(Theorem 3.2, [10]) states:
+
+Theorem 1.9. Let char k = p > h, where h is the Coxeter number of the group G. Then there is
+an equivalence of derived categories:
+
+(1.40)                         Db (DG/B − mod) ≃ Db (U (g)0 − mod),
+                          TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                   14
+
+1.8. Frobenius descent. Let E be an OX -module equipped with an integrable connection ∇,
+and let U ⊂ X be an open subset with local coordinates t1 , . . . , td . Let ∂1 , . . . , ∂d be the local
+basis of derivations that is dual to the basis (dti ) of Ω1X . The connection ∇ is said to have zero
+p-curvature over U if and only if for any local section s of E and any i one has ∂ip s = 0. For
+any OX ′ -module E the Frobenius pullback F∗ E is equipped with a canonical integrable connection
+with zero p-curvature. The Cartier descent theorem (Theorem 5.1, [29]) states that the functor F∗
+induces an equivalence between the category of OX ′ -modules and that of OX -modules equipped
+with an integrable connection with zero p-curvature.
+   On the other hand, if an OX -module E is equipped with an integrable connection with zero
+p-curvature, then it has a structure of left DX -module. Given the Cartier descent theorem, we see
+that the Frobenius pullback F∗ E of a coherent sheaf E on X ′ is a left DX -module.
+
+  There are also “unbounded” versions of Theorem 1.9, the bounded categories in (1.40) being
+replaced by categories unbounded from above or below (see Remark 2 on p. 18 of [10]). Thus
+extended, Theorem 1.9 implies:
+
+Lemma 1.3. Let G be a semisimple algebraic group over k, and X = G/B the flag variety. Let
+char k = p > h, where h is the Coxeter number of the group G. Then the bundle F∗ OX satisfies
+the condition (2) of Definition 1.6.
+
+Proof. We need to show that for an object E ∈ D − (X ′ ) the equality RHom• (E, F∗ OX ) = 0
+implies E = 0. By adjunction we get:
+(1.41)                                    H• (X, (F∗ E)∨ ) = 0.
+  On the other hand,
+                     (F∗ E)∨ = RHomOX (F∗ E, OX ) = RHomOX (F∗ E, F∗ OX ′ ) =
+(1.42)                             = F∗ RHomOX ′ (E, OX ′ ) = F∗ E ∨ .
+
+   By the Cartier descent, the object F∗ E ∨ is an object of the category D− (DX −mod). Now F∗ E ∨
+is annihilated by the functor RΓ. Under our assumptions on p, this functor is an equivalence of
+categories by Theorem 1.9. Hence, F∗ E ∨ is quasiisomorphic to zero, and therefore so are E ∨ and
+E.                                                                                              
+Corollary 1.1. Let P be a parabolic subgroup of G, and let p > h. Then the bundle F∗ OG/P is a
+generator in Db (G/P).
+
+Proof. Denote Y = G/P, and let π : X = G/B → Y be the projection. As before, one has to
+show that for any object E ∈ D− (Y ′ ) the equality RHom• (E, F∗ OY ) = 0 implies E = 0. Notice
+that R• π∗ OX = OY . The condition RHom• (E, F∗ OY ) = 0 then translates into:
+(1.43)         RHom• (E, F∗ OY ) = RHom• (E, F∗ R• π∗ OX ) = RHom• (E, R• π∗ F∗ OX ) = 0.
+  By adjunction we get:
+(1.44)                                 RHom• (π ∗ E, F∗ OX ) = 0.
+
+  Lemma 1.3 then implies that the object π ∗ E = 0 in D− (X ′ ). Applying to it the functor π∗ and
+using the projection formula, we get R• π∗ π ∗ E = E ⊗ R• π∗ OX ′ = E, hence E = 0, q.e.d.       
+                          TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                15
+
+   At the end of this section, let us give the simplest example. Consider the projective space Pn . It
+is an old fact going back to [20] that the Frobenius pushforward of a line bundle on Pn decomposes
+into the direct sum of line bundles. The set of line bundles constituting the decomposition of F∗ OPn
+is easily seen to belong to OPn , OPn (−1), . . . , OPn (−n). Using that cohomology of line bundles on
+Pn can at most be non-zero in one degree, we see that Exti (F∗ OPn , F∗ OPn ) = 0 for i > 0. Further,
+if p > n + 1 (the Coxeter number of the root system of type An ), then Corollary 1.1 states that
+F∗ OPn is a generator in Db (Pn ). It follows that every line bundle OPn (−i) for 0 ≤ i ≤ −n comes in
+the decomposition of F∗ OPn with a non-zero multiplicity. Indeed, if a line bundle was absent for
+some i, then F∗ OPn would not be a generator. Hence, F∗ OPn is a tilting bundle on Pn if p > n + 1,
+and one recovers Beilinson’s full exceptional collection [6].
+
+                                             2. A few lemmas
+2.1. Ext-groups. Recall that for a variety X the n-th Frobenius twist of X is denoted X (n) . One
+has a morphism of k-schemes Fn : X → X (n) .
+
+  Let π : Y → X (n) be an arbitrary morphism. Consider the cartesian square:
+
+                                                         p2
+                                                                    /Y
+                                             Ỹ
+
+                                                  p1                         π
+
+                                                        Fn
+                                                                         
+                                                                /
+                                             X                      X (n)
+
+
+Lemma 2.1. The fibered product Ỹ is isomorphic to the left uppermost corner in the cartesian
+square:
+
+
+                                                                     /
+                                    Ỹ                                       ∆(n)
+
+                                         i                                       i∆(n)
+
+
+                                                      Fn ×π
+                                                                       
+                                 X ×Y                          / X (n) × X (n)
+
+
+
+   where ∆(n) is the diagonal in X (n) × X (n) . If π is flat, then one has an isomorphism of sheaves
+i∗ OỸ = (Fn × π)∗ (i∆(n) ∗ O∆(n) ).
+
+Proof. The isomorphism of two fibered products follows from the definition of fibered product.
+The isomorphism of sheaves follows from flatness of the Frobenius morphism and from flat base
+change.                                                                                     
+                             i
+Definition 2.1. Let Y (n) ֒→ X (n) be a closed subscheme. The fibered product Y (n) ×X (n) X as
+defined in the diagram:
+                          TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                      16
+
+
+                                    Y ′ ×X (n) X                                / Y (n)
+
+
+                                                                                    i
+
+                                                                                  
+                                                                Fn              / X (n)
+                                         X
+
+
+  is called the n-th Frobenius neighbourhood of the subscheme Y (n) in X.
+  Consider the cartesian square:
+
+                                                           π2
+                                         X̃                              /X
+
+
+                                                  π1                           Fn
+
+                                                          Fn
+                                                                           
+                                                                     /
+                                         X                               X (n)
+
+
+Lemma 2.2. The fibered product X̃ is isomorphic to the n-th Frobenius neighbourhood of the
+diagonal ∆(n) ⊂ X (n) × X (n) .
+Proof. Apply Lemma 2.1 to Y = X and π = Fn .                                                              
+                                                                                     1−p              n
+  Recall that a right adjoint functor Fn! (?) to Fn∗ (?) is isomorphic to Fn∗ (?) ⊗ ωX   . We get:
+
+                           ExtkX (Fn∗ OX , Fn∗ OX ) = Extk (OX , Fn! Fn∗ OX ) =
+                                              1−p          n               1−p                    n
+(2.1)              = Extk (OX , Fn∗ Fn∗ OX ⊗ ωX   ) = Hk (X, Fn∗ Fn∗ OX ⊗ ωX   ).
+
+Lemma 2.3. There is an isomorphism of cohomology groups:
+                                                          1−p                   n
+                                     Hk (X, Fn∗ Fn∗ OX ⊗ ωX   )=
+                                                                   1−p                    n
+(2.2)                = Hk (X × X, (Fn × Fn )∗ (i∆(n) ∗ O∆(n) ) ⊗ (ωX   ⊠ OX )).
+
+Proof. This lemma was proved in [35] (Lemma 2.3) for n = 1. For convenience of the reader,
+let us repeat the proof. Consider the above cartesian square. By flat base change one gets an
+isomorphism of functors, the Frobenius morphism Fn being flat:
+(2.3)                                             Fn∗ Fn∗ = π1∗ π2 ∗ .
+  Note that all the functors Fn∗ , Fn∗ , π1∗ , π2 ∗ are exact, the Frobenius morphism Fn being affine.
+The isomorphism (2.3) implies an isomorphism of cohomology groups
+                                           1−p         n                 1−p                  n
+(2.4)                 Hk (X, Fn∗ Fn∗ OX ⊗ ωX   ) = Hk (X, π1∗ π2 ∗ OX ⊗ ωX   ).
+
+  By projection formula the right-hand side group in (2.4) is isomorphic to Hk (X̃, π2 ∗ OX ⊗
+        n
+       1−p
+π1 ∗ ω X   ). Let p1 and p2 be the projections of X × X onto the first and the second compo-
+nent respectively, and let ĩ be the embedding X̃ ֒→ X × X. One sees that π1 = p1 ◦ ĩ, π2 = p2 ◦ ĩ.
+                          TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                 17
+
+Hence an isomorphism of sheaves
+                                   1−p n                    1−p     n     1−p      n
+(2.5)              π2 ∗ OX ⊗ π1 ∗ ωX   = ĩ∗ (p∗2 OX ⊗ p∗1 ωX   ) = ĩ∗ (ωX   ⊠ OX ).
+  From these isomorphisms and from the projection formula one gets
+                                              1−p  n                1−p   n
+                      Hk (X̃, π2 ∗ OX ⊗ π1 ∗ ωX   ) = Hk (X̃, ĩ∗ (ωX   ⊠ OX )) =
+                                                         1−p        n
+(2.6)                           = Hk (X × X, ĩ∗ OX̃ ⊗ (ωX   ⊠ OX )).
+
+   By Lemma 2.2 the subscheme X̃ is isomorphic to the n-th Frobenius neighbourhood of the
+diagonal ∆(n) in X n × X n ; thus
+
+
+(2.7)                              ĩ∗ OX̃ = (Fn × Fn )∗ (i∆(n) ∗ O∆(n) ).
+  Applying Lemma 2.1 to π = Fn finishes the proof.                                                   
+Corollary 2.1. Let E1 and E2 be two vector bundles on X. There is an isomorphism of cohomology
+groups:
+
+                            Extk (F∗ E1 , F∗ E2 ) = Hk (X, Fn! Fn∗ (E2 ) ⊗ E1∗ ) =
+                                                                      1−p      n
+                   = Hk (X × X, (Fn × Fn )∗ (i∆(n) ∗ O∆n ) ⊗ ((E1∗ ⊗ ωX   ) ⊠ E2 )) =
+                                                                            1−p            n
+(2.8)               = Hk (X × X, (Fn × Fn )∗ (i∆(n) ∗ O∆n ) ⊗ (E2 ⊠ (E1∗ ⊗ ωX   )).
+  In particular,
+                                                           1−p      n
+                                      Hk (X, Fn∗ Fn∗ OX ⊗ ωX   )=
+                                                                                       n
+(2.9)                 = Hk (X × X, (Fn × Fn )∗ (i∆(n) ∗ O∆n ) ⊗ (OX ⊠ ωX 1−p )).
+
+Proof. Flat base change implies an isomorphism of functors
+(2.10)                                       Fn∗ Fn∗ = π2∗ π1 ∗ .
+  Repeating verbatim the proof of Lemma 2.3 one gets the statement.                                  
+
+2.2. P1 - bundles. Assume given a smooth variety S and a locally free sheaf E of rank 2 on S.
+Let X = PS (E) be the projectivization of the bundle E and π : X → S the projection. Denote
+Oπ (−1) the relative invertible sheaf such that R• π∗ Oπ (1) = E ∗ .
+Lemma 2.4. For any n ≥ 1 there is a short exact sequence of vector bundles on X:
+                                                       n
+(2.11)        0 → π ∗ Fn∗ OS → Fn∗ OX → π ∗ (Fn∗ (Dp −2 E ⊗ det E) ⊗ det E ∗ ) ⊗ Oπ (−1) → 0.
+
+Proof. By Theorem 1.7, the category Db (X) has a semiorthogonal decomposition:
+
+(2.12)                                     Db (X) = hD−1 , D0 i,
+
+  where Di for i = 0, −1 is a full subcategory of Db (X) that consists of objects π ∗ (F) ⊗ Oπ (i), for
+F ∈ Db (S). Decomposition (2.12) means that for any object A ∈ Db (X) there is a distinguished
+triangle:
+
+(2.13)             · · · → π ∗ R· π∗ A → A → π ∗ (Ã) ⊗ Oπ (−1) → π ∗ R· π∗ A[1] → . . . .
+                           TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                    18
+
+
+  The object Ã can be found by tensoring the triangle (2.13) with Oπ (−1) and applying the functor
+R• π                                        •
+   ∗ to the obtained triangle. Given that R π∗ Oπ (−1) = 0, we get an isomorphism:
+
+(2.14)                         R• π∗ (A ⊗ Oπ (−1)) ≃ Ã ⊗ R• π∗ Oπ (−2).
+  One has R• π∗ Oπ (−2) = det E[−1]. Tensoring both sides of the isomorphism (2.14) with det E ∗ ,
+we get:
+(2.15)                           Ã = R• π∗ (A ⊗ Oπ (−1)) ⊗ det E ∗ [1].
+  Let now A be the vector bundle Fn∗ OX . The triangle (2.13) becomes in this case:
+(2.16)       · · · → π ∗ R• π∗ Fn∗ OX → Fn∗ OX → π ∗ (Ã) ⊗ Oπ (−1) → π ∗ R• π∗ Fn∗ OX [1] → . . .   .
+  where Ã = R• π∗ (F∗ OX ⊗ Oπ (−1)) ⊗ det E ∗ [1]. Recall that for a coherent sheaf F on X one has
+an isomorphism Ri π∗ Fn∗ F = Fn∗ Ri π∗ F (see the remark after Proposition 1.1). Therefore,
+(2.17)                            R• π∗ Fn∗ OX = Fn∗ R• π∗ OX = Fn∗ OS .
+  On the other hand, by the projection formula one has R• π∗ (Fn∗ OX ⊗Oπ (−1)) = R• π∗ (Fn∗ Oπ (−pn ))
+= Fn∗ R• π∗ Oπ (−pn ). The relative Serre duality for π gives:
+                                                       n
+(2.18)                          R• π∗ Oπ (−pn ) = Dp −2 E ⊗ det E[−1].
+                                    n
+  Let Ẽ be the vector bundle Dp −2 E ⊗ det E. Putting these isomorphisms together we see that
+the triangle (2.16) can be rewritten as follows:
+                                                                                   [1]
+(2.19)            · · · → π ∗ Fn∗ OS → Fn∗ OX → π ∗ (Fn∗ Ẽ ⊗ det E ∗ ) ⊗ Oπ (−1) → . . . .
+  Therefore, the above distinguished triangle is in fact a short exact sequence of vector bundles
+on X:
+(2.20)               0 → π ∗ Fn∗ OS → Fn∗ OX → π ∗ (Fn∗ Ẽ ⊗ det E ∗ ) ⊗ Oπ (−1) → 0.
+                                                                                                         
+Remark 2.1. Using Corollary 2.1 and Lemma 2.4, in [38] we prove the D-affinity of the flag variety
+in type B2 .
+  In the similar vein, let us prove yet another statement that we will use in the next section:
+Proposition 2.1. Let E be a rank two vector bundle over a smooth base S, and π : P(E) → S the
+projection. Then one has the short exact sequence on S:
+                                            n               n           n
+(2.21)                    0 → det E ∗⊗p → Fn∗ E ∗ ⊗ Sp E ∗ → S2p E ∗ → 0.
+Proof. Let Oπ (1) be the relative invertible sheaf. Consider the relative Euler sequence:
+(2.22)                      0 → Oπ (−1) → π ∗ E → Oπ (1) ⊗ π ∗ det E → 0.
+  Apply Fn∗ to it:
+                                                                              n
+(2.23)                 0 → Oπ (−pn ) → π ∗ Fn∗ E → Oπ (pn ) ⊗ π ∗ det E ⊗p → 0.
+                                                                n
+   Tensoring the above sequence with Oπ (pn )⊗π ∗ det E ⊗−p and using the isomorphism E ⊗det E =
+ ∗
+E , we get:
+                                        n
+(2.24)                0 → π ∗ det E ∗ ⊗p → π ∗ Fn∗ E ∗ ⊗ Oπ (pn ) → Oπ (2pn ) → 0.
+                           TILTING BUNDLES VIA THE FROBENIUS MORPHISM                            19
+
+  Finally, applying R• π∗ and using the projection formula, we get the statement.
+                                                                                                 
+Remark 2.2. Tensoring the short exact sequence (2.20) with Oπ (1) and applying the direct image
+R· π∗ to this sequence, we get:
+(2.25)         0 → F∗ OS ⊗ R· π∗ Oπ (1) → R· π∗ (F∗ OX ⊗ Oπ (1)) → F∗ (Ẽ) ⊗ det (E ∗ ) → 0
+  or, rather
+(2.26)                                                      ˜ ⊗ det (E ∗ ) → 0.
+                          0 → F∗ OS ⊗ E ∗ → F∗ Sp E ∗ → F∗ (E)
+  Tensoring this sequence with det (E), we get:
+
+(2.27)                            0 → F∗ OS ⊗ E → F∗ Sp E → F∗ E˜ → 0.
+  For a rank two vector bundle there is a well-known short exact sequence (cf. [35]):
+
+(2.28)                                  0 → F∗ E → Sp E → Ẽ → 0,
+   and we see that the sequence (2.27) is obtained by applying the functor F∗ to the sequence
+(2.28).
+Remark 2.3. Lemma 2.4 can be generalized for projective bundles of arbitrary rank. If E is a
+vector bundle of rank n over a scheme S and X = P(E) is the projective bundle, then there is a
+filtration on the bundle F∗ OX with associated graded factors being of the form π ∗ Fi ⊗ Oπ (−i),
+where Fi are some vector bundles over S, and 0 ≤ i ≤ n − 1. Let us work out an example of a
+vector bundle of rank 3.
+Lemma 2.5. Let E be a rank 3 vector bundle over a scheme S, and X = P(E) the projective
+bundle. Then the bundle Fn∗ OX has a two-step filtration with associated graded factors being:
+(2.29)                 π ∗ Fn∗ OS , π ∗ E1 ⊗ Oπ (−1), π ∗ (Fn∗ E2 ⊗ det E ∗ ) ⊗ Oπ (−2),
+                                                                          n                 n
+  where E1 is the cokernel of the embedding Fn∗ OS ⊗ E ∗ → Fn∗ Sp E ∗ and E2 = Dp −3 E ⊗ detE.
+
+Proof. Theorem 1.7 states that the category Db (X) has a semiorthogonal decomposition of three
+pieces:
+(2.30)               Db (X) = hπ ∗ Db (S) ⊗ Oπ (−2), π ∗ Db (S) ⊗ Oπ (−1), π ∗ Db (S)i.
+  This decomposition produces a distinguished triangle:
+                                                                    [1]
+(2.31)                           · · · → π ∗ Fn∗ OS → Fn∗ OX → A → . . .            ,
+
+  where A is an object of Db (X) that, in turn, fits into a distinguished triangle:
+                                                                              [1]
+(2.32)                    . . . π ∗ G ⊗ Oπ (−1) → A → π ∗ F ⊗ Oπ (−2) → . . .           .
+
+  Here G and F are objects of Db (X). To find G, tensor the triangle (2.32) with Oπ (1) and apply
+the functor R• π∗ . We get G = R• (A ⊗ Oπ (1)). The latter can be found from the triangle (2.31).
+Tensoring it with Oπ (1) and then applying R• π∗ , and taking sheaf cohomology of the obtained
+triangle in Db (S), we obtain a short exact sequence on S:
+                                                             n
+(2.33)                           0 → Fn∗ OS ⊗ E ∗ → Fn∗ Sp E ∗ → G → 0,
+                          TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                     20
+
+   where the first map is obtained by applying Fn∗ to the natural embedding of vector bundles
+            n
+Fn∗ E ∗ → Sp E ∗ .
+   To find F, tensor the triangle (2.32) with Oπ (−1) and apply the functor R• π∗ . We obtain an
+isomorphism:
+(2.34)                          R• π∗ (A ⊗ Oπ (−1)) = F ⊗ R• π∗ Oπ (−3).
+  Now R• π∗ Oπ (−3) = det E[−2]. Tensoring the triangle (2.31) with Oπ (−1) and applying R• π∗ ,
+we obtain an isomorphism:
+(2.35)   R• π∗ (A ⊗ Oπ (−1)) = R• π∗ (Fn∗ OX ⊗ Oπ (−1)) = R• π∗ (Fn∗ Oπ (−pn )) = Fn∗ R• π∗ Oπ (−pn ),
+                            n
+  and R• π∗ Oπ (−pn ) = Dp −3 E ⊗ detE[−2] by the relative Serre duality. Hence,
+                                                     n
+(2.36)                              F = Fn∗ (Dp −3 E ⊗ detE) ⊗ detE ∗ .
+This proves the statement.                                                                               
+2.3. Blowups of surfaces. Let X be a smooth variety and Y its smooth subvariety of codimension
+two. Consider the blow-up of Y in X. Recall notations from Subsection 1.6.1: there is a cartesian
+square:
+
+
+                                                         j
+                                                             /
+                                            Ỹ                   X̃
+
+                                                 p                π
+
+                                                        i    
+                                            Y                /X
+
+
+
+Here Ỹ is the exceptional divisor. If NY /X is normal bundle to Y in X, then the projection p is
+the projectivization of the bundle NY /X . Let Op (−1) be the relative invertible sheaf.
+
+Lemma 2.6. There is a short exact sequence:
+(2.37)                   0 → π ∗ F∗ OX → F∗ OX̃ → j∗ (Op (−1) ⊗ p∗ E) → 0.
+
+Here E is a coherent sheaf on Y which fits into a short exact sequence:
+
+(2.38)                          0 → E → i∗ π∗ F∗ OX̃ → R0 p∗ j ∗ F∗ OX̃ → 0.
+
+Proof. By Theorem 1.8, the category Db (X̃) admits a semiorthogonal decomposition:
+
+(2.39)                      Db (X̃) = hj∗ (p∗ Db (X) ⊗ Op (−1)), π ∗ Db (X)i.
+This means that there is a distinguished triangle:
+                                                                               [1]
+(2.40)              · · · → π ∗ R• π∗ F∗ OX → F∗ OX̃ → j∗ (Op (−1) ⊗ p∗ E) → . . .   .
+
+Consider the canonical morphism π ∗ R• π∗ F∗ OX̃ → F∗ OX̃ . One has:
+
+(2.41)                      R• π∗ F∗ OX̃ = F∗ R• π∗ OX̃ = F∗ π∗ OX̃ = F∗ OX .
+                            TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                     21
+
+Indeed, R• π∗ OX̃ = OX . The morphism π ∗ F∗ OX → F∗ OX̃ is an injective map of coherent sheaves
+at the generic point of X̃. Therefore it is an embedding of coherent sheaves, the sheaves π ∗ F∗ OX
+and F∗ OX̃ being locally free.
+   Taking sheaf cohomology H• of the sequence (2.40) we see that the object p∗ E has cohomology
+only in degree zero, hence E is a coherent sheaf and the sequence (2.40) in fact becomes a short
+exact sequence (2.37). To find the sheaf E let us apply the functor j ∗ to the sequence (2.37):
+
+(2.42)         0 → L1 j ∗ j∗ (Op (−1) ⊗ p∗ E) → j ∗ π ∗ F∗ OX → j ∗ F∗ OX̃ → Op (−1) ⊗ p∗ E → 0.
+
+Recall that the normal bundle NỸ /X̃ to Ỹ in X̃ is isomorphic to OỸ (Ỹ ) = Op (−1). Hence, the
+sheaf L1 j ∗ j∗ (Op (−1) ⊗ p∗ E) is isomorphic to Op (−1) ⊗ p∗ E ⊗ OỸ (−Ỹ ) = p∗ E, and the sequence
+(2.42) becomes
+(2.43)                0 → p∗ E → j ∗ π ∗ F∗ OX → j ∗ F∗ OX̃ → Op (−1) ⊗ p∗ E → 0.
+Applying now to the sequence (2.43) the functor R• p∗ and taking into account that R• p∗ Op (−1) = 0
+we get a short exact sequence
+(2.44)                      0 → E → R0 p∗ j ∗ π ∗ F∗ OX → R0 p∗ j ∗ F∗ OX̃ → 0.
+
+Now R0 p∗ j ∗ π ∗ F∗ OX = R0 p∗ p∗ i∗ F∗ OX = i∗ F∗ OX = i∗ π∗ F∗ OX̃ , and the sequence (2.38) follows.   
+
+   Consider a particular case when X is a smooth surface and Y is a point y ∈ X. Let X̃ be the
+blown-up surface and l be the exceptional divisor, l = P1 .
+Corollary 2.2. There is a short exact sequence:
+                                                                       p(p−1)
+(2.45)                      0 → π ∗ F∗ OX → F∗ OX̃ → j∗ Ol (−1)⊕          2     → 0.
+
+Proof. The category Db (y) is equivalent to Db (Vect − k), since y is a point. Hence, we just need to
+compute the multiplicity of the sheaf j∗ Ol (−1) in the sequence (2.45) or the rank of vector space
+E. This multiplicity is equal to the corank of the morphism of sheaves π ∗ F∗ OX → F∗ OX̃ at the
+point y.
+
+Proposition 2.2. The corank is equal to p(p−1)
+                                           2   .
+
+Proof. Choose the local coordinates x, y on X̃. Then x, xy are the local coordinates on X. The
+stalk of the sheaf π ∗ F∗ OX at y is then k[x, y]/(xp , (xy)p ) whereas the stalk of the sheaf F∗ OX̃ at
+y is k[x, y]/(xp , y p ). We see now that the cokernel of the map k[x, y]/(xp , (xy)p ) → k[x, y]/(xp , y p )
+consists of monomials xa y b such that 0 ≤ a < b < p, hence the statement.                                 
+  Corollary 2.2 is proven.                                                                                 
+
+2.4. Cohomology of the Frobenius neighborhoods. Let X be a smooth variety over k. To
+compute the cohomology groups Hi (X ′ , End(F∗ OX )) we will use the properties of sheaves DX from
+Section 1.3.2. Keeping the previous notation, we get:
+                    Hj (X ′ , End(F∗ OX )) = Hj (X ′ , i∗ DX ) = Hj (T∗ (X ′ ), i∗ i∗ DX ) =
+(2.46)                                  = Hj (T∗ (X ′ ), DX ⊗i∗ OX ′ ),
+                            TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                          22
+
+  the last isomorphism in (2.46) follows from the projection formula.                        Recall the projection
+         ′     ′
+π : T∗ (X ) → X .   Consider the bundle π ∗ TX∗ ′ .         There is a tautological section s of this bundle
+                                                        ′
+such that the zero locus of s coincides with X . Hence, one obtains the Koszul resolution:
+                             k
+                             ^                   k−1
+                                                 ^
+(2.47)         0 → ··· →         (π ∗ TX ′ ) →      (π ∗ TX ′ ) → · · · → OT∗ (X ′ ) → i∗ OX ′ → 0.
+
+   Tensor the resolution (2.47) with the sheaf DX . The rightmost cohomology group in (2.46) can
+be computed via the above Koszul resolution.
+
+                                        For any j ≥ 0, if Hj (T∗ (X), F∗ k (π ∗ TX ′ )) = 0, then
+                                                                               V
+Lemma 2.7.         Fix k ≥ 0.
+Hj (T∗ (X ′ ), DX ⊗ k (π ∗ TX ′ )) = 0.
+                   V
+
+Proof. Denote C k the sheaf DX ⊗ k (π ∗ TX ′ ). Take the direct image of C k with respect to π. Using
+                                       V
+
+the projection formula we get:
+                     R• π∗ C k = R• π∗ (DX ⊗ k (π ∗ TX ′ )) = π∗ (DX ⊗ k (π ∗ TX ′ ))
+                                              V                       V
+
+                                           = F∗ DX ⊗ k (TX ′ ),
+                                                     V
+(2.48)
+  the morphism π being affine. Hence,
+                                             k
+                                             ^                               k
+                                                                             ^
+                       j     ∗    ′                 ∗            j   ′
+(2.49)               H (T (X ), DX ⊗              (π TX ′ )) = H (X , F∗ DX ⊗ (TX ′ )).
+                       Vk
+  The sheaf F∗ DX ⊗       (TX ′ ) is equipped with a filtration that is induced by the filtration on
+F∗ DX , the associated sheaf being isomorphic to gr(F∗ DX ) ⊗ k (TX ′ ) = F∗ π∗ OT∗ (X) ⊗ k (TX ′ ).
+                                                                 V                          V
+
+Clearly, for j ≥ 0
+                                       k
+                                       ^                                              k
+                                                                                      ^
+(2.50)        Hj (X ′ , gr(F∗ DX ) ⊗       (TX ′ )) = 0     ⇒     Hj (X ′ , F∗ DX ⊗     (TX ′ )) = 0.
+
+  There are isomorphisms:
+                                            Vk                                        Vk
+               Hj (X ′ , F∗ π∗ OT∗ (X) ⊗     (TX ′ )) = Hj (X, π∗ OT∗ (X) ⊗ F∗             (TX ′ )) =
+
+                                        = Hj (T∗ (X), π ∗ F∗ k (TX ′ )),
+                                                            V
+(2.51)
+
+   the last isomorphism following from the projection formula. Finally, Hj (T∗ (X), π ∗ F∗ k (TX ′ )) =
+                                                                                               V
+
+Hj (T∗ (X), F∗ k (π ∗ TX ′ )), hence the statement of the lemma.
+               V
+                                                                                                      
+
+Remark 2.4. Assume that for a given X one has Hj (T∗ (X), F∗ k (π ∗ TX ′ )) = 0 for j > k ≥ 0. The
+                                                                   V
+
+spectral sequence Ep,q          p  ∗   ′         q ∗
+                                                  (π TX ′ )) converges to Hp−q (T∗ (X ′ ), DX ⊗i∗ OX ′ ).
+                                               V
+                      1 = H (T (X ), DX ⊗
+Lemma 2.7 and the resolution (2.47) then imply:
+
+(2.52)                     Hj (T∗ (X ′ ), DX ⊗i∗ OX ′ ) = Hj (X ′ , End(F∗ OX )) = 0
+  for j > 0, and
+
+(2.53)                                     Hj (T∗ (X), F∗ i∗ OX ′ ) = 0
+for j > 0.
+                           TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                   23
+
+                                          3. Flag varieties
+  In this section we show some applications of the above results.
+3.1. Flag variety in type A2 . Consider the group SL3 over k and the flag variety SL3 /B. In
+[17] it was proved (Theorem 4.5.4 in loc.cit.) that the sheaf of differential operators on SL3 /B has
+vanishing higher cohomology (recall that for flag varieties this implies the D-affinity, see ([17])).
+Below we give a different proof of this vanishing theorem.
+
+Theorem 3.1. Let X be the flag variety SL3 /B. Then Exti (Fm∗ OX , Fm∗ OX ) = 0 for i > 0 and
+m ≥ 1.
+Corollary 3.1. Hi (X, DX ) = 0 for i > 0.
+
+Proof. Recall (see Subsection 1.3) that the sheaf DX is the direct limit of sheaves of matrix algebras:
+                                            [
+(3.1)                                DX =      EndOX (Fn∗ OX ).
+                                              n≥1
+
+  Clearly, for some i and n ≥ 1 the vanishing Exti (Fn∗ OX , Fn∗ OX ) = Hi (X, End(Fn∗ OX )) = 0
+implies Hi (X, DX ) = 0.                                                                      
+Proof. The flag variety SL3 /B is isomorphic to an incidence variety. For convenience of the reader,
+recall some facts about incidence varieties. Let V be a vector space of dimension n. The incidence
+variety Xn is the set of pairs Xn : = (l ⊂ H ⊂ V ), where l and H are a line and a hyperplane in
+V , respectively. The variety Xn is fibered over P(V ) and P(V ∗ ):
+
+
+                                                       Xn H
+                                                  ww      HH
+                                                            HH
+                                               www            HH
+                                           p ww                 HHπ
+                                          w ww                    HH
+                                                                    HH
+                                        ww                            HH
+                                      ww                                HH
+                                   {ww                                    #
+                              P(V )                                       P(V ∗ )
+
+
+   Let 0 ⊂ U1 ⊂ Un−1 ⊂ V ⊗OX be the tautological flag on Xn . The projection π is projectivization
+of the bundle Ω1 (1) on P(V ∗ ). Let Op (−1) and Oπ (−1) be the relative tautological line bundles with
+respect to projections p and π, respectively. Note that U1 = p∗ O(−1) = Oπ (−1), Un−1 = π ∗ Ω1 (1).
+Let π/l be the quotient bundle:
+(3.2)                           0 → p∗ O(−1) → π ∗ Ω1 (1) → π/l → 0.
+  Denote O(i, j) the line bundle p∗ O(i) ⊗ π ∗ O(j). The canonical line bundle ωX is isomorphic to
+O(−n, −n). To compute the Ext-groups, let us apply Lemma 2.1. Recall that this lemma states
+an isomorphism of the following groups:
+                                                                                                m
+(3.3)      ExtiX (Fm∗ OX , Fm∗ OX ) = Hk (X × X, (Fm × Fm )∗ (i∆(m) ∗ O∆m ) ⊗ (OX ⊠ ωX 1−p )).
+   For incidence varieties, however, there is a nice resolution of the sheaf i∗ O∆ , the Koszul resolution
+([28], Proposition 4.17). Recall briefly its construction. Consider the following double complex of
+sheaves C •,• on Xn × Xn :
+                           TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                   24
+
+
+          ...                / Ψ1,0 ⊠ O(−1, 0)                     / OXn ×Xn
+                                      O                                 O
+
+
+
+
+          ...               / Ψ1,1 ⊠ O(−1, −1)                  / Ψ0,1 ⊠ O(0, −1)
+                                      O                                  O
+
+
+
+
+                                      ..                                ..
+                                       .                                 .
+
+
+   The total complex of C •,• is a left resolution of the structure sheaf of the diagonal ∆ ⊂ Xn × Xn .
+Truncate C •,• , deleting all terms except those belonging to the intersection of the first n rows (from
+0-th up to (n − 1)-th) and the first n − 1 columns, and consider the convolution of the remaining
+double complex. Denote C̃ • the convolution. The truncated complex has only two non-zero
+cohomology: H0 = O∆ , and H−2(n−1) . The latter cohomology can be explicitly described:
+
+                                    n−1
+                                    M
+(3.4)                  H−2(n−1) =          ∧i (π/l)(−1, 0) ⊠ ∧i (π/l)∗ (−n + 1, −n).
+                                     i=0
+
+  It follows that there is the following distinguished triangle (σ≥ stands for the stupid truncation):
+
+(3.5)       · · · → H−2n+2 [2n − 2] → σ≥−2n+2 (C̃ • ) → i∗ O∆ → H−2n+2 [2n − 1] → . . .     .
+
+  Let us come back to the case of SL3 /B = X3 = X. Using the above triangle and Lemma 2.1,
+we can prove Theorem 3.1 almost immediately. In this case, the above triangle looks as follows:
+
+(3.6)                    · · · → H−2 [2] → σ≥−2 (C̃ • ) → i∗ O∆ → H−2 [3] → . . . ,
+
+  where the truncated complex σ≥−2 (C̃ • ) is quasiisomorphic to:
+
+(3.7)       0 → Ψ1,1 ⊠ O(−1, −1) → Ψ1,0 ⊠ O(−1, 0) ⊕ Ψ0,1 ⊠ O(0, −1) → OX×X → 0,
+  and there is an isomorphism
+
+
+(3.8)            H−2 = O(−1, 0) ⊠ O(−1, −2) ⊕ π/l ⊗ O(−1, 0) ⊠ (π/l)∗ ⊗ O(−1, −2).
+                                                                                             m
+  We need to compute the groups Hk (X × X, (Fm × Fm )∗ (i∆(m) ∗ O∆m ) ⊗ (OX ⊠ ωX 1−p )). Apply
+                                                                                                    m
+the functor (Fm × Fm )∗ to the triangle (3.6) and tensor it then with the sheaf (OX ⊠ ωX 1−p )).
+                                                                                m
+Let us first prove that Hi (X × X, (Fm × Fm )∗ (σ≥−2 (C̃ • )) ⊠ (OX ⊠ ωX 1−p )) = 0 for i > 0. Recall
+that ωX = O(−2, −2). The sheaves Ψi,j have right resolutions consisting of direct sums of ample
+line bundles and the sheaf OX ([28]). This implies that Hi (X, F∗m (Ψ1,0 )) = Hi (X, F∗m (Ψ0,1 )) = 0 for
+i > 1 and Hi (X, F∗m (Ψ1,1 )) = 0 for i > 2. Along the second argument in (3.7) we get, after tensoring
+         1−p m
+it with ωX   , ample line bundles. Ample line bundles have no higher cohomology by the Kempf
+                         TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                  25
+
+                                                                                                 m
+theorem ([18]). The spectral sequence then gives Hi (X×X, (Fm ×Fm )∗ (σ≥−2 (C̃ • ))⊠(OX ⊠ωX 1−p ))
+= 0 for i > 0.
+   Note that π/l is a line bundle. One sees that π/l = O(1, −1), hence the sheaf H−2 is isomorphic
+to O(−1, 0) ⊠ O(−1, −2) ⊕ O(0, −1) ⊠ O(−2, −1). Thus
+                                                                m
+(3.9)                          (Fm × Fm )∗ H−2 ⊗ (OX ⊠ ωX 1−p ) =
+                                          1−p   m                              1−p       m
+         = O(−pm , 0) ⊠ O(−pm , −2pm ) ⊗ ωX   ⊕ O(0, −pm ) ⊠ O(−2pm , −pm ) ⊗ ωX   .
+
+Let us prove that the latter bundle has only one non-vanishing cohomology, namely H3 . The Serre
+duality gives:
+                                                                       1−p m
+(3.10)                Hi (X, F∗m O(−1, 0)) = H3−i (X, F∗m O(−1, −2) ⊗ ωX   ),
+
+  and
+                                                                       1−p m
+(3.11)                Hi (X, F∗m O(0, −1)) = H3−i (X, F∗m O(−2, −1) ⊗ ωX   ).
+
+   It is therefore sufficient to show that the left-hand sides in both (3.10) and (3.11) are non-zero
+only for one value of i. Consider for example the cohomology group Hi (X, F∗m O(−1, 0)). The
+line bundle O(−1, 0) is isomorphic to p∗ O(−1), hence Hi (X, F∗m O(−1, 0)) = Hi (P2 , F∗m O(−1)) =
+Hi (P2 , O(−pm )). The line bundle O(−pm ) on P2 is either acyclic (for p = 2 and m = 1) or
+has only one non-zero cohomology group in top degree. The Künneth formula now gives that
+                                                m
+Hi (X × X, (Fm × Fm )∗ H−2 ⊗ (OX ⊠ ωX 1−p )) = 0 for i 6= 3. Remembering the distinguished
+triangle (3.6), we get the proof.                                                                  
+
+3.2. Flag variety in type B2 . Let V be a symplectic vector space of dimension 4 over k. Let G
+be the symplectic group Sp4 over k; the root system of G is of type B2 . Let B be a Borel subgroup
+of G. Consider the flag variety G/B. The group G has two parabolic subgroups Pα and Pβ that
+correspond to the simple roots α and β, the root β being the long root. The homogeneous spaces
+G/Pα and G/Pβ are isomorphic to the 3-dimensional quadric Q3 and P3 , respectively. Denote q
+and π the two projections of G/B onto Q3 and P3 . The line bundles on G/B that correspond to
+the fundamental weights ωα and ωβ are isomorphic to π ∗ OP3 (1) and q ∗ OQ3 (1), respectively. The
+canonical line bundle ωG/B corresponds to the weight −2ρ = −2(ωα + ωβ ) and is isomorphic to
+π ∗ OP3 (−2) ⊗ q ∗ OQ3 (−2). The projection π is the projective bundle over P3 associated to a rank
+two vector bundle N over P3 = P(V), and the projection q is the projective bundle associated to
+the spinor bundle U2 on Q3 . The bundle N is symplectic, that is there is a non-degenerate skew-
+symmetric pairing ∧2 N → OP3 that is induced by the given symplectic structure on V. There is a
+short exact sequence on P3 :
+
+(3.12)                          0 → OP3 (−1) → Ω1P3 (1) → N → 0,
+
+  while the spinor bundle U2 , which is also isomorphic to the restriction of the rank two universal
+bundle on Gr2,4 = Q4 to Q3 , fits into a short exact sequence on Q3 :
+
+(3.13)                            0 → U2 → V ⊗ OQ3 → U2∗ → 0.
+
+Theorem 3.2. Let the characteristic of k be odd. Then Exti (F∗ OG/B , F∗ OG/B ) = 0 for i > 0.
+                          TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                26
+
+Proof. Let Oπ (1) and Oq (1) be the relative line bundles for the projections π and q, respectively.
+In particular, q∗ Oq (1) = U2∗ . Note that Oq (1) = π ∗ OP3 (1). Denote T the tangent bundle of G/B.
+By Lemma 2.7, the statement will follow if we show that the cohomology groups
+(3.14)                  Hi (G/B, ∧k F∗ T ⊗ S• T ) = Hi (G/B, ∧k T ⊗ F∗ S• T )
+  are zero for i > k. Consider the short exact sequence:
+(3.15)                               0 → Tπ → T → π ∗ TP3 → 0.
+  Here Tπ = Oπ (2) is the relative tangent sheaf with respect to the projection π. It is a line bundle
+on G/B that corresponds to the long root β. One has the Euler sequence on P3 :
+(3.16)                        0 → OG/B → V ⊗ π ∗ OP3 (1) → π ∗ TP3 → 0.
+  Note that there is an isomorphism of line bundles: Oπ (2) = q ∗ O(2) ⊗ π ∗ OP3 (−2). Consider the
+short exact sequences for exterior powers of T that are obtained from the sequence (3.15):
+(3.17)                      0 → π ∗ TP3 ⊗ Oπ (2) → ∧2 T → ∧2 π ∗ TP3 → 0,
+  and
+
+(3.18)                    0 → ∧2 π ∗ TP3 ⊗ Oπ (2) → ∧3 T → ∧3 π ∗ TP3 → 0.
+   The rest of the proof is broken up into a series of propositions. We start to compute the groups
+in (3.14) backwards, that is starting from k = 4.
+                                                       −1
+Proposition 3.1. Hi (G/B, ∧4 T ⊗ F∗ S• T ) = Hi (G/B, ωG/B ⊗ F∗ S• T ) = 0 for i > 0.
+
+                                                  −1
+Proof. Follows from Theorem 1.6, the line bundle ωG/B being ample.                                  
+
+Proposition 3.2. Hi (G/B, ∧3 T ⊗ F∗ S• T ) = 0 for i > 1.
+                                               −1
+Proof. There is an isomorphism ∧3 T = Ω1G/B ⊗ ωG/B . Consider the short exact sequence dual to
+                      −1
+(3.15) tensored with ωG/B :
+
+(3.19)                     0 → π ∗ Ω1P3 ⊗ ωG/B
+                                           −1
+                                               → ∧3 T → π ∗ OP3 (4) → 0.
+
+  Take the dual to the Euler sequence:
+(3.20)                     0 → π ∗ Ω1P3 → V∗ ⊗ π ∗ OP3 (−1) → OG/B → 0.
+                                      −1
+  Tensoring the latter sequence with ωG/B ⊗ F∗ S• T and using Theorem 1.6, we get:
+
+(3.21)                          Hi (G/B, ∧3 T ⊗ F∗ S• T ) = 0 for i > 1.
+                                                                                                    
+Proposition 3.3. Hi (G/B, ∧2 T ⊗ F∗ S• T ) = 0 for i > 2.
+
+Proof. From the sequence (3.17) we see that it is sufficient to show Hi (G/B, π ∗ TP3 ⊗ Oπ (2) ⊗
+F∗ S• T ) = 0 for i > 2. Indeed, take the exterior square of the Euler sequence:
+
+(3.22)           0 → OG/B → V ⊗ π ∗ OP3 (1) → ∧2 V ⊗ π ∗ OP3 (2) → ∧2 π ∗ TP3 → 0.
+                          TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                27
+
+   Tensoring this sequence with F∗ S• T and using Theorem 1.6, we get Hi (G/B, ∧2 π ∗ TP3 ⊗F∗ S• T ) =
+0 for i > 0. Therefore, the statement will hold if we show Hi (G/B, Oπ (2) ⊗ π ∗ OP3 (1) ⊗ F∗ S• T ) =
+0 for i ≥ 3. This vanishing is equivalent to Hi (G/B, Oπ (2p) ⊗ π ∗ OP3 (p)) = 0 for i ≥ 3 and
+H4 (G/B, F∗ Ω1G/B ⊗ Oπ (2) ⊗ π ∗ OP3 (1)) = 0. The vanishing of the former group for i ≥ 3 follows
+from Lemma 3.1 below. The latter group will vanish, as the dual to the Euler sequence shows, if
+H4 (G/B, Oπ (2p) ⊗ π ∗ OP3 (p − 1)) = 0 and H4 (G/B, Oπ (2p − 2) ⊗ π ∗ OP3 (p)) = 0. These are the
+top cohomology groups of line bundles on G/B. By Serre duality one has:
+(3.23)    H4 (G/B, Oπ (2p) ⊗ π ∗ OP3 (p − 1)) = H0 (G/B, Oπ (−2p − 2) ⊗ π ∗ OP3 (−p − 3))∗
+            H4 (G/B, Oπ (2p − 2) ⊗ π ∗ OP3 (p)) = H0 (G/B, Oπ (−2p) ⊗ π ∗ OP3 (−p − 4))∗
+  The groups in the right hand side are the groups of global sections of line bundles on G/B that
+are both non-effective. Note that the same argument gives H4 (G/B, Oπ (2p) ⊗ π ∗ OP3 (p)) = 0. By
+the Kempf vanishing these groups are zero, hence the statement.
+                                                                                                
+Proposition 3.4. Hi (G/B, T ⊗ F∗ S• T ) = 0 for i > 1.
+
+Proof. It follows from the Euler sequence and Theorem 1.6 that Hi (G/B, π ∗ TP3 ⊗ F∗ S• T ) = 0 for
+i > 0. Therefore, it is sufficient to show that
+(3.24)                             Hi (G/B, Oπ (2) ⊗ F∗ S• T ) = 0
+  for i ≥ 2. By Lemma 1.1 this will follow from the vanishing of cohomology groups:
+(3.25)                            Hi (G/B, Oπ (2) ⊗ F∗ ΩjG/B ) = 0
+
+   for i > j + 1 and j = 0, 1, 2. Let us treat each case separately.
+(i): Let j = 0. We need to prove that Hi (G/B, Oπ (2p)) = 0 for i ≥ 2. This follows from Lemma
+3.1 below.
+(ii): Let j = 1. In this case we need to show that Hi (G/B, Oπ (2) ⊗ F∗ Ω1G/B ) = 0 for i ≥ 3. Take
+the dual to (3.15):
+(3.26)                         0 → π ∗ Ω1P3 → Ω1G/B → Oπ (−2) → 0.
+
+  Applying the functor F∗ to this sequence and tensoring it with Oπ (2), we get:
+(3.27)        0 → F∗ π ∗ Ω1P3 ⊗ Oπ (2) → F∗ Ω1G/B ⊗ Oπ (2) → F∗ Oπ (−2) ⊗ Oπ (2) → 0.
+
+    Apply F∗ to the sequence (3.20) and then tensor it with Oπ (2). Keeping in mind that
+H (G/B, Oπ (2p)) = 0 for i ≥ 2 (by Lemma 3.1) , we see that if Hi (G/B, Oπ (2p) ⊗ π ∗ O(−1)) = 0
+  i
+
+for i ≥ 3, then Hi (G/B, F∗ π ∗ Ω1P3 ⊗ Oπ (2)) = 0 for i ≥ 3. Together with the vanishing of
+Hi (G/B, F∗ Oπ (−2) ⊗ Oπ (2)) = Hi (G/B, Oπ (2p − 2)) for i ≥ 3 this will imply Hi (G/B, Oπ (2) ⊗
+F∗ Ω1G/B ) = 0 for i ≥ 3. Lemma 3.1 states that Hi (G/B, Oπ (2p) ⊗ π ∗ O(−1)) = 0 for i ≥ 3 and
+Hi (G/B, Oπ (2p − 2)) = 0 for i ≥ 3.
+(iii): Let j = 2. We only need to show the vanishing of the top cohomology group
+H4 (G/B, F∗ Ω2G/B ⊗ Oπ (2)) = 0. There is a short exact sequence:
+
+(3.28)                     0 → π ∗ Ω2P3 → Ω2G/B → π ∗ Ω1P3 ⊗ Oπ (−2) → 0.
+                             TILTING BUNDLES VIA THE FROBENIUS MORPHISM                               28
+
+  Applying the functor F∗ to this sequence and tensoring it with Oπ (2), we get:
+
+(3.29)       0 → F∗ π ∗ Ω2P3 ⊗ Oπ (2) → F∗ Ω2G/B ⊗ Oπ (2) → F∗ (π ∗ Ω1P3 ⊗ Oπ (−2)) ⊗ Oπ (2) → 0.
+
+  Consider the Koszul resolution:
+(3.30)                0 → π ∗ Ω2P3 → ∧2 V∗ ⊗ π ∗ O(−2) → V∗ ⊗ π ∗ O(−1) → OG/B → 0.
+
+   Applying to this resolution the functor F∗ and tensoring it with Oπ (2), we see that the vanishing
+of H4 (G/B, Oπ (2p) ⊗ π ∗ O(−2)), and that of the cohomology groups of line bundles in (i) and
+(ii), will imply H4 (G/B, F∗ π ∗ Ω2P3 ⊗ Oπ (2)) = 0. Finally, the top cohomology group of the bundle
+F∗ (π ∗ Ω1P3 ⊗ Oπ (−2)) ⊗ Oπ (2) will vanish provided that H4 (G/B, Oπ (2p − 2) ⊗ π ∗ O(−1)) = 0
+(tensor the Euler sequence with Oπ (−2), apply the functor F∗ , and finally tensor the obtained
+sequence with Oπ (2)). Arguing as above, we immediately get the vanishing of top cohomology
+groups H4 (G/B, Oπ (2p) ⊗ π ∗ O(−2)) and H4 (G/B, Oπ (2p − 2) ⊗ π ∗ O(−1)).                   
+
+  Finally, Lemma 3.1 completes the proof of Theorem 3.2.
+                                                                                                      
+Lemma 3.1. The following cohomology groups are zero:
+     (i) Hi (G/B, Oπ (2p)) = 0 for i ≥ 2,
+    (ii) Hi (G/B, Oπ (2p − 2)) = 0 for i ≥ 3,
+   (iii) Hi (G/B, Oπ (2p) ⊗ π ∗ O(−1)) = 0 for i ≥ 3,
+   (iv) Hi (G/B, Oπ (2p) ⊗ π ∗ O(p)) = 0 for i ≥ 3,
+Proof. We first note that cohomology of line bundles on the flag varieties of groups of rank two
+have been thoroughly studied (see, for instance, [1]). One can prove a large part of Lemma 3.1
+using Andersen’s criterion for (non)–vanishing of the first cohomology group of a line bundle (The-
+orem 1.3). However, there are minor errors about vanishing behaviour of H2 in [1]; to make the
+exposition transparent and self-contained we explicitly show all the vanishings listed above.
+
+(i) Consider the short exact sequence on G/B:
+(3.31)                            0 → π ∗ OP3 (−1) → q ∗ U2 → Oπ (−1) → 0.
+  Taking the determinants, one gets q ∗ OQ3 (1) = π ∗ OP3 (1) ⊗ Oπ (1). Dualizing (3.31) and applying
+F∗ to it, we obtain:
+(3.32)                            0 → Oπ (p) → q ∗ F∗ U2∗ → π ∗ OP3 (p) → 0.
+  Finally, tensoring the above sequence with Oπ (p), one has:
+(3.33)                       0 → Oπ (2p) → q ∗ F∗ U2∗ ⊗ Oπ (p) → q ∗ OQ3 (p) → 0.
+
+  Consider the group Hi (G/B, q ∗ F∗ U2∗ ⊗ Oπ (p)). One has R• q∗ Oπ (p) = Sp−2 U2∗ (1)[−1]. Indeed,
+Oπ (p) = π ∗ OP3 (−p) ⊗ q ∗ OQ3 (p). By relative Serre duality we get R1 q∗ π ∗ OP3 (−p) = Sp−2 U2 (−1).
+The above isomorphism follows from the projection formula and the isomorphism Sk U2 ⊗ OQ3 (k) =
+Sk U2∗ . Therefore,
+
+(3.34)                  Hi+1 (G/B, q ∗ F∗ U2∗ ⊗ Oπ (p)) = Hi (Q3 , F∗ U2∗ ⊗ Sp−2 U2∗ (1)).
+                           TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                    29
+
+  Recall the short exact sequence (cf. the sequence (2.28) from Section 2.2):
+
+(3.35)                           0 → F∗ U2∗ → Sp U2∗ → Sp−2 U2∗ (1) → 0.
+  Tensoring it with F∗ U2∗ , we obtain:
+
+(3.36)              0 → F∗ (U2∗ ⊗ U2∗ ) → Sp U2∗ ⊗ F∗ U2∗ → Sp−2 U2∗ (1) ⊗ F∗ U2∗ → 0.
+  Consider the middle term of this sequence. Using Proposition 2.1 (with E = U2 and n = 1) we
+get the short exact sequence:
+(3.37)                      0 → q ∗ OQ3 (p) → Sp U2∗ ⊗ F∗ U2∗ → S2p U2∗ → 0.
+
+  Thus, Hi (Q3 , Sp U2∗ ⊗ F∗ U2∗ ) = 0 for i > 0. Let us show that Hi (Q3 , F∗ (U2∗ ⊗ U2∗ )) = 0 for i > 1.
+Note that F∗ (U2∗ ⊗ U2∗ ) = F∗ S2 U2∗ ⊕ F∗ ∧2 U2∗ (the tensor square of U2∗ splits into the direct sum, the
+characteristic p is odd). The latter bundle is isomorphic to OQ3 (p), hence its higher cohomology
+vanish. As for the former, note that TQ3 = S2 U2∗ on Q3 . Consider the adjunction sequence for the
+embedding i : Q3 ֒→ P(W):
+(3.38)                            0 → TQ3 → i∗ TP(W) → OQ3 (2) → 0.
+
+  Applying F∗ to this sequence and using Hi (Q3 , F∗ i∗ TP(W) ) = 0 for i > 0 (use the Euler sequence
+on P(W), restrict it to Q3 and then apply F∗ ), we get Hi (Q3 , F∗ TQ3 ) = 0 for i > 1. This gives
+Hi (Q3 , F∗ (U2∗ ⊗ U2∗ )) = 0 for i > 1, and, therefore, Hi (G/B, Oπ (2p)) = 0 for i ≥ 2.
+  (ii). The group Hi (G/B, Oπ (2p − 2)) for i ≥ 3. Similarly, tensoring the sequence (3.45) with
+Oπ (−2), we obtain:
+(3.39)       0 → Oπ (2p − 2) → q ∗ F∗ U2∗ ⊗ Oπ (p − 2) → q ∗ OQ3 (p − 2) ⊗ π ∗ OP3 (2) → 0.
+  As above, we get:
+(3.40)             Hi+1 (G/B, q ∗ F∗ U2∗ ⊗ Oπ (p − 2)) = Hi (Q3 , F∗ U2∗ ⊗ Sp−4 U2∗ (1)),
+  and, by the projection formula,
+(3.41)         Hi (Q3 , F∗ U2∗ ⊗ Sp−4 U2∗ (1)) = Hi (G/B, q ∗ F∗ U2∗ ⊗ π ∗ OP3 (p − 2) ⊗ q ∗ OQ3 (1)).
+    Tensoring the sequence (3.45) with π ∗ OP3 (p − 2) ⊗ q ∗ OQ3 (1), we see that the bundle q ∗ F∗ U2∗ ⊗
+π ∗ OP3 (p − 2) ⊗ q ∗ OQ3 (1) is an extension of two line bundles: q ∗ OQ3 (p + 1) ⊗ π ∗ OP3 (−2) and
+π ∗ OP3 (2p − 2) ⊗ q ∗ OQ3 (1). The latter is an effective line bundle, hence does not have higher
+cohomology by the Kempf vanishing. As for the former, one has:
+(3.42)               Hi+1 (G/B, q ∗ OQ3 (p + 1) ⊗ π ∗ OP3 (−2)) = Hi (Q3 , OQ3 (p)),
+
+  and the higher cohomology of the latter vanish as well. Thus, Hi (G/B, Oπ (2p − 2)) for i ≥ 3.
+  (iii) and (iv). These groups can be treated in a similar way using the sequence (3.33) and the
+above arguments.                                                                                
+Remark 3.1. There is a shorter proof of Proposition 3.4 that can be, in fact, extended to another
+proof of Theorem 3.2. Note that G/B is embedded into the product P3 × Q3 ; denote i this
+embedding. Consider the adjunction sequence:
+(3.43)                     0 → TG/B → i∗ TP3 ×Q3 → π ∗ OP3 (1) ⊗ q ∗ U2∗ → 0.
+                           TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                         30
+
+  Indeed, the variety G/B can be represented as the zero locus of a section of the bundle OP3 (1) ⊠
+U2∗ on P3 × Q3 , hence the sequence. Applying F∗ to it and tensoring with S• TQ3 , we get:
+(3.44)      0 → F∗ TG/B ⊗ S• TQ3 → F∗ i∗ TP3 ×Q3 ⊗ S• TQ3 → π ∗ OP3 (p) ⊗ F∗ q ∗ U2∗ ⊗ S• TQ3 → 0.
+
+  Tensoring the sequence (3.45) with OP3 (p), we get (cf. Proposition 2.1):
+(3.45)                 0 → q ∗ OQ3 (p) → π ∗ OP3 (p) ⊗ q ∗ F∗ U2∗ → π ∗ OP3 (2p) → 0.
+   Tensoring it with S• TQ3 and using Theorem 1.6, we obtain Hi (Q3 , π ∗ OP3 (p)⊗F∗ q ∗ U2∗ ⊗S• TQ3 ) = 0
+for i > 0. Clearly, Hi (Q3 , F∗ i∗ TP3 ×Q3 ⊗S• TQ3 ) = 0 for i > 1. Therefore, Hi (Q3 , F∗ TG/B ⊗S• TQ3 ) = 0
+for i > 1.
+Corollary 3.2. Let G/B be the flag variety of type either A2 or B2 . Assume that p > 3 (respec-
+tively, p > 5). Then F∗ OG/B is a tilting bundle.
+
+Proof. First, by Lemma 1.3, the bundle F∗ OG/B is a generator in Db (G/B). Secondly, Theorem
+3.1 (respectively, Theorem 3.2) provide that the first condition of Definition 1.6 is satisfied. Hence,
+for specified p, there is an equivalence of categories:
+(3.46)                          Db (G/B) ≃ Db (End(F∗ OG/B ) − mod)).
+                                                                                                              
+
+                                       4. Toric Fano varieties
+  Here we work out several examples of Fano toric varieties.
+
+Lemma 4.1. Let X be the projective bundle P(O ⊕ O(1)) over Pn . Then Exti (F∗ OX , F∗ OX ) = 0
+for i > 0.
+Proof. We first consider the case n > 1. Denote E = O ⊕ O(1), and let π : X → Pn be projection.
+Recall the short sequence (see Subsection 2.2):
+
+(4.1)              0 → π ∗ F∗ OPn → F∗ OX → π ∗ (F∗ ( ˜
+                                                     E) ⊗ det (E ∗ )) ⊗ Oπ (−1) → 0.
+
+  Here E˜ = Sp−2 E ⊗ detE. We first observe that the sequence (4.1) splits, that is
+
+(4.2)                      F∗ OX = π ∗ F∗ OPn ⊕ π ∗ (F∗ Ẽ ⊗ detE ∗ ) ⊗ Oπ (−1).
+  Indeed, by adjunction one obtains an isomorphism
+(4.3)     Ext1 (π ∗ (F∗ Ẽ ⊗ detE ∗ ) ⊗ Oπ (−1), π ∗ F∗ OPn ) = Ext1 (F∗ Ẽ ⊗ detE ∗ , F∗ OPn ⊗ π∗ Oπ (1)),
+  the group in the right hand side being isomorphic to
+(4.4)                                     Ext1 (F∗ Ẽ, F∗ OPn ⊗ E).
+
+   Recall that Ẽ = Sp−2 E ⊗ detE = k=p−1
+                                   L
+                                      k=1    O(k). It is well known that the Frobenius push-forward
+                        n
+of any line bundle on P splits into direct sum of line bundles (e.g.,[21]). More generally, the Frobe-
+nius push-forward of a line bundle on a smooth toric variety has the same property [42]. Hence,
+both terms in the group (4.4) are direct sums of line bundles. However, a line bundle on Pn does
+not have intermediate cohomology groups. Thus, the group (4.4) is zero and the bundle F∗ OX splits.
+                            TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                31
+
+
+  We need to prove that Exti (π ∗ (F∗ E˜ ⊗ detE ∗ ) ⊗ Oπ (−1), F∗ OX ) = 0 for i > 0. This reduces to
+showing that
+
+(4.5)                     Exti (F∗ ˜
+                                  E, F∗ Ẽ) = 0, and Exti (F∗ ˜
+                                                             E, F∗ OPn ⊗ E) = 0
+  for i > 0.
+Proposition 4.1. Let 1 ≤ k ≤ p − 1. Then line bundles that occur in the decomposition of F∗ O(k)
+are isomorphic to O(l) for −n ≤ l ≤ 0.
+
+Proof. Let F∗ O(k) = ⊕ O(ai ). Tensoring F∗ O(k) with O(−1), we obtain the bundle F∗ O(k) ⊗
+O(−1) = F∗ O(k − p), and the latter bundle has no global sections by the assumption. Hence, all
+ai ≤ 0. On the other hand, F∗ O(k) for such k has no higher cohomology. This gives ai ≥ −n. 
+
+  Lemma 4.1 implies that the groups in (4.5) are zero for i > 0, hence the statement.
+
+   Now look at the case n = 1. The toric variety – the projective bundle P(O ⊕ O(1)) over P1 –
+is a ruled surface F1 and is isomorphic to the blowup of a point on P2 . Blowups of P2 are treated
+in the next section. A straightforward check using Lemma 2.1, however, gives that the sequence
+(4.1) splits for n = 1 as well, and the rest of the proof is the same as above.
+   In fact, the decomposition of the bundle F∗ OX into a direct sum of line bundles allows to
+check when F∗ OX generates the category Db (X). Let us treat the simplest case of P1 . Recall the
+decomposition:
+
+(4.6)                       F∗ OF1 = π ∗ F∗ OP1 ⊕ π ∗ (F∗ Ẽ ⊗ detE ∗ ) ⊗ Oπ (−1).
+
+  One has F∗ OP1 = OP1 ⊕ OP1 (−1)⊕p−1 , and it can be easily verified (at least for p > 2) that a
+similar decomposition holds for F∗ Ẽ ⊗ detE ∗ :
+
+(4.7)                               F∗ Ẽ ⊗ detE ∗ = OP⊕a
+                                                        1 ⊕ OP1 (−1)
+                                                                    ⊕b
+                                                                       ,
+
+  where a and b are non-zero multiplicities. It follows from Theorem 1.7 that the set of line bundles
+OF1 , π ∗ OP1 (−1), Oπ (−1), π ∗ OP1 (−1) ⊗ Oπ (−1) generates the category Db (F1 ), hence for p > 2 the
+bundle F∗ OF1 generates Db (F1 ), that is F∗ OF1 is a tilting bundle.                                 
+
+  Similarly, one checks the following:
+
+Lemma 4.2. Let X be the projective bundle P(O ⊕ O(2)) over Pn , and n > 2. Then the bundle
+F∗ OX is almost exceptional (i.e. Exti (F∗ OX , F∗ OX ) = 0 for i > 0).
+
+Proof. The proof is completely analogous to that of the previous lemma. It turns out, however,
+that for n = 2 there are non-vanishing Ext-groups in top degree. A direct sum decomposition for
+F∗ OX as in the previous lemma holds anyway.                                                 
+
+4.1. Toric Fano 3-folds. Recall that according to the classification of smooth toric Fano three-
+folds [5], there are 18 isomorphism classes of smooth Fano toric threefolds. Among these are the
+following projective bundles:
+(4.8)              P3 , P(OP2 ⊕ OP2 (2)), P(OP2 ⊕ OP2 (1)), P(OP1 ⊕ OP1 ⊕ OP1 (1)),
+               P(OP1 ×P1 ⊕ OP1 ×P1 (1, 1)), P(OP1 ×P1 ⊕ OP1 ×P1 (1, −1)), P(OX1 ⊕ OX1 (l)),
+                          TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                32
+
+The other varieties in the list are products of del Pezzo surfaces Xk (the blowups of P2 at k points)
+and P1 :
+
+(4.9)                    P2 × P1 , P1 × P1 × P1 , X1 × P1 , X2 × P1 , X3 × P1 ,
+
+   and there are yet six varieties, of which four are isomorphic to del Pezzo fibrations over P1 . The
+similar calculations as above give:
+
+(i) Let X be the projective bundle P(O ⊕ O(1, 1)) over P1 × P1 . Then Exti (F∗ OX , F∗ OX ) = 0 for
+i > 0.
+
+(ii) Let X be the projective bundle P(O ⊕ O(1, −1)) over P1 × P1 . Then Ext1 (F∗ OX , F∗ OX ) 6= 0.
+
+  In the next section we will see that Exti (F∗ OXk , F∗ OXk ) = 0 for a del Pezzo surface Xk . Thus,
+the Ext-groups vanish for all varieties in (4.9).
+
+  Lemma 1.3 gives that for a Frobenius split variety X the bundle F∗ OX is almost exceptional if
+                    −1
+the bundle F∗ OX ⊗ ωX  is F-ample. On the other hand, a line bundle is F-ample if and only if it is
+                                                         −1
+ample ([4], Lemma 2.4). By [42], the bundle F∗ OX ⊗ ωX      is the direct sum of line bundles (these
+line bundles can explicitly be read off from the data defining the toric variety).
+
+Proposition 4.2. Let X be a smooth Fano toric variety. Conisder the decomposition
+                                                     i=N
+                                                     M
+                                           F∗ OX =          Li
+                                                      i=0
+
+                                        −1
+where Li are line bundles. If all Li ⊗ ωX  are ample, then the bundle F∗ OX is almost exceptional.
+
+  In the simplest example when X = Pn we see that all the line bundles in the decomposition are
+ample (use the argument from Proposition 4.1), hence F∗ OPn is almost exceptional. Corollary 1.1
+then states that for p > n + 1 the bundle F∗ OPn is tilting (cf. [21]).
+
+
+                                         5. Blowups of P2
+Theorem 5.1. Let Xk be a smooth surface that is obtained by blowing up of a set of k points on
+P2 in general position, k ≥ 1. Then for n ≥ 1
+
+(5.1)                                 Exti (Fn∗ OXk , Fn∗ OXk ) = 0
+
+  for i > 0.
+
+Proof. We prove the theorem by induction, the base of induction being X0 = P2 . It is known that
+F∗ OP2 is a generator in Db (P2 ). For k ≥ 1 let Xk = P̃2x1 ,...,xk be the blowup of X0 at k points in
+general position. Assume that
+
+(5.2)                                 Exti (Fn∗ OXk , Fn∗ OXk ) = 0
+
+  Consider the diagram:
+                           TILTING BUNDLES VIA THE FROBENIUS MORPHISM                              33
+
+
+                                                            i   / Xk+1
+                                         lk+1
+
+                                                p                     πk
+
+
+                                                                      
+                                        xk+1                        / Xk
+
+
+  Recall the short exact sequence:
+(5.3)                     0 → πk∗ Fn∗ OXk → Fn∗ OXk+1 → i∗ Olk (−1) ⊗ Wn → 0.
+
+  Applying the functor Hom(Fn∗ OXk+1 , ?) to it , we get the long exact sequence:
+
+(5.4)              0 → Hom(Fn∗ OXk+1 , πk∗ Fn∗ OXk ) → Hom(Fn∗ OXk+1 , Fn∗ OXk+1 ) →
+             → Hom(Fn∗ OXk+1 , i∗ Ol (−1) ⊗ Wn ) → Ext1 (Fn∗ OXk+1 , πk∗ Fn∗ OXk ) → . . .     .
+
+  Let us first consider the groups Exti (Fn∗ OXk+1 , πk∗ Fn∗ OXk ).
+
+Lemma 5.1. Exti (Fn∗ OXk+1 , πk∗ Fn∗ OXk ) = 0 for i > 0.
+
+Proof. By adjunction we have:
+                                                                                   1−p n
+(5.5)           Exti (Fn∗ OXk+1 , πk∗ Fn∗ OXk ) = Exti (OXk+1 , Fn∗ πk∗ Fn∗ OXk ⊗ ωX k+1
+                                                                                         )=
+                                                                  1−p          n
+                                  = Hi (Xk+1 , πk∗ Fn∗ Fn∗ OXk ⊗ ωX k+1
+                                                                        ).
+
+  Recall that the canonical sheaves are related by the formula:
+(5.6)                               ωXk+1 = πk∗ ωXk ⊗ OXk+1 (lk+1 ).
+
+  For any m > 0 there is a short exact sequence:
+(5.7)                       0 → OXk+1 (−mlk+1 ) → OXk+1 → Omlk+1 → 0.
+
+  The sheaf Omlk+1 has a filtration with associated graded factors being Jljk+1 /Jlj+1
+                                                                                   k+1
+                                                                                       = Olk+1 (j)
+for 0 ≤ j < m. Hence, R• πk∗ Omlk+1 = Omxk+1 . Applying the direct image functor πk∗ to the
+sequence (5.7), we get:
+(5.8)                      0 → πk∗ OXk+1 (−mlk+1 ) → OXk → Omxk+1 → 0.
+
+  Thus, R• πk∗ OXk+1 (−mlk+1 ) = Jxmk+1 (cf. Theorem 5.7 in [19]). Finally:
+                                             1−p        n
+                                                        1−p     n          n
+(5.9)                               R• πk∗ (ωX k+1
+                                                   ) = ωX k
+                                                            ⊗ Jxpk+1
+                                                                  −1
+
+
+  Using the projection formula, we obtain an isomorphism:
+                                           1−p      n                        1−p   n       n
+(5.10)       Hi (Xk+1 , πk∗ Fn∗ Fn∗ OXk ⊗ ωX k+1
+                                                 ) = Hi (Xk , Fn∗ Fn∗ OXk ⊗ ωX k
+                                                                                 ⊗ Jxpk+1
+                                                                                       −1
+                                                                                          ).
+
+  Consider the short exact sequence
+                                        n
+(5.11)                          0 → Jxpk+1
+                                        −1
+                                           → OXk → O(pn −1)xk+1 → 0,
+                           TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                 34
+
+                                                               1−p             n
+  and its tensor product with the vector bundle Fn∗ Fn∗ OXk ⊗ ωX k
+                                                                   = Fn! Fn∗ OXk := Ek
+                                       n
+(5.12)                     0 → Jxpk+1
+                                   −1
+                                      ⊗ Ek → Ek → Ek ⊗ O(pn −1)xk+1 → 0.
+
+  By the induction assumption we have
+(5.13)                            Hi (Xk , Ek ) = Exti (Fn∗ OXk , Fn∗ OXk ) = 0
+  for i > 0.
+Proposition 5.1. The map H0 (Xk , Ek ) → H0 (Xk , Ek ⊗ O(pn −1)xk+1 ) is surjective.
+
+Proof. We again proceed by induction. Let k = 1. The bundle E0 = Fn∗ Fn∗ OP2 ⊗ ωP1−p
+                                                                                  2  is isomorphic
+to OP2 (3pn − 3) ⊕ OP2 (2pn − 3)⊕p1 ⊕ OP2 (pn − 3)⊕p2 , where p1 and p2 are the multiplicities. In
+fact, these are computed to be
+                                  (pn − 1)(pn + 4)                (pn − 1)(pn − 2)
+(5.14)                    p1 =                     ,       p2 =                        .
+                                         2                               2
+  A dimension count gives that there is a surjection H0 (P2 , E0 ) ։ H0 (P2 , E0 ⊗ O(pn −1)x1 ). Indeed,
+the dimension of the group H0 (P2 , E0 ) is given by
+                                     n          n                n   
+                       0 2            3p − 1         2p − 1          p −1
+(5.15)           dim H (P , E0 ) =               +           · p1 +         · p2 .
+                                           2            2               2
+                                                                               n   n
+  On the other hand, the space H0 (P2 , E0 ⊗ O(pn −1)x1 ) imposes p (p2 −1) (1 + p1 + p2 ) conditions
+and one sees that the dimension of this space is less than the right-hand side in (5.15). Moreover,
+the dimension count shows that there is even a surjection H0 (P2 , E0 ) ։ H0 (P2 , E0 ⊗ Opn x1 ). Fix
+now k ≥ 1. Assume that for all l ≤ k we have a surjection H0 (Xl , El ) → H0 (Xl , El ⊗ Opn xl+1 ); in
+particular, this inductive assumption implies a surjection H0 (Xk , Ek ) → H0 (Xk , Ek ⊗ O(pn −1)xk+1 ),
+                             n
+or, equivalently, H1 (Xk , Jxpk+1
+                               −1
+                                  ⊗ Ek ) = 0. Consider the sequence (5.3). Applying to it the functor
+Fn! on Xk+1 , we obtain:
+
+(5.16)                0 → Fn! πk∗ Fn∗ OXk → Ek+1 → Fn! (i∗ Olk+1 (−1) ⊗ Wn ) → 0.
+  One has
+                                                                       1−p n
+(5.17)                            Fn! πk∗ Fn∗ OXk = Fn∗ πk∗ Fn∗ OXk ⊗ ωX k+1
+                                                                             =
+                               1−p n
+         = πk∗ (Fn∗ Fn∗ OXk ⊗ ωX k
+                                   ) ⊗ OXk+1 (−(pn − 1)lk+1 ) = πk∗ Ek ⊗ OXk+1 (−(pn − 1)lk+1 ).
+
+  Denote the line bundle OXk+1 (−(pn − 1)lk+1 ) by Lk and the sheaf Fn! (i∗ Olk+1 (−1) ⊗ Wn ) by
+                                                            n
+Mk . Tensor the sequence (5.16) with the sheaf Jxpk+2
+                                                   −1
+                                                      :
+                              n                              n                     n       n
+(5.18)     0 → T or1 (Mk , Jxpk+2
+                               −1
+                                  ) → πk∗ Ek ⊗ Lk ⊗ Jxpk+2
+                                                        −1
+                                                           → Ek+1 ⊗ Jxpk+2
+                                                                        −1
+                                                                           → Mk ⊗ Jxpk+2
+                                                                                      −1
+                                                                                         → 0.
+                                                       n                                       n
+   We need to prove that H1 (Xk+1 , Ek+1 ⊗ Jxpk+2
+                                               −1
+                                                  ) = 0. First observe that Mk ⊗ Jxpk+2
+                                                                                     −1
+                                                                                        = Mk
+since the sheaf Jxk+2 is isomorphic to OXk+1 in the formal neighborhood of the support of sheaf
+Mk . Further, for any coherent sheaf F on Xk+1 one has an exact sequence:
+(5.19)             0 → H1 (Xk , R0 πk∗ F) → H1 (Xk+1 , F) → H0 (Xk , R1 πk∗ F) → . . .
+                           TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                  35
+
+  Applying to the short exact sequence
+
+(5.20)                     0 → OXk+1 → OXk+1 (lk+1 ) → i∗ Olk+1 (−1) → 0
+
+  the functor Fn! , we get:
+                       1−p    n 1−p        n
+(5.21)            0 → ωX k+1
+                             → ωX k+1
+                                      ⊗ OXk+1 (pn lk+1 ) → Fn! (i∗ Olk+1 (−1)) → 0.
+
+  Take the direct image πk∗ :
+                          1−p     n        n
+                                          1−p              n
+(5.22)               0 → ωX k
+                              ⊗ Jxpk+1
+                                    −1
+                                       → ωX k
+                                              → πk∗ Fn! (i∗ Olk+1 (−1)) → 0.
+
+  Therefore
+                                                          1−p      n
+(5.23)                     R0 πk∗ (Fn! (i∗ Olk+1 (−1)) = ωX k
+                                                              ⊗ O(pn −1)xk+1 ,
+
+  and
+
+(5.24)                                    R1 πk∗ (Fn! (i∗ Olk+1 (−1)) = 0.
+                                      n                                   n
+  We see that R1 πk∗ (Mk ⊗ Jxpk+2
+                               −1
+                                  ) = 0 and R0 πk∗ (Mk ⊗ Jxpk+2
+                                                             −1
+                                                                ) is a skyscraper sheaf. By (5.19)
+we get:
+                                                                              n
+(5.25)                      H1 (Xk+1 , Mk ) = H1 (Xk+1 , Mk ⊗ Jxpk+2
+                                                                  −1
+                                                                     ) = 0.
+
+  Two following observations finish the proof: first, by induction assumption, one has
+                                                   n                              n
+(5.26)           H1 (Xk+1 , πk∗ Ek ⊗ Lk ⊗ Jxpk+2
+                                              −1
+                                                 ) = H1 (Xk , Ek ⊗ Jxpk+1
+                                                                       −1
+                                                                          ∪πk (xk+2 ) ) = 0.
+
+                                            n
+  Secondly, the sheaf T or1 (Mk , Jxpk+2
+                                      −1
+                                         ) is a torsion sheaf supported on the exceptional divisor
+                                           n
+lk+1 ; hence, H2 (Xk+1 , T or 1 (Mk , Jxpk+2
+                                          −1
+                                             )) = 0. Considering the spectral sequence associated to the
+                                                       n
+sequence (5.18) we get H1 (Xk+1 , Ek+1 ⊗ Jxpk+2
+                                             −1
+                                                ) = 0, q.e.d.                                          
+
+   Taking into account (5.13) and Proposition 5.1, from the long exact cohomology sequence asso-
+ciated to (5.12) we get:
+                                                               n
+(5.27)                                         Hi (Xk , Ek ⊗ Jxpk+1
+                                                                 −1
+                                                                    )=0
+
+  for i > 0. Hence, the left-hand side group in (5.5) is zero for i > 0.                               
+
+  Now consider the groups Exti (Fn∗ OXk+1 , i∗ Olk+1 (−1) ⊗ Wn ) = Hi (Xk+1 , Fn! (i∗ Olk+1 (−1) ⊗ Wn )).
+From (5.23) and (5.24) one sees immediately that Hi (Xk+1 , Fn! (i∗ Olk+1 (−1) ⊗ Wn ) = 0 for i > 0.
+Finally, from (5.5) we get Exti (Fn∗ OXk+1 , Fn∗ OXk+1 ) = 0 for i > 0, and the theorem follows.
+                                                                                                       
+Corollary 5.1. Let Dk = l1 + · · · + lk be the exceptional divisor on Xk . Then
+
+                                      Exti (Fn∗ OXk (Dk ), Fn∗ OXk (Dk )) = 0
+
+  for i > 0.
+                              TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                           36
+
+Proof. Recall that πk∗ OXk+1 (Dk+1 ) = OXk (Dk ). Hence the short exact sequence:
+(5.28)              0 → πk∗ Fn∗ OXk (Dk ) → Fn∗ OXk+1 (Dk+1 ) → i∗ Olk+1 (−1) ⊗ Un → 0,
+   where Un is a vector space. The rest of the proof is completely similar to that of Theorem
+5.1.                                                                                        
+
+
+                                                  References
+ [1] H.H.Andersen, The first cohomology group of a line bundle on G/B, Invent. Math. 51 (1979), no. 3, 287–296
+ [2] H.H.Andersen, Cohomology of line bundles on G/B, Ann. scient. Ec. Norm. Sup., 12 (1979), pp. 85–100
+ [3] H. H. Andersen, M. Kaneda, On the D-affinity of the flag variety in type B2 , Mansucripta Math. 103 (2000),
+     pp. 393–399
+ [4] D. Arapura, Frobenius amplitude and vanishing theorems, Duke Math. Journal, 121 (2004), 2, pp. 231–267
+ [5] V. Batyrev, On the classification of smooth projective toric varieties, Tohoku Math. J. (2) 43 (1991), no. 4, pp.
+     569–585.
+ [6] A. Beilinson, Coherent sheaves on Pn and problems in linear algebra, (Russian) Funktsional. Anal. i Prilozhen.
+     12 (1978), no. 3, pp. 68–69
+ [7] R. Bezrukavnikov, Noncommutative counterparts of the Springer resolution, International Congress of Mathe-
+     maticians. Vol. II, pp. 1119–1144, Eur. Math. Soc., Zurich, (2006)
+ [8] R. Bezrukavnikov and D. Kaledin, McKay equivalence for symplectic resolutions of quotient singularities, Proc.
+     Steklov Inst. Math. 246 (2004), pp. 13–33.
+ [9] R. Bezrukavnikov, D. Kaledin, Fedosov quantization in positive characteristic, J. Amer. Math. Soc. 21 (2008),
+     no. 2, pp. 409–438
+[10] R. Bezrukavnikov, I. Mirković, D. Rumynin, Localization of modules over semisimple Lie algebras in prime
+     characteristic, Ann. of Math. (2) 167 (2008), no. 3, pp. 945–991
+[11] A. Bondal, Representations of associative algebras and coherent sheaves, (Russian) Izv. Akad. Nauk SSSR Ser.
+     Mat. 53 (1989), no. 1, pp. 5–44
+[12] A. Bondal, M. Van den Bergh, Generators and representability of functors in commutative and noncommutative
+     geometry, Moscow Mathematical Journal 3 (2003), pp. 1-36
+[13] A. Bondal, Derived categories of toric varieties, in Convex and Algebraic geometry, Oberwolfach conference
+     reports, EMS Publishing House 3 (2006), pp. 284–286.
+[14] T. Bridgeland, A. King, M. Reid, The McKay correspondence as an equivalence of derived categories, J. Amer.
+     Math. Soc. 14 (2001), no. 3, pp. 535–554
+[15] B. Fang, C. Melissa Liu, D. Treumann, E. Zaslow, The coherent–constructible correspondence and homological
+     mirror symmetry for toric varieties, arXiv:0901.4276
+[16] A. Grothendieck, EGA IV, Etude locale des schémas et des morphismes de schémas, Inst. Hautes Etudes Sci.
+     Publ. Math. 32 (1967)
+[17] B. Haastert, Über Differentialoperatoren und D-Moduln in positiver Charakteristik, Manuscripta Math., 58
+     (1987), no. 4, pp. 385–415
+[18] W. J. Haboush, A short proof of the Kempf vanishing theorem, Invent. Math. 56 (1980), no. 2, pp. 109–112
+[19] R. Hartshorne, Algebraic geometry, Springer Verlag, Heidelberg, New York (1977), GTM 52
+[20] R. Hartshorne, Ample subvarieties of algebraic varieties, Lecture Notes in Math., v. 156 (1970)
+[21] Y. Hashimoto, M. Kaneda, D. Rumynin, On localization of D-modules, in “Representations of algebraic groups,
+     quantum groups, and Lie algebras”, pp. 43–62, Contemp. Math., 413, Amer. Math. Soc., Providence, RI, (2006)
+[22] L. Hille and M. Perling. A counterexample to Kings conjecture, Comp. Math, 142, 6, pp. 1507–1521, (2006)
+[23] L. Hille, M. Perling, Exceptional sequences of invertible sheaves on rational surfaces, arXiv:0810.1936v1
+[24] L. Illusie, Frobenius et dégénérescence de Hodge, Introduction à la théorie de Hodge, pp. 113–168, Panor.
+     Syntheses, 3, Soc. Math. France, Paris, (1996)
+[25] J. C. Jantzen, Representations of algebraic groups, 2nd ed. (2003), AMS
+                              TILTING BUNDLES VIA THE FROBENIUS MORPHISM                                           37
+
+[26] D. Kaledin, Derived equivalences by quantization, Geom. Funct. Anal. 17 (2008), no. 6, pp. 1968–2004
+[27] M. Kaneda, The structure of Humphreys-Verma modules for projective spaces, J. Algebra 322 (2009), no. 1, pp.
+     237–244
+[28] M. Kapranov, On the derived categories of coherent sheaves on some homogeneous spaces, Invent. Math. 92
+     (1988), pp. 479 – 508
+[29] N. Katz, Nilpotent connections and the monodromy theorem: applications of a result of Turritin, Publ. Math.
+     Inst. Hautes Etud. Sci., 39 (1970), pp. 175–232
+[30] A. King, Tilting bundles on some rational surfaces, preprint (1997)
+[31] S. Kumar, N. Lauritzen, J.F.Thomsen, Frobenius splitting of cotangent bundles of flag varieties, Invent. Math.
+     136 (1999), pp. 603–62
+[32] A. Kuznetsov, Exceptional collections for Grassmannians of isotropic lines, Proc. London Math. Soc. (3) 97
+     (2008), pp. 155–182
+[33] A. Langer, D-affinity and Frobenius morphism on quadrics, Int. Math. Res. Not., (2008), no. 1, Art. ID rnm
+     145, 26 pp.
+[34] D. Orlov, Projective bundles, monoidal transformations, and derived categories of coherent sheaves, (Russian)
+     Izv. Akad. Nauk SSSR Ser.Mat. 56 (1992), pp. 852–862
+[35] A. Samokhin, On the D-affinity of quadrics in positive characteristic, C.R. Acad. Sci. Paris, 344 (2007), Ser. I,
+     pp. 377–382
+[36] A. Samokhin, Tilting bundles on some Fano varieties via the Frobenius morphism, MPIM Preprint No. 71, 21
+     pp., (2007)
+[37] A. Samokhin, A vanishing theorem for sheaves of small differential operators in positive characteristic,
+     arXiv:0707.0913v5, to appear in Transform. Groups
+[38] A. Samokhin, On the D-affinity of flag varieties in positive characteristic, arXiv:0906.1555v4, submitted
+[39] A. Samokhin, The Frobenius morphism on homogeneous spaces, in preparation
+[40] K. Smith, Globally F-Regular varieties: applications to vanishing theorems for quotients of Fano varieties,
+     Michigan Math. J. 48 (2000), pp. 553–572
+[41] J.F. Thomsen, D-affinity and toric varieties, Bull. Lond. Math. Soc. (1997) 29 (3), pp. 317–321
+[42] J.F. Thomsen, Frobenius direct images of line bundles on toric varieties, J. Algebra 226, (2000), no. 2, pp.
+     865–874.
+[43] Y. Toda, H. Uehara, Tilting generators via ample line bundles, Adv. in Math. 223, (2010), pp. 1–29
+[44] M. Van den Bergh, Three-dimensional flops and noncommutative rings, Duke Math. J. 122 (2004), no. 3, pp.
+     423–455
+
+   Institute for Information Transmission Problems, Moscow, Russia
+   E-mail address: alexander.samokhin@gmail.com
+

@@ -1,0 +1,1175 @@
+{
+  "seconds": 0.2025221040003089,
+  "cases": [
+    {
+      "b": 2,
+      "kind": "dense",
+      "trial": 0,
+      "ranks": [
+        2,
+        10,
+        16,
+        10,
+        2
+      ],
+      "chi": 0
+    },
+    {
+      "b": 2,
+      "kind": "dense",
+      "trial": 1,
+      "ranks": [
+        2,
+        10,
+        16,
+        10,
+        2
+      ],
+      "chi": 0
+    },
+    {
+      "b": 2,
+      "kind": "dense",
+      "trial": 2,
+      "ranks": [
+        2,
+        10,
+        16,
+        10,
+        2
+      ],
+      "chi": 0
+    },
+    {
+      "b": 2,
+      "kind": "skew",
+      "trial": 0,
+      "ranks": [
+        2,
+        8,
+        12,
+        8,
+        2
+      ],
+      "chi": 0
+    },
+    {
+      "b": 2,
+      "kind": "skew",
+      "trial": 1,
+      "ranks": [
+        2,
+        8,
+        12,
+        8,
+        2
+      ],
+      "chi": 0
+    },
+    {
+      "b": 2,
+      "kind": "skew",
+      "trial": 2,
+      "ranks": [
+        2,
+        8,
+        12,
+        8,
+        2
+      ],
+      "chi": 0
+    },
+    {
+      "b": 2,
+      "kind": "compression",
+      "trial": 0,
+      "ranks": [
+        2,
+        9,
+        14,
+        9,
+        2
+      ],
+      "chi": 0
+    },
+    {
+      "b": 2,
+      "kind": "compression",
+      "trial": 1,
+      "ranks": [
+        2,
+        9,
+        14,
+        9,
+        2
+      ],
+      "chi": 0
+    },
+    {
+      "b": 2,
+      "kind": "compression",
+      "trial": 2,
+      "ranks": [
+        2,
+        9,
+        14,
+        9,
+        2
+      ],
+      "chi": 0
+    },
+    {
+      "b": 2,
+      "kind": "triangular",
+      "trial": 0,
+      "ranks": [
+        1,
+        4,
+        6,
+        4,
+        1
+      ],
+      "chi": 0
+    },
+    {
+      "b": 2,
+      "kind": "triangular",
+      "trial": 1,
+      "ranks": [
+        1,
+        4,
+        6,
+        4,
+        1
+      ],
+      "chi": 0
+    },
+    {
+      "b": 2,
+      "kind": "triangular",
+      "trial": 2,
+      "ranks": [
+        1,
+        4,
+        6,
+        4,
+        1
+      ],
+      "chi": 0
+    },
+    {
+      "b": 2,
+      "kind": "rank2",
+      "trial": 0,
+      "ranks": [
+        2,
+        10,
+        16,
+        10,
+        2
+      ],
+      "chi": 0
+    },
+    {
+      "b": 2,
+      "kind": "rank2",
+      "trial": 1,
+      "ranks": [
+        2,
+        10,
+        16,
+        10,
+        2
+      ],
+      "chi": 0
+    },
+    {
+      "b": 2,
+      "kind": "rank2",
+      "trial": 2,
+      "ranks": [
+        2,
+        10,
+        16,
+        10,
+        2
+      ],
+      "chi": 0
+    },
+    {
+      "b": 3,
+      "kind": "dense",
+      "trial": 0,
+      "ranks": [
+        3,
+        15,
+        30,
+        15,
+        3
+      ],
+      "chi": 6
+    },
+    {
+      "b": 3,
+      "kind": "dense",
+      "trial": 1,
+      "ranks": [
+        3,
+        15,
+        30,
+        15,
+        3
+      ],
+      "chi": 6
+    },
+    {
+      "b": 3,
+      "kind": "dense",
+      "trial": 2,
+      "ranks": [
+        3,
+        15,
+        30,
+        15,
+        3
+      ],
+      "chi": 6
+    },
+    {
+      "b": 3,
+      "kind": "skew",
+      "trial": 0,
+      "ranks": [
+        3,
+        15,
+        24,
+        15,
+        3
+      ],
+      "chi": 0
+    },
+    {
+      "b": 3,
+      "kind": "skew",
+      "trial": 1,
+      "ranks": [
+        3,
+        15,
+        24,
+        15,
+        3
+      ],
+      "chi": 0
+    },
+    {
+      "b": 3,
+      "kind": "skew",
+      "trial": 2,
+      "ranks": [
+        3,
+        15,
+        24,
+        15,
+        3
+      ],
+      "chi": 0
+    },
+    {
+      "b": 3,
+      "kind": "compression",
+      "trial": 0,
+      "ranks": [
+        3,
+        15,
+        26,
+        14,
+        3
+      ],
+      "chi": 3
+    },
+    {
+      "b": 3,
+      "kind": "compression",
+      "trial": 1,
+      "ranks": [
+        3,
+        15,
+        26,
+        14,
+        3
+      ],
+      "chi": 3
+    },
+    {
+      "b": 3,
+      "kind": "compression",
+      "trial": 2,
+      "ranks": [
+        3,
+        15,
+        26,
+        14,
+        3
+      ],
+      "chi": 3
+    },
+    {
+      "b": 3,
+      "kind": "triangular",
+      "trial": 0,
+      "ranks": [
+        2,
+        9,
+        14,
+        9,
+        2
+      ],
+      "chi": 0
+    },
+    {
+      "b": 3,
+      "kind": "triangular",
+      "trial": 1,
+      "ranks": [
+        2,
+        9,
+        14,
+        9,
+        2
+      ],
+      "chi": 0
+    },
+    {
+      "b": 3,
+      "kind": "triangular",
+      "trial": 2,
+      "ranks": [
+        2,
+        9,
+        14,
+        9,
+        2
+      ],
+      "chi": 0
+    },
+    {
+      "b": 3,
+      "kind": "rank2",
+      "trial": 0,
+      "ranks": [
+        3,
+        15,
+        30,
+        15,
+        3
+      ],
+      "chi": 6
+    },
+    {
+      "b": 3,
+      "kind": "rank2",
+      "trial": 1,
+      "ranks": [
+        3,
+        15,
+        30,
+        15,
+        3
+      ],
+      "chi": 6
+    },
+    {
+      "b": 3,
+      "kind": "rank2",
+      "trial": 2,
+      "ranks": [
+        3,
+        15,
+        30,
+        15,
+        3
+      ],
+      "chi": 6
+    },
+    {
+      "b": 4,
+      "kind": "dense",
+      "trial": 0,
+      "ranks": [
+        4,
+        20,
+        40,
+        20,
+        4
+      ],
+      "chi": 8
+    },
+    {
+      "b": 4,
+      "kind": "dense",
+      "trial": 1,
+      "ranks": [
+        4,
+        20,
+        40,
+        20,
+        4
+      ],
+      "chi": 8
+    },
+    {
+      "b": 4,
+      "kind": "dense",
+      "trial": 2,
+      "ranks": [
+        4,
+        20,
+        40,
+        20,
+        4
+      ],
+      "chi": 8
+    },
+    {
+      "b": 4,
+      "kind": "skew",
+      "trial": 0,
+      "ranks": [
+        4,
+        20,
+        40,
+        20,
+        4
+      ],
+      "chi": 8
+    },
+    {
+      "b": 4,
+      "kind": "skew",
+      "trial": 1,
+      "ranks": [
+        4,
+        20,
+        40,
+        20,
+        4
+      ],
+      "chi": 8
+    },
+    {
+      "b": 4,
+      "kind": "skew",
+      "trial": 2,
+      "ranks": [
+        4,
+        20,
+        40,
+        20,
+        4
+      ],
+      "chi": 8
+    },
+    {
+      "b": 4,
+      "kind": "compression",
+      "trial": 0,
+      "ranks": [
+        4,
+        20,
+        29,
+        17,
+        4
+      ],
+      "chi": 0
+    },
+    {
+      "b": 4,
+      "kind": "compression",
+      "trial": 1,
+      "ranks": [
+        4,
+        20,
+        29,
+        17,
+        4
+      ],
+      "chi": 0
+    },
+    {
+      "b": 4,
+      "kind": "compression",
+      "trial": 2,
+      "ranks": [
+        4,
+        20,
+        29,
+        17,
+        4
+      ],
+      "chi": 0
+    },
+    {
+      "b": 4,
+      "kind": "triangular",
+      "trial": 0,
+      "ranks": [
+        3,
+        14,
+        24,
+        14,
+        3
+      ],
+      "chi": 2
+    },
+    {
+      "b": 4,
+      "kind": "triangular",
+      "trial": 1,
+      "ranks": [
+        3,
+        14,
+        24,
+        14,
+        3
+      ],
+      "chi": 2
+    },
+    {
+      "b": 4,
+      "kind": "triangular",
+      "trial": 2,
+      "ranks": [
+        3,
+        14,
+        24,
+        14,
+        3
+      ],
+      "chi": 2
+    },
+    {
+      "b": 4,
+      "kind": "rank2",
+      "trial": 0,
+      "ranks": [
+        4,
+        20,
+        40,
+        20,
+        4
+      ],
+      "chi": 8
+    },
+    {
+      "b": 4,
+      "kind": "rank2",
+      "trial": 1,
+      "ranks": [
+        4,
+        20,
+        40,
+        20,
+        4
+      ],
+      "chi": 8
+    },
+    {
+      "b": 4,
+      "kind": "rank2",
+      "trial": 2,
+      "ranks": [
+        4,
+        20,
+        40,
+        20,
+        4
+      ],
+      "chi": 8
+    },
+    {
+      "b": 5,
+      "kind": "dense",
+      "trial": 0,
+      "ranks": [
+        5,
+        25,
+        50,
+        25,
+        5
+      ],
+      "chi": 10
+    },
+    {
+      "b": 5,
+      "kind": "dense",
+      "trial": 1,
+      "ranks": [
+        5,
+        25,
+        50,
+        25,
+        5
+      ],
+      "chi": 10
+    },
+    {
+      "b": 5,
+      "kind": "dense",
+      "trial": 2,
+      "ranks": [
+        5,
+        25,
+        50,
+        25,
+        5
+      ],
+      "chi": 10
+    },
+    {
+      "b": 5,
+      "kind": "skew",
+      "trial": 0,
+      "ranks": [
+        5,
+        25,
+        48,
+        25,
+        5
+      ],
+      "chi": 8
+    },
+    {
+      "b": 5,
+      "kind": "skew",
+      "trial": 1,
+      "ranks": [
+        5,
+        25,
+        48,
+        25,
+        5
+      ],
+      "chi": 8
+    },
+    {
+      "b": 5,
+      "kind": "skew",
+      "trial": 2,
+      "ranks": [
+        5,
+        25,
+        48,
+        25,
+        5
+      ],
+      "chi": 8
+    },
+    {
+      "b": 5,
+      "kind": "compression",
+      "trial": 0,
+      "ranks": [
+        5,
+        25,
+        30,
+        19,
+        5
+      ],
+      "chi": -4
+    },
+    {
+      "b": 5,
+      "kind": "compression",
+      "trial": 1,
+      "ranks": [
+        5,
+        25,
+        30,
+        19,
+        5
+      ],
+      "chi": -4
+    },
+    {
+      "b": 5,
+      "kind": "compression",
+      "trial": 2,
+      "ranks": [
+        5,
+        25,
+        30,
+        19,
+        5
+      ],
+      "chi": -4
+    },
+    {
+      "b": 5,
+      "kind": "triangular",
+      "trial": 0,
+      "ranks": [
+        4,
+        19,
+        34,
+        19,
+        4
+      ],
+      "chi": 4
+    },
+    {
+      "b": 5,
+      "kind": "triangular",
+      "trial": 1,
+      "ranks": [
+        4,
+        19,
+        34,
+        19,
+        4
+      ],
+      "chi": 4
+    },
+    {
+      "b": 5,
+      "kind": "triangular",
+      "trial": 2,
+      "ranks": [
+        4,
+        19,
+        34,
+        19,
+        4
+      ],
+      "chi": 4
+    },
+    {
+      "b": 5,
+      "kind": "rank2",
+      "trial": 0,
+      "ranks": [
+        5,
+        25,
+        50,
+        25,
+        5
+      ],
+      "chi": 10
+    },
+    {
+      "b": 5,
+      "kind": "rank2",
+      "trial": 1,
+      "ranks": [
+        5,
+        25,
+        50,
+        25,
+        5
+      ],
+      "chi": 10
+    },
+    {
+      "b": 5,
+      "kind": "rank2",
+      "trial": 2,
+      "ranks": [
+        5,
+        25,
+        50,
+        25,
+        5
+      ],
+      "chi": 10
+    },
+    {
+      "b": 6,
+      "kind": "dense",
+      "trial": 0,
+      "ranks": [
+        6,
+        30,
+        60,
+        30,
+        6
+      ],
+      "chi": 12
+    },
+    {
+      "b": 6,
+      "kind": "dense",
+      "trial": 1,
+      "ranks": [
+        6,
+        30,
+        60,
+        30,
+        6
+      ],
+      "chi": 12
+    },
+    {
+      "b": 6,
+      "kind": "dense",
+      "trial": 2,
+      "ranks": [
+        6,
+        30,
+        60,
+        30,
+        6
+      ],
+      "chi": 12
+    },
+    {
+      "b": 6,
+      "kind": "skew",
+      "trial": 0,
+      "ranks": [
+        6,
+        30,
+        60,
+        30,
+        6
+      ],
+      "chi": 12
+    },
+    {
+      "b": 6,
+      "kind": "skew",
+      "trial": 1,
+      "ranks": [
+        6,
+        30,
+        60,
+        30,
+        6
+      ],
+      "chi": 12
+    },
+    {
+      "b": 6,
+      "kind": "skew",
+      "trial": 2,
+      "ranks": [
+        6,
+        30,
+        60,
+        30,
+        6
+      ],
+      "chi": 12
+    },
+    {
+      "b": 6,
+      "kind": "compression",
+      "trial": 0,
+      "ranks": [
+        6,
+        30,
+        40,
+        24,
+        6
+      ],
+      "chi": -2
+    },
+    {
+      "b": 6,
+      "kind": "compression",
+      "trial": 1,
+      "ranks": [
+        6,
+        30,
+        40,
+        24,
+        6
+      ],
+      "chi": -2
+    },
+    {
+      "b": 6,
+      "kind": "compression",
+      "trial": 2,
+      "ranks": [
+        6,
+        30,
+        40,
+        24,
+        6
+      ],
+      "chi": -2
+    },
+    {
+      "b": 6,
+      "kind": "triangular",
+      "trial": 0,
+      "ranks": [
+        5,
+        24,
+        44,
+        24,
+        5
+      ],
+      "chi": 6
+    },
+    {
+      "b": 6,
+      "kind": "triangular",
+      "trial": 1,
+      "ranks": [
+        5,
+        24,
+        44,
+        24,
+        5
+      ],
+      "chi": 6
+    },
+    {
+      "b": 6,
+      "kind": "triangular",
+      "trial": 2,
+      "ranks": [
+        5,
+        24,
+        44,
+        24,
+        5
+      ],
+      "chi": 6
+    },
+    {
+      "b": 6,
+      "kind": "rank2",
+      "trial": 0,
+      "ranks": [
+        6,
+        30,
+        60,
+        30,
+        6
+      ],
+      "chi": 12
+    },
+    {
+      "b": 6,
+      "kind": "rank2",
+      "trial": 1,
+      "ranks": [
+        6,
+        30,
+        60,
+        30,
+        6
+      ],
+      "chi": 12
+    },
+    {
+      "b": 6,
+      "kind": "rank2",
+      "trial": 2,
+      "ranks": [
+        6,
+        30,
+        60,
+        30,
+        6
+      ],
+      "chi": 12
+    },
+    {
+      "b": 7,
+      "kind": "dense",
+      "trial": 0,
+      "ranks": [
+        7,
+        35,
+        70,
+        35,
+        7
+      ],
+      "chi": 14
+    },
+    {
+      "b": 7,
+      "kind": "dense",
+      "trial": 1,
+      "ranks": [
+        7,
+        35,
+        70,
+        35,
+        7
+      ],
+      "chi": 14
+    },
+    {
+      "b": 7,
+      "kind": "dense",
+      "trial": 2,
+      "ranks": [
+        7,
+        35,
+        70,
+        35,
+        7
+      ],
+      "chi": 14
+    },
+    {
+      "b": 7,
+      "kind": "skew",
+      "trial": 0,
+      "ranks": [
+        7,
+        35,
+        70,
+        35,
+        7
+      ],
+      "chi": 14
+    },
+    {
+      "b": 7,
+      "kind": "skew",
+      "trial": 1,
+      "ranks": [
+        7,
+        35,
+        70,
+        35,
+        7
+      ],
+      "chi": 14
+    },
+    {
+      "b": 7,
+      "kind": "skew",
+      "trial": 2,
+      "ranks": [
+        7,
+        35,
+        70,
+        35,
+        7
+      ],
+      "chi": 14
+    },
+    {
+      "b": 7,
+      "kind": "compression",
+      "trial": 0,
+      "ranks": [
+        7,
+        35,
+        40,
+        25,
+        7
+      ],
+      "chi": -6
+    },
+    {
+      "b": 7,
+      "kind": "compression",
+      "trial": 1,
+      "ranks": [
+        7,
+        35,
+        40,
+        25,
+        7
+      ],
+      "chi": -6
+    },
+    {
+      "b": 7,
+      "kind": "compression",
+      "trial": 2,
+      "ranks": [
+        7,
+        35,
+        40,
+        25,
+        7
+      ],
+      "chi": -6
+    },
+    {
+      "b": 7,
+      "kind": "triangular",
+      "trial": 0,
+      "ranks": [
+        6,
+        29,
+        54,
+        29,
+        6
+      ],
+      "chi": 8
+    },
+    {
+      "b": 7,
+      "kind": "triangular",
+      "trial": 1,
+      "ranks": [
+        6,
+        29,
+        54,
+        29,
+        6
+      ],
+      "chi": 8
+    },
+    {
+      "b": 7,
+      "kind": "triangular",
+      "trial": 2,
+      "ranks": [
+        6,
+        29,
+        54,
+        29,
+        6
+      ],
+      "chi": 8
+    },
+    {
+      "b": 7,
+      "kind": "rank2",
+      "trial": 0,
+      "ranks": [
+        7,
+        35,
+        60,
+        35,
+        7
+      ],
+      "chi": 4
+    },
+    {
+      "b": 7,
+      "kind": "rank2",
+      "trial": 1,
+      "ranks": [
+        7,
+        35,
+        60,
+        35,
+        7
+      ],
+      "chi": 4
+    },
+    {
+      "b": 7,
+      "kind": "rank2",
+      "trial": 2,
+      "ranks": [
+        7,
+        35,
+        60,
+        35,
+        7
+      ],
+      "chi": 4
+    }
+  ]
+}

@@ -132,3 +132,24 @@ and actual multiple-summand maps is reinforced by Sam–Weyman, *Pieri
 resolutions for classical groups*, Remark 2.15, arXiv:0907.4505v5; that PDF
 is saved as `literature/sam_weyman_2011_pieri_resolutions.pdf`.
 No additional packages were installed.
+
+## Additional calibrated checks, 2 November
+
+The nonrectangular character-bound scan was extended from degree 9 to 12.
+The same script completed degrees 9,10,11,12 at approximately 1.1,4.4,14.6,
+49.0 seconds, respectively. It covered 194 corner choices with κ>5.
+No recorded necessary-ratio lower bound improved the row/rectangle/exterior
+endpoint of the same degree. The maximum was 0.9950610423 at degree 12.
+These remain upper bounds on responses, so this scan does not exclude a
+rank drop in a common representation multiplicity map. Complete rational
+results are in `general_stacked_degree_12.json`.
+
+As a small actual-map follow-up, `two_row_weight_probe.py --a 4 --max-length 2`
+checked all 278 common natural labels whose W partition has length at most
+two for S_(4,3)->S_(4,4). Every modular rank saturated its theoretical
+weight-space upper bound, in 3.1 seconds; the largest block had 1292 rows
+and 2036 columns. Results are in `area8_weight_length2.json`. This partial
+probe supports saturation only for those labels. It is not an all-size
+rank certificate for the area-eight family and is not used to claim an
+exact general response. The area-six all-label certificate remains the
+completed exact result.

@@ -17,11 +17,13 @@ b=\psi(\mathcal T),\qquad
 Then
 
 \[
-\boxed{\gamma\ge b.}
+\boxed{\gamma\ge b+1\quad\text{if }b>0.}
 \tag{1}
 \]
 
-This holds for arbitrary curve rank and rectangular matrices. It removes
+This holds for arbitrary curve rank and rectangular matrices. The proof
+below first gives $\gamma\ge b$; the strictness argument is stated in
+Section 5 and proved in strict_passive_rank_and_gate.md. It removes
 the entire remaining gate-deficit interval in the earlier mixed-degree
 bound. It does not assert $\rho(K_{2;5}\otimes\mathcal T)\ge6b$.
 
@@ -197,7 +199,18 @@ The generic marked point was chosen before normalization. Thus the
 displayed gate formula is the actual generic curve-gate response, not
 an estimate obtained by replacing the mark by a maximum-rank coefficient.
 
-## 5. Extension to five coefficient directions
+## 5. Strictness
+
+The separate strict_passive_rank_and_gate.md proves
+$b<2r+\psi(\mathcal D_t)$ for every actual spanning curve, by constructing
+a spanning curve in a full scalar blowup. Equality $\gamma=b$ in the
+preceding proof forces $a+c=4v$ and $\rho(\mathcal D)=v$.
+Equality in polynomial conciseness makes $\overline D$ a direct sum of
+degree-two rectangular Hankel atoms; its scalar rank excludes the
+$2\times2$ atoms. Hence $\psi(\mathcal D)=v=b-2r$, contradicting the
+strict passive inequality. Thus $\gamma\ge b+1$ whenever $b>0$.
+
+## 6. Extension to five coefficient directions
 
 The affine replacement theorem in
 research_log/second_pass/curve_geometry/coefficient_dimension_bound.md
@@ -207,14 +220,15 @@ dimension at most five it gives a degree-at-most-four replacement with
 the same nc rank and no larger gate response, in characteristic zero
 or characteristic greater than the original polynomial degree.
 
-Applying (1) to that replacement proves
+Applying the strict theorem to that replacement proves
 
 \[
-\boxed{\dim\mathcal T\le5\quad\Longrightarrow\quad\gamma\ge\psi(\mathcal T)}
+\boxed{\dim\mathcal T\le5,\quad b>0
+\quad\Longrightarrow\quad\gamma\ge\psi(\mathcal T)+1}
 \]
 
 under those characteristic/degree hypotheses. For a literal polynomial
-curve of degree at most four, (1) has no characteristic restriction.
+curve of degree at most four, the theorem has no characteristic restriction.
 
 The $K_{2;5}$ middle-degree response for five coefficient directions
 remains a separate question. In particular this gate theorem alone does

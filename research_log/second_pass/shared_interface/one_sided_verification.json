@@ -1,0 +1,113 @@
+{
+  "seconds": 0.009893596000438265,
+  "cases": [
+    {
+      "delta": 3,
+      "prime": 65521,
+      "C_actual_rank": 2,
+      "C_nc_rank": 3,
+      "projected_rank": 2,
+      "interface_rank": 3,
+      "bound": 1
+    },
+    {
+      "delta": 6,
+      "prime": 65521,
+      "C_actual_rank": 4,
+      "C_nc_rank": 6,
+      "projected_rank": 3,
+      "interface_rank": 6,
+      "bound": 3
+    },
+    {
+      "delta": 9,
+      "prime": 65521,
+      "C_actual_rank": 6,
+      "C_nc_rank": 9,
+      "projected_rank": 5,
+      "interface_rank": 9,
+      "bound": 4
+    },
+    {
+      "delta": 12,
+      "prime": 65521,
+      "C_actual_rank": 8,
+      "C_nc_rank": 12,
+      "projected_rank": 6,
+      "interface_rank": 12,
+      "bound": 6
+    },
+    {
+      "delta": 15,
+      "prime": 65521,
+      "C_actual_rank": 10,
+      "C_nc_rank": 15,
+      "projected_rank": 8,
+      "interface_rank": 15,
+      "bound": 7
+    },
+    {
+      "delta": 18,
+      "prime": 65521,
+      "C_actual_rank": 12,
+      "C_nc_rank": 18,
+      "projected_rank": 9,
+      "interface_rank": 18,
+      "bound": 9
+    },
+    {
+      "delta": 3,
+      "prime": 65537,
+      "C_actual_rank": 2,
+      "C_nc_rank": 3,
+      "projected_rank": 2,
+      "interface_rank": 3,
+      "bound": 1
+    },
+    {
+      "delta": 6,
+      "prime": 65537,
+      "C_actual_rank": 4,
+      "C_nc_rank": 6,
+      "projected_rank": 3,
+      "interface_rank": 6,
+      "bound": 3
+    },
+    {
+      "delta": 9,
+      "prime": 65537,
+      "C_actual_rank": 6,
+      "C_nc_rank": 9,
+      "projected_rank": 5,
+      "interface_rank": 9,
+      "bound": 4
+    },
+    {
+      "delta": 12,
+      "prime": 65537,
+      "C_actual_rank": 8,
+      "C_nc_rank": 12,
+      "projected_rank": 6,
+      "interface_rank": 12,
+      "bound": 6
+    },
+    {
+      "delta": 15,
+      "prime": 65537,
+      "C_actual_rank": 10,
+      "C_nc_rank": 15,
+      "projected_rank": 8,
+      "interface_rank": 15,
+      "bound": 7
+    },
+    {
+      "delta": 18,
+      "prime": 65537,
+      "C_actual_rank": 12,
+      "C_nc_rank": 18,
+      "projected_rank": 9,
+      "interface_rank": 18,
+      "bound": 9
+    }
+  ]
+}

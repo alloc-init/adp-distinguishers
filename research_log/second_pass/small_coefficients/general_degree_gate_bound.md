@@ -71,6 +71,22 @@ constant $2/(D-h)$ in place of $6/(D+2)$.
 
 ## Small-degree values
 
+The later strict_passive_rank_and_gate.md strengthens the degree-three
+and degree-four statements to $\gamma\ge b+1$ for $b>0$ and supplies
+another bound to maximize with (1). With $k=\lfloor(D+2)/2\rfloor$,
+it gives
+
+\[
+\gamma\ge
+\min\{b+1,\ \lceil b/k\rceil+\lceil b/2\rceil+1\}.
+\]
+
+Its leading fraction $\min\{1,1/2+1/k\}$ is stronger than (1) at
+degree five, degree seven, and every degree at least eight. At degree
+six it gives the same leading fraction $3/4$ with an integer margin.
+The table below records the original bound (1), not the maximum of
+all later refinements.
+
 | Degree bound $D$ | Guaranteed $\gamma/b$ |
 |---:|---:|
 | 0 or 1 | $2$ |
@@ -113,5 +129,8 @@ formula (3) is not needed for those cases.
 In particular, three coefficient directions give
 $\gamma\ge4b/3$, four or five give $\gamma\ge b$, six give
 $\gamma\ge4b/5$, and seven give $\gamma\ge3b/4$.
+The strict passive refinement improves the four/five-direction
+statements to $\gamma\ge b+1$, and the six-direction leading fraction
+to $5/6$, under the same characteristic/degree hypotheses.
 These are gate bounds. They must be combined with separate padding
 response bounds before asserting a full joint-budget result.

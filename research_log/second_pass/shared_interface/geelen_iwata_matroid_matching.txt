@@ -1,0 +1,1384 @@
+C OM BIN A TORIC A
+
+Combinatorica 25 (2) (2005) 187–215
+
+Bolyai Society – Springer-Verlag
+
+MATROID MATCHING VIA MIXED SKEW-SYMMETRIC
+MATRICES
+JAMES GEELEN, SATORU IWATA
+Received March 21, 2002
+
+Tutte associates a V by V skew-symmetric matrix T , having indeterminate entries, with
+a graph G = (V, E). This matrix, called the Tutte matrix, has rank exactly twice the size
+of a maximum cardinality matching of G. Thus, to ﬁnd the size of a maximum matching
+it suﬃces to compute the rank of T . We consider the more general problem of computing
+the rank of T + K where K is a real V by V skew-symmetric matrix. This modest generalization of the matching problem contains the linear matroid matching problem and,
+more generally, the linear delta-matroid parity problem. We present a tight upper bound
+on the rank of T +K by decomposing T +K into a sum of matrices whose ranks are easy
+to compute.
+
+1. Introduction
+Let G = (V, E) be a simple graph, and let (ze : e ∈ E) be algebraically independent commuting indeterminates. We deﬁne a V by V skew-symmetric matrix
+T = (tij ), called the Tutte matrix of G, such that tij = ±ze if ij = e ∈ E, and
+tij = 0 otherwise. Tutte observed that T is nonsingular (that is, its determinant is not identically zero) if and only if G admits a perfect matching. In
+fact, the rank of T is equal to the size of a maximum cardinality matchable
+set in G. (A subset X of V is called matchable if G[X], the subgraph induced
+by X, admits a perfect matching.) By applying elementary linear algebra to
+Mathematics Subject Classiﬁcation (2000): 05C70
+Part of this research was done while the authors visited the Fields Institute in Toronto,
+Canada. The research was partially supported by a grant from the Natural Sciences and
+Engineering Research Council of Canada.
+0209–9683/105/$6.00 c
+2005 János Bolyai Mathematical Society
+
+188
+
+JAMES GEELEN, SATORU IWATA
+
+the Tutte matrix, Tutte proved his famous matching theorem [17]. Similar
+techniques prove the following extension of Tutte’s theorem.
+1.1 (Tutte–Berge Formula). If G is a graph, then
+2ν(G) = min(|V | − (odd(G \ S) − |S|) | S ⊆ V ).
+Here, ν(G) is the size of a maximum cardinality matching of G, G\S donotes
+the graph obtained from G by deleting the vertices in S, and odd(G) denotes
+the number of connected components of G that have an odd number of
+vertices.
+We call a matrix of the form T + K, where K is a real V by V skewsymmetric matrix, a mixed skew-symmetric matrix. In the present paper we
+consider the problem of determining the rank of a mixed skew-symmetric
+matrix. This is a generalization of the linear matroid matching problem; see
+Lovász [9–11]. In fact, this problem is equivalent to the linear delta-matroid
+parity problem [6]. While there is an eﬃcient algorithm and a min-max
+formula for the linear delta-matroid parity problem, the min-max formula
+does not lend itself well to applications. We present a new min-max formula
+for the rank of T + K, and consider several applications. (While we have
+explicity deﬁned K to be over the reals, the results, and their proofs, hold
+for any ﬁeld. However, our results only provide a good characterization when
+there is an eﬃcient algorithm for computing the rank of a matrix over the
+ﬁeld.)
+Suppose that A, A1 , . . . , Ak are matrices such that A = A1 + · · · + Ak .
+Then rank A ≤ rank A1 + · · · + rank Ak . This provides a convenient way
+to bound the rank of a matrix. We refer to A1 , . . . , Ak as a rank-splitting
+decomposition of A if rank A = rank A1 +· · ·+rankAk . Every matrix admits a
+rank-splitting decomposition into rank-one matrices. That is, if A has rank
+r, then we can express A as the sum of r rank-one matrices. This is a useful
+fact, but it is often desirable to maintain particular matrix properties in
+the decomposition. For example, a skew-symmetric matrix admits a ranksplitting decomposition into skew-symmetric matrices of rank two. (Skewsymmetric matrices have even rank.)
+The main theorem of this paper concerns rank-splitting decompositions of
+mixed skew-symmetric matrices. We require some deﬁnitions. For X, Y ⊆ V ,
+K[X, Y ] is the submatrix of K induced by rows X and columns Y , and
+K[X] denotes the principal submatrix K[X, X]. We say that X supports K
+if all nonzero entries of K are in the submatrix K[X]. We call X a cover
+of K if each term in K[V − X] is zero. If X is a cover of K, then we get
+two upper bounds on the rank of K. First, rank K ≤ 2|X|, since deleting a
+row or column of a matrix reduces the rank by at most 1. Second, rank K ≤
+
+MATROID MATCHING VIA MIXED SKEW-SYMMETRIC MATRICES
+
+189
+
+|X|+rank K[V, V −X] = |X|+rank K[X, V −X]. If |X|+rank K[X, V −X] is
+odd, then this strengthens to rankK ≤ |X| + rank K[X, V − X] − 1.
+1.2 (Decomposition Theorem). Let T + K be a V by V mixed skewsymmetric matrix. Then there exists a rank-splitting decomposition K0 , T1+
+K1 , . . . , Tk + Kk , T∞ + K∞ of T + K and disjoint subsets (X1 , . . . , Xk , X∞ ) of
+V such that
+i. K0 is a real V by V skew-symmetric matrix and T1 +K1 , . . . , Tk +Kk , T∞ +
+K∞ are V by V mixed skew-symmetric matrices,
+ii. for i = 1, . . . , k, Xi supports Ti , Xi is a cover of Ki , |Xi |+rank Ki [Xi , V −Xi ]
+is odd, and rankTi + Ki = |Xi | + rankKi [Xi , V − Xi ] − 1.
+iii. X∞ is a cover of T∞ + K∞ , and rank T∞ + K∞ = 2|X∞ |.
+The Decomposition Theorem provides a good characterization for the
+rank of a mixed skew-symmetric matrix. Indeed, by this theorem, we see
+that
+rank T + K = rank K0 + 2|X∞ | +
+
+k
+
+
+(|Xi | + rank Ki [Xi , V − Xi ] − 1) .
+
+i=1
+
+By the preceding discussion, the right hand side of this expression is a clear
+upper bound on rank T+K. Moreover, each of the matrices in this bound have
+only real entries, so the ranks are straightforward to compute. (Actually, the
+theorem says nothing about the size of the entries in K0 , . . . , Kk , K∞ , but
+these entries are all obtained via standard matrix operations on K – row
+and column elimination, and multiplication and inversion of submatrices –
+so their sizes do not grow signiﬁcantly.) Hence the theorem provides a good
+upper bound on the rank of T + K. To obtain a good lower bound, we take
+an evaluation of T with suitably chosen real numbers in a way that does not
+decrease the rank of T + K. (In fact, there exists such an evaluation where
+each indeterminate is replaced with ±1.)
+Our proof of Theorem 1.2 is constructive. That is, given a mixed skewsymmetric matrix we can eﬃciently determine the rank-splitting decomposition, provided that we have an oracle for determining the rank of a mixed
+skew-symmetric matrix. Fortunately, as mentioned earlier, the rank of a
+mixed skew-symmetric matrix can be computed eﬃciently; see [6].
+We conclude the introduction by deriving the Tutte–Berge Formula from
+the Decomposition Theorem. Firstly, for any S ⊆ V it is clear that
+2ν(G) ≤ |V | − (odd(G \ S) − |S|).
+Hence we need only ﬁnd a set S that satisﬁes this inequality with equality.
+Let T be the Tutte matrix of G, and let K0 , T1 +K1 , . . . , Tk +Kk , T∞ +K∞ be
+
+190
+
+JAMES GEELEN, SATORU IWATA
+
+the rank-splitting decomposition of T and (X1 , . . . , Xk , X∞ ) be the subsets
+of V promised by the Decomposition Theorem. Now,
+rank T = rank K0 +
+
+
+
+
+(rank Ti + Ki : i = 1, . . . , k, ∞)
+
+(rank Ti : i = 1, . . . , k, ∞)
+≥
+≥ rank T.
+Therefore, T1 , . . . , Tk , T∞ is a rank-splitting decomposition of T , and, for
+i = 1, . . . , k, ∞,
+rank Ti = rank Ti + Ki .
+By ii, for i = 1, . . . , k, we see that Xi supports Ti , and
+rank Ti = rank Ti + Ki
+= |Xi | + rank Ki [Xi , V − Xi ] − 1
+≥ |Xi | − 1.
+Therefore, either |Xi | is even and G[Xi ] admits a perfect matching, or |Xi |
+is odd and G[Xi ] has a matching covering all but one vertex. That is, G[Xi ]
+has a matching covering |Xi | − odd(G[Xi ]) vertices. Now let S = X∞ , then
+2ν(G) = rank T
+= (rank T1 + · · · + rank Tk ) + rank T∞
+= (|X1 ∪ · · · ∪ Xk | − odd(G[X1 ∪ · · · ∪ Xk ])) + 2|S|
+= (|V − S| − odd(G \ S)) + 2|S|
+= |V | − (odd(G \ S) − |S|),
+as required.
+2. Skew-symmetric matrices
+The following result is elementary, and the proof is left to the reader.
+2.1. Let A be a matrix with nonzero entry Ai,j = α, let u denote the row
+of A indexed by i and let v denote the column of A indexed by j. Then,
+rank(A − α1 vu) = rank A − 1.
+Theorem 2.1 describes a rank-splitting decomposition of A. Indeed, vu is
+a rank-one matrix, and, hence, ( α1 vu, A− α1 vu) is a rank-splitting decomposition of A. Repeatedly applying this theorem, we see that a rankk matrix
+can be expressed as the sum of k rank-one matrices.
+
+MATROID MATCHING VIA MIXED SKEW-SYMMETRIC MATRICES
+
+191
+
+A matrix K whose row and column sets are both indexed by a ﬁnite set
+V is said to be skew-symmetric if K is equal to the transpose of −K, and all
+diagonal entries of K are zero. (For ﬁelds of characteristic diﬀerent from two,
+the condition that K has a zero diagonal is implied by the condition that
+K = −K t .) The following theorem is an easy application of Theorem 2.1;
+again the proof is left to the reader.
+2.2. Let K be a skew-symmetric matrix with nonzero entry Kij = α, let u
+denote the row of K indexed by i and let v denote the column of K indexed
+by j. Then, rank(K − α1 (vu − ut v t )) = rank K − 2.
+Note that, vu−ut v t is a skew-symmetric matrix of rank 2. Thus, ( α1 (vu−
+ut v t ), K− α1 (vu−ut v t )) is a rank-splitting decomposition of K into two skewsymmetric matrices. Repeatedly applying this theorem, we see that all skewsymmetric matrices have even rank, and that a skew-symmetric matrix of
+rank 2k can be expressed as the sum of k skew-symmetric matrices of rank 2.
+Let K be a V by V skew-symmetric matrix. A matrix K  is said to be congruent to K if there exists a nonsingular matrix Q such that K  = Qt KQ.
+The operation converting K to K  is called a congruence transformation.
+Note that skew-symmetry and rank are invariant under congruence transformations. Also, if K1 , K2 is a rank-splitting decomposition of Qt KQ, then
+(Q−1 )t K1 Q−1 , (Q−1 )t K2 Q−1 is a rank-splitting decomposition of K.
+The support graph of K is the graph G(K) with vertex set V and edge
+set {(i, j) | Ki,j = 0}. Skew-symmetric matrices have the property that their
+determinants are perfect squares. The square root of the determinant is
+called the Pfaﬃan of K. The Pfaﬃan of K can be computed by taking
+weighted sums over all perfect matchings M of the support graph G:
+2.3.
+
+Pf K =
+
+
+
+σM
+
+M
+
+
+
+Ki,j ,
+
+(i,j)∈M
+
+where σM takes ±1 in a suitable manner, see [7]. In particular, K is singular
+if G has no perfect matching (as is the case when |V | is odd). Like determinants, Pfaﬃans can be computed using “row-expansion” [7]: if V = {1, . . . , n},
+then
+2.4.
+
+Pf K =
+
+n
+
+
+(−1)k K1,k Pf K[V − {1, k}].
+
+k=2
+
+The following result is an easy consequence of 2.4.
+2.5. Let K be a real n by n skew-symmetric matrix, and let K  be the
+matrix obtained from K by replacing K1,2 and K2,1 with K1,2+a and K2,1−a
+respectively. Then
+Pf K  = aPf K[V − {1, 2}] + Pf K.
+
+192
+
+JAMES GEELEN, SATORU IWATA
+
+The following result is very useful in ﬁnding applications of Theorem 1.2,
+and is also used in the proof.
+2.6 (Murota [14]). Let T+K be a V by V mixed skew-symmetric matrix.
+Then, T + K is nonsingular if and only if there exists a partition (X, Y ) of
+V such that K[X] and T [Y ] are both nonsingular.
+Note that, this result provides a convenient way to show that the matrix
+T + K is nonsingular. Indeed, we simply provide a subset X of V such that
+K[X] is nonsingular and V −X is a matchable set in the graph represented
+by T . However, 2.6 is not useful for showing that T + K is singular, as that
+would require looking at every partition of V .
+We require some elementary matroid theory. Let M (K) be the columnmatroid of K. That is, M (K) is a matroid on ground set V , and a subset X
+of V is independent in M (K) if the columns of K indexed by X are linearly
+independent. The following result is elementary.
+2.7. If X is a basis of M (K), then K[X] is nonsingular.
+That is, if X indexes a maximal set of linearly independent columns of a
+skew-symmetric matrix K, then the principal submatrix K[X] is nonsingular. A coloop of a matroid is an element whose deletion decreases the rank
+of the matroid. Recall that skew-symmetric matrices have even rank. Therefore, if deleting a column reduces the rank by one, then deleting the row and
+corresponding column must reduce the rank by two. Thus we have proved
+that:
+2.8. If x is a coloop of M (K), then rank K = rank K[V − {x}] + 2.
+As an immediate corollary we see that:
+2.9. If X is a maximal subset of V such that rank K = rank K[V −X]+2|X|,
+then M (K[V − X]) has no coloops.
+The above result can be interpreted as a result on rank-splitting decomposition. If X is a maximal subset of V such that rank K = rankK[V −X]+2|X|,
+then we can ﬁnd a rank-splitting decomposition K1 , K2 of K such that the
+nonzero entries of K1 are in the submatrix K1 [V −X], X is a cover of K2 and
+M [K1 ] has no coloops. Therefore, in ﬁnding a rank-splitting decomposition
+of T + K we may as well assume that M (T + K) has no coloops.
+The following result shows that, if K1 , K2 is a rank-splitting decomposition of K, and M (K) has no coloops, then neither M (K1 ) nor M (K2 ) has
+coloops.
+
+MATROID MATCHING VIA MIXED SKEW-SYMMETRIC MATRICES
+
+193
+
+2.10. If K1 , K2 is a rank-splitting decomposition of K and x is a coloop
+of M (K1 ), then x is a coloop of M (K).
+Proof. If x is a coloop of M (K1 ), then
+rank K[V, V − {x}] ≤ rank K1 [V, V − {x}] + rank K2 [V, V − {x}]
+≤ rank K1 + rank K2 − 1
+= rank K − 1.
+Hence x is a coloop of M (K).
+A pair of elements x, y of M (K) are said to be in series if neither x nor
+y are coloops but V − {x, y} has rank less than that of V . It is wellknown
+that series pairs are transitive.
+2.11. Let M be a matroid on the set V . If x, y, z ∈ V such that x, y are in
+series in M and y, z are in series in M , then x, z are in series in M .
+The transitivity of series pairs allows us to partition the elements of a matroid without coloops into sets, such that two elements are in series if and
+only if they are in the same part of the partition; the sets in this partition
+are called series-classes. Note that, if X is the series-class of M (K) that
+contains an element x, then X −{x} is the set of coloops of M (K[V −{x}]),
+since M (K[V − {x}]) = M (K[V, V − {x}]). The following result is an easy
+consequence of this observation.
+2.12. If x, y ∈ V are not coloops of M (K), then rank K[V − {x, y}] =
+rank K − 2 if x, y are in series in M (K), and rank K[V − {x, y}] = rank K
+otherwise.
+From this result we easily obtain the following corollary. (In the case
+that K = 0, this result is tantamout to Gallai’s Lemma; see Lovász and
+Plummer [13, Theorem 3.1.13].)
+2.13. If M (T+K) has no coloops, and x and y are in diﬀerent series-classes
+of M (T + K), then Tx,y = 0.
+That is, if T is the Tutte matrix of a graph G, then each edge (x, y) of G
+has both of its ends in the same series class of M (T +K). The next result is
+a little technical, but is also an easy consequence of 2.12.
+2.14. Let T be the Tutte matrix of a graph G, and let K be a real V by
+V skew-symmetric matrix such that M (T + K) has no coloops. Let x and
+y be distinct nonadjacent vertices of G that are in the same series-class of
+M (T +K), let G be the graph obtained by adding the edge (x, y) to G and
+let T  be the Tutte matrix of G . Then rank T  + K = rankT + K.
+
+194
+
+JAMES GEELEN, SATORU IWATA
+
+Let T , G, T  , and K be as in the previous result, and let e = (x, y) be
+the edge added to G. It is easy to obtain a rank-splitting decomposition of
+T + K from a rank-splitting decomposition of T  + K. Indeed, suppose that
+T1 + K1 , T2 + K2 is a rank-splitting decomposition of T  + K, where T1 + K1
+and T2 +K2 are mixed skew-symmetric matrices. Now, let T1 and T2 be the
+matrices obtained from T1 and T2 , respectively, by substituting ze = 0. Thus,
+T + K = (T1 + K1 ) + (T2 + K2 ). Moreover,
+rank T  + K = rank T + K
+≤ rank T1 + K1 + rank T2 + K2
+≤ rank T1 + K1 + rank T2 + K2
+= rank T  + K.
+Hence, T1 +K1 , T2 +K2 is a rank-splitting decomposition of T +K. It is also
+straightforward to see that, if M (T +K) has no coloops, then M (T  +K) has
+no coloops. Therefore, to ﬁnd a rank-splitting decomposition of T + K we
+may as well assume that, for each series-class X of T +K, G[X] is complete.
+The following result shows that, if K1 , K2 is a rank-splitting decomposition of K, then any series class of M (K) is the union of series classes of
+M (K1 ).
+2.15. Let K1 , K2 be a rank-splitting decomposition of K, and let x, y be
+in series in M (K1 ) such that neither x nor y are coloops in M (K), then x, y
+are in series in M (K).
+Proof. By 2.10, x is not a coloop of either M (K1 ) nor M (K2 ). Thus K1 [V −
+{x}], K2 [V −{x}] is a rank-splitting decomposition of K[V −{x}]. Moreover,
+as x, y is a seriespair of M (K1 ), y is a coloop of M (K1 [V − {x}]). Thus,
+by 2.10, y is a coloop of M (K[V − {x}]), and, hence, x, y are in series in
+M (K).
+If T + K is a V by V mixed skew-symmetric matrix, then we call T + K
+critical if
+(1) M (T + K) has no coloops, and
+(2) for each series-class X of M (T + K), G[X] is complete.
+From the discussion above, we can focus on critical matrices. In the next
+section we will prove the following theorem; below we show that this result
+implies Theorem 1.2.
+2.16. Let T + K be a V by V mixed skew-symmetric matrix such that
+T + K is critical, and let X1 , . . . , Xk be the series-classes of M (T + K) that
+have at least two elements. Then there exists a rank-splitting decomposition
+K0 , T1 + K1 , . . . , Tk + Kk of T + K such that
+
+MATROID MATCHING VIA MIXED SKEW-SYMMETRIC MATRICES
+
+195
+
+i. K0 is a real V by V skew-symmetric matrix and T1 + K1 , . . . , Tk + Kk are
+V by V mixed skew-symmetric matrices, and
+ii. for i = 1, . . . , k, Xi supports Ti and Xi is a cover of Ki .
+Let K0 , T1 +K1 , . . . , Tk +Kk be the rank-splitting decomposition of T +K
+given by 2.16. Now consider some part Ti +Ki of the decomposition. By 2.15
+and the fact that T+K is critical, Xi is a series class of M (Ti+Ki ). Therefore,
+rank Ti + Ki = |Xi | + rank (Ti + Ki )[V, V − Xi ] − 1
+= |Xi | + rank (Ti + Ki )[Xi , V − Xi ] − 1
+= |Xi | + rank Ki [Xi , V − Xi ] − 1;
+where the last two equalities follow from the fact that Xi is a cover of Ki
+and that Xi supports Ti . Also note that, since rank Ti + Ki is even, |Xi | +
+rankKi [Xi , V − Xi ] is odd. Therefore, Theorem 2.16 implies Theorem 1.2.
+3. Proof of Theorem 2.16
+The next result provides a suﬃcient condition for ﬁnding a rank-splitting
+decomposition. The result following shows that the suﬃcient conditions are
+met if there are no single element series classes. We complete the proof
+of Theorem 2.16 by using congruence transformations to combine single
+element series classes with other series classes.
+3.1. Let T + K be a V by V mixed skew-symmetric matrix such that
+T + K is critical. Moreover, let X be a series-class of M (T + K) such that
+rank (T + K)[V, V − X] = rank (T + K)[V − X], and |X| is odd. Then there
+exists a rank-splitting decomposition T1 + K1 , T2 + K2 of T + K such that
+i. T1 + K1 and T2 + K2 are V by V mixed skew-symmetric matrices,
+ii. X supports T1 + K1 and rank T1 + K1 = |X| − 1,
+iii. for each x ∈ X, {x} is a series-class of M (T2 + K2 ), and
+iv. if Y is a series-class of M (T2 + K2 ) that is disjoint from X, then Y is a
+series class of M (T + K).
+Proof. Let T1 and T2 be the Tutte matrices such that X supports T1 , V −X
+supports T2 and T = T1 + T2 .
+3.1.1. There exists a unique skew-symmetric V by V matrix K  such that
+rank T2 + K  = rank (T + K)[V − X] and K  [V, V − X] = K[V, V − X]. (The
+entries of K  [X] may be rational functions of the indeterminates in T .)
+
+196
+
+JAMES GEELEN, SATORU IWATA
+
+Let Y be a maximal subset of V −X such that (T +K)[Y ] is nonsingular.
+Now, for distinct elements x, y ∈ X, deﬁne A = (T + K)[Y ∪ {x, y}]. Now, let
+a be a variable, and let A be the matrix obtained from A by replacing Ax,y
+and Ay,x with a and −a respectively. By 2.5, there is a unique value a for a
+ = a and K  = −a . By considering other
+that makes A singular. Let Kx,y
+y,x
+values of x and y we can completely determine K  . Moreover, by deﬁnition,
+(T2 + K  )[Y ] is a maximal nonsingular principal submatrix of T2 + K  , so
+rankT2 + K  = |Y | = rank (T + K)[V − X], as required.
+3.1.2. T1 + K − K  , T2 + K  is a rank-splitting decomposition of T + K.
+Since X is a series-class of M (T + K), we have rank (T + K)[V, V − X] =
+rank (T + K) − (|X| − 1). Moreover, by deﬁnition, T1 + K − K  is supported
+by X, and |X| is odd. Hence rank (T1 + K − K  ) ≤ |X| − 1. Consequently,
+rank T + K = rank (T + K)[V, V − X] + |X| − 1
+≥ rank (T2 + K  ) + rank (T1 + K − K  ).
+Hence, T1 + K − K  , T2 + K  is a rank-splitting decomposition of T + K, as
+required.
+3.1.3. All entries in K  are real.
+Let Y be a maximal subset of V −X such that (T +K)[Y ] is nonsingular.
+Recalling the proof of 3.1.1, we see that any indeterminate that occurs in
+K  [X] also occurs in T [Y ]. Now, since X is a series class of M (T + K),
+M ((T +K)[V, V −X]) has no coloops. Moreover, as (T +K)[V, V −X] has the
+same rank as (T +K)[V −X], M ((T +K)[V −X]) has no coloops. Therefore,
+for any y ∈ V − X there exists a maximal nonsingular principal submatrix
+(T + K)[Y  ] of (T + K)[V − X] such that y ∈ Y  . Consequently, there is no
+indeterminate that can occur in each matrix T [Y ], where (T + K)[Y ] is a
+maximal nonsingular principal submatrix of (T + K)[V − X]. Therefore, K 
+must be a real matrix, as claimed.
+Let K1 = K−K  and K2 = K  . Then we have proved parts i and ii. Part iii
+follows from 2.12, 2.15, and the fact that M (T2 + K2 ) has a basis contained
+in V −X; part iv follows from 2.13, 2.15, and the fact that T +K is critical.
+3.2. Let T +K be a V by V mixed skew-symmetric matrix such that T +K
+is critical. Now let S be a maximal collection of series classes of M (T + K)
+such that (T +K)[∪(S ∈ S)] is nonsingular. Then, for each series-class X not
+in S, |X| is odd and rank(T + K)[V, V − X] = rank (T + K)[V − X].
+
+MATROID MATCHING VIA MIXED SKEW-SYMMETRIC MATRICES
+
+197
+
+Proof. Let Y = ∪(S ∈ S), and let G be the graph represented by T . Since
+T + K is critical, G[X] is complete. If |X| is even, then G[X] has a perfect
+matching, and, hence, (T + K)[Y ∪ X] is nonsingular. This contradicts the
+maximality of S, so |X| is odd.
+Suppose that rank(T +K)[X∪Y, V −X] > rank (T +K)[Y ]. Now (T +K)[Y ]
+is nonsingular, but it is not a maximal nonsingular submatrix of (T +K)[X∪
+Y, V − X]. Therefore, there exists x ∈ X and x ∈ V − (X ∪ Y ) such that
+(T + K)[Y ∪ {x}, Y ∪ {x }] is nonsingular. Now, (T + K)[Y ] and (T + K)[Y ∪
+{x, x }] are both skew-symmetric, and, hence, have even rank. Moreover
+rank(T +K)[Y ∪{x, x }] > rank (T +K)[Y ] since (T +K)[Y ∪{x, x }] contains
+(T +K)[Y ∪{x}, Y ∪{x }] as a submatrix. Consequently, (T +K)[Y ∪{x, x }]
+is nonsingular. Now let X  be the series-class of M (T +K) that contains x .
+Recall that |X| and |X  | are both odd. Hence G[X − {x}] and G[X  − {x }]
+both contain perfect matchings. Therefore, (T +K)[(Y ∪{x, x })∪(X−{x})∪
+(X  −{x })] is nonsingular. That is, (T +K)[Y ∪X ∪X  ] is nonsingular. This
+contradicts the maximality of S, and, hence, rank (T + K)[X ∪ Y, V − X] =
+rank(T + K)[Y ]. Therefore, rank(T + K)[V, V − X] = rank (T + K)[V − X].
+It may seem that Theorem 2.16 follows from 3.1 and 3.2. However, if |X| =
+1 in Theorem 3.1, then T1 +K1 = 0, and we do not obtain a proper reduction
+of T + K. So, in the remainder of this section we consider singleton series
+classes; to obtain further reductions we use congruence transformations.
+3.3. Let T +K be a V by V mixed skew-symmetric matrix such that T +K
+is critical. Let {x} and Y be series classes of M (T + K) and let y ∈ Y such
+that Kx,y = 0. Then there exists a real nonsingular matrix Q such that
+QT Qt = T , every series class of M (Q(T + K)Qt ) that does not contain x is
+also a series class of M (T +K), and either x is a coloop of M (Q(T +K)Qt )
+or Y ∪ {x} is a series-class of M (Q(T + K)Qt ). In particular, if |Y | = 1 then
+x is a coloop of M (Q(T + K)Qt ).
+Proof. Construct a matrix K  from K by adding multiples of the row and
+column indexed by x to other rows and columns so that every entry in row
+
+ . Now there
+and Ky,x
+and column indexed by y are zero except for Kx,y
+exists a nonsingular matrix Q so that K  = QKQt . By 2.13, T = QT Qt .
+For any Z ⊆ V − {x}, rank (T + K)[V, V − Z] = rank (T + K  )[V − Z] since
+(T +K  )[V, V −Z] is obtained from (T +K)[V, V −Z] by elementary row and
+column operations. In particular, M (T +K  ) has no coloops excect, possibly,
+x, and elements i, j ∈ V − {x} are in series in M (T + K) if and only if they
+are in series in M (T + K  ). If x is a coloop of M (T + K  ) then we are done;
+assume otherwise.
+
+198
+
+JAMES GEELEN, SATORU IWATA
+
+We claim that Y ∪{x} is a series-class of M (Q(T+K)Qt ). By the transitivity of series pairs, it suﬃces to prove that x and y are in series in M (T +K  ).
+Suppose that x and y are not in series, then there exists Y  ⊆ V −{x, y} such
+that (T + K  )[Y  ] is nonsingular and |Y  | = rank T + K. Now, by 2.6, there
+exists a partition (Y1 , Y2 ) of Y  such that T [Y1 ] and K  [Y2 ] are nonsingular.
+ = 0 but all other entries in the row indexed
+Consider K  [Y2 ∪ {x, y}]. Kx,y
+by y are zero. Hence, by 2.4, K  [Y2 ∪ {x, y}] is nonsingular. Then, by 2.6,
+(T + K  )[Y  ∪ {x, y}] is nonsingular. This contradicts that |Y  | = rank T + K.
+Therefore, x and y are in series as required.
+Now consider the particular case when |Y | = 1; that is, Y = {y}. Now
+the row and column of (T + K  )[V − {x}] indexed by y contain only zero
+entries. Consider a maximal subset Y  of V − {x} such that (T + K  )[Y  ] is
+nonsingular. Clearly y ∈ Y  . Now, by 2.4, (T +K  )[Y  ∪{x, y}] is nonsingular.
+Therefore, |Y  | < rankT + K  , and, hence, by our choice of Y  , x is a coloop
+of M (T + K  ), as required.
+3.4. Let T +K be a V by V mixed skew-symmetric matrix such that T +K
+is critical. Let {x} be a singleton series-class of M (T +K) and let Q be a real
+nonsingular matrix such that QT Qt = T and x is a coloop of M (Q(T+K)Qt ).
+Then there exists a real V by V skew-symmetric matrix K  of rank two such
+that K  , T + K − K  is a rank-splitting decomposition of T + K.
+Proof. Since x is a coloop of M (Q(T +K)Qt ), there exists a rank-splitting
+decomposition K1 , T + K2 of Q(T + K)Qt such that K1 is a real skewsymmetric matrix of rank two. Thus Q−1 K1 (Qt )−1 , Q−1 (T + K2 )(Qt )−1 is
+a rank-splitting decomposition of T + K. Let K  = Q−1 K1 (Qt )−1 . Thus K 
+is a real skew-symmetric matrix of rank two. Since QT Qt = T we have
+T = Q−1 T (Qt )−1 . Hence K  , T +K −K  is a rank-splitting decomposition of
+T + K.
+We prove Theorem 2.16 by double induction, ﬁrst on rank T + K, and
+then on the number of series classes of M (T + K). In summary, the above
+lemmas leave us in one of the following cases.
+(1) There exists a series class X of M (T + K) such that |X| is odd and
+contains at least 3 elements, and there is a rank-splitting decomposition
+of T + K into mixed skew-symmetric matrices T1 + K1 and T2 + K2 such
+that T1 + K1 is supported by X, rank T1 + K1 = |X| − 1, for each x ∈ X,
+{x} is a series class of T2 + K2 , and each series class of M (T2 + K2 ) that
+is disjoint from X is also a series class of M (T + K).
+(2) There exists a real V by V skew-symmetric matrix K  , with positive
+rank, such that K  , T +K−K  is a rank-splitting decomposition of T +K.
+
+MATROID MATCHING VIA MIXED SKEW-SYMMETRIC MATRICES
+
+199
+
+(3) There exists a real nonsingular matrix Q, a singleton series class {x}
+of M (T + K) and a nonsingleton series class Y of M (T + K) such that
+QT Qt = T , Y ∪ {x} is a series class of M (Q(T + K)Qt ) and every other
+series class of M (Q(T + K)Qt ) is a series class of M (T + K).
+In the ﬁrst case we can readily apply induction to prove Theorem 2.16.
+Consider the second case. That is, K  is a rank two skew-symmetric matrix
+such that K  , T +K−K  is a rank-splitting decomposition of T +K. By 2.13,
+2.15, and the fact that T + K is critical, we see that M (T + K − K1 ) has
+the same series classes as M (T + K). Again Theorem 2.16 follows easily by
+induction. Now consider the remaining case. Let K  = QKQt ; thus Q(T +
+K)Qt = T +K  . By 2.14, we can add indeterminates to T  such that T  +K 
+is critical and rank T  + K  = rank T + K  . By 2.13 and the fact that T + K
+is critical, M (T  + K  ) and M (T + K  ) have the same series classes. Let
+X1 , . . . , Xk be the series classes of M (T +K  ) that have two or more elements;
+we may assume that X1 = Y ∪ {x}.
+Since M (T  +K  ) has fewer series classes than M (T +K), we may apply
+the induction hypothesis to T  + K  . Let K0 , T1 + K1 , . . . , Tk + Kk be the
+rank-splitting decomposition of T  + K  given by Theorem 2.16. We may
+assume that rank K0 = 0 since otherwise we could apply case (2). Now,
+for each i ∈ {1, . . . , k}, let Ti be the matrix obtained from Ti by setting
+each of the new indeterminates to zero, and let Ki = Q−1 Ki (Qt )−1 . Thus,
+T1 +K1 , . . . , Tk +Kk is a rank-splitting decomposition of T +K  , and, hence,
+T1 + K1 , . . . , Tk + Kk is a rank-splitting decomposition of T + K. It remains
+to show that the matrices Ti + Ki are of the appropriate form.
+For each i ∈ {1, . . . , k}, Xi supports Ti and Xi is a cover of Ti + Ki .
+Then, for each i ∈ {2, . . . , k}, Xi supports Ti and, since QTi Qt = Ti and since
+Xi is a cover of Ki , Xi is a cover of Ti + Ki . Recall that, X1 = Y ∪ {x},
+and, by 3.3, |Y | > 1. Moreover, Y is a series-class of M (T + K) and, since
+Xi supports T1 , Y supports T1 . If Y is not a cover of T1 + K1 , then it is
+straightforward to ﬁnd a V by V skew-symmetric matrix L, with positive
+rank, such that L, T1 + K1 − L is a rank-splitting decomposition of T1 + K1 .
+But, then L, T + K − L is a rank-splitting decomposition of T + K and we
+can apply case (2). Therefore, we may assume that Y is a cover of T1 + K1 ,
+as required.
+
+4. Matroid parity
+In this section we derive a min-max theorem for the linear matroid parity
+problem.
+
+200
+
+JAMES GEELEN, SATORU IWATA
+
+Matroid parity problem Given a matroid M on the ground set V , and a
+partition Π = (π1 , . . . , πm ) of V into pairs, ﬁnd a maximum size collection
+(πi1 , . . . , πik ) of these pairs such that πi1 ∪ · · · ∪ πik is independent in M .
+Let νΠ (M ) denote the maximum number of pairs whose union is independent in M . A subset S of V is called a parity set if each pair in Π is
+either contained in S or is disjoint from S.
+The matroid parity problem is intractible (using the usual oracle based
+approach to matroid algorithms) [8,9] and NP-hard [13]. More surprisingly,
+Lovász [11] showed that νΠ (M ) can be computed eﬃciently if M is linear
+(that is, M is represented by a matrix). We shall see that, for a linear
+matroid, computing νΠ (M ) can be formulated as matrix rank problem, from
+which we derive a min-max theorem. A diﬀerent formulation is given by
+Lovász and Plummer [13, Theorem 11.1.2].
+4.1 (Matrix formulation). Let A be a matrix with rows and columns
+indexed by R and V respectively, and let Π be a partition of V into pairs.
+Now let T be the Tutte matrix of the graph with vertex set R∪V and edge
+set Π, and let
+R
+V
+
+
+R
+0
+A
+.
+K :=
+V −At 0
+Then, 2νΠ (M (A)) = rank (T + K) − |V |.
+Proof. Note that T [V ] is nonsingular. Therefore, V is an independent set
+of M (T +K). Let V ∪R be a basis of M (T +K). Therefore, (T +K)[V ∪R ]
+is nonsingular. By 2.6, there exists X ⊆ V such that K[(V − X) ∪ R ] and
+T [X] are both nonsingular. Since T [X] is nonsingular, X is a parity set.
+Thus V − X is also a parity set. Now, since K[(V − X) ∪ R] is nonsingular,
+|R | = |V −X| and A[R , V −X] is nonsingular. Hence V −X is an independent
+set of M (A). Thus,
+2νΠ (M (A)) ≥ |V − X| = |R | = |R ∪ V | − |V | = rank (T + K) − |V |.
+Now suppose that Y ⊆ V is a parity set of size 2νΠ (M (A)) that is independent in M (A). Then, there exists R ⊆ R such that |R | = |Y | and
+A[R , Y ] is nonsingular. Hence, K[R ∪Y ] is nonsingular. Since Y is a parity
+set, so is V −Y . Therefore, T [V −Y ] is nonsingular. By 2.6, (T +K)[V ∪R ]
+is nonsingular. Hence,
+rank (T + K) − |V | ≥ |V ∪ R | − |V | = |R | = |Y | = 2νΠ (M (A)).
+The result follows from the two inequalities above.
+
+MATROID MATCHING VIA MIXED SKEW-SYMMETRIC MATRICES
+
+201
+
+Using the formulation above, we will derive a min-max theorem for linear
+matroid parity. The following two lemmas provide the desired upper bound
+on νΠ (M ). (The reader is left to check the validity of these bounds.)
+4.2. Let A = A1 + A2 , where A, A1 , A2 are matrices whose columns are
+indexed by V , then
+νΠ (M (A)) ≤ rank A1 + νΠ (M (A2 )).
+4.3. Let (X1 , . . . , Xk ) be a partition of V into parity sets, then
+νΠ (M (A)) ≤
+
+
+k 
+
+rank A[R, Xi ]
+
+2
+
+i=1
+
+.
+
+The following theorem is a slight variation on Lovász’ min-max theorem
+for linear matroid parity [13]. The essential diﬀerence is that Lovász ﬁnds a
+decomposition A = A1 + A2 in which rank A = rank A1 + rank A2 .
+4.4 (Lovász’ min-max theorem). Let A be a matrix whose rows and
+columns are indexed by R and V respectively, and let Π be a partition of
+V into pairs. Now, if A = A1 + A2 and (X1 , . . . , Xk ) is a partition of V into
+parity sets, then
+νΠ (M (A)) ≤ rank A1 +
+
+
+k 
+
+rank A2 [R, Xi ]
+i=1
+
+2
+
+.
+
+Moreover, equality is attained by some such matrices A1 and A2 and some
+partition (X1 , . . . , Xk ) of V into parity sets.
+Proof. The upper bound on νΠ (M (A)) follows immediately from 4.2
+and 4.3; thus it remains to show that equality can be attained. We make the
+following two assumptions without loss of generality.
+4.4.1. If A = A1 + A2 and νΠ (M (A)) = rank A1 + νΠ (M (A2 )), then A1 = 0.
+4.4.2. For any pair π in Π, rankA[R, π] = 2.
+Note that the result is invariant under elementary row operations on A.
+Deﬁne K and T as in Theorem 4.1.
+4.4.3. No element of R is a coloop of M (T + K).
+
+202
+
+JAMES GEELEN, SATORU IWATA
+
+Suppose otherwise, and let r ∈ R be a coloop of M (T+K). Deﬁne matrices
+A1 and A2 such that A = A1 +A2 , A1 is only nonzero in the row indexed by
+r, and A2 is zero in the row indexed by r. Since r is a coloop of M (T + K),
+rank(T +K)[(R∪V )−{r}] = rank (T +K)−2. Then, by 4.1, we deduce that
+νΠ (M (A)) = rank A1 +νΠ (M (A2 )). This contradicts 4.4.1, which proves the
+claim.
+4.4.4. Let (T1 + K1 , T2 + K2 ) be a rank-splitting decomposition of T + K
+where T1 and T2 are Tutte matrices supported by V , K1 and K2 are real
+skew-symmetric matrices, and K1 [R] = 0 and K1 [V ] = 0. If v ∈ V is a loop of
+M (T1 ), then v is a loop of M (K1 ).
+Suppose otherwise. Thus, there exists v ∈ V such that v is a loop of M (T1 )
+but not of M (K1 ). Then, for some r ∈ R, (K1 )r,v = 0. Deﬁne A1 and A2 such
+that
+R
+V
+R
+V
+
+
+
+
+R
+0
+A1
+R
+0
+A2
+and
+K
+:=
+.
+K1 :=
+2
+V −At1 0
+V −At2 0
+Applying row operations simultaneously to A1 , A2 and A, we may assume
+that (A1 )r,v is the only nonzero element in the column of A1 indexed by v.
+Thus, (T1 +K1 )v,r is the only nonzero element in the row of T1 +K1 indexed
+by v. Hence, r is a coloop of M (T1 + K1 ). Thus, by 2.10, r is a coloop of
+M (T + K). This contradicts 4.4.3, which completes the proof of the claim.
+4.4.5. M (T + K) has no coloops.
+Suppose otherwise, and let v be a coloop of M (T + K). By 4.4.3, v ∈ V .
+Suppose that {v, w} is the pair in Π containing v. Deﬁne matrices K1 and T1
+such that (V ∪R)−{v} supports T1+K1 , T1 [(V ∪R)−{v}] = T [(V ∪R)−{v}] and
+K1 [(V ∪R)−{v}] = K[(V ∪R)−{v}]. Now let T2 := T−T1 and K2 = K−K1 . Since
+v is a coloop of M (T+K), (T1+K1 , T2+K2 ) is a rank-splitting decomposition
+of T +K. Now w is a loop of M (T1 ), so w is a loop of M (K1 ). But, then, w
+is a loop of M (A). This contradicts 4.4.2, which proves the claim.
+By applying elementary row operations to A, we may assume that, for
+some basis B of M (A), A has the form
+A := R
+
+
+
+B
+I
+
+V −B
+
+A
+.
+
+Now, by 2.14, we can extend T to a Tutte matrix T̃ such that T̃ + K is
+critical.
+4.4.6. M (K + T̃ ) has no singleton series-class.
+
+MATROID MATCHING VIA MIXED SKEW-SYMMETRIC MATRICES
+
+203
+
+Note that, if {v, w} is a pair in Π, then v and w are in the same series-class
+of M (T̃ +K). Therefore, if M (T̃ +K) has a singleton series-class, then there
+exists r ∈ R such that {r} is a series-class of M (T̃ + K). There exists some
+v ∈ B such that Ar,v is the only nonzero entry in the column of A indexed
+by v. Now, since r and v are not in series in M (K + T̃ ), there exists disjoint
+subsets X, Y of (V ∪R)−{r, v} such that |X|+|Y | = rank (T̃ +K), and T̃ [X]
+and K[Y ] are nonsingular. However, it is easy to see that K[Y ∪ {r, v}] is
+nonsingular, so, by 2.6, (T̃ +K)[X∪Y ∪{r, v}] is nonsingular. This contradicts
+that rank (T̃ + K) = |X| + |Y |; which proves the claim.
+By 3.2, there exists a series-class X of M (T̃+K) such that |X| is odd, and
+rank(T̃+K)[V ∪R, (V ∪R)−X] = rank (T̃+K)[(V ∪R)−X]. By 3.1, there exists
+a rank splitting decomposition of T̃ +K into mixed skew-symmetric matrices
+T̃1+K1 and T̃2+K2 such that X supports T̃1+K1 , and rank(T̃1+K1 ) = |X|−1.
+Note that rank(T̃2 +K2 ) = rank(T̃ +K)−|X|+1, and, since X is a series-class
+of M (T̃+K), rank(T̃+K)[R∪V, (R∪V )−X] = rank (T̃+K)−|X|+1. Therefore,
+rank(T̃2 +K2 ) = rank (T̃ +K)[R∪V, (R∪V )−X] = rank (T̃ +K)[(V ∪R)−X].
+4.4.7. K2 [R] = 0 and K2 [V ] = 0.
+Consider any pair a, b ∈ R ∩ X. Recall that rank (T̃2 + K2 ) = rank (T̃2 +
+K2 )[(V ∪R)−X], and that (T̃ +K)[V ∪R, (V ∪R)−X] = (T˜2 +K2 )[V ∪R, (V ∪
+R)−X]. By 2.6, there exist disjoint subsets A, B of (V ∪R)−X such that T̃ [A]
+is nonsingular, K[B] is nonsingular, and |A|+|B| = rank (T̃ +K)[(V ∪R)−X].
+By 2.6 and since rank(T̃2 +K2 ) = rank (T̃2 +K2 )[(V ∪R)−X], it must be the
+case that rank K2 [B ∪ {a, b}] = rank K2 [B]. By 2.5, there is a unique choice
+for (K2 )a,b such that rank K2 [B ∪ {a, b}] = rank K2 [B]. However, since V is
+a cover for K, rank K[B ∪ {a, b}] = rank K[B]. Hence (K2 )a,b = Ka,b = 0.
+Thus, K2 [R ∩ X] = 0. Since K[R] = 0 and X supports K1 , K2 [R, R − X] = 0.
+Therefore, K2 [R] = 0 as claimed. A similar argument proves that K2 [V ] = 0.
+Note that, since K = K1 + K2 we also have K1 [R] = 0 and K1 [V ] = 0.
+Since rank(T̃ +K) = rank(T +K), there exist Tutte matrices T1 and T2 such
+that (T1 +K1 , T2 +K2 ) is a rank-splitting decomposition of T +K. By 4.4.4,
+V ∩ X is a cover of K1 and V − X is a cover of K2 . Let A1 := A[R, X ∩ V ]
+and A2 := A[R, V − X]. Now let Π1 and Π2 be the pairs of Π in X ∩ V and
+V − X respectively. By 4.1, we see that
+νΠ (M (A)) = νΠ1 (M (A1 )) + νΠ2 (M (A2 )).
+Now rank(T1 + K1 ) = rank (T̃1 + K1 ) = |X| − 1. Thus, by 4.1,
+νΠ1 (M (A1 )) =
+
+1
+(|X − V | − 1).
+2
+
+204
+
+JAMES GEELEN, SATORU IWATA
+
+Moreover, as X supports K1 , rank A[R, X ∩ V ] = rank A1 ≤ |X − V |. Then,
+from 4.3, we see that
+
+
+νΠ1 (M (A1 )) =
+
+
+
+rank A[R, X ∩ V ]
+.
+2
+
+Now the result follows inductively by considering νΠ2 (M (A2 )).
+5. Delta-matroids
+Let K be a V by V skew-symmetric matrix, and let F K = {X ⊆ V :
+rankK[X] = |X|}. Bouchet [1] observed that the setsystem (V, F K ) satisﬁes
+the following axiom:
+delta-matroid exchange axiom If X, Y ∈ F K and x ∈ X∆Y , then there exists
+y ∈ X∆Y such that X∆{x, y} ∈ F .
+Here X∆Y denotes the symmetric diﬀerence of X and Y . A setsystem (V, F )
+satisfying the delta-matroid exchange axiom is called a delta-matroid. Thus,
+DM (K) := (V, F K ) is a delta-matroid. The sets in F are called the feasible
+sets of (V, F ). Note that the feasible sets in DM (K) all have even cardinality.
+A delta-matroid whose feasible sets all have even cardinality or all have
+odd cardinality are called even delta-matroids. By 2.7, the maximal sets in
+(V, F K ) are the bases of M (K). In fact, the maximal feasible sets in any
+delta-matroid always form the bases of a matroid. Moreover, a collection of
+equicardinal sets is a delta-matroid if and only if they are the bases of a
+matroid.
+Note that, if T is the Tutte matrix of a graph G, then F T is the set of
+matchable sets of G. We call DM (T ) the matching delta-matroid of G.
+˙ = (V, F ∆X),
+˙
+For a delta-matroid M = (V, F ) and X ⊆ V , we denote M ∆X
+˙
+˙
+where F ∆X = {F ∆X | F ∈ F}. It is easy to see that M ∆X is a deltamatroid. This operation is referred to as twisting by X, and M ˙
+∆X is said
+to be equivalent to M . For any V by V skew-symmetric matrix K, and any
+˙ a linear delta-matroid. The delta-matroid
+subset X of V , we call DM (K)∆X
+∗
+˙
+M := M ∆V is the dual of M . It is also easy to see that M\X = (V \X, F\X)
+deﬁned by F \ X = {F | F ∈ F, F ⊆ V \ X} is a delta-matroid. This operation
+is referred to as the deletion of X. The contraction of M by X means
+˙
+(M ∆X)\X,
+and is denoted by M/X. Note that evenness is invariant under
+these operations.
+Suppose the skew-symmetric matrix K has the form:
+Y
+K=
+X
+
+
+
+Y
+α
+−β t
+
+X
+
+β
+,
+γ
+
+MATROID MATCHING VIA MIXED SKEW-SYMMETRIC MATRICES
+
+205
+
+where α = K[Y ] is nonsingular. We deﬁne a matrix K ∗ Y by
+Y
+K ∗ Y :=
+X
+
+
+
+Y
+α−1
+β t α−1
+
+X
+α−1 β
+
+γ + β t α−1 β
+
+
+
+.
+
+This operation converting K to K ∗ Y is called a pivoting. The following
+theorem is fundamental to linear delta-matroids.
+5.1 (Tucker [16]). Let K[Y ] be a nonsingular principal submatrix of a
+skew-symmetric matrix K. Then, for all S ⊆ V ,
+det(K ∗ Y )[S] = det K[Y ∆S]/ det K[Y ].
+The following is an immediate corollary of 5.1.
+5.2. If K is a V by V skew-symmetric matrix, and F is a feasible set of
+˙ = M (K ∗ F ).
+M (K), then M (K)∆F
+Bouchet and Cunningham [3] introduced jump systems, which are a nice
+generalization of delta-matroids. See also Lovász [12] for the “membership
+problem” in jump systems.
+6. Delta-cover problem
+Consider the following problems for delta-matroids.
+Intersection problem Given two delta-matroids M1 and M2 on a common
+ground set V , does there exist a common feasible set?
+Partition problem Given two delta-matroids M1 and M2 on a common
+ground set V , does there exist a partition (F1 , F2 ) of V such that F1
+is feasible in M1 and F2 is feasible in M2 ?
+Parity problem Given a delta-matroid M on a ground set V , and a partition
+Π of V into pairs, does there exist a feasible set F that is the union of
+pairs in Π?
+The intersection problem on M1 and M2 is equivalent to the partition
+∆V . Now consider the parity problem on M and Π. A
+problem on M1 and M2 ˙
+subset of V is called a parity set if it is the union of pairs in Π. The parity sets
+are in fact the feasible sets of a (linear) delta-matroid MΠ . Thus the parity
+problem is a special case of the intersection problem. Conversely, consider
+the intersection problem on M1 and M2 . Suppose that V := {1, . . . , n} and
+deﬁne V  := {1 , . . . , n } and Π := ({1, 1 }, . . . , {n, n }). Let M2 be a copy of M2
+
+206
+
+JAMES GEELEN, SATORU IWATA
+
+on the ground set V  . Now M1 ⊕M2 is the delta-matroid on ground set V ∪V 
+whose feasible sets are the union of each feasible set of M1 and each feasible
+set of M2 . It is straightforward to check that the intersection problem on M1
+and M2 is equivalent to the parity problem on M1 ⊕ M2 and Π. Therefore,
+the three problems mentioned above are all equivalent. As they contain
+matroid parity, they are intractible in general. However, they can be solved
+for linear delta-matroids; see [6]. Bouchet and Jackson [4] have extended
+many of Lovász’s results on linear matroid matching to the linear deltamatroid parity problem. Their methods are elegant and provide much insight
+into the problem, but they fall short of providing a good characterization.
+It is often more convenient to work with optimization problems than decision problems. A natural generalization of the parity problem is considered
+in [6]. The following natural generalizations of the partition problem were
+proposed by Bouchet [2].
+Delta-cover problem Given two delta-matroids M1 = (V, F 1 ) and M2 =
+(V, F 2 ), ﬁnd F1 ∈ F 1 and F2 ∈ F 2 maximixing |F1 ∆F2 |.
+Disjoint union problem Given two delta-matroids M1 = (V, F 1 ) and M2 =
+(V, F 2 ), ﬁnd disjoint sets F1 ∈ F 1 and F2 ∈ F 2 maximixing |F1 ∪ F2 |.
+¨ 2 denote {F1 ∆F2 : F1 ∈ F 1 , F2 ∈ F 2 }, and F 1 ∪
+¨ F 2 denote
+Let F 1 ∆F
+∆M2 denote (V, F 1 ¨
+∆F 2 ),
+{F1 ∪F2 : F1 ∈ F 1 , F2 ∈ F 2 , F1 ∩F2 = ∅}. Now let M1 ¨
+¨ F 2 ). Bouchet and Cunningham [3] proved
+∪M2 denote (V, F 1 ∪
+and let M1 ¨
+¨ 2 and M1 ∪
+¨ M2 are delta-matroids. If M1 and M2 do not conthat M1 ∆M
+tain disjoint feasible sets, then the disjoint union problem is infeasible. The
+following result shows that, if M1 and M2 have disjoint feasible sets, then
+the disjoint union problem and the delta-cover problem are equivalent. See
+Murota [14] for a simple direct proof.
+6.1. Let M1 = (V, F 1 ) and M2 = (V, F 2 ) be delta-matroids that contain
+disjoint feasible sets. Then ,
+∪F 2 ).
+∆F 2 ) = max(|X| : X ∈ F 1 ¨
+max(|X| : X ∈ F 1 ¨
+Let K be a V by V skew-symmetric matrix, and let T be a Tutte matrix.
+By 2.6,
+¨ F T ).
+rank (T + K) = max(|X| : X ∈ F K ∪
+Therefore, computing rank (T + K) is a disjoint union problem (or, equivalently, a delta-cover problem). Now consider the delta-cover problem for a
+˙ 1 and DM (K2 )∆X
+˙ 2 . We will show
+pair of linear delta-matroids DM (K1 )∆X
+how this can be formulated as computing rank (T + K) for an appropriate
+choice of K and T . First, let X = X1 ∆X2 and note that
+∆X1 ) ¨
+∆(DM (K2 ) ˙
+∆X2 ) = DM (K1 ) ¨
+∆(DM (K2 ) ˙
+∆X).
+(DM (K1 ) ˙
+
+MATROID MATCHING VIA MIXED SKEW-SYMMETRIC MATRICES
+
+207
+
+Thus it suﬃces to consider the delta-cover problem for M1 := DK(K1 ) and
+˙
+M2 := DM (K2 )∆X.
+Let V = {1, . . . , n}, V  = {1 , . . . , n } and V  := {1 , . . . , n }. For A ⊆ V , let
+
+A := {x : x ∈ A} and A := {x : x ∈ A}. Now, let K2 be a copy of K2 on V  ,
+then deﬁne
+V
+V
+K1
+ 0
+K := V 
+0
+V  − X 
+
+
+V
+0
+K2
+0
+
+V  − X 
+
+0
+.
+0
+0
+
+Now let G be a graph with vertex set V ∪ V  ∪ (V  − X  ) and edge set
+{ii : i ∈ X} ∪ {ii : i ∈ V − X} ∪ {i i : i ∈ V − X}, and let T be the Tutte
+matrix of G. We leave the proof of the following result as an exercise.
+6.2.
+
+˙
+= rank (T+K)−2|V |+|X|.
+max(|F1 ∆F2 | : F1 ∈ F K1 , F2 ∈ (F K2 ∆X))
+
+A min-max theorem for the delta-cover problem is given in [6]. This theorem can be proved using the matrix formulation above, and the techniques
+developed in Sections 2 and 3. We have chosen to omit the derivation as it
+is long and technical. Instead, in the next section, we will consider a special
+case of the delta-cover problem, for which, we shall derive a new min-max
+theorem.
+
+7. The diameter of a delta-matroid
+Let M = (V, F) be a delta-matroid. We deﬁne the diameter of M , denoted
+diam(M ) or diam(F ), to be max(|F1 ∆F2 | : F1 , F2 ∈ F ). Determining the
+diameter of M is obviously a delta-cover problem. Note that, for any X ⊆ V ,
+˙
+diam(M ) = diam(M ∆X).
+That is, the diameter is invariant under twisting.
+For a general delta-matroid, determining the diameter is intractible; see [5].
+However, there is an eﬃcient algorithm [6] for computing the diameter of a
+linear delta-matroid. It is not known whether the diameter can be eﬃciently
+computed for even delta-matroids, but we conjecture otherwise. We prove a
+new min-max theorem for the diameter of a linear delta-matroid.
+7.1. Let K = K1 + K2 where K1 , K2 and K are skew-symmetric matrices.
+Then,
+diam(F K ) ≤ diam(F K1 ) + diam(F K2 ).
+
+208
+
+JAMES GEELEN, SATORU IWATA
+
+Proof. By 6.1, there exist disjoint sets F1 , F2 ∈ F K such that diam(F K ) =
+|F1 | + |F2 |. Therefore,
+diam(F K ) = rank K[F1 ] + rank K[F2 ]
+≤ (rank K1 [F1 ] + rank K2 [F1 ]) + (rank K1 [F2 ] + rank K2 [F2 ])
+= (rank K1 [F1 ] + rank K1 [F2 ]) + (rank K2 [F1 ] + rank K2 [F2 ])
+≤ diam(F K1 ) + diam(F K2 ),
+as required.
+7.2. If K is a V by V skew-symmetric matrix, X is a cover of K, and |X|
+is odd, then
+diam(F K ) ≤ |X| + 2rank K[X, V − X] − 1.
+Proof. By 6.1, there exist disjoint sets F1 , F2 ∈ F K such that diam(F K ) =
+|F1 | + |F2 |. Therefore,
+diam(F K ) = rank K[F1 ] + rank K[F2 ]
+≤ (rank K[F1 , F1 ∩ X] + rank K[F1 , F1 − X])
++ (rank K[F2 , F2 ∩ X] + rank K[F2 , F2 − X])
+≤ (|F1 ∩ X| + rank K[X, V − X])
++(|F2 ∩ X| + rank K[X, V − X])
+≤ |X| + 2rank K[X, V − X]).
+However diam(F K ) is even and |X| + 2rank K[X, V − X] is odd. Therefore,
+diam(F K ) ≤ |X| + 2rank K[X, V − X] − 1, as required.
+The following result is the main theorem of this section.
+7.3. Let K be a V by V skew-symmetric matrix. For any set F ∈ F K ,
+disjoint odd subsets X1 , . . . , Xk of V , and V by V skew-symmetric matrices
+K1 , . . . , Kk such that K ∗F = K1 +· · ·+Kk , and, for i = 1, . . . , k, Xi is a cover
+of Ki , we have
+diam(F K ) ≤
+
+k
+
+
+(|Xi | + 2rank Ki [Xi , V − Xi ] − 1).
+
+i=1
+
+Moreover, this bound is attained for some choice of F , X1 , . . . , Xk , and
+K1 , . . . , Kk .
+
+MATROID MATCHING VIA MIXED SKEW-SYMMETRIC MATRICES
+
+209
+
+We now outline the proof of Theorem 7.3. The inequality follows easily
+from 7.1 and 7.2. Thus, it remains to prove that equality is attained; the
+proof is by induction on diam(F K ). Firstly, suppose that we can reduce the
+diameter by deleting or contracting a single element. By possibly pivoting,
+we may assume that diam(DM (K)\{x}) = diam(DM (K))−2. Now let K1 be
+the matrix obtained from K by changing the entries in the row and column
+indexed by x to zero, and let K2 := K − K1 . Note that, diam(DM (K2 )) = 2
+and that diam(DM (K)) = diam(DM (K1 ))+diam(DM (K2 )). Now let X2 :=
+{x}. Thus, X2 is a cover of K2 and diam(DM (K2 )) = |X2 |+2 rankK2 [X2 , V −
+X2 ] − 1. Now Theorem 7.3 follows inductively. Henceforth, we assume that
+we cannot reduce the diameter by deleting or contracting a single element.
+This gives the following conditions.
+7.3.1. For any x ∈ V there exist F1 , F2 ∈ F K such that x ∈ F1 ∪ F2 and
+diam(F K ) = |F1 ∆F2 |.
+7.3.2. For any x ∈ V there exist F1 , F2 ∈ F K such that x ∈ F1 ∩ F2 and
+diam(F K ) = |F1 ∆F2 |.
+Since ∅ ∈ F K , we have diam(F K ) ≥ rank K. Suppose that diam(F K ) =
+|F1 ∆F2 |, where F1 , F2 ∈ F K . Now, since F1 ∆F2 ∈ F K∗F1 , we have
+diam(F K∗F1 ) = rank K ∗ F1 . Consider replacing K by K ∗ F1 .
+7.3.3. We assume that diam(F K ) = rankK.
+We now formulate the problem of computing diam(F K ) as a matrix rank
+problem. This formulation is a special case of the one given in the previous
+section, but we restate it for clarity.
+Let V = {1, . . . , n}, V  = {1 , . . . , n }, V  := {1 , . . . , n }, and let Ṽ :=
+V ∪ V  ∪ V  . For A ⊆ V , let A := {x : x ∈ A} and A := {x : x ∈ A}. Now, let
+K  be a copy of K on V  and let K  be a copy of K on V  . Deﬁne
+V
+V
+0
+K̃ := V   0
+V  0
+
+
+V
+0
+K
+0
+
+V 
+
+0
+0 .
+K 
+
+Now let G be a graph with vertex set Ṽ and edge set {ii : i ∈ V }∪{ii : i ∈ V },
+and let T be the Tutte matrix of G.
+7.3.4. diam(F K ) = rank (T + K̃)−2|V |. Therefore, rank (T + K̃) = rank K +
+2|V |.
+
+210
+
+JAMES GEELEN, SATORU IWATA
+
+The next claim follows easily from 7.3.1 and 7.3.2 and from the construction of T + K̃.
+7.3.5. M (T + K̃) has no coloops. Moreover, for any i ∈ V , i ,i and i are
+all in the same series-class of M (T + K̃).
+We do not see how to obtain Theorem 7.3 as a direct corollary of Theorem 1.2, but rather, we prove the result using the methods of Section 3. To
+do this we need to show that the block diagonal structure of K̃ is preserved
+in the decomposition. Toward this end, we require the following extension
+of 3.1. The proof is a minor variation of the proof of 3.1, and is left to the
+reader.
+7.3.6. Let T + K be a V by V mixed skew-symmetric matrix such that
+T + K is critical. Moreover, let X be a series-class of M (T + K) such that
+rank (T + K)[V, V − X] = rank (T + K)[V − X], and |X| is odd. Then there
+exists a rank-splitting decomposition T1 + K1 , T2 + K2 of T + K such that
+i. T1 + K1 and T2 + K2 are V by V mixed skew-symmetric matrices and,
+for each set S ⊆ V such that K[S, V − S] = 0, we have K1 [S, V − S] =
+K2 [S, V − S] = 0,
+ii. X supports T1 + K1 and rank T1 + K1 = |X| − 1,
+iii. for each x ∈ X, {x} is a series-class of M (T2 + K2 ), and
+iv. if Y is a series class of M (T2 + K2 ) that is disjoint from X, then Y is a
+series-class of M (T + K).
+It is also necessary to maintain the symmetry between V  and V  in the
+decomposition of T + K̃, however this is quite straightforward.
+7.3.7. Let K̃1 be a Ṽ by Ṽ skew-symmetric matrix such that the nonzero
+entries of K̃1 are all in K̃1 [V  ] or in K̃1 [V  ]. If K̃1 = 0 then rank T + K̃ <
+rank K̃1 + rank(T + K̃ − K̃1 ).
+Proof. Suppose to the contrary that K̃1 , T + K̃ − K̃1 is a rank-splitting
+decomposition of T + K̃. We can ﬁnd a rank-splitting decomposition K̃1 , K̃1
+of K̃1 such that K̃1 [V  ] = 0 and K̃1 [V  ] = 0. By possibly swapping V  and
+V  we may assume that K̃1 [V  ] = 0. Now, K̃1 , T + K̃ − K̃1 is a rank-splitting
+decomposition of T + K̃. However, rank (T + K̃ − K̃1 ) ≥ rank T [V ∪ V  ] +
+rank(K̃ − K̃1 )[V  ] = rank T [V ∪V  ]+rankK = rank T + K̃. This contradiction
+proves the result.
+In order to use induction to prove 7.3, we need to consider a slightly
+broader class of matrices. We now describe the type of matrices that will be
+used in the decomposition.
+
+MATROID MATCHING VIA MIXED SKEW-SYMMETRIC MATRICES
+
+211
+
+Let L be a V by V skew-symmetric matrix, and let L and L be copies
+of L with row and column labels V  and V  . Now deﬁne
+V
+V
+0
+L̃ := V   0
+V  0
+
+
+V
+0
+L
+0
+
+V 
+
+0
+0 .
+L
+
+Now, for X ⊆ V , let GX be a graph with vertex set V ∪V  ∪V  and edge set
+{ii : i ∈ X} ∪ {ii : i ∈ X}, and let TX be the Tutte matrix of GX . We are
+interested in mixed skew-symmetric matrices of the form TX + L̃ such that
+i. rank (TX + L̃) = rank TX + rank L,
+ii. M (TX + L̃) has no coloops, and, for each x ∈ V − X, {x}, {x }, and {x }
+are all series-classes.
+Note that our matrix T + K̃ has this form. Suppose that we have a ranksplitting decomposition of T + K̃ into such matrices, and let TX + L̃ be one
+such matrix in the decomposition. Note that, by 7.3.7, TX = 0. Moreover,
+by 7.3.7 and 2.2 it is easy to prove the following result.
+7.3.8. X is a cover of L.
+7.3.9. If X ∪ X  ∪ X  is a series-class of M (TX + L̃), then |X| is odd and
+rankTX + L̃ = 3|X| + 2rank L[X, V − X] − 1.
+Proof. If X ∪ X  ∪ X  is a series-class of M (TX + L̃), then rank (TX + L̃) =
+rank(TX + L̃)[Ṽ , Ṽ −(X ∪X  ∪X  )]+3|X|−1 = 2rank L[X, V −X]+3|X|−1.
+If each of the matrices in the rank-splitting decomposition have the form
+described in 7.3.9, then 7.3 follows easily. Thus we need to consider the case
+that X ∪ X  ∪ X  contains more than one series-class of M (TX + L̃). In this
+case TX + L̃ can be further decomposed by 3.3 and 7.3.6; the details are left
+to the reader. This completes our outline of the proof of 7.3.
+8. A conjecture of Bouchet and Jackson
+In this section we use 7.3 to prove a conjecture of Bouchet and Jackson.
+This conjecture provides an alternative min-max theorem for diam(F K ).
+Let M1 = (V1 , F 1 ) and M2 = (V2 , F 2 ) be delta-matroids on disjoint ground
+sets. The direct sum of M1 and M2 is the delta-matroid M1 ⊕M2 on ground
+set V1 ∪ V2 and with feasible sets {F1 ∪ F2 : F1 ∈ F 1 , F2 ∈ F 2 }. Given any
+delta-matroid M = (V, F ) there is a unique maximal partition (V1 , . . . , Vk )
+
+212
+
+JAMES GEELEN, SATORU IWATA
+
+of V and delta-matroids M1 , . . . , Mk with ground sets V1 , . . . , Vk respectively
+such that M = M1 ⊕ · · · ⊕ Mk . (For a delta-matroid represented by a skewsymmetric matrix K the sets V1 , . . . , Vk are the vertex sets of the connected
+components of G(K).) We let odd(M ) denote the number of odd sets among
+V1 , . . . , Vk . The following results are straightforward.
+8.1. If M is an even delta-matroid, then diam(M ) ≤ |V | − odd(M ).
+8.2. If N = (V, F ) is a delta-matroid and Y ⊆ V such that N \Y and N/Y
+both contain feasible sets, then diam(N \ Y ) ≤ diam(N/Y ) + 2|Y |.
+These bounds on the diameter combine to give the following bound.
+8.3. If M and N are even delta-matroids such that M = N \ Y , then
+diam(M ) ≤ |V | − (odd(N/Y ) − 2|Y |).
+We will prove the conjecture of Bouchet and Jackson, personal communication, that the bound given by 8.3 is attained for a linear delta-matroid.
+8.4. If K is a V by V skew-symmetric matrix, then there exists a skewsymmetric matrix L with rows and columns indexed by V ∪ Y such that
+DM (K) = DM (L) \ Y and diam(DM (K)) = |V | − (odd(DM (L)/Y ) − 2|Y |).
+Proof. If M and N are delta-matroids such that M = N \ Y and S is a set
+of elements of M , then (M ∆S) = (N ∆S) \ Y . Hence the conclusion of the
+theorem is invariant under twisting in DM (K). Therefore, by Theorem 7.3
+and possibly twisting, we may assume that there exist disjoint odd subsets
+X1 , . . . , Xk of V and V by V skew-symmetric matrices K1 , . . . , Kk such that
+K = K1 + · · · + Kk , Xi is a cover of Ki for each i, and
+diam(F K ) =
+
+k
+
+
+(|Xi | + 2rank Ki [Xi , V − Xi ] − 1).
+
+i=1
+
+If there exists some element x ∈ V −(X1 ∪· · ·∪Xk ), then we can deﬁne Xk+1 =
+{x} and Kk+1 = 0. Whence, we may assume that (X1 , . . . , Xk ) is a partition of
+V . Let Y1 , . . . , Yk be pairwise disjoint sets such that |Yi | = rankKi [Xi , V −Xi ]
+for each i. Now, for each i, let Bi be an Xi by Yi matrix whose columns span
+the column space of Ki [Xi , V − Xi ]. Now let Y = Y1 ∪ · · · ∪ Yk and let L be
+the skew-symmetric matrix with rows and columns indexed by V ∪ Y such
+that L[V ] = K, L[Xi , Yi ] = Bi for each i, and all other entries are zero; see
+Figure 1.
+For each i let Li be the skew-symmetric matrix with rows and columns
+indexed by V ∪ Y such that Li [V ] = Ki , Li [Xi , Yi ] = Bi , and all other entries
+are zero. Note that L = L1 +· · ·+Lk , Xi is a cover of Li and rankLi [Xi , (V ∪
+
+MATROID MATCHING VIA MIXED SKEW-SYMMETRIC MATRICES
+
+213
+
+Figure 1. L
+
+Y ) − Xi ] = rank Ki [Xi , V − Xi ]. Therefore, it follows that diam(DM (L)) =
+diam(DM (K)). We claim that diam(DM (K)) = |V | − (odd(DM (L)/Y ) −
+2|Y |). If Y is empty then L = K and Ki [Xi , V − Xi ] = 0 for each i, so the
+claim follows. We prove the claim inductively by contracting the elements
+of Y one at a time. Suppose that y ∈ Y1 , and let x ∈ X1 such that Lxy = 0.
+By scaling, we may assume that Lxy = 1. Note that diam(DM (L)/{y}) =
+diam(DM (L ∗ {x, y}) \ {y}). Let a denote the vector L[(V ∪ Y ) − {x, y}, x],
+let b denote the vector L[(V ∪Y )−{x, y}, y], and let D = L[(V ∪X)−{x, y}].
+Thus we have
+x y
+x
+0 1
+L = y  −1 0
+a b
+
+
+
+
+−at
+−bt 
+D
+
+and
+x
+y
+
+x
+0 −1
+bt
+.
+0
+−at
+L ∗ {x, y} = y  1
+−b a D − abt + bat
+
+
+Let W denote L ∗ {x, y}[(V ∪ X) − {y}]. Now, for each i ∈ {1, . . . , k} let ai
+denote the vector Li [(V ∪ Y ) − {x, y}, x], let
+
+W1 :=
+
+x
+
+
+
+x
+0
+−b
+
+
+
+bt
+,
+L1 [(V ∪ Y ) − {x, y}] − a1 bt + bat1
+
+214
+
+JAMES GEELEN, SATORU IWATA
+
+and, for i = 1, let
+
+Wi :=
+
+x
+
+
+
+x
+0
+0
+
+
+
+0
+.
+Li [(V ∪ Y ) − {x, y}] − ai bt + bati
+
+Thus W = W1 + · · · + Wk . Note that, for i = 1, all nonzero entries of ai
+are indexed by elements of Xi , and all nonzero entries of b are indexed by
+elements of X1 . Then, it is straightforward to show that, for each i = 1, Xi is
+a cover of Wi and rank Wi [Xi , (V ∪(Y −{y}))−Xi ] = rank Li [Xi , (V ∪Y )−Xi ].
+Moreover, X1 is a cover of W1 and, by 2.1, rank W1 [X1 , (V ∪(Y −{y}))−X1 ] =
+rankL1 [X1 , (V ∪Y )−X1 ]−1. Consequently, diam(DM (W )) = diam(DM (L))−
+2. Repeating this for the other elements of Y , we obtain diam(DM (L)/Y ) =
+diam(DM (K))−2|Y |. Moreover, diam(DM (L)/Y ) = |V |−odd(DM (L)/Y ).
+Thus, diam(DM (K)) = |V | − (odd(DM (L)/Y ) − 2|Y |), as required.
+Acknowledgements
+We thank the referees for their very careful reading of this paper and for
+several helpful suggestions.
+References
+[1] A. Bouchet: Representability of ∆-matroids, Combinatorics, Colloquia Mathematica Societatis János Bolyai 52 (1988), 167–182.
+[2] A. Bouchet: Coverings and delta-coverings, Integer Programming and Combinatorial Optimization (E. Balas and J. Clausen, eds.), Lecture Notes in Computer Science
+920, Springer-Verlag, 1995, 228–243.
+[3] A. Bouchet and W. H. Cunningham: Delta-matroids, jump systems, and bisubmodular polyhedra, SIAM J. Discrete Math. 8 (1995), 17–32.
+[4] A. Bouchet and B. Jackson: Parity systems and the delta-matroid intersection
+problem, Electron. J. Combin. 7 (2000), 22 pp.
+[5] J. F. Geelen: Matroids, Matchings, and Unimodular Matrices, Ph.D. Thesis, University of Waterloo, 1995.
+[6] J. F. Geelen, S. Iwata and K. Murota: The linear delta-matroid parity problem,
+J. Combin. Theory, Ser. B 88 (2003), 377–398.
+[7] C. D. Godsil: Algebraic Combinatorics, Chapman and Hall, 1993.
+[8] P. M. Jensen and B. Korte: Complexity of matroid property algorithms, SIAM
+J. Comput. 11 (1982), 184–190.
+[9] L. Lovász: The matroid matching problem, Algebraic Methods in Graph Theory,
+Colloquia Mathematica Societatis János Bolyai 25 (1978), 495–517.
+[10] L. Lovász: Matroid matching and some applications, J. Combin. Theory, Ser. B 28
+(1980), 208–236.
+
+MATROID MATCHING VIA MIXED SKEW-SYMMETRIC MATRICES
+
+215
+
+[11] L. Lovász: Selecting independent lines from a family of lines in a space, Acta
+Sci. Math. 42 (1980), 121–131.
+[12] L. Lovász: The membership problem in jump systems, J. Combin. Theory, Ser. B
+70 (1997), 45–66.
+[13] L. Lovász and M. D. Plummer: Matching Theory, North-Holland, 1986.
+[14] K. Murota: Matrices and Matroids for Systems Analysis, Springer-Verlag, 2000.
+[15] J. G. Oxley: Matroid Theory, Oxford University Press, 1992.
+[16] A. W. Tucker: A combinatorial equivalence of matrices, Proceedings of Symposia
+in Applied Mathematics 10 (1960), 129–140.
+[17] W. T. Tutte: The factorization of linear graphs, J. London Math. Soc. 22 (1947),
+107–111.
+
+James Geelen
+
+Satoru Iwata
+
+Department of Combinatorics
+and Optimization
+University of Waterloo
+Waterloo
+Ontario, N2L 3G1
+Canada
+jfgeelen@uwaterloo.ca
+
+Department of Mathematical Informatics
+University of Tokyo
+Tokyo 1138656
+Japan
+iwata@sr3.tu-tokyo.ac.jp
+
+

@@ -17,6 +17,22 @@ The current findings are summarized in [../SUMMARY.md](../SUMMARY.md).
 | Exact all-size stacked (3,2) to (3,3) family | [area6_exact_family.md](young_and_stacked/area6_exact_family.md) | Characteristic zero; actual multiplicity maps on 223 representation types, then exact polynomial identities. |
 | Obstruction to linear-in-corank Koszul improvements | [kernel_bound_obstructions.md](small_coefficients/kernel_bound_obstructions.md) | Exact central GL_3 counterexamples; does not contradict curve-aware compensation. |
 
+Additional proofs completed after this directory's first checkpoint:
+
+- [Higher odd-dimensional plateaux](young_and_stacked/higher_plateau_asymptotic.md):
+  actual five-direction asymptotic constants tending to `4π`, independently
+  audited; exact GL_7 correction and arithmetic checks are included.
+- [All GL_5 single-cell pairs](young_and_stacked/gl5_all_pieri_theorem.md):
+  72 exact positive-polynomial certificates, yielding `tau>=6psi+5` for
+  inner cells. The separate audit is in `small_coefficients/`.
+- [Strict passive rank and gate](small_coefficients/strict_passive_rank_and_gate.md):
+  the degree-four and five-coefficient gate bounds improve to `gamma>=psi+1`.
+- [Sharp rank-one gate optimum](small_coefficients/rank_one_gate_optimum.md):
+  exact `gamma=psi+1`, with sharp bounds at fixed degree or coefficient dimension.
+- [Five-direction kernel obstructions](shared_interface/five_direction_kernel_obstructions.txt):
+  explicit counterexamples to two proposed proof shortcuts; neither is a
+  counterexample to the desired full-nc-rank Koszul inequality.
+
 ## Intermediate work and experiments
 
 - `small_coefficients/balanced_quadratic_compressions.md` remains a useful
@@ -32,8 +48,9 @@ The current findings are summarized in [../SUMMARY.md](../SUMMARY.md).
   Width 30 covers 122760 single-cell pairs with no deficit; this does not
   exclude all pairs. `gl5_positive_probe.py` tries a coefficientwise-positive
   polynomial proof in ordered gap chambers: 38 of 72 chambers are certified,
-  34 remain unresolved. Negative polynomial coefficients are not examples
-  of a negative response.
+  34 were unresolved by that first attempt. The subsequent weighted
+  certificates in `gl5_all_pieri_certificate.py` settle all 72 chambers.
+  Negative coefficients in an initial expression were not negative responses.
 - `young_and_stacked/restricted_pieri.py` treats higher ambient dimension
   through restriction to five active directions. The common-type values
   are upper bounds, not exact responses. Wu's full ambient exterior map
