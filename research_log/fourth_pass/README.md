@@ -34,3 +34,7 @@ Current results:
 All finite formulas use exact integer or rational arithmetic. Small
 modular checks validate explicit witnesses; they are never used as
 upper bounds for generic ranks. No enormous tester matrix is constructed.
+
+The pass ends at the [documented mathematical frontier](RESEARCH_FRONTIER.md).
+No stronger practical-size counterexample has been established, and no
+universal sufficiency claim is inferred from the finite scans.

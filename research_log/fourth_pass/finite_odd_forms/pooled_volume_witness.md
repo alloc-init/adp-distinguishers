@@ -54,7 +54,7 @@ at q=3,a=32 and is
     c_lower=2546155907575080644/6608063988503183139
            =0.38531041951242057... .
 
-The padding bound there improves from approximately 9.6903B to 8.95584B.
+The padding bound there improves from approximately 9.68958B to 8.95584B.
 It still does not exceed the supplied obstruction near 1.24437. The
 remaining gap concerns kernels outside those certified free modules and
 better product multiplicities, not a missing low-degree canonical kernel.

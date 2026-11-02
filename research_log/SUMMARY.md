@@ -1,6 +1,6 @@
 # ADP distinguisher research
 
-**The third pass was paused at the user's request; the active goal has since resumed.**
+**The resumed fourth pass reached the documented mathematical frontier.**
 The main result is
 theoretical: odd-form amplification forces unbounded necessary padding
 ratios when tester size may grow. Exact finite examples respect the field's
@@ -16,9 +16,10 @@ Degree admissibility and matrix-size feasibility are separate constraints.
 
 ## Resumed fourth pass: practical matrix-size constraint
 
-The active goal resumed after the checkpoint. The current pass enforces
-`N<=2^64` independently of the field-degree condition. Its
-[index](fourth_pass/README.md) records the new finite investigations.
+The goal resumed after the checkpoint. This pass enforced `N<=2^64`
+independently of the field-degree condition. Its [index](fourth_pass/README.md)
+records the finite investigations, and the [research frontier](fourth_pass/RESEARCH_FRONTIER.md)
+states the proved method barrier and the unresolved nonfree-kernel step.
 
 A proved size barrier explains why the core amplification proof cannot
 reach this scale: a nonzero top product for the free-module padding argument
