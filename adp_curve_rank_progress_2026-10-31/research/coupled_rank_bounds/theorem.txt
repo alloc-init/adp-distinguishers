@@ -1,0 +1,315 @@
+QUANTITATIVE COMPENSATION FOR CHAINS OF PASSIVE-BRIDGE EXTENSIONS
+31 October 2026. Internal proof note.
+
+All vector spaces are over C. The discussion concerns local coefficient-mode
+rank responses. It does not assert a rank for an assembled structured tensor.
+
+1. Construction and assumptions
+
+Let T_j, 1 <= j <= m, be independent square matrix spaces of sizes b_j, with
+full noncommutative rank b_j and scalar rank rho_j=b_j-d, where the positive
+corank d is common to all spaces. Choose maximum-rank masks and constant bases
+so M_j=diag(I_{rho_j},0_d). Write
+
+    Y_j = [[A_j, B_j], [C_j, 0]],
+
+where B_j:U_j -> V_j, C_j:V_j -> Z_j, dim U_j=dim Z_j=d, dim V_j=rho_j.
+In particular ncrk B_j,ncrk C_j >=d, hence equal d. The coefficient choices
+in distinct T_j are independent.
+
+Form an upper triangular m-by-m block pencil with diagonal blocks T_j. The
+only off-diagonal blocks are passive bridges J_j:U_{j+1}->Z_j, in block
+(j,j+1), for 1<=j<m. Each bridge admits an invertible value; a scalar variable
+times any fixed invertible J_j suffices. The mask uses M_j on the diagonal
+and invertible bridge values. More general bridge coefficient spaces are
+allowed. Put
+
+    b = sum_j b_j,   rho = b-d,   Delta=d.
+
+The pencil has ncrk b because it is upper triangular with full-ncrk square
+diagonal blocks. It has scalar rank rho: eliminating each invertible active
+A_j leaves the passive chain with zero diagonal scalar Schur complements and
+invertible superdiagonal bridges, of rank (m-1)d.
+
+At the indicated mask, the active space consists of V_1,...,V_m plus m-1
+bridge spaces of dimension d. The remaining passive source is U_1, and the
+remaining passive target is Z_m. Thus B has image only in V_1, and C is
+supported only on V_m. Consequently all C_Y B_Z vanish when m>=2.
+
+The vanishing also holds at a generic maximum-rank center: after eliminating
+the active base blocks and the invertible bridges, the free Schur complement
+is, up to invertible factors and a sign,
+
+    S_m J_{m-1}^{-1} S_{m-1} ... J_1^{-1} S_1,
+
+where each base Schur complement S_j starts in degree at least two in free
+perturbations around a scalar maximum-rank point. The displayed product
+starts in degree at least 2m. Thus its quadratic term vanishes for m>=2.
+
+2. The rank increments being retained
+
+Let E=C^4. For four selected matrices in the full chain space, define exterior
+maps A_k,B_k,C_k, where k denotes degree k -> k+1. Eliminating the 6rho pivot
+in the K_{2;5} pairing gives, up to signs and permutations,
+
+    R = [[-A_2 A_1, -A_2 B_1, B_2],
+         [-C_2 A_1, 0,          0  ],
+         [ C_1,     0,          0  ]].
+
+Set F=[C_1; C_2 A_1], G=[B_2,A_2 B_1]. Then exactly
+
+    rank R = rank C_1 + rank B_2 + e_CA + e_AB + e_AA,
+
+where
+
+    e_CA=rank(C_2 A_1 restricted to ker C_1),
+    e_AB=rank(A_2 B_1 modulo im B_2),
+    e_AA=rank(A_2 A_1:ker F -> coker G).
+
+All these ranks use the same four coefficient selections. These are genuine
+successive increments and may be added.
+
+3. The interior AA contribution is additive across the chain
+
+In the active normal form, a coefficient matrix has the arrows
+
+    V_j --C_j--> bridge_j --B_{j+1} J_j^{-1}--> V_{j+1},
+
+in addition to the active diagonal A_j blocks and bridge diagonal terms.
+Consequently the V_j -> V_{j+1} block of A_2 A_1 is, up to sign and fixed
+invertible coordinate factors,
+
+    B^{(j+1)}_2 (I_{Lambda^2 E} tensor J_j^{-1}) C^{(j)}_1.
+
+Every E tensor V_j with j<m lies in ker F. Also im G has no component in
+Lambda^3 E tensor V_j for j>=2. Restricting e_AA to source V_1,...,V_{m-1}
+and projecting to target V_2,...,V_m therefore produces a block upper
+triangular matrix whose diagonal blocks are precisely these products.
+There can be superdiagonal blocks A_{j,2} A_{j,1}; they do not invalidate
+the triangular rank lower bound. Therefore
+
+    e_AA >= sum_{j=1}^{m-1}
+       rank(B^{(j+1)}_2 (I tensor J_j^{-1}) C^{(j)}_1).       (A)
+
+Finite simultaneous generic attainment is valid: each individual product
+bound is a nonempty Zariski-open condition in the independent base selections,
+and finitely many such conditions have a nonempty intersection.
+
+4. Universal product bound: no symmetry assumption
+
+K_{1;4} and K_{2;4} have ncrk 4. Tensor-product supermultiplicativity gives
+
+    ncrk C^{(j)}_1 >=4d,
+    ncrk B^{(j+1)}_2 >=4d.
+
+Their common intermediate space is Lambda^2 E tensor C^d, of dimension 6d.
+The two coefficient groups are genuinely independent. Thus the factor-four
+noncommutative Sylvester inequality from the project applies legitimately:
+
+    rank(B^{(j+1)}_2 (I tensor J_j^{-1}) C^{(j)}_1)
+       >= (4d+4d-6d)/4 = d/2.                              (B)
+
+This use of Sylvester differs from the unresolved arbitrary-q=0 case, where
+the factors share one coefficient group.
+
+The established exterior-child estimates give
+
+    rank B_2 + rank C_1 >= 2*(209/72)d.
+
+Combining with (A)-(B), and rho=b-d, proves
+
+    tau >= 6b + ((m-1)/2 - 7/36)d
+        = 6b + ((18m-25)/36)d.                             (C)
+
+For any actual curve mark, gamma>=rho=b-d because the mask itself is a
+submatrix of the triangular gate. Therefore
+
+    4gamma+c tau-(4+6c)b
+      >= (c*(18m-25)/36 - 4)d.                             (D)
+
+Thus c >= 144/(18m-25) suffices for the leading local budget. In particular,
+for every m>=2, c=14 gives margin at least (5/18)d. The extra determinant
+coordinate still requires scaling this positive margin by the number of
+gates; it has not been dropped from a finite-size claim.
+
+5. Irreducible-transversality improvement
+
+Let B:W->Z and C:X->W have ranks a and d0, respectively, and dim W=N.
+Suppose an available compact group acts irreducibly and unitarily on W.
+Then
+
+    max_g rank(B g C) >= a*d0/N.                           (E)
+
+Proof: let P_R project orthogonally onto (ker B)^perp and P_U onto im C.
+The rank of P_R g P_U is at least its squared Frobenius norm. Averaging,
+
+    average_g tr(P_R g P_U g*) = (a*d0)/N,
+
+because average_g g P_U g*=(d0/N)I by irreducibility. This proves (E).
+
+Apply this with W=Lambda^2 C^4 tensor C^d, N=6d. The required irreducible
+action is available in either of the following situations:
+
+  (i) The passive bridge can be any d-by-d matrix. Its invertible mask value
+      supplies GL_d, while independent reparametrization of the four base
+      coefficient selections supplies GL_4 on Lambda^2 C^4.
+
+  (ii) A base mask stabilizer acts irreducibly on the relevant passive
+       cokernel. Acting on that base's coefficient selections rotates im C_1
+       by this representation. Together with GL_4, the action on the
+       intermediate space is irreducible. A fixed/scalar bridge then suffices.
+
+No irreducibility of the passive kernel representation is required if the
+passive cokernel side supplies the irreducible action.
+
+With a,d0 >= (209/72)d, (E) gives a per-interface lower bound
+
+    43681d/31104.
+
+Hence
+
+    tau >= 6b + ((m-1)*43681/31104 - 7/36)d.               (F)
+
+For m=2, the surplus coefficient is 37633/31104. The required c is at most
+
+    124416/37633 = 3.306034597294927... .
+
+The convenient value c=10/3 gives margin
+
+    (1541/46656)d = 0.0330289780521262... d,
+
+and larger m only improves it.
+
+6. Coupled-wedge specialization, including p=1
+
+For the coupled-wedge base T_{s,p} at the mask T(e_1,...,e_s), write
+V=L direct_sum W. The passive cokernel is Lambda^{p+1}W. The subgroup GL(W)
+fixes the mask and acts irreducibly on this cokernel. Therefore situation
+(ii) applies, including a fixed identity bridge. The estimate (F) consequently
+controls the higher-order bridge extensions of the adverse coupled-wedge
+family; the construction's q=0 property does not hide its compensation.
+
+For p=1, the bounds improve. The passive kernel is Sym^2 L. A generic
+injective parameter map L->W makes the B projection injective. The C projection
+is surjective because dim W=s+1 and im(L) wedge W=Lambda^2 W. Thus
+
+    crk B = ncrk B = d,
+    crk C = ncrk C = d.
+
+A single nonzero exterior coefficient therefore gives
+
+    rank B_2 >=3d,   rank C_1 >=3d.
+
+Equation (E) then gives at least (3d)*(3d)/(6d)=3d/2 for every adjacent AA
+product. Thus for every m>=2,
+
+    tau >= 6b + (3/2)(m-1)d,                               (G)
+
+and
+
+    4gamma+c tau-(4+6c)b
+      >= ((3c/2)(m-1)-4)d.
+
+For m=2, c=8/3 gives the leading inequality, while c=3 gives a positive
+margin d/2. For all m>=2, c=3 has margin at least d/2.
+
+7. Precise scope
+
+These are universal statements for the stated passive-bridge extension
+class, independent of the actual curve rank and without replacing actual
+curve marks by maximum-rank marks. They close the arbitrary-delay chain
+construction quantitatively. They do not establish the same bounds for an
+arbitrary q=0 tester: there the relevant coefficient factors may share one
+coefficient group, and no triangular chain or irreducible symmetry is given.
+
+8. Shared-coefficient limitation: an explicit failed structural shortcut
+
+Small four-direction curvature does not force a bounded-dimensional
+noncommuting block or a large invariant commuting quotient, even for square
+full-ncrk families containing the identity.
+
+Let n>=2. Let S be the cyclic shift on C^n, and let P=e_1 e_1^T. Set
+
+    A = span{I,S,P}.
+
+For X=aI+bS+cP and Y=a'I+b'S+c'P,
+
+    [X,Y]=(bc'-cb')[S,P].
+
+The commutator [S,P] has rank exactly two: it maps e_1 to e_2 and e_n to
+-e_1, with the evident analogous statement when n=2. Hence every commutator
+in A has rank at most two, independently of n.
+
+Nevertheless the associative algebra generated by S,P is all Mat_n(C):
+the matrices S^i P S^j produce every matrix unit (powers of S include S^-1).
+There is therefore no nontrivial common invariant subspace and no proper
+nonzero invariant quotient on which one could discard the noncommuting part.
+
+For four generic selected matrices in A, their commutator two-form is a
+nonzero decomposable form beta wedge gamma on E=C^4, tensor [S,P]. Wedge
+multiplication Lambda^1 E -> Lambda^3 E by a nonzero decomposable two-form
+has rank two. Consequently the coupled four-direction curvature has exactly
+
+    kappa=2*rank[S,P]=4,
+
+again independently of n.
+
+This family even admits an explicit polynomial rank-(n-1) spanning curve:
+
+    Q(t)=t^n(I-P)+t^{n-1}S+(-1)^n P.
+
+For generic nonzero t, divide by t^{n-1} to get
+
+    tI+S+(-t+(-1)^n t^{1-n})P.
+
+Since det(tI+S)=t^n-(-1)^n and the (1,1) cofactor is t^{n-1}, the determinant
+of this rank-one perturbation is zero. The unperturbed tI+S is generically
+invertible, so the resulting rank is exactly n-1. The three coefficient
+matrices I-P,S,P span A.
+
+More generally, every irreducible spanning curve in A has generic rank at
+least n-1. The commuting pencil aI+bS has determinant equal to a product of
+nonzero linear forms in a,b. None can vanish identically on a spanning
+irreducible curve; otherwise its span would lie in a proper hyperplane of A.
+Thus aI+bS is generically invertible along the curve, and adding cP can lower
+rank by at most one.
+
+Taking B_Y=C_Y=Y identifies this with a genuine full-column/full-row shared
+interface of intermediate dimension Delta=n, with kappa=4 but u=v=n-1.
+It disproves Delta<=C*kappa with an absolute C and disproves a bounded-size
+noncommuting-core reduction. It does NOT disprove a bound that also involves
+u and v, such as Delta<=K(u+v+kappa). Its large actual curve rank is exactly
+what protects the desired joint inequality.
+
+The remaining quantitative shared-interface problem is therefore genuinely
+curve-sensitive. No proof or counterexample to an absolute bound involving
+Delta, u+v, and kappa was obtained in this investigation. The zero-curvature
+factorization theorem and rank-one-commutator triangularizability do not by
+themselves supply such a proportional estimate.
+
+The full-ncrk hypothesis is essential when formulating the square-family
+boundary. For arbitrary square spaces, even
+
+    ncrk(A) <= K(curve_rank(A)+maximum_commutator_rank(A))
+
+is false. Let v(t)=(1,t,...,t^{m-1})^T, let H(t)=v(t)v(t)^T, and set
+
+    A(t) = [[0,H(t)],[0,0]] in Mat_{2m}(C).
+
+Every product of two coefficient matrices is zero, so all commutators
+vanish. The curve has rank one. Nevertheless its coefficient of t^{m-1}
+has an invertible m-by-m anti-diagonal upper-right block. The coefficient
+space therefore has scalar rank and noncommutative rank exactly m (the
+fixed block support gives the matching upper bound).
+
+Thus a quantitative reduction that produces only an almost full-ncrk square
+family P of size N must retain its defect N-ncrk(P). A possible correctly
+scoped target is
+
+    N <= K(curve_rank(P) + (N-ncrk(P))
+            + maximum_commutator_rank(P)),
+
+or a suitable weighted variant. The approximate-commutativity reduction
+alone does not prove this estimate. The nilpotent Hankel example rules out
+silently dropping the defect term; the shift example above separately
+rules out dropping actual curve rank even in the full-ncrk case.

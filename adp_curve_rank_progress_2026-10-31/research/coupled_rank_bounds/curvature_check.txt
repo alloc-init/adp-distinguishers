@@ -1,0 +1,60 @@
+CONSTANT QUADRATIC CURVATURE DOES NOT MAKE THE FULL AA INCREMENT SMALL
+Research checkpoint, 31 October 2026. Work over C; n>=4.
+
+Let U=C^n, V=U tensor U, and define
+
+    B_x(v)=x tensor v,
+    C_x(a tensor v)=x<a,v>-a<x,v>,
+    T(h,x)=[[h I_{n^2},B_x],[C_x,0]].
+
+The pairing is bilinear in these formulas. Since C_x B_x=0, the scalar rank
+of the base is n^2. Its noncommutative rank is n^2+n: at h=I, its free Schur
+complement, up to sign, is the matrix ([X_i,X_j])_{i,j}. Choose invertible
+pairwise anticommuting complex Clifford matrices X_i with X_i^2=I. Multiplying
+on the left and right by diag(X_i) turns this matrix into
+2(J_n-I_n) tensor I, which is invertible for n>1. Thus the gap is Delta=n.
+
+For scalar x,y, C_x B_y=x y^T-y x^T has rank at most two. For four independent
+directions, the exterior composition C_2 B_1 has rank six (the numerical
+audits confirmed this indexing; this value is not needed below).
+
+Join two independent copies by an invertible passive bridge. At the standard
+maximum-rank mask, order the active space as V_1+V_2+U_bridge. The blocks are
+
+    A=[[h1 I,0,0],[0,h2 I,B_y],[C_x,0,z I]],
+    B=[B_x;0;0],   C=[0,C_y,0].
+
+Hence q=0, E tensor V_1 lies in ker F, and im G has no V_2 component.
+The V_1-to-V_2 component of A_2 A_1 is B_{y,2} C_{x,1}. Consequently
+
+    eps_AA >= rank(B_{y,2} C_{x,1}).
+
+B_{y,2} is injective when y_1,...,y_4 are independent: the independent U
+coordinates separate the four wedge maps, and the only element of Lambda^2
+E killed by wedging with every e_i is zero. Its rank is 6n.
+
+C_{x,1} is surjective when x_1,...,x_4 are independent. Represent a cokernel
+functional by alternating covectors Omega_{ji} in U*. Annihilating C_{x,1}
+forces, for each i,
+
+    d_i I_U=sum_j x_j tensor Omega_{ji},
+    d_i=sum_j Omega_{ji}(x_j).
+
+Taking traces gives n d_i=d_i. Hence d_i=0, and independence of the x_j
+forces every Omega_{ji}=0. Thus C_{x,1} also has rank 6n.
+
+We conclude
+
+    eps_AA >= 6n=6Delta.
+
+The small quadratic product alone therefore gives no counterexample to a
+proportional estimate for the complete exterior residual. This argument is
+an analytic rank proof, not an extrapolation from experiments.
+
+Generic-mask check: for h0!=0, left and right Gaussian changes
+[[I,0],[-C_x0/h0,I]] and [[I,-B_x0/h0],[0,I]] normalize the base center and
+replace x by x-(h/h0)x0. These changes preserve a pure-passive bridge. Thus
+the endpoint separation used above is not a special-mask artifact.
+
+This construction tests the proposed residual bound. It is not presented
+as a gate-deficient counterexample to the original joint inequality.

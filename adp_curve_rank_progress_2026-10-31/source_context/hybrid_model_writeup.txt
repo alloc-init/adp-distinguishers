@@ -1,0 +1,274 @@
+Here I am trying to make sense of gate rank estimates.
+
+## Notation
+
+I will denote matrix spaces with \mathcal letters, for example, $\mathcal{T}$. Each space is assumed to have a fixed basis, denoted by $T_1, \ldots T_{d_\mathcal{T}}$. We will also use evaluation notation $\mathcal{T}(x_1, \ldots, x_{d_{\mathcal{T}}})$ to mean $\sum T_i x_i$. 
+
+Linear spaces of matrices admit tensor products. For $\mathcal{T}_1 \subset \mathsf{Mat}_{a_1 \times b_1}$, $\mathcal{T}_2 \subset \mathsf{Mat}_{a_2 \times b_2}$, the element of the tensor product  $\mathcal{T}_1 \otimes \mathcal{T}_2 \subset \mathsf{Mat}_{a_1 a_2 \times b_1 b_2}$ can be obtained by taking $X_1, \ldots, X_{d_{\mathcal{T}_1}} \in \mathcal{T}_2$ and computing $\mathcal{T}_1(X_1, \ldots X_{d_{\mathcal{T}_1}})$. (this evaluation can be interpreted using tensor product; or, if we think of $\mathcal{T}_1$ as of the matrix with linear entries as substituting $\mathsf{Mat}_{a_2 \times b_2}$ blocks in place of formal variables).
+
+Commutative rank will be denoted $\rho(\mathcal{T})$. It is defined as the rank in the generic point. We will typically assume that our basis is chosen in such a way that the element $T_1$ is generic.
+
+Noncommutative rank will be denoted $\psi(\mathcal{T})$. It is defined, equivalently as:
+
+1. Rank of the formal matrix $\mathcal{T}(x_1, \ldots, x_{d_\mathcal{T}})$ over the skew field $\mathbb{F}\langle(x_1, \ldots, x_{d_\mathcal{T}})\rangle$.
+2. As a limit of commutative ranks of matrix blowups $\psi(\mathcal{T}) = \lim\limits_{q \rightarrow \infty} \frac{1}{q} \rho(\mathcal{T} \otimes \mathsf{Mat}_{q \times q})$
+
+In fact, the sequence in the second characterization stabilizes, in fact, for any $\mathcal{T} \subset \mathsf{Mat}_{a \times b}$ it is enough to take $q > \max(a, b)$.
+
+## Preliminaries
+
+### Flanders coordinates
+
+Consider any matrix space $\mathcal T \subset \mathsf{Mat}_{a \times b}$, and pick a matrix $T_0 \in \mathcal T$ of maximal possible rank $\rho(\mathcal T)$. Change the coordinates on $\mathsf{Mat}_{a \times b}$ in such a way that it takes the form $T_0 = \begin{pmatrix}\mathsf{Id}_\rho & 0 \\ 0 & 0\end{pmatrix}$.
+
+In these coordinates, any matrix $T = \begin{pmatrix}A_T & B_T \\ C_T & D_T \end{pmatrix} \in \mathcal{T}$ will be subject to the following Flanders equations:
+
+1. $D_T = 0$.
+2. $C_T B_T = 0$.
+
+These are equations enforcing that $\mathsf{rk}(T_0 + t T) \leq \rho(\mathcal T)$ up to the second term in $t$.
+
+Second equation can also be polarized, giving $C_T B_{T'} + C_{T'} B_T = 0$ for any $T, T' \in \mathcal{T}$.
+
+**Lemma 1.** (”restriction lemma”) Let $\mathcal{T} \subset (V_1 \to V_2)$, and consider $\mathcal{T}|_{U} \subset (U \to V_2)$ for some subspace $U \subset V_1$ of codimension $c$. Then, $\psi(\mathcal{T}|_U) \geq \psi(\mathcal{T}) - c$.
+
+**Proof.** In skew-field interpretation it is just a normal property of the rank of the matrix; but to avoid using it we can instead look at every q-blowup and obtain this bound for it from normal commutative linear algebra. $\blacksquare$
+
+Flanders coordinates are remarkably useful. As an example, I will prove the main bound
+
+**Theorem** (Fortin-Reutenauer, Derksen-Makam)**.** $2\rho(\mathcal T) > \psi(\mathcal T)$.
+
+By induction, consider minimal such $r$ that there exists $\mathcal T$ with $\rho(\mathcal T) = r$, $\psi(\mathcal T) = 2r$. (note: if inequality is violated in the other direction, we can always artificially increase ncrk and crk by the same value using direct sum with some block with crk=ncrk).
+
+Consider Flanders coordinates $\mathcal{T} = \begin{pmatrix}\mathcal{A} & \mathcal{B} \\ \mathcal{C} & 0\end{pmatrix}$. Then,we have $\psi(\mathcal A \quad \mathcal{B}), \psi(\mathcal C) \leq r$ as first matrix has $r$ rows, and second $r$ columns. As the sum of their ncrks is $\geq \psi(\mathcal T)$, they both have ncrk $r$. Analogously, $\psi(\mathcal B) = r$.
+
+By inductive assumption, $\rho(\mathcal B), \rho(\mathcal C) > r/2$; however this violates $\rho(\mathcal T) = r$. Contradiction.
+
+Two lemmas below are suggested by Chatgpt. They look extremely textbook, but it seems this textbook is not written yet. They are our main ingredients in bounding the ranks of various tensor products.
+
+**Lemma 2.** (”stacking lemma”) Consider the space $(\mathcal{X} \quad \mathcal{Y})$ which consists of matrices $(X\quad Y)$ such that $X \in \mathcal{X}, Y \in \mathcal{Y}$. Then, $\rho(\mathcal{X} \space \mathcal{Y}) \geq \frac{1}{2}(\rho(\mathcal{X}) + \psi(\mathcal{Y}))$.
+
+**Proof.** Rank of this matrix is $\mathsf{rk}(X) + \mathsf{rk}(Y |_{\mathsf{ker}(X)})$. Taking generic matrices, we therefore have 
+
+$\rho(\mathcal{X}\space \mathcal{Y}) = \rho(\mathcal{X}) + \rho(\mathcal{Y}|_{\mathsf{ker}(X)}) \geq$            by ncrk bound ($\geq$ because $Y|_{\mathsf{ker}(X)}$ could be empty)
+$\geq \rho(\mathcal{X}) + \frac{1}{2}\psi(\mathcal{Y}|_{\mathsf{ker}(X)}) \geq$                       by restriction lemma
+
+$\geq \rho(\mathcal{X}) + \frac{1}{2}(\psi(\mathcal{Y}) - \rho(\mathcal{X})) = \frac{1}{2} (\rho(\mathcal{X}) + \psi(\mathcal{Y}))$
+
+The same, of course, applies to a vertical stacking. $\blacksquare$
+
+The next lemma I want to discuss is a form of Sylvester inequality applied to linear matrices. Normal Sylvester inequality, recall, says that for the matrices $X \in \mathsf{Mat}_{a \times b}$, $Y \in \mathsf{Mat}_{b \times c}$ we have
+
+$\mathsf{rk}(X) + \mathsf{rk}(Y) - b \leq \mathsf{rk}(XY)$
+
+**Lemma 3.** (”noncommutative Sylvester inequality”) 
+
+Let $\mathcal{X} \subset \mathsf{Mat}_{a \times b}$, $\mathcal{Y} \subset \mathsf{Mat}_{b \times c}$ be matrix spaces. Then, $\psi(\mathcal X) + \psi(\mathcal Y) - b < 4 \mathsf{rk}(XY)$ where $X \in \mathcal{X}$, $Y \in \mathcal{Y}$ are generic.
+
+**Proof.** It seems to be an instance of Sylvester inequality over a ring of polynomials in two groups of variables that do not commute within the group, but commute between the groups. We will use direct blowup interpretation. Let $q$ the size that attains noncommutative blowup rank for both matrix spaces. Then, perform the blowup of size $q^2$, replacing all vairables $x_i$ in $\mathcal{X}$ by matrices of the form $X_i \otimes \mathsf{Id}_q$ and $y_i$ in $\mathcal{Y}$ by matrices of the form $\mathsf{Id}_q \otimes Y_i$. These blowups have ranks $q^2 \psi(\mathcal X)$ and $q^2 \psi(\mathcal Y)$, respectively. Denote these blowups $\widehat{X}$, $\widehat{Y}$.
+
+Apply normal Sylvester inequality to obtain
+
+$q^2 (\psi(\mathcal{X}) + \psi(\mathcal{Y}) - b) \leq \mathsf{rk}(\widehat X \widehat Y)$
+
+Denote the matrix $\mathcal{X}\mathcal{Y}$ (formal quadratic, with monomials of the form $x_i \otimes y_j$) as $\mathcal{P}(x, y)$. Then, $\widehat X \widehat Y = \mathcal{P}(X, Y)$
+
+as both X and Y are generic, we can pretend one of them is fixed and apply ncrk inequality by other
+
+$\mathsf{rk}(\mathcal{P(X, Y)}) > \frac{1}{2}\mathsf{rk}(\mathcal P(X, y)) >$
+
+and now remember X is generic, fix generic y and apply ncrk equality by X
+
+$> \frac{1}{4}\mathsf{rk}(\mathcal{P}(x, y))$
+
+which establishes the lemma. $\blacksquare$
+
+## Bounds on Koszul gadget
+
+I will denote Koszul linear matrix $\mathcal K_{p; n}$ (so it doesn’t get confused with Flanders coordinates). It is the map $\sum x_i e_i \wedge \bullet : \Lambda^p(e_1, \ldots, e_n) \to \Lambda^{p+1}(e_1, \ldots, e_n)$.
+
+We wish to bound from below $\rho(\mathcal{K}_{p;n} \otimes \mathcal T)$. Take $\mathcal{T} = \begin{pmatrix}\mathcal{A} & \mathcal{B} \\ \mathcal{C} & 0\end{pmatrix}$.
+
+For any letter $\mathcal S$ (except already reserved $\mathcal K$ 🙂), denote $\mathcal S_{p;n} := \mathcal{K}_{p;n} \otimes \mathcal S$.
+
+We have the following block decomposition for Koszul matrix:
+
+$\mathcal{K}_{p;n}(t_0, \ldots t_{n-1}) = \begin{pmatrix}\mathcal{K}_{p-1; n-1}(t_1, \ldots, t_{n-1}) & t_0 \cdot \mathsf{Id}_{\binom{n-1}{p}} \\ 0 & \mathcal{K}_{p; n-1}(t_1, \ldots, t_{n-1}) \end{pmatrix}$
+
+which corresponds to splitting $\Lambda^f(e_0, \ldots, e_{n-1})$ for $f = p, p+1$ as
+
+$\Lambda^f(e_0, \ldots, e_{n-1}) \simeq e_0 \Lambda^{f-1}(e_1, \ldots, e_{n-1}) \oplus \Lambda^{f}(e_1, \ldots, e_{n-1})$
+
+To construct a generic element in $\mathcal{T}_{p; n}$, pick generic matrices $T_i = \begin{pmatrix}A_i & B_i \\ C_i & D_i\end{pmatrix} \in \mathcal T$, and wlog assume $T_0 = \begin{pmatrix}\mathsf{Id}_{\rho(\mathcal T)} & 0 \\ 0 & 0 \end{pmatrix}$ (we chose Flanders coordinates to be aligned with $T_1$).
+
+Denote $T_{p;n} = \mathcal{K}_{p;n}(T_0, \ldots, T_{n-1}) = \sum T_i \otimes e_i \wedge$, and it’s components $A_{p;n}, B_{p;n}, C_{p;n}$, naturally.
+
+We now have, using Flanders blocks as outer block structure, and exterior space decomposition as inner:
+
+$T_{p;n} = \begin{pmatrix}A_{p-1;n-1} & \mathsf{Id}_{\rho(\mathcal T) \binom{n-1}{p}} & B_{p-1;n-1} & 0 \\ 0 & A_{p; n-1} & 0 & B_{p;n-1} \\ C_{p-1;n-1} & 0 & 0 & 0\\ 0 & C_{p; n-1} & 0 & 0\end{pmatrix}$and we can run Gauss elimination to compute the complement to the $\mathsf{Id}$ block, which turns out to be (using row transforms)
+
+$\begin{pmatrix}-A_{p;n-1} A_{p-1;n-1} & -A_{p; n-1} B_{p-1;n-1} & B_{p; n-1} \\ C_{p-1;n-1} & 0 & 0 \\ - C_{p; n-1}A_{p-1;n-1} & - C_{p;n-1}B_{p-1;n-1} & 0\end{pmatrix}$
+
+Swap rows 2 and 3 to get a triangular matrix
+
+$\begin{pmatrix}-A_{p;n-1} A_{p-1;n-1} & -A_{p; n-1} B_{p-1;n-1} & B_{p; n-1} \\ - C_{p; n-1}A_{p-1;n-1} & - C_{p;n-1}B_{p-1;n-1} & 0 \\ C_{p-1;n-1} & 0 & 0\end{pmatrix}$
+
+This gives the following bound:
+
+$\rho(\mathcal T_{p;n}) \geq \rho(\mathcal T) \binom{n-1}{p} + \rho(\mathcal B_{p; n-1}) + \rho(\mathcal C_{p-1;n-1}) + \mathsf{rk}(C_{p;n-1}B_{p-1;n-1})$
+
+To bound the last term, consider an input that has exactly two nonzero matrices, $T_1, T_2$. Then, we have
+
+$C_{p;n-1}B_{p-1;n-1} = (C_{T_1}B_{T_2} - C_{T_2}B_{T_1}) e_1 \wedge e_2 \wedge \bullet = 2 C_{T_1} B_{T_2} e_1 \wedge e_2 \wedge \bullet$
+
+so we can estimate the rank of the last term as $\geq \binom{n-3}{p-1}\mathsf{rk}(C_{T_1}B_{T_2})$. This holds for a specific input, in a generic point rank can only increase.
+
+Denote $\mathsf{rk}(C_{T_1}B_{T_2})$ as $\mu(\mathcal T)$. We will now use Lemma 3 to establish a bound on it. It is sometimes useful to instead keep it as additional variable during induction (say, if we are simultaneously estimating performace of the same $\mathcal T$ against some other gadget). However, with non-doubled gates, this is unnecessary.
+
+$\mu(\mathcal T) > \frac{1}{4}(2(\psi(\mathcal T) - \rho(\mathcal{T})) - \rho(\mathcal T)) = \frac{1}{4}(2 \psi(\mathcal T) - 3\rho(\mathcal T))$
+
+we also know that it is nonnegative, so $\mu(\mathcal T) \geq \frac{1}{4}(2 \psi(\mathcal T) - 3\rho(\mathcal T))_{+}$
+
+To bound the terms $\rho(\mathcal B_{p; n-1})$ and $\rho(\mathcal C_{p-1; n-1})$ we will use induction and same restriction property $\psi(\mathcal B) \geq \psi(\mathcal T) - \rho(\mathcal T)$ (and same for $\mathcal C$).
+
+I will also need the following simple bound that follows from stacking lemma:
+
+$\rho(\underbrace{\mathcal X \space \mathcal X \space \ldots \mathcal X}_{n\text{ times}}) \geq \frac{1}{2} \psi(\mathcal X) + \frac{1}{2} \rho(\underbrace{\mathcal X \space \mathcal X \space \ldots \mathcal X}_{n-1\text{ times}}) \geq \ldots \geq (1 - \frac{1}{2^{n-1}}) \psi(\mathcal X) + \frac{1}{2^{n-1}} \rho(\mathcal X)$
+
+1. Base cases $\mathcal{K}_{0;n}$ (and equivalent duals $\mathcal{K}_{n-1; n}$) are instances of stacking lemma, giving
+    
+    $\rho(\mathcal T_{0;2}) \geq \frac{1}{2}(\rho(\mathcal T) + \psi(\mathcal T))$, $\rho(\mathcal T_{0;3}) \geq \frac{1}{4}\rho(\mathcal T) + \frac{3}{4}\psi(\mathcal T)$.
+    
+2. $\rho(\mathcal T_{1;3}) \geq \rho(\mathcal T) \binom{2}{1} + \rho(\mathcal{B}_{1; 2}) + \rho(\mathcal C_{0; 2}) + \binom{0}{0} \mu(\mathcal T) \geq$
+$\geq 2\rho(\mathcal T) + 2(\frac{1}{2}(\rho(\mathcal B) + \psi(\mathcal B)) + \frac{1}{4}(2\psi(\mathcal T) - 3\rho(\mathcal T))_+$ (identifying B and C terms)
+$\geq 2\rho(\mathcal T) + \frac{3}{2}(\psi(\mathcal B)) + \frac{1}{4}(2 \psi(\mathcal T) - 3\rho(\mathcal T))_+$                  (restriction)
+$\geq 2\rho(\mathcal T) + \frac{3}{2}(\psi(\mathcal T) - \rho(\mathcal T)) + \frac{1}{4}(2 \psi(\mathcal T) - 3 \rho(\mathcal T))_+$
+$= \frac{1}{2}\rho(\mathcal T) + \frac{3}{2}\psi(\mathcal T) + \frac{1}{4}(2 \psi (\mathcal T) - 3\rho(\mathcal T))_+$
+For fixed $\psi(\mathcal T)$ and varying $\rho(\mathcal T) = \gamma \psi(\mathcal T)$ this takes the form
+$((\frac{3}{2} + \frac{1}{2}\gamma) + \frac{1}{4}(2 - 3\gamma)_+) \psi(\mathcal T)$ which attains it’s minimum on an interval $\gamma \in (\frac{1}{2}, 1]$ in the crossover point $\gamma = \frac{2}{3}$, which yields $\rho(\mathcal{T}_{1;3}) \geq \frac{11}{6}\psi(\mathcal T)$.
+3. $\rho(\mathcal{T}_{1;4}) \geq \rho(\mathcal T)\binom{3}{1} + \rho(\mathcal B_{1;3}) + \rho(\mathcal{C}_{0;3}) + \binom{1}{0}\mu(\mathcal T) \geq$
+$3\rho(\mathcal T) + (\frac{11}{6} + \frac{7}{8}) (\psi(\mathcal T) - \rho(\mathcal T)) + \frac{1}{4}(2 \psi(\mathcal T) - 3 \rho(\mathcal T))_+ =$
+$= 3\psi(\mathcal T) - \frac{7}{24} (\psi(\mathcal T) - \rho(\mathcal T)) + \frac{1}{4}(2 \psi(\mathcal T) - 3 \rho(\mathcal T))_+$
+Note: this is losing some information on this and next steps btw, because we don’t investigate $\rho(\mathcal B)$ and just bound it with ncrk inequality and restriction lemma. In theory one could imagine parametrizing these subspaces, too? Is there some theory of recursive Flanders coordinates 🤔
+This also attains minimum at $\gamma = \frac{2}{3}$ and gives $\rho(\mathcal{T}_{1;4}) \geq (3 - \frac{7}{72}) \psi(\mathcal T)$.
+4. $\rho(\mathcal T_{2;5}) \geq \rho(\mathcal T)\binom{4}{2} + \rho(\mathcal B_{2;4}) + \rho(\mathcal C_{1;4}) + \binom{2}{1} \mu(\mathcal T) \geq$
+$\geq 6 \rho(\mathcal{T}) + 2 (\frac{209}{72} (\psi(\mathcal T) - \rho(\mathcal T))) + \frac{1}{2}(2 \psi(\mathcal T) - 3 \rho(\mathcal T))_+ =$
+    
+    $= 6 \psi(\mathcal{T}) - \frac{7}{36} (\psi(\mathcal T) - \rho(\mathcal T)) + \frac{1}{2}(2 \psi(\mathcal T) - 3 \rho(\mathcal T))_+$
+    
+    This attains it’s minimum at $\gamma = \frac{2}{3}$, giving $\rho(\mathcal T_{2;5}) \geq (6 - \frac{7}{108})\psi(\mathcal T)$
+    
+
+Now, by itself this only proves that $\mathcal K_{2;5}$ has a small deficit. Let’s compute what happens in the presence of the HQAP gates. Denote 2x2 block $\mathcal{U} = \begin{pmatrix}a & b \\ 0 & a \end{pmatrix}$. Every gate consists of 4 such blocks, and these blocks have $\rho(\mathcal U \otimes \mathcal T) = 2\rho (\mathcal T)$.
+
+In the following computation, I will omit evaluation in $\mathcal{T}$, i.e. $\rho$ and $\psi$ mean $\rho(\mathcal{T})$ and $\psi(\mathcal{T})$. We want the following inequality for any tester $\mathcal T$:
+
+$(4k) \rho(\mathcal U \otimes \mathcal T) + g \rho (\mathcal K_{2; 5} \otimes \mathcal T) \geq d \psi(\mathcal T)$
+
+Replace lhs with our estimates; it is enough to show
+
+$4k (2\rho) + g (6 \psi - \frac{7}{36} (\psi - \rho) + \frac{1}{2}(2\psi - 3\rho)_+) \geq (4k+6g+1)\psi$
+
+Divide by $\psi$, rearrange
+
+$4k(2\gamma - 1) + g (-\frac{7}{36} (1 - \gamma) + \frac{1}{2}(2 - 3\gamma)_+) \geq 1$
+
+On a left side is a pieciewise-linear function in $\gamma$, with a vertex at $\gamma = \frac{2}{3}$. Moreover, it’s derivative for $\gamma > \frac{2}{3}$ is positive. So we need to check inequality at the vertex, and at leftmost point of the domain:
+
+$[\gamma = \frac{1}{2}]$:
+
+$g(\frac{1}{4} - \frac{7}{72}) \geq 1 \iff g \geq \frac{72}{11} \iff g \geq 7$
+
+$[\gamma = \frac{2}{3}]:$
+
+$\frac{4}{3}k - \frac{7}{108} g \geq 1 \iff g \leq (20 + 4/7) k - (15 + 3/7)$ 
+
+Now, we want to compute the bounds on the responses of Hankelized gates. Recall that our model is the following - we Hankelize $\begin{pmatrix}P(\nu) & \xi \\ 0 & P(\nu)\end{pmatrix}$, and then forget the coefficient structure of the response. I.e. after doing Hankelization, we pretend that remaining linear functions do not carry any additional structure.
+
+It leads to the following $h+1 \times h+1$ gadget $\mathcal E_h$, which I call “Hankel with ears”:
+
+$\begin{pmatrix}a_{0} & a_{1} & \ldots & a_{h-1} & 0 \\ a_{1} & a_{2} & \ldots & a_{h} & 0 \\ \ldots \\ a_{h-1} & a_{h} & \ldots & a_{2h-2} & b \\ 0 & 0 & \ldots & b & 0 \end{pmatrix}$
+
+note that $\mathcal{E}_{1}$  is equivalent to $\mathcal{U}$.
+
+We want to estimate the following two values: $\rho(\mathcal E_h \otimes \mathcal T)$ and $\rho(\mathcal H_h \otimes \mathcal K_{2; 5} \otimes \mathcal T)$
+
+**Proposition.** For any tester $\mathcal S$ we have
+
+1. $\rho(\mathcal H_{2t} \otimes \mathcal S) \geq t \rho(\mathcal H_2 \otimes \mathcal S)$
+2. $\rho(\mathcal H_{2t+1} \otimes \mathcal S) \geq t \rho(\mathcal H_2 \otimes \mathcal S) + \rho(\mathcal S)$
+3. $\rho(\mathcal E_{2t+1} \otimes \mathcal S) \geq t \rho(\mathcal H_2 \otimes S) + \rho(\mathcal E_1 \otimes \mathcal S)$
+4. $\rho(\mathcal E_{2t} \otimes \mathcal S) \geq t \rho(\mathcal{H}_2 \otimes \mathcal S)$
+
+**Proof.** All of these bounds are proven in the same way: by showing that if we arrange in $\mathcal{H}_{h_1 + h_2}$ two blocks $\mathcal{H}_{h_1}$ and $\mathcal{H}_{h_2}$ diagonally, the gadget can be degenerated to a direct sum. Degeneration works as follows:
+
+1. Rescale columns and rows by a factor $t^{(i - h_1)_+}$, $t^{(j-h_1)_+}$ respectively (indexing starts from 0, i.e. top left cell of the $h_2$-block does not rescale), simultaneously rescale $a_k \mapsto t^{-(k-2h_1)_+} a_k$. Take the limit. We will have the following arrangement:
+
+$\begin{pmatrix}a_{0} & \ldots & a_{h_1 - 1} & 0 & 0 & 0 &  \ldots &  \\ \ldots & & & & 0 & a_{2h_1} & \ldots \\ a_{h_1-1} & \ldots & a_{2h_1 - 2} & 0 & a_{2h_1} & a_{2h_1+1} &\ldots \\ 0 & \ldots & 0 & a_{2h_1} & a_{2h_1 +1} & a_{2h_1 +2} & \ldots & \\ 0 & \ldots & a_{2h_1} & a_{2h_1 + 1} & a_{2h_1 +2} & a_{2h_1 + 3} &\ldots \\ \ldots & \ldots & \ldots & \ldots & \ldots &\ldots &\ldots  \end{pmatrix}$
+2. Reverse the roles of the blocks and repeat the process.
+
+Of course, the same argument works for $\mathcal{E}_{h_1 + h_2}$ degenerating it into $\mathcal{H}_{h_1} \oplus \mathcal{E}_{h_2}$. As the rank is upper semicontinuous, generic rank can only decrease in the degeneration, which establishes the inequalities above. $\blacksquare$
+
+These are not very effective bounds; at least for $\mathcal E_3$ there are far more efficient ones; we might need to improve them if we want optimal parameters. But these do the job for finding the secure regime.
+
+We need to establish some bounds on $\rho(\mathcal H_2 \otimes \mathcal T)$. Rearrange $\mathcal{H}_2$ so it takes the form $\begin{pmatrix}x & y \\ z & x\end{pmatrix}$, and substitute generic $X, Y, Z \in \mathcal{T}$, going into Flanders coordinates w.r.t. to $X$.
+
+We then have the following representation of the substitution:
+
+$\begin{pmatrix}\mathsf{Id}_{\rho(\mathcal S)} & A_Y & 0 & B_Y \\ A_Z & \mathsf{Id}_{\rho(\mathcal S)} & B_Z & 0 \\ 0 & C_Y & 0 & 0 \\  C_Z & 0& 0 & 0\end{pmatrix}$
+
+compute Schur complement in the second order by $Y$, $Z$ (this allows us to ignore $A$-s).
+
+$-\begin{pmatrix}C_Y B_Z & 0 \\ 0 & C_Z B_Y\end{pmatrix}$, and because of Flanders equations, actually $C_Z B_Y = - C_Y B_Z$.
+
+This establishes the following inequality:
+
+$\rho(\mathcal{H}_2 \otimes \mathcal T) \geq 2\rho(\mathcal T) + 2\mu(\mathcal T) \geq 2\rho(\mathcal T) + \frac{1}{2}(2\psi(\mathcal T) - 3\rho(\mathcal T))_+$
+
+ignoring the maximum operation, this is also $\geq \psi(\mathcal T) + \frac{1}{2}\rho(\mathcal T)$; which we will momentarily use.
+
+Consider $\rho(\mathcal H_2 \otimes \mathcal K_{2;5} \otimes \mathcal T)$ and apply the inequality above to $\mathcal{K}_{2;5} \otimes \mathcal T$. We get
+
+$\rho(\mathcal H_2 \otimes \mathcal K_{2;5} \otimes \mathcal T) \geq \psi(\mathcal K_{2;5} \otimes \mathcal T) + \frac{1}{2}\rho(\mathcal K_{2;5}\otimes \mathcal T)$
+
+**Lemma 4.** For a $d \times d$ linear matrix $\mathcal A$ such that $d = \psi(\mathcal A)$ and any linear matrix $\mathcal B$, $\psi(\mathcal A \otimes \mathcal B) = \psi(\mathcal A) \psi(\mathcal B)$.
+
+**Proof.** Take attaining blowup $(X_i)$ of $\mathcal A$ and $(Y_i)$ of $\mathcal B$. Then, this can be interpreted as blowup with $X_i \otimes Y_i$ of $\mathcal A \otimes \mathcal{B}$, which establishes $\psi(\mathcal A \otimes \mathcal B) \geq \psi(\mathcal A) \psi(\mathcal B)$. On the other hand, consider attaining blowup $Z_{ij}$ of $\mathcal{A} \otimes \mathcal B$, explicitly $\sum\limits_{ij} Z_{ij} \otimes A_i \otimes B_j$. We can interpret it as a blowup of $\mathcal B$ with the matrices $\sum\limits_{i} Z_{ij}\otimes A_i$. This establishes that $\psi(\mathcal A \otimes \mathcal B) \leq d \psi(\mathcal B)$. $\blacksquare$
+
+Immediately apply to obtain
+
+$\rho(\mathcal H_2 \otimes \mathcal K_{2;5}\otimes \mathcal T) \geq 13\psi(\mathcal T) - \frac{7}{72}(\psi(\mathcal{T}) - \rho(\mathcal T)) + \frac{1}{4}(2\psi(\mathcal T) - 3\rho(\mathcal T))_+$
+
+Finally, we need to require,
+
+$4k \rho(\mathcal E_h \otimes \mathcal T) + g \rho(\mathcal H_h \otimes \mathcal K_{2;5} \otimes \mathcal T) \geq h(4k+6g+1) \psi(\mathcal T)$
+
+for which it is enough to require the following inequalities:
+
+$4k \rho(\mathcal E_1 \otimes \mathcal T) + g \rho(\mathcal K_{2;5} \otimes \mathcal T) \geq (4k + 6g + 1)\psi(\mathcal T)$ (this is already done)
+
+$4k \rho(\mathcal H_2 \otimes \mathcal T) + g \rho(\mathcal H_2 \otimes \mathcal K_{2;5} \otimes \mathcal T) \geq 2(4k+6g+1)\psi(\mathcal T)$
+
+second inequality is strictly stronger to what we need for $h=2$, and it also enough to establish it for any $h$, using the Hankel splitting. Let’s see what it requires from $k$ and $g$. Substitute our bounds:
+
+$4k (2\rho + \frac{1}{2} (2\psi - 3\rho)_+) + g(13\psi - \frac{7}{72}(\psi-\rho) + \frac{1}{4}(2\psi - 3\rho)_+) \geq 2(4k+6g+1)\psi$
+
+$g-(8k + \frac{7}{72} g)(1-\gamma) + (8k + g)\frac{1}{4}(2-3\gamma)_+ \geq 2$
+
+once again, derivative for $\gamma > \frac{2}{3}$ is positive, so it is enough to check values in $\frac{1}{2}$ and $\frac{2}{3}$.
+
+$[\gamma = \frac{1}{2}]$:
+
+$g - (8k+ \frac{7}{72} g)\frac{1}{2} + (8k+g)\frac{1}{4}\frac{1}{2} \geq 2$
+
+$-3 k + (1 - \frac{7}{144} + \frac{1}{8})g \geq 2$
+
+i.e. this asks that $g \gtrsim 3k$
+
+$[\gamma = \frac{2}{3}]$:
+
+$g - (8k + \frac{7}{72}g)\frac{1}{3} \geq 2$
+
+$-\frac{8}{3}k + (1 - \frac{7}{218})g \geq 2$
+
+and this is even less obligation asymptotically.

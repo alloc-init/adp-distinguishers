@@ -1,0 +1,1668 @@
+try to do that
+
+I found a useful way forward, but it is not a universal reduction of the coefficient in the 10η10η loss. There are two substantive results:
+Curve rank one:arbitrary compression still gives τ25≥10b−4;Arbitrary curve rank:a potential counterexample can be replaced by a graded testerwithout losing any noncommutative rank.
+Curve rank one:Arbitrary curve rank:​arbitrary compression still gives τ25​≥10b−4;a potential counterexample can be replaced by a graded testerwithout losing any noncommutative rank.​​
+
+In that graded replacement, every weight space has dimension at most the curve rank. Thus the uncontrolled large compression maps can be replaced by a network of small maps attached to polynomial weights.
+
+This does not yet prove a numerical all-curve gate–junk inequality. But it gives a rigorous version of the “flag resembling Hankel structure” that you proposed, while preserving the quantity bb that an ordinary degeneration might lose.
+
+Full proof note ·
+Proofs and reproducible checks
+
+Throughout, work over CC, and write
+P(t)=∑i=0DtiTi,T=span⁡{Ti},
+P(t)=i=0∑D​tiTi​,T=span{Ti​},
+r=rank⁡C(t)P(t),ρ=crk⁡T,b=ncrk⁡T.
+r=rankC(t)​P(t),ρ=crkT,b=ncrkT.
+
+As before,
+τ25=crk⁡(A2,5⊗T),
+τ25​=crk(A2,5​⊗T),
+
+and γγ is the ordinary triangular primitive’s response at a generic actual curve evaluation.
+1. What the compression estimate was discarding
+
+Recall the constant presentation
+T(z)=L(⨁iHai,ci(z))R.
+T(z)=L(i⨁​Hai​,ci​​(z))R.
+
+For a particular choice of five coefficient combinations, let MM be the uncompressed A2,5A2,5​-paired matrix. Put
+U=im⁡(I10⊗R),V=ker⁡(I10⊗L).
+U=im(I10​⊗R),V=ker(I10​⊗L).
+
+The exact rank is
+rank⁡((I⊗L)M(I⊗R))=dim⁡U−dim⁡(U∩ker⁡M)−dim⁡(MU∩V).(1)
+rank((I⊗L)M(I⊗R))=dimU−dim(U∩kerM)−dim(MU∩V).​(1)
+
+Let ηR,ηLηR​,ηL​ be the source and target dimensions removed by R,LR,L, so η=ηR+ηLη=ηR​+ηL​. Rearranging (1),
+rank⁡(compressed pairing)=rank⁡M−10η+α+β,(2)
+rank(compressed pairing)=rankM−10η+α+β,​(2)
+
+where
+α=dim⁡ker⁡M−dim⁡(ker⁡M∩U),
+α=dimkerM−dim(kerM∩U),
+β=10ηL−dim⁡(MU∩V).
+β=10ηL​−dim(MU∩V).
+
+Both corrections are nonnegative. The first counts kernel directions already removed by restricting the source. The second counts discarded target directions that the restricted map never reaches.
+
+This is the compatibility we need. The previous estimate simply set both corrections to zero. All terms in (2) concern the same paired matrix; we cannot independently optimize them. The old 10η10η step was exactly this dimension-only estimate.
+An explicit example recovers 60 ranks
+
+I revisited the rank-gapped degree-six example
+P(t)=(1ttt2)⊗J(1,t,t2,t3,t4),
+P(t)=(1t​tt2​)⊗J(1,t,t2,t3,t4),
+
+whose parameters are
+r=6,ρ=16,b=20.
+r=6,ρ=16,b=20.
+
+These were the parameters certified in the previous calculation.
+
+It admits a presentation through six 4×44×4 Hankel atoms, with
+L:C24→C20,R:C20→C24,
+L:C24→C20,R:C20→C24,
+
+both of rank twenty. Thus ηL=ηR=4ηL​=ηR​=4.
+
+At the retained integer coefficient selection, I computed the following exact rational ranks:
+Matrix	Shape	Rank
+Uncompressed MM	240×240240×240	216216
+M(I⊗R)M(I⊗R)	240×200240×200	196196
+(I⊗L)M(I⊗L)M	200×240200×240	196196
+(I⊗L)M(I⊗R)(I⊗L)M(I⊗R)	200×200200×200	196196
+
+The corrections are
+α=20,β=40.
+α=20,β=40.
+
+Hence
+216−80+20+40=196,
+216−80+20+40=196,​
+
+where the dimension-only estimate gave 136136.
+
+So the two nominal losses overlap substantially: after the source restriction, the target projection costs nothing further.
+
+Here 196196 is the exact rank of this specialization, and therefore a lower bound on the generic pairing rank—not a claimed exact generic rank.
+2. Why we cannot merely replace ten by a smaller universal coefficient
+
+Unfortunately, the raw loss 10η10η really can be attained, even while retaining almost all the original ncrk.
+
+Start with H3⊗IqH3​⊗Iq​. Its A2,5A2,5​-pairing has full rank 30q30q, using the standard three-row exterior/Hankel witness. Delete one physical output coordinate. The pairing then has full row rank
+30q−10,
+30q−10,
+
+and the tester has scalar rank and ncrk 3q−13q−1. Thus the loss is exactly ten for η=1η=1, while ncrk retention tends to one. The full-rank witness is the usual Toeplitz substitution, up to reversal.
+
+Both sides can be involved: take two such blocks, delete one output coordinate in the first and one input coordinate in the second. Then
+μ=6q,η=2,b=6q−2,τ25=60q−20=10b.
+μ=6q,η=2,b=6q−2,τ25​=60q−20=10b.​
+
+Thus high ncrk retention alone cannot improve the raw coefficient ten.
+
+But these are not adverse examples: their junk response is excellent. They show that the correct statement must distinguish loss that also reduces the reference budget from loss that creates an unfavorable response relative to the surviving bb.
+3. Rank-one curves: arbitrary compression can be handled completely
+
+Here is a numerical theorem where the compression penalty disappears.
+
+    Rank-one curve theorem.
+    If P(t)P(t) has generic rank one, then
+    ρ=b,γ=b+1,τ25≥10b−4.(3)
+    ρ=b,γ=b+1,τ25​≥10b−4.​(3)
+
+    Moreover, if 3∣b3∣b, then
+    τ25=10b.
+    τ25​=10b.​
+
+There is no polynomial-degree bound, no semisimplicity assumption, and no restriction on the constant compressions.
+
+The gate was already known to be neutral or favorable in the rank-one case. The new content is the nearly full junk response.
+3.1 First remove common-zero directions
+
+Write
+P(t)=u(t)v(t)T,
+P(t)=u(t)v(t)T,
+
+and let the effective output and input dimensions be a,ca,c: the values of uu span CaCa, and the values of vTvT span (Cc)∗(Cc)∗.
+
+Set b0=min⁡(a,c)b0​=min(a,c). At a generic list of b0b0​ parameter values, both lists
+u(t1),…,u(tb0),v(t1),…,v(tb0)
+u(t1​),…,u(tb0​​),v(t1​),…,v(tb0​​)
+
+are independent. Their rank-one matrices therefore have a linear combination of rank b0b0​. Consequently,
+ρ=b=b0.
+ρ=b=b0​.
+
+At a rank-one marked point, the kernel–cokernel residual is another rank-one curve, with effective dimensions a−1,c−1a−1,c−1. Its scalar rank is b−1b−1, so the exact triangular formula gives
+γ=2+(b−1)=b+1.
+γ=2+(b−1)=b+1.
+3.2 The relevant degeneration is a generalized Hankel matrix
+
+Choose constant bases adapted to the orders of vanishing of the component functions at a regular parameter value:
+ui(t)=citαi+higher terms,vj(t)=djtβj+higher terms,
+ui​(t)=ci​tαi​+higher terms,vj​(t)=dj​tβj​+higher terms,
+
+with strictly increasing integer sequences αi,βjαi​,βj​.
+
+Scale coefficient TkTk​ by ϵkϵk, row ii by ϵ−αiϵ−αi​, and column jj by ϵ−βjϵ−βj​. Up to nonzero constant row and column scalings, the limit is
+Hα,β(z)ij=zαi+βj.(4)
+Hα,β​(z)ij​=zαi​+βj​​.​(4)
+
+This retains scalar rank and ncrk min⁡(a,c)=bmin(a,c)=b, while pairing rank cannot increase in the limit.
+
+So in curve rank one, arbitrary compression is absorbed into two degree sequences. We no longer have to charge separately for L,RL,R.
+
+These generalized Hankel matrices also split into independent diagonal blocks by degeneration. The proof uses thresholds between consecutive row and column degrees; sums belonging to the two diagonal blocks lie on opposite sides of the combined threshold, while cross-block entries acquire positive weights.
+3.3 Why the 3×33×3 block has full A2,5A2,5​ response
+
+There is a useful determinant identity here.
+
+For any concise rank-one curve in 3×33×3 matrices, choose five evaluations
+uiviT,i=1,…,5,
+ui​viT​,i=1,…,5,
+
+such that every three uiui​'s and every three vivi​'s are independent.
+
+Then
+K=∑i=15(ei∧−)⊗uiviT
+K=i=1∑5​(ei​∧−)⊗ui​viT​
+
+is invertible. More explicitly,
+det⁡K=±∏∣S∣=3det⁡[ui]i∈S∏∣S∣=3det⁡[viT]i∈S.(5)
+detK=±∣S∣=3∏​det[ui​]i∈S​∣S∣=3∏​det[viT​]i∈S​.​(5)
+
+The factorization is elementary. Introduce intermediate coordinates indexed by (i,I)(i,I), where ∣I∣=2∣I∣=2 and i∉Ii∈/I. There are thirty of them. The first map consists of ten invertible 3×33×3 matrices formed from the viTviT​'s. The second consists of ten invertible 3×33×3 matrices formed from the uiui​'s.
+
+Therefore every generalized 3×33×3 Hankel block supplies rank thirty.
+
+The remaining small rectangles have lower bounds
+(a,c)(1,1)(1,2)(1,3)(2,2)(2,3)(3,3)τ256910162030.
+(a,c)τ25​​(1,1)6​(1,2)9​(1,3)10​(2,2)16​(2,3)20​(3,3)30.​​
+
+Splitting into 3×33×3 blocks and a remainder proves
+τ25≥10b−4.
+τ25​≥10b−4.
+
+The note retains the slightly better remainder-dependent bounds for rectangular formats.
+Consequence for the mixture
+
+For one ordinary full gate and one junk gadget,
+4γ+τ25≥4(b+1)+10b−4=14b,
+4γ+τ25​≥4(b+1)+10b−4=14b,​
+
+against accepting allocation 10b10b.
+
+This is a strong non-hybrid conclusion for rank-one curves, but it does not address the difficult ρ<bρ<b cases.
+4. For arbitrary curve rank, there is an ncrk-preserving graded replacement
+
+This is the more general advance.
+
+A naive leading-term degeneration can lower ncrk. However, we can take a degeneration in the semistable quotient, where full ncrk is retained.
+
+Here is the precise statement.
+
+    Graded replacement.
+    Suppose a square b×bb×b tester has full ncrk bb, and satisfies specified upper bounds on:
+    curve rank,scalar rank,gate response,A2,5 response.
+    curve rank,scalar rank,gate response,A2,5​ response.
+
+    Then another full-ncrk tester satisfies all the same upper bounds and admits gradings
+    U=⨁aUa,Z=⨁cZc
+    U=a⨁​Ua​,Z=c⨁​Zc​
+
+    for which
+    T^i(Ua)⊆Za+Ni(6)
+    T
+    i​(Ua​)⊆Za+Ni​​(6)
+
+    with some positive integer NN.
+
+The finite factor NN allows a finite cover of the scaling torus. It does not change the degree of the coefficient tuple.
+
+The other ranks may decrease; bb does not. The coefficient-space dimension may decrease too. This is a counterexample-preserving reduction for the uniform joint lower-bound problem, not an equivalence preserving every feature of the original tester.
+
+For a rectangular tester, first take a b×bb×b submatrix invertible over the free skew field. That constant compression preserves ncrk and cannot increase any of the rank responses under consideration. The rank-over-free-skew-field characterization is the standard input.
+4.1 Why semistability solves the ncrk-loss problem
+
+View T0,…,TDT0​,…,TD​ as a representation of the (D+1)(D+1)-arrow Kronecker quiver, of dimension vector (b,b)(b,b).
+
+Choose the stability weight whose condition is
+dim⁡T(W)≥dim⁡Wfor every source subspace W.
+dimT(W)≥dimWfor every source subspace W.
+
+This is exactly full ncrk. The corresponding semistable quotient is projective because the quiver is acyclic. Closed invariant families give closed subvarieties of the quotient, whose points have polystable representatives within the family. These are the standard GIT inputs.
+
+All our rank upper bounds define such closed families. For example, curve rank at most rr means that its (r+1)(r+1)-minors vanish identically in tt; a bound on the junk response means that certain minors vanish identically in the five coefficient selections.
+
+Now use only the coefficient action
+(T0,…,TD)⟼(T0,λT1,…,λDTD).(7)
+(T0​,…,TD​)⟼(T0​,λT1​,…,λDTD​).​(7)
+
+It preserves every condition because it reparametrizes the curve by t↦λtt↦λt.
+
+We must not use arbitrary independent coefficient rescalings: those need not preserve the low-rank curve.
+
+The orbit closure in the projective quotient contains a fixed point. Choose its polystable representative. After a finite cover, the coefficient scaling lifts to one-parameter actions on its source and target. Their weight spaces give (6). The lifting-to-weight-spaces mechanism is the one used in torus localization for quiver moduli; the note spells out the polystable case rather than assuming stability.
+
+Thus we get a flag-compatible replacement without paying a loss in bb.
+4.2 The reduced tester has a simple form
+
+Put
+C=∑iT^i=P^(1).
+C=i∑​T
+i​=P
+(1).
+
+The grading implies
+P^(tN)=g(t)C h(t)−1.
+P
+(tN)=g(t)Ch(t)−1.
+
+Hence
+r′=rank⁡C
+r′=rankC
+
+is its curve rank, and r′≤rr′≤r.
+
+Between source weight aa and target weight cc, there is at most one possible coefficient label:
+T^(z)c,a={ziCc,a,c−a=Ni,0≤i≤D,0,otherwise.(8)
+T
+(z)c,a​={zi​Cc,a​,0,​c−a=Ni,0≤i≤D,otherwise.​​(8)
+
+So the remaining problem can be described as follows:
+
+    A constant matrix CC has ordinary rank at most rr, but labelling its blocks by their weight differences produces a linear matrix of full ncrk bb.
+
+This is a generalized Hankel-type structure with matrix-valued blocks, not an independently parametrized direct sum.
+4.3 Every weight space is at most rr-dimensional
+
+This is the particularly useful consequence:
+dim⁡Ua, dim⁡Zc≤r′≤r.(9)
+dimUa​, dimZc​≤r′≤r.​(9)
+
+For example, consider the row block of CC corresponding to one target weight cc. A row relation supported in that block would annihilate every coefficient matrix separately: different coefficient labels occupy different source-weight blocks. Such a relation would give a common cokernel, impossible for a square full-ncrk tester.
+
+Thus that row block has full row rank, so
+dim⁡Zc≤rank⁡C=r′.
+dimZc​≤rankC=r′.
+
+The source argument is the transpose.
+
+Factor
+C=AB,A:Cr′→Z,B:U→Cr′.
+C=AB,A:Cr′→Z,B:U→Cr′.
+
+Then
+Cc,a=AcBa.
+Cc,a​=Ac​Ba​.
+
+The arbitrary large compression maps have been replaced by maps attached to individual weights, each physical weight space having dimension at most the curve rank.
+
+This is a genuine reduction in the objects we need to analyze.
+5. Why this is not yet the universal inequality
+
+The graded replacement retains the difficult features rather than automatically resolving them.
+
+The coefficient labels still repeat across different blocks. The Cc,aCc,a​'s are coupled by the low rank of CC. The underlying unoriented weight graph can have cycles. Consequently, graded does not mean “a direct sum of ordinary scalar Hankel testers.”
+
+For example, the alternating 3×33×3 pencil with evaluation parameters
+(1,t,t2)
+(1,t,t2)
+
+already admits such a grading. It has
+r=ρ=2,b=3.
+r=ρ=2,b=3.
+
+Thus the reduction preserves genuine scalar/noncommutative-rank gaps; it has not eliminated them by inadvertently passing to scalar-full-rank spaces. The alternating pencil’s rank discrepancy is the standard example.
+
+What it does eliminate is the following uncertainty:
+
+    “Perhaps the useful flag degeneration destroys ncrk so badly that the resulting rank estimates say nothing about the original budget.”
+
+For this rank-constrained replacement, the ncrk budget survives exactly.
+6. What was checked
+
+The package verifies the five-evaluation determinant identity, the six small rectangular seeds, generalized Hankel splitting for 200 degree patterns, and 32 polynomial rank-one examples after constant compression.
+
+It also verifies the degree-six example’s polynomial factorization and the exact rational ranks
+216⟶196⟶196,
+216⟶196⟶196,
+
+and an example attaining the full 10η10η loss.
+
+These computations audit the finite identities. The general graded-replacement result rests on the GIT argument, not on experiments.
+Assessment
+
+The useful outcome is:
+The raw 10η loss is sometimes sharp, so changing its coefficient is not enough;for rank-one curves, actual compatibility removes the compression penalty;for higher rank, a worst-case tester can be made graded while preserving b;its individual weight spaces then have dimension at most r.
+​The raw 10η loss is sometimes sharp, so changing its coefficient is not enough;for rank-one curves, actual compatibility removes the compression penalty;for higher rank, a worst-case tester can be made graded while preserving b;its individual weight spaces then have dimension at most r.​​
+
+I have not obtained a new uniform numerical bound for all rr. But we now have a much more constrained formulation of the missing case: a low-rank constant matrix whose weight-labelled blocks have full ncrk.
+
+The next focused case is r=2r=2. After this reduction, every weight space is zero-, one-, or two-dimensional, so the remaining compatibility problem concerns lines and two-planes rather than unrestricted large compression maps.
+
+Detailed proof ·
+Complete verification package
+README.mdDocument
+Yeah, I think this is very interesting. Maybe you can even find degeneration analogous to your direct sum of H_2-s split (though I am not sure about that). Please continue.
+
+Yes—there is an actual ncrk-preserving splitting, with an explicit criterion. It handles a substantial part of the curve-rank-two case. The remaining part cannot always split into scalar Hankel pieces: the alternating 3×33×3 pencil is already an obstruction.
+
+There is also a stronger reduction than the weight grading from the previous answer:
+A potential counterexample of curve rank two can be replaced by one with at most two nilpotent Jordan chains on each matrix axis.
+A potential counterexample of curve rank two can be replaced by one with at most two nilpotent Jordan chains on each matrix axis.​
+
+So we now have both a genuine splitting operation and a much smaller description of the cases that resist it. I have not proved a universal numerical rank-two gate–junk inequality for those remaining cases.
+
+Complete proof note ·
+Proofs and reproducible checks
+
+Work over CC. I retain
+r=curve rank,ρ=crk⁡T,b=ncrk⁡T,
+r=curve rank,ρ=crkT,b=ncrkT,
+
+and write γ,τγ,τ for the actual curve-gate response and the A2,5A2,5​ response.
+1. Full ncrk can be tested inside the small core
+
+Start with the graded replacement from the previous answer:
+U=⨁aUa,Z=⨁cZc,Ti(Ua)⊆Za+Ni.
+U=a⨁​Ua​,Z=c⨁​Zc​,Ti​(Ua​)⊆Za+Ni​.
+
+Put
+C=P(1),C=AB,
+C=P(1),C=AB,
+
+where
+B:U→K,A:K→Z,dim⁡K=r.
+B:U→K,A:K→Z,dimK=r.
+
+The coefficient-labelled blocks are
+T(z)c,a=ziAcBawhen c−a=Ni.(1)
+T(z)c,a​=zi​Ac​Ba​when c−a=Ni.​(1)
+
+If that difference is outside the coefficient range, AcBa=0Ac​Ba​=0. This is the low-rank-core presentation obtained previously.
+
+For a subspace L⊆KL⊆K, define
+U(L)=⨁aBa−1(L),Z(L)=⨁cAc(L),
+U(L)=a⨁​Ba−1​(L),Z(L)=c⨁​Ac​(L),
+
+and
+Δ(L)=dim⁡U(L)−dim⁡Z(L).
+Δ(L)=dimU(L)−dimZ(L).
+
+Then we have the exact formula
+ncrk⁡T=dim⁡U−max⁡L⊆KΔ(L).(2)
+ncrkT=dimU−L⊆Kmax​Δ(L).​(2)
+
+Thus the shrunk-subspace optimization can be performed in the rr-dimensional core, rather than in the potentially enormous tester source.
+Why the formula is exact
+
+A maximally deficient source subspace can be chosen graded. One way to see this is that the unique largest maximally deficient subspace is invariant under every symmetry of the matrix space, hence under the grading torus. The standard input is the shrunk-subspace characterization of ncrk.
+
+For a graded W=⨁WaW=⨁Wa​, put
+L=∑aBa(Wa).
+L=a∑​Ba​(Wa​).
+
+Because a given coefficient sends a given source weight into only one target weight,
+T(W)=⨁cAc(L).
+T(W)=c⨁​Ac​(L).
+
+Consequently its deficiency is at most Δ(L)Δ(L).
+
+Conversely,
+T(U(L))⊆Z(L),
+T(U(L))⊆Z(L),
+
+so U(L)U(L) has deficiency at least Δ(L)Δ(L). Maximizing proves (2).
+
+Repeated coefficient labels have not been replaced by independent entries. The grading is exactly what makes this small-core formula possible.
+2. For r=2r=2, the criterion becomes a balance condition on P1P1
+
+Assume the tester is square and full-ncrk, of size bb. Each BaBa​ is injective and each AcAc​ is surjective: otherwise there would be a common kernel or cokernel. Therefore every weight space has dimension one or two.
+
+Let
+u1,u2
+u1​,u2​
+
+count the one- and two-dimensional source weight spaces, and let z1,z2z1​,z2​ be the corresponding target counts. Then
+b=u1+2u2=z1+2z2.
+b=u1​+2u2​=z1​+2z2​.
+
+Every one-dimensional source weight contributes the line
+im⁡Ba∈P(K),
+imBa​∈P(K),
+
+and every one-dimensional target weight contributes
+ker⁡Ac∈P(K).
+kerAc​∈P(K).
+
+Write
+N1=u1+z1
+N1​=u1​+z1​
+
+for the total number of these points, counted with multiplicity, and m(L)m(L) for the multiplicity of a line LL.
+
+Direct counting gives
+dim⁡U(L)=u2+#{a:im⁡Ba=L},
+dimU(L)=u2​+#{a:imBa​=L},
+dim⁡Z(L)=z2+z1−#{c:ker⁡Ac=L}.
+dimZ(L)=z2​+z1​−#{c:kerAc​=L}.
+
+Hence
+Δ(L)=m(L)−N12.(3)
+Δ(L)=m(L)−2N1​​.​(3)
+
+The zero and whole-core subspaces have deficiency zero. Therefore, for a square candidate whose local maps are injective/surjective,
+full ncrk  ⟺  m(L)≤N12for every L∈P1.(4)
+full ncrk⟺m(L)≤2N1​​for every L∈P1.​(4)
+
+This is an explicit alternative to checking arbitrary large shrunk subspaces.
+3. A tight line gives precisely the desired zero-loss split
+
+Suppose equality occurs:
+m(L)=N12.
+m(L)=2N1​​.
+
+Then
+dim⁡U(L)=dim⁡Z(L)=k
+dimU(L)=dimZ(L)=k
+
+for some 0<k<b0<k<b, and every coefficient matrix preserves this source–target pair.
+
+In suitable constant bases,
+Ti=(Ti(1)Ei0Ti(2)),
+Ti​=(Ti(1)​0​Ei​Ti(2)​​),
+
+with square diagonal blocks of sizes kk and b−kb−k.
+
+Now apply
+(ϵIk00I)Ti(ϵ−1Ik00I).
+(ϵIk​0​0I​)Ti​(ϵ−1Ik​0​0I​).
+
+The off-diagonal block becomes ϵEiϵEi​, so
+T⇝T1⊕T2.(5)
+T⇝T1​⊕T2​.​(5)
+
+There is no ncrk loss. The original square pencil is invertible over the free skew field; an upper-triangular square pencil is invertible there precisely when both diagonal pencils are invertible. Thus
+b1+b2=b.
+b1​+b2​=b.
+
+Moreover, the first diagonal curve factors through LL, and the second through K/LK/L. Therefore
+r1=r2=1.
+r1​=r2​=1.​
+
+This is a genuine simultaneous degeneration of the coefficient tuple. It uses only constant source/target transformations, so both actual rank-one curve marks survive.
+The resulting numerical bounds
+
+For each rank-one-curve component, our previous theorem gives
+γj=bj+1,τj≥10bj−4.
+γj​=bj​+1,τj​≥10bj​−4.
+
+That theorem allowed arbitrary constant compressions and arbitrary polynomial degree.
+
+Adding the two components,
+γ≥b+2,τ≥10b−8.(6)
+γ≥b+2,τ≥10b−8.​(6)
+
+Thus
+4γ+τ≥14b,(7)
+4γ+τ≥14b,​(7)
+
+against the allocation 10b10b for one ordinary full gate plus one junk gadget.
+
+So the tight-line branch is completely favorable for that mixture, with a substantial uniform margin.
+An explicit H2⊕H2H2​⊕H2​ example
+
+Consider
+T(z)=(003z24z3003z34z4−z2−z32z43z5−2z3−2z4z52z6).
+T(z)=
+​00−z2​−2z3​​00−z3​−2z4​​3z2​3z3​2z4​z5​​4z3​4z4​3z5​2z6​​
+​.
+
+Its curve has rank two and its ncrk is four. After moving the last two rows to the top, it is block upper triangular, with diagonal blocks
+diag⁡(−1,−2)(z2z3z3z4)
+diag(−1,−2)(z2​z3​​z3​z4​​)
+
+and
+(z2z3z3z4)diag⁡(3,4).
+(z2​z3​​z3​z4​​)diag(3,4).
+
+Scaling away the remaining upper-right block gives two H2H2​'s.
+
+Here
+γ=6,τ≥32.
+γ=6,τ≥32.
+
+The degeneration and gate rank were checked over QQ. Notice that the two limiting blocks may share coefficient variables; simultaneous generic rank attainment still holds.
+A nearly tight line also gives a bound
+
+If
+σ=N12−m(L)>0,
+σ=2N1​​−m(L)>0,
+
+the same construction produces rectangular rank-one diagonal pieces. Their total ncrk is b−σb−σ, rather than bb.
+
+Applying the rank-one theorem to the nonzero pieces gives
+4γ+τ≥14(b−σ).(8)
+4γ+τ≥14(b−σ).​(8)
+
+Thus the one-junk mixture is already favorable whenever
+σ<2b7.
+σ<72b​.​
+
+This does not cover all configurations, but it quantifies how far from tightness the splitting argument can tolerate.
+4. Why scalar Hankel blocks cannot be the whole answer
+
+The alternating 3×33×3 pencil A1,3A1,3​, with curve coefficients (1,t,t2)(1,t,t2), has
+r=2,ρ=2,b=3.
+r=2,ρ=2,b=3.​
+
+Its scalar/ncrk discrepancy is the standard smallest example.
+
+In the core description, there are three distinct projective points, each appearing twice:
+N1=6,max⁡Lm(L)=2<3.
+N1​=6,Lmax​m(L)=2<3.
+
+There is no tight line.
+
+More fundamentally, it cannot degenerate while preserving bb into a direct sum of square full-ncrk rank-one-curve testers. Each such component has scalar rank equal to its ncrk, so the limit would have scalar rank three. But scalar rank cannot increase from two in a degeneration.
+
+Therefore a general decomposition must retain some genuinely rank-two pieces.
+
+The alternating example itself is harmless:
+γ=4,τ=24,4γ+τ=40>30.
+γ=4,τ=24,4γ+τ=40>30.​
+
+The issue is to control all the other nonsplit pieces, rather than assume they reduce to this one.
+5. Translation symmetry gives a stronger reduction: at most two Jordan chains
+
+The previous replacement used only
+t↦λt.
+t↦λt.
+
+But all our relevant rank conditions are also preserved by
+t↦t+s.
+t↦t+s.
+
+Using the entire affine parameter group gives the following strengthening.
+
+    Affine-equivariant replacement.
+    A potential counterexample can be replaced, without changing its full ncrk bb or increasing its curve rank, scalar rank, gate response, or A2,5A2,5​ response, by a tester whose curve has the form
+    P^(t)=etNZC0e−tNU,(9)
+    P
+    (t)=etNZ​C0​e−tNU​,​(9)
+
+    where NZ,NUNZ​,NU​ are nilpotent. Moreover,
+    #Jordan blocks of NZ,  #Jordan blocks of NU≤rank⁡C0≤r.(10)
+    #Jordan blocks of NZ​,#Jordan blocks of NU​≤rankC0​≤r.​(10)
+
+Thus for r=2r=2, there are at most two chains on each axis, not merely weight spaces of dimension at most two.
+
+This is a replacement in a rank-constrained moduli space. It is not a claim that every naive initial-term degeneration of the original tuple retains ncrk.
+Why the replacement exists
+
+Treat the coefficient tuple as a representation of the (D+1)(D+1)-arrow Kronecker quiver, with dimension vector (b,b)(b,b). Full ncrk is the corresponding semistability condition. Its semistable quotient is projective.
+
+Upper bounds on curve rank, scalar rank, gate response, and junk response are closed algebraic conditions: the relevant minors vanish identically in their auxiliary variables. They define a closed invariant family, and its quotient has polystable representatives within that family.
+
+The connected solvable group
+Ga⋊Gm
+Ga​⋊Gm​
+
+acts by affine reparametrization and preserves this family. The Borel fixed-point theorem therefore gives a fixed point in the projective quotient.
+
+Choose its polystable representative. The parameter translations lift to source and target actions of GaGa​, hence to exponentials of nilpotent operators:
+esNZP^(t)e−sNU=P^(t+s).
+esNZ​P
+(t)e−sNU​=P
+(t+s).
+
+Setting t=0t=0 gives (9).
+
+There is a lifting issue here, but it can be handled: the automorphism group of the polystable representation is reductive. In the extension realizing the affine parameter action, the unipotent radical maps isomorphically onto the translation subgroup. The multiplicative subgroup lifts after a finite cover, using characteristic-zero Levi theory.
+
+Consequently we also retain compatible weight gradings: both nilpotents raise weight by the same positive amount, and C0C0​ preserves weight.
+Why the number of chains is bounded by rr
+
+Expand (9):
+T^k=∑a+c=k(−1)ca! c! NZaC0NUc.(11)
+T
+k​=a+c=k∑​a!c!(−1)c​NZa​C0​NUc​.​(11)
+
+Full ncrk excludes a common cokernel. Therefore
+Z=∑kim⁡T^k⊆∑a≥0NZaim⁡C0.
+Z=k∑​imT
+k​⊆a≥0∑​NZa​imC0​.
+
+So ZZ, as a nilpotent C[x]C[x]-module, is generated by at most rank⁡C0rankC0​ vectors.
+
+The number of Jordan blocks is the minimal number of generators:
+dim⁡Z/NZZ≤rank⁡C0.
+dimZ/NZ​Z≤rankC0​.
+
+The transpose argument gives the same conclusion for the source.
+
+This is the substantive gain from adding translation symmetry. Previously we had an arbitrary sequence of small weight spaces. Now those spaces organize into at most rr actual chains.
+6. The remaining rank-two case has only two rank-one seeds
+
+Suppose the replacement still has curve rank two. Since C0C0​ preserves weight and has rank two, it is supported either:
+
+    at one weight, with rank two; or
+    at two distinct weights, with rank one at each.
+
+The first branch splits by the tight-line argument.
+
+Indeed, controllability forces two target chains starting at that one weight, and observability forces two source chains ending there. The one-dimensional tails contribute at most one projective point on each side. The balance condition forces a tight line. Thus this branch reduces to two rank-one curves.
+
+The unresolved branch is therefore
+C0=u0v0T+κuδvδT,δ>0,κ≠0,(12)
+C0​=u0​v0T​+κuδ​vδT​,δ>0,κ=0,​(12)
+
+with at most two chains on each axis.
+
+The target chains start at the seed weights; the source chains end at them. At the second seed, a vector may mix the new chain’s head with the appropriate point of the older chain. There is a dual possibility on the source.
+
+After normalizations, the remaining candidates can be described using:
+at most four chain lengths, one integer separation, and at most three scalars.
+at most four chain lengths, one integer separation, and at most three scalars.​
+
+This is a covering parametrization for the reduced candidates, not a uniqueness classification of all original testers.
+
+The coefficient matrices are then obtained from the explicit formula (11). In particular, one must retain its factorial coefficients: arbitrary independent coefficient rescalings would change the evaluation curve.
+7. Relation to the original Hankel split
+
+There is also a direct extension of the ordered Hankel cut.
+
+Write the coefficient label of block (c,a)(c,a) as
+αc+βa,αc=c,βa=−a.
+αc​+βa​,αc​=c,βa​=−a.
+
+Choose thresholds between consecutive row and column weights. The same positive-part rescaling used for generalized Hankel matrices kills the two cross rectangles and retains the two diagonal rectangles.
+
+This gives an ncrk-preserving split when the diagonal pieces are square and full-ncrk; the core-line criterion can check that condition.
+
+But there is an important difference between the two splitting operations:
+Tight-line split:constant base changes; both curve marks survive;Ordered-weight cut:coefficient rescaling; only one mark is retained.
+Tight-line split:Ordered-weight cut:​constant base changes; both curve marks survive;coefficient rescaling; only one mark is retained.​​
+
+For the second operation, the correct gate estimate is
+γ(T)≥γ(T11;C11)+ρ(T22),
+γ(T)≥γ(T11​;C11​)+ρ(T22​),
+
+not a sum of two marked-gate responses. For the junk, the two diagonal responses add.
+
+So we have recovered both kinds of mechanism: a stronger zero-loss split when a tight core line exists, and a marked/unmarked split genuinely analogous to the old Hankel construction.
+8. Evidence about the nonsplit branch
+
+The finite checks are encouraging, but they are not yet a proof for all remaining chain patterns.
+
+I tested 501 full-ncrk graded rank-two examples and 281 affine-chain examples, of sizes 33 through 1010. Exact modular witnesses established, in every sample,
+ρ≥b−1,γ≥b+1,τ≥10b−8.(13)
+ρ≥b−1,γ≥b+1,τ≥10b−8.​(13)
+
+Most samples had full scalar rank, so these random probes are weak evidence about the most difficult singular loci. Only five sampled scalar witnesses were below bb.
+
+There is a more informative infinite, scalar-singular family:
+T(z)ij=((jℓ)−(iℓ))zi+j,0≤i,j<b,(14)
+T(z)ij​=((ℓj​)−(ℓi​))zi+j​,0≤i,j<b,​(14)
+
+where bb is odd and 1≤ℓ<b/21≤ℓ<b/2.
+
+Its evaluation curve has rank two. The projective-point multiplicities satisfy the strict balance condition, so it has full ncrk and no tight-line split.
+
+For this family, we can prove
+ρ=b−1,γ=b+1
+ρ=b−1,γ=b+1​
+
+in every size. The scalar-rank witness is just the antidiagonal specialization zb−1=1zb−1​=1; its only zero pivot is the middle coordinate. The gate calculation then follows by restricting that alternating form to the kernel of the rank-two curve matrix.
+
+Its A2,5A2,5​ response remains the nontrivial part. Targeted computations gave:
+Tester size bb	Exact ρρ	Exact γγ	Certified ττ
+3	2	4	2424, exact
+5	4	6	at least 4848
+7	6	8	7070, full
+15, ℓ=7ℓ=7	14	16	at least 148148
+
+The lower-bound entries are not being promoted to exact generic ranks. The scripts and integer coefficient selections are included in the package.
+Where this leaves the program
+
+The main progress is structural:
+curve-rank-two tester⇓counterexample-preserving replacementat most two nilpotent chains per axis⇓tight line: split into rank-one pieces and prove a strong margin;otherwise: two rank-one seeds at distinct weights.
+curve-rank-two tester⇓counterexample-preserving replacementat most two nilpotent chains per axis⇓tight line: split into rank-one pieces and prove a strong margin;otherwise: two rank-one seeds at distinct weights.​​
+
+So your proposed degeneration exists, but not every tester can be reduced entirely to scalar Hankel blocks. The remaining rank-two pieces are necessary. What has changed is that they can now be organized by a small chain-and-seed description, rather than arbitrary large constant compression matrices.
+
+The next focused target is a joint inequality for the two-seed forms in (12); the tight-line branch is already disposed of, and formula (11) gives an explicit starting matrix for analyzing every remaining reduced candidate.
+
+Detailed proofs ·
+Verification package
+README.mdDocument
+Do you think we have any chances with this plan for higher ranks?
+
+Yes—but I think the viable higher-rank plan is “split when possible, prove a joint inequality on the nonsplit pieces,” not “classify everything and reduce it to Hankel blocks.” The structural reduction genuinely extends to every curve rank. The numerical behavior observed at rank two does not.
+
+There is a useful additional observation: the small-core condition is exactly a familiar semistability condition for a configuration of subspaces. This gives us a classification-free language for the higher-rank problem, including a precise notion of a tight subspace along which induction works.
+1. The structural simplification survives at arbitrary rank
+
+Recall the parameters:
+r=rank⁡C(t)P(t),b=ncrk⁡T,
+r=rankC(t)​P(t),b=ncrkT,
+
+with γγ the actual curve-gate response and
+τ=crk⁡(A2,5⊗T).
+τ=crk(A2,5​⊗T).
+
+The affine-equivariant replacement was not restricted to r=2r=2. It gives
+P(t)=etNZC0e−tNU,rank⁡C0≤r,
+P(t)=etNZ​C0​e−tNU​,rankC0​≤r,​
+
+with at most rr nilpotent Jordan chains on each side. It preserves full ncrk bb, and does not increase the responses whose upper bounds define our putative counterexample.
+
+Thus, even at higher rank, we have replaced arbitrary large compression matrices by:
+at most r chains per axis, coupled through a rank-≤r seed.
+at most r chains per axis, coupled through a rank-≤r seed.​
+
+At fixed rr, this is a substantial simplification. The chain lengths and weight separations remain unbounded, however. Establishing something for r=3r=3 or 44 would still require an argument uniform in those lengths—not merely a scan of small matrices.
+
+More importantly, an all-rr theorem needs constants independent of rr. A classification whose complexity grows with rr would not by itself provide that.
+2. Tight-subspace splitting extends directly to every rr
+
+Use the graded presentation
+C=P(1)=AB,B:U→K,A:K→Z,dim⁡K=r.
+C=P(1)=AB,B:U→K,A:K→Z,dimK=r.
+
+For a core subspace L⊆KL⊆K, recall
+U(L)=⨁aBa−1(L),Z(L)=⨁cAc(L).
+U(L)=a⨁​Ba−1​(L),Z(L)=c⨁​Ac​(L).
+
+Full ncrk says
+dim⁡U(L)≤dim⁡Z(L)for every L.(1)
+dimU(L)≤dimZ(L)for every L.​(1)
+
+The small-core formula establishing this works in every rank, not just rank two.
+
+Suppose a nontrivial LL is tight:
+dim⁡U(L)=dim⁡Z(L).
+dimU(L)=dimZ(L).
+
+Exactly as before, the coefficient matrices become block upper triangular with square diagonal blocks. Scaling away the upper-right block gives
+T⇝T1⊕T2,b1+b2=b,(2)
+T⇝T1​⊕T2​,b1​+b2​=b,​(2)
+
+while the diagonal curves have ranks at most
+dim⁡L,r−dim⁡L.
+dimL,r−dimL.
+
+So this is a genuine induction on curve rank with no ncrk loss.
+
+Moreover,
+γ(T)≥γ(T1)+γ(T2),τ(T)≥τ(T1)+τ(T2).
+γ(T)≥γ(T1​)+γ(T2​),τ(T)≥τ(T1​)+τ(T2​).
+
+Shared coefficient variables cause no problem: the finitely many maximum-rank conditions hold simultaneously on a nonempty open set.
+
+Consequently, any inequality of the form
+4γ+cτ≥(4+6c+ε)b(3)
+4γ+cτ≥(4+6c+ε)b​(3)
+
+passes through exact splitting with the same c,εc,ε. There is no deterioration at each induction step.
+One higher-rank class is therefore already handled
+
+If there is a complete tight core flag that splits the tester into rank-one-curve components, our rank-one theorem gives
+γ≥∑j(bj+1),τ≥∑j(10bj−4).
+γ≥j∑​(bj​+1),τ≥j∑​(10bj​−4).
+
+Hence
+4γ+τ≥14b.(4)
+4γ+τ≥14b.​(4)
+
+This holds regardless of the original curve rank or the number of components. The rank-one estimates used here are proved in the preceding note.
+
+Thus the induction itself scales perfectly. The unresolved question is what happens when there is no tight subspace.
+3. The higher-rank core is a semistable subspace configuration
+
+This makes the residual problem more recognizable.
+
+Since the tester is square and full-ncrk, each BaBa​ is injective and each AcAc​ is surjective. Define
+Ea=im⁡Ba⊆K,Fc=ker⁡Ac⊆K,
+Ea​=imBa​⊆K,Fc​=kerAc​⊆K,
+
+and let mZmZ​ be the number of target weight spaces.
+
+Then
+dim⁡U(L)=∑adim⁡(Ea∩L),
+dimU(L)=a∑​dim(Ea​∩L),
+
+while
+dim⁡Z(L)=mZdim⁡L−∑cdim⁡(Fc∩L).
+dimZ(L)=mZ​dimL−c∑​dim(Fc​∩L).
+
+Therefore (1) becomes
+∑adim⁡(Ea∩L)+∑cdim⁡(Fc∩L)≤mZdim⁡L∀L⊆K.(5)
+a∑​dim(Ea​∩L)+c∑​dim(Fc​∩L)≤mZ​dimL∀L⊆K.​(5)
+
+The dimensions balance:
+∑adim⁡Ea+∑cdim⁡Fc=mZr.
+a∑​dimEa​+c∑​dimFc​=mZ​r.
+
+Thus (5) is exactly the equal-weight GIT semistability criterion for the subspace configuration
+{Ea}a∪{Fc}c
+{Ea​}a​∪{Fc​}c​
+
+inside KK. This criterion, together with its filtration and balanced-metric formulations, is developed in Yi Hu’s Stable Configurations of Linear Subspaces and Quotient Coherent Sheaves.
+
+At r=2r=2, all proper nonzero subspaces are lines, so this collapses to our point-multiplicity test on P1P1. At higher rank, we must test intersections with lines, planes, and so on.
+
+That is more complicated, but it is not an unstructured matrix problem.
+
+For a polystable core configuration, one can choose a Hermitian metric satisfying
+∑aPEa+∑cPFc=mZIK,
+a∑​PEa​​+c∑​PFc​​=mZ​IK​,
+
+or equivalently
+∑aPEa=∑cPFc⊥.(6)
+a∑​PEa​​=c∑​PFc⊥​​.​(6)
+
+Here the PP's are orthogonal projections. This is the balanced-metric characterization of polystability.
+
+Equation (6) supplies a possible alternative to classification: work directly with balanced configurations in the rr-dimensional core.
+
+It does not yet give the A2,5A2,5​ rank bound. The coefficient labels and chain positions still matter, and ordinary second-moment balance need not control their cancellations. But it is a concrete additional structure on which to try an inequality.
+4. We must not extrapolate the rank-two numerical pattern
+
+There is an important warning from our own examples.
+
+The attractive rank-one theorem—and the pattern observed in rank-two experiments—suggests estimates such as
+τ≥10b−Cr,γ≥b−Cr.
+τ≥10b−Cr,γ≥b−Cr.
+
+Neither can hold with a universal constant CC for all curve ranks.
+
+For the coupled-wedge family,
+Ts,p:(ΛpV)⊕s→Λp+1V,m=s(p+1)+p,
+Ts,p​:(ΛpV)⊕s→Λp+1V,m=s(p+1)+p,
+
+we have
+rb=p+1m,γ=ρ+r.
+br​=mp+1​,γ=ρ+r.
+
+These are exact formulas, including for the actual low-rank evaluation curve.
+
+In the iterated limit p→∞p→∞, then s→∞s→∞, our calculation gives
+rb→0,γb→1−e−1≈0.6321,τb→10−8149144e3≈7.1825.(7)
+br​→0,bγ​→1−e−1≈0.6321,bτ​→10−144e38149​≈7.1825.​(7)
+
+The last two limits are recorded in the pairing calculation.
+
+Thus the deficits b−γb−γ and 10b−τ10b−τ can remain proportional to bb even while r/b→0r/b→0.
+
+This does not contradict a favorable joint theorem: the junk still has positive surplus over 6b6b. But it tells us which theorem to pursue.
+
+The same family forces any universal mixture ratio to satisfy, at least,
+c≥4e−14−8149144e3≈1.24437.(8)
+c≥4−144e38149​4e−1​≈1.24437.​(8)
+
+A uniform positive margin requires strict inequality at this limiting obstruction. In particular, the one-junk inequality is already false in higher rank; our rank-two experiments cannot justify extrapolating it.
+
+So the realistic target is a fixed joint bound with, say, c=2c=2 or 33, not near-full rank for each response separately. Those are candidate constants, not established universal choices.
+5. A plausible proof architecture: nearly tight versus quantitatively stable
+
+The exact split suggests a quantitative version.
+
+For a core subspace LL, put
+σ(L)=dim⁡Z(L)−dim⁡U(L)≥0.
+σ(L)=dimZ(L)−dimU(L)≥0.
+
+When σ>0σ>0, the same triangular degeneration produces rectangular diagonal pieces. Their total ncrk is
+b1+b2=b−σ.(9)
+b1​+b2​=b−σ.​(9)
+
+This statement also extends to higher rank. To see it, write
+p=dim⁡U(L),q=dim⁡Z(L)=p+σ.
+p=dimU(L),q=dimZ(L)=p+σ.
+
+The diagonal blocks have shapes
+q×p,(b−q)×(b−p).
+q×p,(b−q)×(b−p).
+
+Because the original square pencil is invertible over the free skew field, the first block has full column rank pp, and the second full row rank b−qb−q. Their ncrks therefore sum to b−σb−σ. The free-skew-field interpretation is the standard rank input.
+
+Suppose the smaller-rank pieces satisfy
+4γj+cτj≥(A+ε)bj,A=4+6c.
+4γj​+cτj​≥(A+ε)bj​,A=4+6c.
+
+Then
+4γ+cτ≥(A+ε)(b−σ).
+4γ+cτ≥(A+ε)(b−σ).
+
+This still pays the original allocation AbAb provided
+σb≤εA+ε.(10)
+bσ​≤A+εε​.​(10)
+
+So a plausible induction has two cases:
+
+A sufficiently tight subspace exists. Split, and charge the explicitly measured ncrk loss.
+
+Every useful subspace has substantial slack. Use that stronger expansion property to prove the joint pairing bound directly.
+
+The second implication is the missing theorem. Semistability alone gives nonnegative slack, not a uniform rank surplus. Also, repeated approximate splits accumulate losses, so a complete argument must control the total loss—not just assert that each cut is inexpensive.
+
+Still, this is a recognizable inequality strategy. We do not need a classification of all stable configurations, just a theorem saying that configurations far from splitting cannot make both responses small.
+My assessment
+
+For fixed small curve rank, the plan is quite promising. The number of chains and seed factors is bounded by the rank, and the tight-subspace cases are already disposed of. Rank three is a useful next test because lines and planes introduce the first genuinely higher-dimensional incidence conditions.
+
+For a universal theorem, the prospects depend on finding an inequality for the stable core—not on completing a list of normal forms. The structural reduction and exact splitting are genuinely useful because they preserve bb and the actual curve. But they have not yet converted stability into the required A2,5A2,5​ response.
+
+I would therefore summarize the situation as
+The reduction scales;the exact induction scales;the rank-two numerical estimates do not.
+The reduction scales;the exact induction scales;the rank-two numerical estimates do not.​
+
+There is a real path here, but its decisive step is now clear: a dimension-uniform joint gate–junk inequality for balanced, nonsplit core configurations. I would next test that statement at core rank three, keeping the slack function σ(L)σ(L) in the calculation rather than immediately collapsing it to a few rank numbers.
+Suggest you evaluate that (and continue after that until either a decisive result or if you hit a hard wall with this strategy).
+
+The rank-three branch can now be closed without classifying the stable cores. Tracking the rank of the curve through the Flanders projections gives stronger information than tracking only their noncommutative ranks.
+
+The main results are:
+r≤3⟹b−ρ≤2,γ≥b,4γ+τ25≥10b+4.(1)
+r≤3⟹b−ρ≤2,γ≥b,4γ+τ25​≥10b+4.​(1)
+
+Here rr is curve rank, γγ is the response of one ordinary triangular primitive at an actual curve evaluation, and τ25τ25​ is the A2,5A2,5​ response.
+
+There is also a broader result:
+r≤9⟹τ25≥6b.(2)
+r≤9⟹τ25​≥6b.​(2)
+
+Neither statement assumes that curve evaluations have maximum scalar rank. They apply to arbitrary-degree spanning rational curves and rectangular testers.
+
+The margin in (1) is additive four, not εbεb. Nevertheless, in our actual polynomial-degree model, the degree bound on bb lets us pay for the extra determinant coordinate.
+
+Complete proof note ·
+Proofs and exact checks
+1. The information missing from the previous recursion
+
+Let
+P(t)∈T⊆Hom⁡(U,Z)
+P(t)∈T⊆Hom(U,Z)
+
+be a rational curve whose values span TT, and write
+r=rank⁡C(t)P(t),ρ=crk⁡T,b=ncrk⁡T,s=b−ρ.
+r=rankC(t)​P(t),ρ=crkT,b=ncrkT,s=b−ρ.
+
+Choose a maximum-rank matrix M∈TM∈T and use Flanders coordinates:
+M=(Iρ000),Y=(AYBYCY0).
+M=(Iρ​0​00​),Y=(AY​CY​​BY​0​).
+
+Let B,CB,C be the two projected matrix spaces. As before,
+ncrk⁡B,ncrk⁡C≥s.
+ncrkB,ncrkC≥s.
+
+The standard Flanders–Atkinson identities give
+CYBY=0,CYBZ+CZBY=0,CYAYBY=0.
+CY​BY​=0,CY​BZ​+CZ​BY​=0,CY​AY​BY​=0.
+
+The last is the next coefficient in the same Schur-complement expansion; the general identity is CYAYjBY=0CY​AYj​BY​=0.
+
+Now project the curve itself:
+P(t)=(A(t)B(t)C(t)0),
+P(t)=(A(t)C(t)​B(t)0​),
+
+and put
+u=rank⁡C(t)B(t),v=rank⁡C(t)C(t).
+u=rankC(t)​B(t),v=rankC(t)​C(t).
+
+The elementary block-rank identity
+rank⁡(ABC0)=rank⁡B+rank⁡C+rank⁡ ⁣(ker⁡C→AV/im⁡B)
+rank(AC​B0​)=rankB+rankC+rank(kerCA
+​V/imB)
+
+implies
+u+v≤r.(3)
+u+v≤r.​(3)
+
+If s>0s>0, both projected spaces are nonzero, so u,v≥1u,v≥1.
+
+Thus the two child problems share a curve-rank budget. They are not arbitrary matrix spaces of ncrk at least b−ρb−ρ.
+
+There is a stronger restriction.
+2. When the rank gap is at least two, each projection loses two units of curve rank
+
+The useful lemma is
+s≥2⟹u,v≤r−2.(4)
+s≥2⟹u,v≤r−2.​(4)
+
+Here is the mechanism.
+
+Suppose u=1u=1. Factor
+B(t)=a(t)β(t),
+B(t)=a(t)β(t),
+
+where a(t)a(t) is a column in the active ρρ-dimensional space and β(t)β(t) is a passive-source covector.
+
+Since ncrk⁡B≥s≥2ncrkB≥s≥2, the covectors β(t)β(t) span at least two dimensions. Thus two generic values are independent. Flanders polarization says
+C(t)a(z)β(z)+C(z)a(t)β(t)=0.
+C(t)a(z)β(z)+C(z)a(t)β(t)=0.
+
+The two covectors are independent, so the two column coefficients vanish separately:
+C(t)B(z)=0for all t,z.(5)
+C(t)B(z)=0for all t,z.​(5)
+
+Consequently, the fixed subspace
+L=span⁡ta(t)
+L=spant​a(t)
+
+contains every BB-image and is killed by every CC.
+
+Now suppose the pointwise rank budget is saturated:
+u+v=r.
+u+v=r.
+
+The remaining term in the block-rank identity vanishes:
+A(t)(ker⁡C(t))⊆im⁡B(t).
+A(t)(kerC(t))⊆imB(t).
+
+Since L⊆ker⁡C(t)L⊆kerC(t), this implies
+A(t)L⊆L.
+A(t)L⊆L.
+
+The curve spans TT, so every AYAY​ preserves LL.
+
+Therefore
+T(L⊕Upassive)⊆L.
+T(L⊕Upassive​)⊆L.
+
+This is a shrunk-space certificate forcing ncrk⁡T≤ρncrkT≤ρ, contrary to s>0s>0. The use of shrunk spaces here is the standard noncommutative-rank characterization.
+
+The transposed argument handles v=1v=1. Hence a residual rank r−1r−1 is impossible: it would force the other rank to be one and saturate (3). That proves (4).
+
+This is the decisive replacement for independently minimizing the two recursive contributions.
+3. It gives a general Koszul theorem—not just an A2,5A2,5​ estimate
+
+Write
+fp,q(T)=crk⁡(Ap,q⊗T),cp,q=(q−1p).
+fp,q​(T)=crk(Ap,q​⊗T),cp,q​=(pq−1​).
+
+Here qq is the coefficient dimension of the exterior gadget, not the number of coefficients of the tester.
+
+The theorem is
+r≤2q−1⟹fp,q(T)≥cp,qb,0≤p≤q−1.(6)
+r≤2q−1⟹fp,q​(T)≥cp,q​b,0≤p≤q−1.​(6)
+Proof
+
+Use the exterior recursion, even without its additional product term:
+fp,q(T)≥cp,qρ+fp−1,q−1(C)+fp,q−1(B).(7)
+fp,q​(T)≥cp,q​ρ+fp−1,q−1​(C)+fp,q−1​(B).(7)
+
+At the two endpoints, one child is absent and this is simply the stacking or concatenation calculation.
+
+Induct on qq.
+
+For q=1q=1, the hypothesis is r≤1r≤1. A positive scalar/ncrk gap would require two nonzero off-diagonal curves, contradicting u+v≤1u+v≤1. Thus ρ=bρ=b.
+
+For larger qq, there are three cases.
+
+If s=0s=0, a separable specialization already gives cp,qbcp,q​b.
+
+If s=1s=1, each child space is nonzero. Its response is at least the scalar rank of its exterior gadget. Pascal’s identity says that these two scalar ranks sum to cp,qcp,q​. Therefore (7) is at least
+cp,qρ+cp,q=cp,qb.
+cp,q​ρ+cp,q​=cp,q​b.
+
+If s≥2s≥2, the new lemma gives
+u,v≤r−2≤2(q−1)−1.
+u,v≤r−2≤2(q−1)−1.
+
+The induction hypothesis applies to both children. Their ncrks are at least ss, so Pascal’s identity again gives
+cp,qρ+cp,qs=cp,qb.
+cp,q​ρ+cp,q​s=cp,q​b.
+
+That proves (6).
+
+For our particular gadgets:
+Curve-rank hypothesisGuaranteed responser≤5A1,3: ≥2br≤7A1,4,A2,4: ≥3br≤9A2,5: ≥6b(8)
+Curve-rank hypothesisr≤5r≤7r≤9​Guaranteed responseA1,3​: ≥2bA1,4​,A2,4​: ≥3bA2,5​: ≥6b​​​(8)
+
+The endpoint cases give a useful stacking statement too: qq generic tester matrices can be stacked or concatenated to attain rank at least bb whenever r≤2q−1r≤2q−1.
+
+This does not conflict with the negative A1,3A1,3​ surplus along large central Koszul testers: those testers’ constant scalar ranks, and hence their curve ranks, eventually far exceed five.
+4. The rank-three scalar/ncrk gap can also be bounded
+
+The preceding lemma immediately gives
+r≤2  ⟹  b−ρ≤1.
+r≤2⟹b−ρ≤1.
+
+So the additive-one phenomenon we previously proved only for alternating rank-two curves actually holds without alternation.
+
+For rank three, I obtain
+r≤3  ⟹  b−ρ≤2.(9)
+r≤3⟹b−ρ≤2.​(9)
+
+This needs one more Flanders identity, and it is worth explaining because it identifies the higher-rank obstruction.
+Assume, for contradiction, s≥3s≥3
+
+Equation (4) forces u=v=1u=v=1. Write
+B(t)=a(t)β(t),C(t)=c(t)φ(t).
+B(t)=a(t)β(t),C(t)=c(t)φ(t).
+
+By cross-annihilation,
+L=span⁡ta(t)⊆W=⋂tker⁡φ(t)⊆V.(10)
+L=spant​a(t)⊆W=t⋂​kerφ(t)⊆V.(10)
+
+The β(t)β(t)'s span at least s≥3s≥3 row dimensions; the c(t)c(t)'s span at least three output dimensions. Choose three generic parameters so both triples are independent.
+
+Apply
+CYAYBY=0
+CY​AY​BY​=0
+
+to
+Y=x1P(t1)+x2P(t2)+x3P(t3).
+Y=x1​P(t1​)+x2​P(t2​)+x3​P(t3​).
+
+Factoring the independent outer columns cici​ and rows βiβi​, and comparing coefficients in the xixi​, gives
+φiAjak=0for every i,j,k.
+φi​Aj​ak​=0for every i,j,k.
+
+Varying the generic triple therefore yields
+C(t)A(z)B(w)=0for every t,z,w.(11)
+C(t)A(z)B(w)=0for every t,z,w.​(11)
+
+Equivalently,
+A(z)L⊆W.
+A(z)L⊆W.
+
+On the other hand, since the curve has rank at most three and its B,CB,C blocks each have rank one, the remaining map in the block-rank identity has rank at most one. In particular,
+H(t):W⟶V/L,H(t)=πLA(t)∣W
+H(t):W⟶V/L,H(t)=πL​A(t)∣W​
+
+has rank at most one.
+
+We also know
+H(t)(L)⊆W/L.
+H(t)(L)⊆W/L.
+
+A rank-one map with this property has only two possibilities:
+H(t)(W)⊆W/LorH(t)(L)=0.
+H(t)(W)⊆W/LorH(t)(L)=0.
+
+Over the rational-function field, one of these identities holds identically. Equivalently,
+A(t)W⊆WorA(t)L⊆L.
+A(t)W⊆WorA(t)L⊆L.
+
+Either alternative produces a fixed invariant active subspace containing all BB-images and killed by all CC's. As in §2, it gives a shrunk-space certificate contradicting b>ρb>ρ.
+
+That proves (9).
+
+This proof uses irreducibility, not merely low-rank generators. Independent direct sums of alternating 3×33×3 spaces are rank-two-generated and have arbitrarily large gaps, but cannot be spanned by one rank-two curve.
+5. The actual ordinary gate is neutral or favorable at curve rank three
+
+The gate calculation can also use the projected curve ranks.
+
+Fix the maximum-rank matrix MM as the mask, but retain the actual curve point X=P(t)X=P(t) as the mark. After a column permutation, the gate is
+(MXX0).
+(MX​X0​).
+
+Writing X=(ABC0)X=(AC​B0​), eliminating the active identity in MM leaves
+(0C0B−A2−AB0−CA−CB),CB=0.
+​0B0​C−A2−CA​0−AB−CB​
+​,CB=0.
+
+The BB- and CC-blocks supply disjoint triangular minors. Hence
+γ≥ρ+u+v.(12)
+γ≥ρ+u+v.​(12)
+
+Whenever b>ρb>ρ, this gives γ≥ρ+2γ≥ρ+2.
+
+When b=ρb=ρ, one gets the slightly stronger universal statement
+γ≥b+1.(13)
+γ≥b+1.​(13)
+
+To see this, square-compress if necessary and choose an invertible mask YY. Then
+rank⁡(YXX0)=b+rank⁡(XY−1X).
+rank(YX​X0​)=b+rank(XY−1X).
+
+The functional tr⁡(Y−1X)tr(Y−1X) cannot vanish identically on a spanning curve, since its value at YY is bb. Thus Y−1XY−1X is generically not square-zero, so the residual is nonzero.
+
+Combining these facts:
+Curve rankb−ρActual gate responser≤10γ=b+1r≤2≤1γ≥b+1r≤3≤2γ≥b(14)
+Curve rankr≤1r≤2r≤3​b−ρ0≤1≤2​Actual gate responseγ=b+1γ≥b+1γ≥b​​​(14)
+
+In particular, the entire rank-three class has no negative leading ordinary-primitive surplus. We did not replace its evaluation mark by a generic matrix in TT.
+6. One junk gadget supplies the remaining joint margin
+
+For r≤3r≤3, we already know τ≥6bτ≥6b.
+
+If s≤1s≤1, then γ≥b+1γ≥b+1, and immediately
+4γ+τ≥10b+4.
+4γ+τ≥10b+4.
+
+The only remaining case is s=2s=2. Then both residual curves have rank one. For a rank-one-curve matrix space SS, with β=ncrk⁡Sβ=ncrkS, a small refinement of the generalized-Hankel argument gives
+f1,4(S),f2,4(S)≥4β−(β mod 2).(15)
+f1,4​(S),f2,4​(S)≥4β−(βmod2).​(15)
+
+The proof splits its generalized Hankel degeneration into 2×22×2 pieces. Each such piece has full A1,4A1,4​ response eight; a singleton contributes three. The 2×22×2 seed follows from the invertible A1,3A1,3​ pairing on three rank-one evaluations, together with the endpoint exterior summand. This uses the same vanishing-order splitting as our earlier rank-one proof.
+
+Both residual ncrks are at least two, so each child response is at least eight. The exterior recursion yields
+τ≥6ρ+8+8=6b+4.
+τ≥6ρ+8+8=6b+4.
+
+Meanwhile γ≥ρ+2=bγ≥ρ+2=b. Therefore
+4γ+τ≥10b+4
+4γ+τ≥10b+4​
+
+also in this last case.
+
+The compensation is quite explicit:
+b−ρ≤1:the gate supplies at least four units of full-gate margin;b−ρ=2:the junk supplies at least four units of margin.
+b−ρ≤1:b−ρ=2:​the gate supplies at least four units of full-gate margin;the junk supplies at least four units of margin.​​
+Paying for the extra determinant coordinate
+
+For g=kg=k, ordinary gates, and no compression,
+d=10k+1,G=b+k(10b−4γ−τ)≤b−4k.(16)
+d=10k+1,G=b+k(10b−4γ−τ)≤b−4k.(16)
+
+We must not discard the bb in this expression. But for the actual presentation
+P(t)=∑j=0N−1tjTj,
+P(t)=j=0∑N−1​tjTj​,
+
+degree-controlled polynomial factorization gives
+b≤r⌊N+12⌋.(17)
+b≤r⌊2N+1​⌋.​(17)
+
+Each matched polynomial column–row factor has total degree at most N−1N−1; its coefficient pencil factors through a rectangular Hankel atom whose smaller dimension is at most ⌊(N+1)/2⌋⌊(N+1)/2⌋. Summing these rr rank bounds proves (17). The degree-controlled factorization is the standard external input.
+
+Consequently, all testers with r≤3r≤3 satisfy G≤0G≤0 whenever
+4k≥3⌊N+12⌋.(18)
+4k≥3⌊2N+1​⌋.​(18)
+
+The simpler condition k≥Nk≥N certainly suffices.
+
+Thus in the large-challenge regime, the additive margin is enough for the actual finite-size local budget. No restriction on a tester’s nominal physical dimensions is being silently substituted for its ncrk.
+7. What the computations contributed
+
+The initial random rank-three probes were mostly scalar-full-rank and therefore not informative about the difficult branch. I switched to explicit scalar-singular examples.
+
+The final package checks, among other things:
+Example	rr	bb	ρρ	γγ	A2,5A2,5​ response
+Four-cycle exterior pencil	3	4	3	6	31, exact
+Six-dimensional coupled-wedge projection	3	6	5	8	at least 54
+Stable coupled-wedge pencil on C5C5	4	10	7	11	Not needed for the obstruction below
+
+The first exact response is obtained by restricting A2,5A2,5​ to four coefficient directions: its A1,4A1,4​ and A2,4A2,4​ pieces have exact rational ranks fifteen and sixteen.
+
+Full-ncrk claims are certified by explicit attaining blowups or exact balance. Modular ranks below full size are retained only as lower bounds. The universal conclusions come from the proofs, not these examples.
+8. Where the strategy now encounters a real new case
+
+The next obstruction is not simply “more chains.”
+
+At curve rank four, the off-diagonal curves can both have rank two. Then
+C(t)B(z)+C(z)B(t)=0
+C(t)B(z)+C(z)B(t)=0
+
+need not imply that either product vanishes.
+
+This occurs in a small stable example:
+T(x,y):V⊕V→Λ2V,(u,v)↦x∧u+y∧v,dim⁡V=5.
+T(x,y):V⊕V→Λ2V,(u,v)↦x∧u+y∧v,dimV=5.
+
+It has
+r=4,ρ=7,b=10.
+r=4,ρ=7,b=10.
+
+At an explicit maximum-rank mask, the projected curve ranks are
+u=v=2,
+u=v=2,
+
+and
+rank⁡(C(1)B(2))=1.
+rank(C(1)B(2))=1.
+
+Moreover, the coefficient tuple is balanced, and its base-change endomorphism algebra consists only of scalars; hence it is stable. There is no tight decomposition that removes this interaction. The exact checks are included.
+
+This is not a bad gate–junk example. It proves that the rank-one cancellation used above cannot simply be repeated with two-planes.
+
+There are therefore two distinct frontiers:
+
+For the gate, the present argument closes r≤3r≤3, but moving rank-two residual spaces are already necessary at r=4r=4.
+
+For the fixed A2,5A2,5​ gadget, the recursion proves nonnegative surplus through r=9r=9. At r=10r=10, a residual pattern such as (u,v)=(2,8)(u,v)=(2,8) is no longer excluded, and the corresponding four-coefficient child lies outside its proved range. This is a limitation of the bound, not a claim that rank ten supplies a counterexample.
+
+Also, the known coupled-wedge family already rules out one junk per gate at unrestricted curve rank: its negative one-junk budgets do not contradict the bounded-rank theorem above.
+Bottom line
+
+There is now a decisive non-hybrid result for curve rank three, and a general low-curve-rank positivity theorem for Koszul gadgets. The useful induction parameter is the curve rank of the Flanders projections; it decreases by two whenever the scalar/ncrk gap is at least two.
+
+That lets us avoid the classification of stable three-chain configurations entirely.
+
+What remains unresolved is a dimension-uniform joint inequality at arbitrary curve rank. The concrete next target is a two-plane analogue of the cross-annihilation argument, allowing nonzero C(t)B(z)C(t)B(z) while still forcing enough Koszul response. The stable rank-four example above is an explicit test case for that step—not another generic matrix scan.
+
+Full derivation and executable certificates
+README.mdDocument
+Yeah, I think it is worth trying to run joint bound once again explicitly using C(t)B(z)
+though I am not sure, can this even work for larger r-s?
+
+I would expect that the gates will have problems if r is some fraction of rho, so if joint argument is still limited by r=9 (or some other constant), this could present a significant roadblock
+
+Your concern is correct about the previous r≤9r≤9 theorem: an absolute cutoff is not enough for the intended asymptotic problem. But the mixed-product method itself need not have that cutoff.
+
+I reran the calculation while retaining the whole four-direction CBCB block, rather than just the rank of one product. This gives a uniform bound on an infinite family where
+r⟶∞,rρ⟶1637,
+r⟶∞,ρr​⟶3716​,
+
+and the actual gate has a deficit proportional to bb:
+γb⟶5364<1.
+bγ​⟶6453​<1.
+
+For that family, the resulting bound is
+4γ+2τ25≥(16+13)b.(1)
+4γ+2τ25​≥(16+31​)b.​(1)
+
+So this is genuinely in the regime you are concerned about—not an extension from rank nine to another fixed rank.
+
+This does not yet prove the all-tester theorem. The useful outcome is a scale-independent formulation of the missing inequality, and a calculation showing that it can capture the compensation at unbounded curve rank.
+
+Proof note and reproducible certificates ·
+Readable derivation
+1. The homogeneous joint bound
+
+Let
+P(t)∈T,b=ncrk⁡T,ρ=crk⁡T,Δ=b−ρ.
+P(t)∈T,b=ncrkT,ρ=crkT,Δ=b−ρ.
+
+Choose a maximum-rank mask M∈TM∈T, not a curve point, and take Flanders coordinates:
+M=(Iρ000),Y=(AYBYCY0).
+M=(Iρ​0​00​),Y=(AY​CY​​BY​0​).
+
+For the actual curve, retain
+u=rank⁡C(t)B(t),v=rank⁡C(t)C(t).
+u=rankC(t)​B(t),v=rankC(t)​C(t).
+
+Our gate calculation gives
+γ≥ρ+u+v.(2)
+γ≥ρ+u+v.​(2)
+
+This uses the actual curve mark and the maximum-rank matrix as mask; it does not reintroduce the hybrid assumption.
+
+Now define the stronger product invariant
+κ=max⁡Y1,…,Y4∈Trank⁡(2∑i<j(ei∧ej∧−)⊗CYiBYj),(3)
+κ=Y1​,…,Y4​∈Tmax​rank(2i<j∑​(ei​∧ej​∧−)⊗CYi​​BYj​​),​(3)
+
+where the exterior map goes from Λ1C4Λ1C4 to Λ3C4Λ3C4.
+
+This is exactly the passive-to-passive diagonal block in the A2,5A2,5​ Schur complement. It is one coupled block, not a sum of six independently counted ranks.
+
+The product-retaining recursion gives
+τ25≥6b−736Δ+κ.(4)
+τ25​≥6b−367​Δ+κ.​(4)
+
+Previously, we often replaced κκ by
+2t∗,t∗=max⁡Y,Z∈Trank⁡(CYBZ).
+2t∗​,t∗​=Y,Z∈Tmax​rank(CY​BZ​).
+
+That replacement is valid, but can lose a great deal. The exact residual and the two exterior-child bounds used in (4) are the ones already established.
+
+Combining (2)–(4), for a proposed padding ratio cc,
+4γ+cτ25−(4+6c)b≥4(u+v−Δ)+c(κ−736Δ).(5)
+4γ+cτ25​−(4+6c)b≥4(u+v−Δ)+c(κ−367​Δ).​(5)
+
+Every term scales linearly under tensor amplification. There is no absolute rr-cutoff in this inequality.
+
+For example, sufficient conditions for the leading local budget are
+c=2:κ+2(u+v)≥7936Δ,c=3:36κ+48(u+v)≥55Δ.(6)
+c=2:c=3:​κ+2(u+v)≥3679​Δ,36κ+48(u+v)≥55Δ.​​(6)
+
+The unresolved problem is to force such an inequality, or improve its right-hand accounting, using the fact that B(t),C(t)B(t),C(t) arise from the same spanning curve.
+2. We must distinguish three different product ranks
+
+There is a substantial trap here:
+tcurve=max⁡t,zrank⁡(C(t)B(z)),t∗=max⁡Y,Z∈Trank⁡(CYBZ),κ=the four-direction exterior-product rank in (3).
+tcurve​t∗​κ​=t,zmax​rank(C(t)B(z)),=Y,Z∈Tmax​rank(CY​BZ​),=the four-direction exterior-product rank in (3).​​
+
+We know
+tcurve≤t∗,κ≥2t∗,
+tcurve​≤t∗​,κ≥2t∗​,
+
+but both inequalities can be very far from equality.
+
+Flanders polarization gives
+C(t)B(z)=−C(z)B(t).
+C(t)B(z)=−C(z)B(t).
+
+Consequently,
+im⁡C(t)B(z)⊆im⁡C(t)∩im⁡C(z),
+imC(t)B(z)⊆imC(t)∩imC(z),
+
+and
+row⁡C(t)B(z)⊆row⁡B(t)∩row⁡B(z).
+rowC(t)B(z)⊆rowB(t)∩rowB(z).
+
+These are consequences of the standard bounded-rank identities.
+
+That can make each curve-point product small. But if
+Y=∑iaiP(ti),Z=∑jbjP(tj),
+Y=i∑​ai​P(ti​),Z=j∑​bj​P(tj​),
+
+then
+CYBZ=∑i,jaibj C(ti)B(tj).
+CY​BZ​=i,j∑​ai​bj​C(ti​)B(tj​).
+
+The ranks of the summands do not bound the rank of their sum by the same constant.
+
+Thus the object worth studying is the full coefficient-level kernel C(t)B(z)C(t)B(z), not merely its generic pointwise rank.
+3. An exact calculation illustrating the distinction
+
+Consider the coupled-wedge family
+Ts,p(x1,…,xs):(ΛpV)⊕s→Λp+1V,(ηj)↦∑jxj∧ηj,
+Ts,p​(x1​,…,xs​):(ΛpV)⊕s→Λp+1V,(ηj​)↦j∑​xj​∧ηj​,
+
+where
+m=dim⁡V=s(p+1)+p.
+m=dimV=s(p+1)+p.
+
+Recall
+b=(mp+1),Δ=(m−sp+1),r=(m−1p),γ=ρ+r.
+b=(p+1m​),Δ=(p+1m−s​),r=(pm−1​),γ=ρ+r.
+
+These include the actual rank-deficient evaluation curve, not generic substitute marks.
+
+Choose the maximum-rank mask
+M=T(e1,…,es),
+M=T(e1​,…,es​),
+
+and split
+V=L⊕W,L=⟨e1,…,es⟩,MW:=dim⁡W=p(s+1).
+V=L⊕W,L=⟨e1​,…,es​⟩,MW​:=dimW=p(s+1).
+
+The cokernel is Λp+1WΛp+1W. The only part of the kernel that can contribute to CYBZCY​BZ​ is
+Sym⁡2L⊗Λp−1W.
+Sym2L⊗Λp−1W.
+
+Writing yi,ziyi​,zi​ for the WW-components of the vectors defining Y,ZY,Z, the mixed product is, up to harmless signs and diagonal scalings,
+(eiej)⊗η⟼(yi∧zj+yj∧zi)∧η.(7)
+(ei​ej​)⊗η⟼(yi​∧zj​+yj​∧zi​)∧η.​(7)
+At two curve points
+
+On the rank-one-parameter curve,
+yi=ai(t)w(t),zi=ai(z)w(z).
+yi​=ai​(t)w(t),zi​=ai​(z)w(z).
+
+The map factors through one scalar contraction of Sym⁡2LSym2L, followed by wedging with w(t)∧w(z)w(t)∧w(z). Therefore
+tcurve=(MW−2p−1).(8)
+tcurve​=(p−1MW​−2​).​(8)
+For unrestricted linear combinations
+
+I obtain the exact generic product rank
+t∗=Δ−(MW−s−1p+1)−(s+1)(MW−s−1p).(9)
+t∗​=Δ−(p+1MW​−s−1​)−(s+1)(pMW​−s−1​).​(9)
+
+For p≥2p≥2, the 2s2s generic vectors yi,ziyi​,zi​ are independent. The image in (7) is the exterior ideal generated by
+eifi,eifj+ejfi.
+ei​fi​,ei​fj​+ej​fi​.
+
+Its quotient has degree-kk dimension
+(k+1)(sk):
+(k+1)(ks​):
+
+choose kk distinct indices, then choose how many carry the ff-color. Including the spectator variables gives the quotient Hilbert polynomial
+(1+z)MW−s−1(1+(s+1)z),
+(1+z)MW​−s−1(1+(s+1)z),
+
+which proves (9). The p=1p=1 case has an elementary invertible product witness and gives the same formula.
+
+A uniform consequence is
+t∗≥14Δ.(10)
+t∗​≥41​Δ.​(10)
+
+The proof reduces to a binomial inequality; it is included in the note.
+
+In contrast,
+tcurveΔ=p(p+1)MW(MW−1).(11)
+Δtcurve​​=MW​(MW​−1)p(p+1)​.​(11)
+
+This tends to zero as ss grows with pp fixed.
+
+Some exact values make the difference visible:
+(s,p)(s,p)	Δ=b−ρΔ=b−ρ	tcurvetcurve​	t∗t∗​
+(4,1)(4,1)	10	1	10
+(3,2)(3,2)	56	6	28
+(4,2)(4,2)	120	8	60
+(2,3)(2,3)	126	21	51
+
+Already for p=1p=1,
+tcurve=1,t∗=Δ=s(s+1)2.
+tcurve​=1,t∗​=Δ=2s(s+1)​.
+
+So stopping at the rank of C(t)B(z)C(t)B(z) would miss a quadratic-in-ss gain in this elementary family.
+
+Equation (10), inserted into (4), already gives
+τ25≥6b+1136Δ
+τ25​≥6b+3611​Δ
+
+throughout the family, with no bound on rr. That alone yields a constant-padding proof, although a numerically weak one. The next step is substantially better.
+4. Keeping the entire product block works when rr is a fixed fraction of ρρ
+
+I computed the finite exterior maps needed to bound κκ, instead of replacing it by 2t∗2t∗​.
+
+For p≥4p≥4, the four sets of ss parameter vectors can be chosen independently in WW, because
+MW=p(s+1)≥4s.
+MW​=p(s+1)≥4s.
+
+Choose them as a basis of an active subspace
+Wact≃(C4)∗⊗Cs.
+Wact​≃(C4)∗⊗Cs.
+
+The remaining MW−4sMW​−4s directions are spectators.
+
+The active product map in exterior degree jj is
+C4⊗Sym⁡2Cs⊗ΛjWact⟶Λ3C4⊗Λj+2Wact.
+C4⊗Sym2Cs⊗ΛjWact​⟶Λ3C4⊗Λj+2Wact​.
+
+Let ks,jks,j​ be a certified lower bound for its rank. Then
+κ≥∑jks,j(MW−4sp−1−j).(12)
+κ≥j∑​ks,j​(p−1−jMW​−4s​).​(12)
+
+For s=3s=3, the finite lower-rank profile is
+(24,280,1188,2640,3556,3168,1980,880,264,48,4).(13)
+(24,280,1188,2640,3556,3168,1980,880,264,48,4).​(13)
+
+These are ranks of explicit integer matrices computed modulo 6552165521, hence characteristic-zero lower bounds. I do not need to claim that they are the exact generic ranks.
+
+Substituting (12) into the joint inequality proves
+s=3, p≥4⟹4γ+2τ25≥(16+13)b.(14)
+s=3, p≥4⟹4γ+2τ25​≥(16+31​)b.​(14)
+
+The all-pp step is exact: divide the binomial expression by bb, clear positive denominators, and set p=4+xp=4+x. The numerator of the claimed margin has nonnegative coefficients. The full polynomial certificate and the reconstruction of every finite rank calculation are in the package.
+
+Similarly,
+s=2, p≥4⟹4γ+τ25≥(10+110)b.(15)
+s=2, p≥4⟹4γ+τ25​≥(10+101​)b.​(15)
+Why (14) addresses your asymptotic concern
+
+For s=3s=3 and p→∞p→∞,
+ρb→3764,rb→14,rρ→1637,
+bρ​→6437​,br​→41​,ρr​→3716​​,
+
+while
+γb→5364.
+bγ​→6453​.​
+
+Thus the gate deficit tends to
+1164b,
+6411​b,
+
+and rr grows without bound. The two-junk proof nevertheless supplies a fixed fractional margin.
+
+The three product measurements in this limit are
+tcurveΔ→116,t∗Δ→67256,κΔ has certified limit lower bound 375709262144≈1.4332.
+Δtcurve​​→161​,Δt∗​​→25667​,Δκ​ has certified limit lower bound 262144375709​≈1.4332.
+
+Using only κ≥2t∗κ≥2t∗​ would not prove the two-junk bound from our present exterior-child constants. Keeping the whole block does.
+
+For orientation, the resulting certified asymptotic estimates are
+τ25b≳6.522607,4γ+2τ25−16bb≳0.357714.
+bτ25​​≳6.522607,b4γ+2τ25​−16b​≳0.357714.
+
+We already knew this family was safe from its fuller A2,5A2,5​ calculation. The new value here is that its safety can be seen directly in the mixed-product block—the mechanism we want to generalize.
+5. What still prevents this from becoming an all-tester theorem?
+
+There are two separate issues.
+Pointwise product rank is insufficient
+
+The example above is decisive about this. Even when every generic curve-point product has rank one, unrestricted combinations can produce a product of rank ΔΔ.
+
+So an induction that only records
+r,u,v,rank⁡C(t)B(z)
+r,u,v,rankC(t)B(z)
+
+can discard exactly the information we need. It should retain the bilinear coefficient tensor, or a suitable invariant such as κκ.
+A positive product lower bound cannot hold unconditionally
+
+We also cannot simply assert
+t∗≥θΔ
+t∗​≥θΔ
+
+for every tester.
+
+I constructed a small 6×66×6 example with
+ρ=5,b=6,
+ρ=5,b=6,
+
+for which
+CYBZ=0for every Y,Z
+CY​BZ​=0for every Y,Z​
+
+in Flanders coordinates at a generic maximum-rank mask.
+
+Its free Schur complement is a product of two commutators. Around a scalar point it starts in degree four, so the quadratic Flanders products vanish. An explicit 2×22×2 substitution certifies full ncrk.
+
+But the example is harmless:
+γ=10,τ25=49.
+γ=10,τ25​=49.
+
+The additional AA-dependent Schur-complement blocks supply rank that the CBCB-only bound ignores. The matrix and symbolic verification are included in the note.
+
+This makes the missing alternative quite precise:
+
+    When the quadratic mixed-product block is small, either the actual gate must supply enough margin, or the remaining CA,AA,ABCA,AA,AB blocks must supply the missing junk rank.
+
+That is stronger than a lower bound for the quadratic block alone.
+6. Where I would put the roadblock now
+
+I would no longer describe the obstacle as “the argument only reaches r=9r=9.” That cutoff belongs to the earlier rank-one-cancellation induction, not to the full joint calculation.
+
+The scale-independent target is
+4(γ−ρ)+cκ≥(4+7c36)(b−ρ),(16)
+4(γ−ρ)+cκ≥(4+367c​)(b−ρ),​(16)
+
+or a strengthening that also counts the currently omitted Schur-complement contributions.
+
+Equation (16) is sufficient, not established universally. The calculations above show:
+
+    it can work with rr an unbounded fixed fraction of ρρ, and with a proportional gate deficit;
+    the full mixed-product block can be substantially stronger than either pointwise products or a single unrestricted product;
+    small quadratic products do not imply that the tester is problematic—the missing rank can appear elsewhere.
+
+So there is a viable higher-rank mechanism, but not yet a universal theorem. The remaining difficulty is proving the compensation alternative uniformly, rather than enlarging an absolute curve-rank cutoff.
+
+The next useful object is the whole residual matrix, retaining κκ together with the induced CA,AA,ABCA,AA,AB maps on the kernels and cokernels left after its pivots. The explicit vanishing-CBCB example is a useful check that any proposed inequality treats that alternative correctly.

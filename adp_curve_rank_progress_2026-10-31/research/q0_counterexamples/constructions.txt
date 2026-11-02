@@ -1,0 +1,297 @@
+GENERIC VANISHING PRODUCTS, GATE DEFICITS, AND A STABLE EXAMPLE
+31 October 2026. Algebraic construction notes.
+
+All vector spaces are over C. These statements concern local coefficient-mode
+rank responses. They do not assert a rank for an assembled structured tensor.
+
+Notation: b=ncrk(T), rho=crk(T), Delta=b-rho. A spanning polynomial curve
+P(t) has rank r. Its ordinary triangular gate response is
+
+    gamma = generic rank [[P(t),Y],[0,P(t)]], Y in T.
+
+At a maximum-rank mask M=diag(I_rho,0), write coefficient matrices as
+Y=[[A_Y,B_Y],[C_Y,0]]. The condition q=0 means C_Y B_Z=0 for every Y,Z.
+
+PART I. GENERIC q=0 WITH A GENUINE GATE DEFICIT
+
+1. The base coupled-wedge space
+
+Fix s>=2, put m0=2s+1, and let
+
+    T_s(x_0,...,x_{s-1}): (C^{m0})^{oplus s} -> Lambda^2 C^{m0},
+    (eta_i) -> sum_i x_i wedge eta_i.
+
+Both source and target have dimension
+
+    b0=s(2s+1).
+
+If the x_i span an s-dimensional space L, the image is L wedge C^{m0}.
+Consequently
+
+    rho0=b0-d,       d=binom(s+1,2).
+
+The coefficient maps T_{i,k}, where x_i has coefficient e_k, satisfy
+
+    sum_{i,k} T_{i,k} T_{i,k}^* = 2s I_target,
+    sum_{i,k} T_{i,k}^* T_{i,k} = 2s I_source.
+
+Indeed, each output exterior basis vector is counted twice for each i,
+while each source basis vector is counted m0-1=2s times.
+
+This proves full ncrk without a numerical witness. If W is a source subspace
+and Z=sum_{i,k} T_{i,k}(W), with orthogonal projections P_W,P_Z, then
+
+    2s dim W = sum ||T_{i,k} P_W||_HS^2
+             <= sum ||P_Z T_{i,k}||_HS^2 = 2s dim Z.
+
+Thus there is no shrunk subspace, so ncrk(T_s)=b0.
+
+There is an honest polynomial spanning curve of rank r0=2s:
+
+    v(t)=(1,t,...,t^{m0-1}),
+    x_i(t)=t^{m0 i} v(t),  0<=i<s.
+
+The coefficient exponents m0*i+k are distinct, so all s*m0 coefficient
+directions occur independently. At a generic curve point all x_i(t) are
+proportional; the map therefore has rank m0-1=2s.
+
+Choose constant Flanders coordinates at a maximum-rank base mask, so the
+passive source and target both have dimension d. Applying these constant
+base changes to the curve preserves its rank and spanning property.
+
+2. A chain of a independent base copies
+
+Let a>=2. Form an upper-bidiagonal block pencil with independently
+parameterized diagonal copies T_1,...,T_a of T_s. The only off-diagonal
+blocks are J_i: passive source U_{i+1} -> passive target Z_i, 1<=i<a.
+Each J_i ranges over an independent d-by-d Hankel matrix space, embedded
+in that fixed passive corner.
+
+The full pencil has
+
+    b=a*b0,
+    rho=a*rho0+(a-1)d=a*b0-d,
+    Delta=d.
+
+Full ncrk follows from its upper triangular form and full-ncrk diagonal
+blocks. Scalar rank is at most a*rho0+(a-1)d by rank subadditivity. It attains
+this value when all diagonal blocks equal their fixed masks and every
+passive bridge is invertible. Hankel spaces contain an invertible
+antidiagonal matrix, so these choices exist.
+
+3. One low-rank curve spans the complete chain
+
+For a bridge use
+
+    R_d(t)=v_d(t)v_d(t)^T,  v_d(t)=(1,t,...,t^{d-1}).
+
+This is rank one and its coefficients span the full Hankel space. Multiply
+each diagonal base curve and each bridge curve by powers of t large enough
+that all their coefficient-exponent intervals are disjoint. Thus their
+sum, placed in the indicated blocks, is one polynomial curve spanning the
+entire independently parameterized chain space.
+
+Its rank satisfies
+
+    r <= a*r0+(a-1).
+
+This follows simply by summing the ranks of the diagonal curve blocks and
+the a-1 rank-one bridge blocks. Generic constant left/right changes of the
+bridge Hankel curves can make equality hold, but equality is unnecessary.
+
+CAUTION: a bridge consisting only of a scalar variable times I_d is enough
+for the scalar/ncrk and Schur-jet arguments below, but its nonzero curve
+evaluation has rank d. It does NOT justify the preceding low-curve-rank
+bound. For that bound use the full Hankel bridge with its rank-one spanning
+curve, or a full matrix bridge with a rank-one spanning curve.
+
+4. Vanishing of low free-Schur jets at generic masks
+
+Choose a generic scalar center of the chain. In the fixed base Flanders
+coordinates, each diagonal active A_i is invertible. Eliminate these active
+blocks. This leaves an EXACT passive upper-bidiagonal matrix with diagonal
+Schur complements S_i and superdiagonal bridges J_i.
+
+There are no extra long passive superdiagonals at this stage. The Gaussian
+factors on each base block are
+
+    L_i=[[I,0],[-C_i A_i^{-1},I]],
+    R_i=[[I,-A_i^{-1}B_i],[0,I]].
+
+Multiplying a pure-passive bridge [[0,0],[0,J]] by either factor leaves it
+unchanged. This verifies the claim simultaneously for every chain length.
+
+At the scalar center S_i=0. In noncommutative perturbations, each S_i starts
+in degree at least two: after constant normalization at the base center,
+the bottom-right linear block is identically zero by maximal scalar rank,
+and the remaining Schur term is -C(I+A)^{-1}B.
+
+On the open set where all effective J_i are invertible, pivot the a-1
+passive bridges. The final free Schur complement is, up to sign,
+
+    S_a J_{a-1}^{-1} S_{a-1} ... J_1^{-1} S_1.
+
+It starts in degree at least 2a. Therefore q=0 at GENERIC maximum-rank masks.
+More generally, all complete passive-to-passive coefficients
+
+    C_{i0} A_{i1} ... A_{ij} B_{i(j+1)}
+
+vanish when j+2<2a. These are coefficients of independent noncommutative
+words, so this is stronger than vanishing of their commutative symmetrization.
+
+5. The gate upper bound and an explicit deficit
+
+For any fixed rank-r mark P in any matrix space T,
+
+    gamma <= rho+r.
+
+To prove this, put P=diag(I_r,0), and let D_Y be the induced mask map
+ker P -> coker P. Elementary elimination gives
+
+    gamma=2r+crk(D).
+
+The minor of P+epsilon Y using the r pivot coordinates and a maximal minor
+of D_Y has leading coefficient epsilon^{rank D_Y} det(D_minor). Hence
+
+    rho >= r+crk(D),
+
+which proves the upper bound.
+
+For the chain this gives
+
+    gamma <= a*b0-d+a*r0+(a-1),
+    b-gamma >= d-a*r0-(a-1).
+
+With d=s(s+1)/2 and r0=2s, this is positive whenever
+
+    s(s+1)/2 > 2as+a-1.
+
+For example, a=2 and s=8 give
+
+    b0=136, d=36, r0=16,
+    b=272, rho=236, r<=33, gamma<=269<272,
+
+with q=0 at generic maximum-rank masks.
+
+For every a>=2, s=4a guarantees a gate deficit of at least a+1. For fixed a
+and s tending to infinity,
+
+    (gamma-rho)/Delta <= (2as+a-1)/(s(s+1)/2) -> 0.
+
+Thus generic q=0 does not force gamma>=b. Arbitrarily many complete Schur
+jets can vanish while the gate remains deficient.
+
+6. Scope of this obstruction
+
+The chain degenerates, with full ncrk preserved, to the direct sum of its
+diagonal base spaces. Both curve-gate and junk rank responses are at least
+the sums of the diagonal responses. It therefore inherits any established
+joint inequality for those bases.
+
+This construction obstructs compensation arguments using only gate surplus
+and finitely many complete passive-to-passive Schur jets. It does NOT refute
+the joint gate-junk inequality or the full AB,CA,AA residual analysis.
+
+PART II. A STABLE q=0 EXAMPLE
+
+7. The pencil
+
+Consider the 7-by-7 pencil Q(h,x,y,z):
+
+    [ h  0  0  0  0  0  x ]
+    [ 0  h  0  0  0  0  y ]
+    [ 0  0  h  0  0  0  z ]
+    [ 0 -z  y  h  0  0  0 ]
+    [-z  0  0  0  h  0  0 ]
+    [ y  0  0  0  0  h  0 ]
+    [ 0  0  0  x  y  z  0 ].
+
+Its scalar rank is 6. For h nonzero its active 6-by-6 block is invertible;
+its Schur complement, up to a common sign, is
+
+    x h^{-1}y h^{-1}z - x h^{-1}z h^{-1}y
+      - y h^{-1}z h^{-1}x + z h^{-1}y h^{-1}x
+    = [x h^{-1}, [y h^{-1}, z h^{-1}]] h.
+
+This is zero for scalar substitutions. At any scalar center with h nonzero,
+the normalized variables have scalar constant terms, so the inner commutator
+starts in degree two and the outer commutator starts in degree three.
+Therefore q=0 at generic maximum-rank masks.
+
+An explicit full-ncrk blowup is h=I_2, x=y=diag(1,-1),
+z=[[0,1],[1,0]]. The triple commutator is 4z, which is invertible. Thus b=7.
+
+8. Exact balance
+
+Use zero-based indices 0,...,6. Scale the rows by square roots of
+
+    (1, 1/2, 1/2, 1/6, 1/2, 1/2, 1/6)
+
+and columns by square roots of
+
+    (1/2, 3/2, 3/2, 3, 3/2, 3/2, 1/2).
+
+Let the resulting coefficient matrices be H,X,Y,Z. Their nonzero entries are:
+
+    H diagonal = (1/sqrt(2), sqrt(3)/2, sqrt(3)/2,
+                  1/sqrt(2), sqrt(3)/2, sqrt(3)/2, 0).
+    X: (0,6),(6,3), each 1/sqrt(2).
+    Y: (1,6),(3,2),(5,0),(6,4), each 1/2.
+    Z: (2,6),(6,5) have 1/2; (3,1),(4,0) have -1/2.
+
+Every matrix is a signed partial matching. Directly summing the squared
+entries in each row and column gives
+
+    HH*+XX*+YY*+ZZ*=I,
+    H*H+X*X+Y*Y+Z*Z=I.
+
+Thus this is an exactly balanced tuple, not a numerical scaling assertion.
+
+9. No nontrivial tight subrepresentation
+
+For a balanced tuple, if a source subspace U and target subspace Z have the
+same dimension and every coefficient maps U into Z, equality in the trace
+argument also forces every coefficient to map U^perp into Z^perp. Their
+orthogonal projections P_U,P_Z therefore satisfy
+
+    P_Z T_i = T_i P_U
+
+for all four coefficients.
+
+The H equation and its adjoint show that the projections preserve its
+singular-value groups {0,3}, {1,2,4,5}, {6}. They agree on the active first
+six coordinates. Let their passive values on coordinate 6 be respectively
+a,b in {0,1}.
+
+The X equations force the common active projection to have eigenvalue a
+on coordinate 0 and b on coordinate 3. The Y equations force eigenvalues
+a on coordinates 1,5 and b on coordinates 2,4. The Z entry (2,6) forces
+a=b. Every coordinate consequently has the same projection value.
+
+Thus the only tight pairs are zero and the whole space. The pencil is stable.
+In particular, generic q=0 does not imply a nontrivial semistable splitting.
+
+10. This stable example is gate favorable
+
+Every spanning curve has h(t) not identically zero. Its generic rank is
+therefore r=6=rho, and its ordinary gate response is gamma=12>b=7.
+
+The K_{2;5} response is exactly 56. At mask h and exterior directions
+x,y,z,0, the child ranks are rank B_2=rank C_1=6. The active A blocks map
+the first active three-space into the last, so A_2 A_1=0. The AB product is
+injective of rank 4 and the CA product is surjective of rank 4, on supports
+disjoint from their respective child contributions. Hence
+
+    tau=36+6+6+4+4=56.
+
+For the upper bound, the coefficient dimension is four. Any K_{2;5} pairing
+can be reduced to four nonzero directions and splits into K_{1;4} and
+K_{2;4} pieces, of ranks at most 28 and 28. This proves exactness.
+
+11. Remaining limitation
+
+The chain example has a gate deficit but admits a useful semistable splitting.
+The stable example has vanishing quadratic products but a favorable gate.
+Neither supplies a counterexample to the full joint inequality. What is still
+missing is a quantitative universal bound for the coupled AB,CA,AA increments
+in the potentially stable, low-curve-rank, gate-deficient branch.

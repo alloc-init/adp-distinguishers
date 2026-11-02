@@ -1,0 +1,529 @@
+QUALITATIVE RIGIDITY RESULTS FOR THE NON-HANKEL CURVE-RANK INVESTIGATION
+====================================================================
+
+Status: proved deductions, not conjectured quantitative inequalities.
+Research checkpoint, 31 October 2026.
+The proofs below concern local coefficient-mode rank responses.
+
+I. ZERO EXACT EXTERIOR INCREMENTS FORCE ZERO NC-RANK GAP
+------------------------------------------------------
+
+Work over a field F of characteristic zero. All spaces are finite-dimensional.
+Let T be a matrix space containing a matrix M of maximum scalar rank rho.
+In Flanders coordinates, write the source as V + U0, the target as V + Z0,
+and every coefficient matrix as
+
+    M = [[I_V, 0], [0, 0]],       T_Y = [[A_Y, B_Y], [C_Y, 0]],
+
+where dim(V)=rho. The dependence on Y in T is linear. The zero lower-right
+block is part of the standard maximum-rank Flanders setup.
+
+Assume global q=0 in the strong sense
+
+    C_Y B_Z = 0                     for all Y,Z in T.                 (1)
+
+Let b=ncrk(T) and Delta=b-rho.
+
+For a generic four-tuple Y_1,...,Y_4, put E=F^4. For X=A,B,C define
+
+    X_j = sum_i (e_i wedge -) tensor X_{Y_i},
+
+mapping exterior degree j to j+1. Set
+
+    Fmap = [ C_1 ; C_2 A_1 ],
+    Gmap = [ B_2, A_2 B_1 ].
+
+The exact rank increments used in the parent's A25 Schur reduction are
+
+    eps_AB = rank( pi_im(B_2) A_2 B_1 ),
+    eps_CA = rank( C_2 A_1 restricted to ker(C_1) ),
+    eps_AA = rank( pi_im(Gmap) A_2 A_1 restricted to ker(Fmap) ).
+
+Here pi_S denotes the quotient by the indicated image subspace. All ranks
+are computed at the same generic four-tuple.
+
+THEOREM 1.
+If eps_AB=eps_CA=eps_AA=0 generically, then b=rho, hence Delta=0.
+Equivalently, q=0 and Delta>0 force eps_AB+eps_CA+eps_AA >= 1.
+
+Proof, step 1: fixed active subspaces and three commutation relations.
+
+Set
+
+    H = sum_Y im(B_Y),
+    K = intersection_Y ker(C_Y).
+
+Equation (1) gives H subset K. We claim that the zero-increment hypotheses
+imply the following identities for all Y,Z in T:
+
+    im(A_Y B_Z - A_Z B_Y) subset H;                                  (AB)
+    (C_Y A_Z - C_Z A_Y) restricted to K is zero;                      (CA)
+    [A_Y,A_Z](K) subset H.                                          (AA)
+
+For (AB), eps_AB=0 means
+
+    im(A_2 B_1) subset im(B_2) subset Lambda^3(E) tensor H.
+
+Apply A_2 B_1 to e_k tensor u. The coefficient of e_i wedge e_j wedge e_k,
+with i,j,k distinct, is, up to the common orientation sign,
+
+    (A_{Y_i} B_{Y_j} - A_{Y_j} B_{Y_i})u.
+
+This proves (AB) for a generic tuple.
+
+For (CA), E tensor K is contained in ker(C_1). Thus eps_CA=0 implies
+C_2 A_1(E tensor K)=0. Extracting the same exterior coefficient gives (CA).
+
+For (AA), eps_CA=0 implies
+
+    E tensor K subset ker(Fmap).
+
+Also eps_AB=0 implies
+
+    im(Gmap)=im(B_2) subset Lambda^3(E) tensor H.
+
+Consequently eps_AA=0 gives
+
+    A_2 A_1(E tensor K) subset Lambda^3(E) tensor H.
+
+Coefficient extraction now gives (AA).
+
+Specialization issue: the moving image and kernel containments above are
+only asserted at generic tuples. We do NOT specialize those containments.
+The resulting statements (AB), (CA), (AA) use the fixed spaces H and K and
+are polynomial identities in the tuple entries. Generic validity therefore
+implies validity for all tuples and hence all pairs Y,Z.
+
+Proof, step 2: all mixed Flanders words vanish.
+
+Maximum scalar rank gives, for every Y and every ell>=0,
+
+    C_Y A_Y^ell B_Y = 0.                                             (2)
+
+Indeed M+tT_Y has rank at most rho. Its active block I+tA_Y is invertible
+over F(t), and its Schur complement is
+
+    -t^2 C_Y (I+tA_Y)^(-1) B_Y.
+
+That Schur complement must vanish. Expanding at t=0 proves (2).
+
+We prove by induction on ell that
+
+    C_{Y_0} A_{Y_1} ... A_{Y_ell} B_{Y_{ell+1}} = 0                  (3)
+
+for arbitrary arguments. For ell=0 this is (1). Assume every shorter word
+vanishes. Consider the multilinear map
+
+    W(Y_0,...,Y_{ell+1})=C_{Y_0}A_{Y_1}...A_{Y_ell}B_{Y_{ell+1}}.
+
+It is invariant under all adjacent transpositions:
+
+* Final A/B swap: (AB) puts the difference in H. Its preceding prefix
+  C A...(ell-1 active factors) kills H by the shorter-word induction.
+
+* Initial C/A swap: the remaining suffix, with ell-1 active factors and a
+  final B, has image in K by the shorter-word induction. Relation (CA)
+  therefore kills the difference.
+
+* Internal A/A swap: its suffix has image in K, since it has at most ell-2
+  active factors. Relation (AA) sends the suffix into H. The remaining
+  prefix, also shorter, kills H.
+
+Thus W is symmetric multilinear in all ell+2 arguments. Its diagonal is
+zero by (2). Polarization in characteristic zero forces W=0. This proves
+(3) for every ell.
+
+Proof, step 3: a fixed compression bounds every blowup rank.
+
+Let
+
+    L = span{ A_{Y_1} ... A_{Y_s} im(B_Z) : s>=0 }.
+
+By construction L contains H and is invariant under every A_Y. Equation
+(3) implies L subset K. Hence every T_Y maps
+
+    L + U0  into  L + 0.
+
+For a d-by-d matrix substitution of the coefficient variables, the same
+compression gives rank at most
+
+    d dim(L) + d(rho-dim(L)) = d rho.
+
+Therefore ncrk(T)<=rho. The rank-rho coefficient M gives the opposite
+inequality, proving ncrk(T)=rho.
+
+The compression is algorithmically finite: begin with L_0=H and iterate
+L_{j+1}=L_j+sum_Y A_Y L_j. There are at most rho-dim(H) strict growth steps.
+
+Scope and limitations.
+This theorem is about the exact AB/CA/AA exterior rank increments, not
+ordinary complete Taylor jets of the free Schur complement. Long-chain
+counterexamples to bounded Taylor-jet detection do not contradict it.
+The proof gives no absolute proportional bound eps_sum >= theta*Delta.
+When the commutation errors are nonzero, their iterated A-images can grow;
+the qualitative induction does not control this growth in terms of their
+initial ranks.
+
+
+II. ZERO ANTISYMMETRIC INTERFACE FORCES A COMMUTATIVE FACTORIZATION
+----------------------------------------------------------------
+
+Work over C. Let W be the coefficient parameter space. Suppose the maps
+
+    B_Y : U -> V2,       C_Y : V1 -> U
+
+depend linearly on Y in W, and dim(U)=Delta. Assume both sides have full
+noncommutative rank:
+
+    ncrk(B)=Delta,        ncrk(C)=Delta.
+
+Assume the coefficient symmetry
+
+    B_Y C_Z = B_Z C_Y                 for every Y,Z in W.             (4)
+
+This is the vanishing of the corresponding exterior product B_2 C_1.
+
+THEOREM 2 (classification).
+There is Y0 in W such that B_0:=B_{Y0} is injective and C_0:=C_{Y0} is
+surjective. There is a linear family A_Y in End(U) satisfying
+
+    A_{Y0}=I,
+    A_Y A_Z = A_Z A_Y,
+    B_Y = B_0 A_Y,
+    C_Y = A_Y C_0.                                                    (5)
+
+In particular crk(B)=crk(C)=Delta. Every irreducible curve Gamma in W
+whose linear span is W has generic ranks
+
+    rank(B_t)=rank(C_t)=Delta.
+
+Proof, step 1: obtain one simultaneous full finite blowup.
+
+Choose finite full-rank blowup witnesses for B and C. Passing to a common
+multiple size by block-diagonal repetition gives a size d for which both
+full-rank conditions define nonempty Zariski open sets of coefficient
+matrix tuples. Their intersection is nonempty. Choose X_1,...,X_m there,
+where Y_1,...,Y_m is a basis of W, and write
+
+    B_X = sum_i B_i tensor X_i,
+    C_X = sum_i C_i tensor X_i.
+
+Then B_X is injective and C_X is surjective. Choose linear maps L,R with
+
+    L B_X=I,        C_X R=I.
+
+For every i, (4) gives
+
+    B_X (C_i tensor I) = (B_i tensor I) C_X.                           (6)
+
+Define endomorphisms of U tensor C^d by
+
+    P_i = L(B_i tensor I) = (C_i tensor I)R.
+
+The equality follows by multiplying (6) on the left by L and on the right
+by R. Multiplying (6) by R or by L separately gives
+
+    B_i tensor I = B_X P_i,
+    C_i tensor I = P_i C_X.                                          (7)
+
+Substitute (7) into B_i C_j=B_j C_i and cancel B_X on the left and C_X on
+the right using L,R. The result is
+
+    P_i P_j = P_j P_i.
+
+Furthermore
+
+    I = L B_X = sum_i P_i (I_U tensor X_i).                            (8)
+
+Thus the P_i have no common nonzero left-null vector.
+
+Elementary commuting-family lemma.
+If commuting complex square matrices P_1,...,P_m have no common nonzero
+left-null vector, a scalar linear combination sum_i y_i P_i is invertible.
+To prove this, decompose their representation into joint generalized
+eigenspaces. On the block with joint character lambda=(lambda_1,...,
+lambda_m), each P_i=lambda_i I+N_i with the N_i commuting nilpotents.
+A zero character would give a common left-null vector on that block:
+simultaneously strictly triangularize the N_i and take the appropriate
+terminal coordinate functional, then extend it by zero on other blocks.
+Hence every joint character is nonzero. A generic y avoids the finitely
+many hyperplanes sum_i y_i lambda_i=0; the corresponding combination is
+invertible on every block.
+
+Apply the lemma using (8). For some scalar Y0, P(Y0) is invertible. By (7),
+
+    B_{Y0} tensor I = B_X P(Y0),
+    C_{Y0} tensor I = P(Y0) C_X.
+
+The first map is injective and the second is surjective. Therefore B_{Y0}
+and C_{Y0} themselves have full scalar ranks Delta.
+
+Proof, step 2: the scalar factorization.
+
+Choose scalar left and right inverses L0 B_0=I and C_0 R0=I. Repeat the
+preceding argument with the scalar mask Y0. Define
+
+    A_Y = L0 B_Y = C_Y R0.
+
+Equation (4), with one argument Y0, gives
+
+    B_Y=B_0 A_Y,        C_Y=A_Y C_0.
+
+Also A_{Y0}=I. Applying (4) to arbitrary Y,Z and cancelling B_0,C_0 gives
+the commutativity A_Y A_Z=A_Z A_Y. This proves (5).
+
+The factorization implies pointwise rank equality
+
+    rank(B_Y)=rank(C_Y)=rank(A_Y).
+
+It also identifies the fixed image sum of B with im(B_0), and the common
+kernel of C with ker(C_0). Choosing suitable bases in V2 and V1 puts the
+pair in the form B_Y=[A_Y;0], C_Y=[A_Y,0].
+
+Proof, step 3: actual ranks on a spanning irreducible curve.
+
+Simultaneously triangularize the commuting family A_Y. Its diagonal
+entries are linear forms ell_1,...,ell_Delta on W, with
+
+    ell_j(Y0)=1.
+
+In particular each ell_j is nonzero, and
+
+    det(A_Y)=product_j ell_j(Y).
+
+The singular locus is consequently a finite union of proper linear
+hyperplanes. If an irreducible curve Gamma spanning W were contained in
+that union, irreducibility would put it in one hyperplane, contradicting
+the spanning hypothesis. Thus det(A_t) is nonzero generically on Gamma.
+The pointwise rank equalities above give generic rank(B_t)=rank(C_t)=Delta.
+
+Irreducibility is essential for this last inference: the union of the two
+coordinate axes spans C^2, while diag(y_1,y_2) has rank at most one along
+that reducible union.
+
+Interpretation for the coupled AA interface.
+An exactly zero antisymmetric B-C interface, with full nc rank on both
+sides of a Delta-dimensional middle space, cannot coexist with genuinely
+low ranks on an irreducible spanning actual curve. It forces rank Delta
+on both sides. The result therefore excludes the zero-interface case as
+a way to hide a large passive deficit at low actual curve rank.
+
+Quantitative inequalities with a nonzero low-rank interface are not
+claimed here. Their investigation is separate from both exact theorems.
+
+
+III. QUANTITATIVE REDUCTION AND THE REMAINING WALL
+------------------------------------------------
+
+Keep the hypotheses and notation of Section II except for exact symmetry.
+Define the antisymmetric interface
+
+    R(Y,Z)=B_Y C_Z-B_Z C_Y,
+    s=max_{Y,Z} rank R(Y,Z).
+
+The symbol s here is NOT the earlier global Flanders invariant q. Let
+kappa be the generic rank of B_2 C_1 for four coefficient directions, on
+E=C^4, mapping exterior degree one to degree three.
+
+First, kappa>=2s. Choose a pair Y,Z attaining s and specialize the tuple
+to (Y,Z,0,0). The exterior map is (e_1 wedge e_2 wedge -) tensor R(Y,Z).
+The exterior factor has rank two, so this specialization has rank 2s.
+The generic rank is at least that specialization rank.
+
+Choose a simultaneous full blowup B_X,C_X of size d as in Section II,
+with L B_X=I and C_X R0=I. (R0 denotes the chosen right inverse and should
+not be confused with the antisymmetric interface R(Y,Z).) Define
+
+    E_Y=B_X(C_Y tensor I)-(B_Y tensor I)C_X,
+    P_Y=L(B_Y tensor I),
+    Q_Y=(C_Y tensor I)R0.
+
+For fixed Y, E_Y is an evaluation of the linear pencil
+Z -> B_Z C_Y-B_Y C_Z, whose maximum scalar rank is at most s. The standard
+inequality ncrk(S)<=2 crk(S), applied to this pencil, gives
+
+    rank E_Y <= 2sd.                                                (9)
+
+This bound is uniform in scalar Y, including points of the actual curve.
+It follows that
+
+    Q_Y-P_Y=L E_Y R0,                    rank(Q_Y-P_Y)<=2sd.
+
+There are exact approximate-factorization identities
+
+    B_Y tensor I=B_X P_Y+F_Y,
+    C_Y tensor I=P_Y C_X+D_Y,
+
+where
+
+    F_Y=(I-B_XL)(B_Y tensor I)=-(I-B_XL)E_Y R0,
+    D_Y=L E_Y.
+
+Thus rank(F_Y),rank(D_Y)<=2sd. Both F and D depend linearly on Y.
+Since ncrk(B tensor I_d)=Delta*d and ncrk(F)<=2 crk(F)<=4sd,
+subadditivity gives
+
+    ncrk(P)>=(Delta-4s)d.                                            (10)
+
+The analogous factorization through Q and the C pencil gives
+
+    ncrk(Q)>=(Delta-4s)d.
+
+These lower bounds are vacuous when the right side is negative, but
+otherwise retain near-full nc rank.
+
+The commutators of P satisfy
+
+    [P_Y,P_Z]
+      =L(R(Y,Z) tensor I)R0
+       -P_Y(Q_Z-P_Z)+P_Z(Q_Y-P_Y).
+
+Consequently
+
+    rank[P_Y,P_Z]<=5sd.                                             (11)
+
+The same bound holds for Q. If the actual curve has generic B-rank u and
+C-rank v, then its images in these square pencils satisfy
+
+    rank P_t<=ud,       rank Q_t<=vd.                                (12)
+
+The image curves remain irreducible and span their respective square
+coefficient spaces, because P and Q depend linearly on Y. They might
+degenerate to a point in trivial cases; the spanning-variety argument
+still has the same meaning.
+
+Thus an interface estimate can be reduced, with explicit constant losses,
+to a structural estimate for a square matrix space that has near-full
+noncommutative rank, small ranks of all pairwise commutators, and an
+irreducible spanning curve of low-rank matrices. In terms of kappa, one
+may replace s by kappa/2 in (9)-(12).
+
+No dimension-free estimate for this final square problem is proved here.
+The exact commuting-family lemma from Section II is not quantitatively
+stable by the same argument: small commutators do not produce joint
+characters, and taking the algebra generated by the coefficient space
+does not preserve the commutator-rank bound. Nor does low rank for each
+individual error E_Y bound the dimension of the sum of all error images.
+
+Relevant literature checked directly.
+Matjaz Omladic, Heydar Radjavi, Klemen Sivic, "On approximate commutativity
+of spaces of matrices", Linear Algebra and its Applications 676 (2023),
+251-266, DOI 10.1016/j.laa.2023.06.026.
+Primary preprint: https://arxiv.org/abs/2209.08074v2
+Full PDF: https://arxiv.org/pdf/2209.08074
+
+Theorem 6 proves simultaneous triangularizability when all commutators
+have rank at most one. Theorem 12 bounds the dimension of a coefficient
+space by n*k+floor((n-k)^2/4)+1 under commutator rank at most k. Theorem 13
+classifies a maximal-dimension case under the extra hypothesis that the
+coefficient space itself is an algebra. These results do not establish
+the required quantitative curve-rank inequality in general.
+
+One useful corollary of their Theorem 6: a square pencil with full nc
+rank n and commutator ranks at most one has generic rank n on any
+irreducible spanning curve. Simultaneous triangularization writes its
+determinant as a product of linear diagonal forms; full nc rank forces
+all these forms to be nonzero, so a spanning irreducible curve avoids
+their hyperplanes generically. This closes the rank-one-commutator square
+case, but (11) does not transfer that case to a general nonzero interface.
+
+Exact scope of a sufficient missing quantitative lemma.
+One sufficient square-space statement would be the existence of an
+absolute C such that
+
+    N <= 2*r_Gamma + C*((N-ncrk(A))+s_comm)                           (13)
+
+for every N-by-N matrix space A with an irreducible spanning curve of
+generic rank r_Gamma and pairwise commutator ranks at most s_comm. This is
+a TARGET, NOT A PROVED RESULT. Applied to P and Q above, it would give
+
+    Delta <= 2u+9Cs,       Delta <= 2v+9Cs.
+
+Averaging the two bounds yields Delta<=u+v+9Cs. Since kappa>=2s, the desired
+interface estimate would follow in the explicit form
+
+    kappa >= 2*(Delta-u-v)/(9C).
+
+An arbitrary coefficient K>2 on r_Gamma in (13) would not directly yield
+the exact deficit Delta-u-v. More generally the ambient nc-rank defect
+N-ncrk(A) must not be dropped.
+
+Counterexample to dropping the defect (observed by parent /root).
+Let H range over the m-by-m Hankel space and set
+
+    A(H)=[[0,H],[0,0]],          N=2m.
+
+All products A(H)A(H') vanish, so s_comm=0. Let
+u(t)=(1,t,...,t^(m-1))^T and H(t)=u(t)u(t)^T. This rank-one polynomial
+curve is irreducible and spans the entire Hankel coefficient space.
+Thus r_Gamma=1, while ncrk(A)=m since the Hankel space contains an invertible
+matrix. No absolute bound ncrk(A)<=K*(r_Gamma+s_comm) is possible. Here the
+ambient defect is N-ncrk(A)=m, exactly the term that (13) retains.
+
+
+IV. OPTIONAL REDUCTION FROM NEAR-FULL NC RANK TO FULL NC RANK
+-----------------------------------------------------------
+
+Status: the regularization argument below is proved. The full-nc
+curve/commutator inequality used conditionally afterward is NOT proved.
+This argument was proposed by parent /root and audited here.
+
+Let A be an N-by-N linear matrix space with ncrk(A)=N-k. Let L(x) be its
+generic linear matrix over the free skew field. Any rank-(N-k) matrix over
+a division ring has an invertible (N-k)-by-(N-k) coordinate submatrix.
+After independent permutations of rows and columns, write
+
+    L(x)=[[L11,L12],[L21,L22]],
+
+where L11 has size N-k and is invertible. Since rank(L)=N-k, its Schur
+complement vanishes identically:
+
+    L22-L21*L11^(-1)*L12=0.
+
+In these coordinates choose the fixed matrix R=[[0,0],[0,I_k]], and then
+undo the row and column permutations. In either coordinates rank(R)=k.
+The matrix L(x)+zR, with a new free variable z, has Schur complement zI_k
+and therefore is invertible. The enlarged space A+C*R has full nc rank N.
+The empty top-left block case k=N is included by taking R=I_N.
+
+Suppose A(t) is a polynomial curve spanning A, with generic rank r. Choose
+an integer D strictly above all its coefficient degrees and put
+
+    A_tilde(t)=A(t)+t^D R.
+
+Its coefficients span A+C*R, and its generic rank is at most r+k by rank
+subadditivity. The image is again irreducible. If k=0, no enlargement is
+needed.
+
+If every pair A,B in the original space satisfies rank[A,B]<=omega, then
+for arbitrary scalars a,b,
+
+    [A+aR,B+bR]=[A,B]+[bA-aB,R].
+
+Since rank(R)=k, the second summand has rank at most 2k. Thus the enlarged
+space has commutator rank at most omega+2k (not omega+4k).
+
+Consequently the following unproved FULL-NC statement would suffice:
+
+    N <= 2r + C*omega
+
+for every square full-nc matrix space with an irreducible spanning
+polynomial curve of generic rank r and pairwise commutator rank at most
+omega. If true, regularization would imply the general defect estimate
+
+    N <= 2r+(2+2C)k+C*omega,       k=N-ncrk(A).
+
+Applying this to the P and Q pencils from Section III, where
+k<=4sd and omega<=5sd, gives
+
+    Delta<=2u+(8+13C)s,
+    Delta<=2v+(8+13C)s.
+
+Averaging and using kappa>=2s yields the conditional interface bound
+
+    kappa >= 2*(Delta-u-v)/(8+13C).
+
+Scope caveat: the hypothetical full-nc theorem must cover arbitrary
+full-nc square spaces. Regularization does not guarantee a scalar-
+invertible member or membership of I_N in the space. It cannot justify
+using a theorem proved only under either of those stronger assumptions.
