@@ -28,10 +28,10 @@ profile closes all odd sizes left by the fifth pass.
 
 No stronger practical-size necessary ratio is proved. The other fifth-pass
 families are audited in the [coefficient-bounded scan](sixth_pass/small_coefficient_families/README.md).
-For primitive vector stacks it excludes 975,652 of 992,064 admissible
-parameters, including every source degree at least four, uniformly over
-spanning curves. The remaining 16,412 cases all have degree one, two,
-or three and fewer than five ambient directions per row. Cubic isotypic
+For primitive vector stacks it excludes 986,661 of 992,064 admissible
+parameters, including every source degree at least three, uniformly over
+spanning curves. The remaining 5,403 cases have source degree one or two
+and fewer than five ambient directions per row. Cubic isotypic
 examples also remain admissible. The [fifth-pass index](fifth_pass/README.md)
 retains their constructions and the nonfree-kernel methods.
 

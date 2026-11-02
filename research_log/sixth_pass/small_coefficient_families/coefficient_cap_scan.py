@@ -27,6 +27,7 @@ def module(name, path):
 
 
 pv = module("primitive_vector", FIFTH / "new_group_families/primitive_vector_scan.py")
+colors = module("restricted_color_padding", HERE / "restricted_color_padding.py")
 
 
 @lru_cache(maxsize=None)
@@ -85,6 +86,7 @@ def primitive_vectors():
     exclusion_counts = Counter()
     unresolved_examples = {}
     unresolved_parameters = []
+    restricted_color_exclusions = Counter()
     # s>=2 and sN<=30000 imply N<=15000.  The previous dimension
     # proof P(72,36)>2^64 bounds a<=34.  a<n is the module range.
     for N in range(4, COEFFICIENT_CAP // 2 + 1, 2):
@@ -117,6 +119,14 @@ def primitive_vectors():
                 universal_numerator = 216*b-7*(b-rho)+18*max(0,2*b-3*rho)
                 tau_lower = max(tau_lower, (universal_numerator+35)//36)
                 passed = interval_passes(b, gamma, tau_lower)
+                if not passed:
+                    color_bounds = colors.all_lower_bounds(N,a,s)
+                    if color_bounds:
+                        strongest = max(color_bounds, key=color_bounds.get)
+                        tau_lower = max(tau_lower, color_bounds[strongest])
+                        passed = interval_passes(b, gamma, tau_lower)
+                        if passed:
+                            restricted_color_exclusions[strongest] += 1
                 exclusion_counts[region_all+"_total"] += 1
                 exclusion_counts[region_all+("_certified_pass" if passed else "_unresolved")] += 1
                 if not passed:
@@ -167,6 +177,7 @@ def primitive_vectors():
                 smallest_coefficient_unresolved=min_coeff_outside,
                 sufficient_interval=["311/250", "249/200"],
                 exclusion_counts=dict(exclusion_counts),
+                additional_restricted_color_exclusions=dict(restricted_color_exclusions),
                 smallest_coefficient_unexcluded=unresolved_examples,
                 unexcluded_parameter_intervals_N_a_smin_smax=intervals,
                 unexcluded_ranges={str(a): dict(

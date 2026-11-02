@@ -9,17 +9,17 @@ zero padding if a square matrix is required. Restricting a larger family
 to a coefficient subspace is a different question.
 
 The substantial new exclusion is for primitive symplectic vector stacks:
-all admissible stacks with `s>=2` and source degree `a>=4`, and all
+all admissible stacks with `s>=2` and source degree `a>=3`, and all
 admissible stacks with `s>=2` and `N>=5s`, satisfy the local inequality throughout
 `1.244<=c<=1.245`. The exclusion holds for every spanning curve of the
-full matrix space. Only 16,412 low-degree parameter tuples remain outside
+full matrix space. Only 5,403 low-degree parameter tuples remain outside
 these certificates. The earlier nonrectangular cubic isotypic example and
 every unresolved small odd derivative-Hankel example survive both the
 coefficient cap and a degree cap of 29,999.
 
 The reproducible script is [coefficient_cap_scan.py](coefficient_cap_scan.py).
 Its [JSON output](coefficient_cap_scan.json) contains all retained old-grid
-rows, the complete unexcluded primitive parameters in 449 row-count intervals, and
+rows, the complete unexcluded primitive parameters in 194 row-count intervals, and
 the exact rational certificates. It uses only Python's standard library
 and existing audited formulae. Calibration through `N=200` took 0.40 s
 for 647,625 parameter checks; the final full calculation took about four
@@ -119,9 +119,17 @@ proves the universal lower bound
 
     tau>=6b-(7/36)(b-rho)+(1/2)max(0,2b-3rho).       (5a)
 
-The script rounds (5a) upward to an integer. For each tuple it takes the
-maximum of (3)--(5a), using (4)
-directly when valid for the full `s`. It verifies both endpoints of
+The script rounds (5a) upward to an integer. The additional
+[restricted-color proof](restricted_color_padding.md) computes actual
+ordinary-exterior cokernels with two, three, and four independent
+coefficient directions. It passes to the primitive quotient exactly as
+in (3), and also obtains exact restricted ranks in the spectator region
+`2a<=N-rs`. Specializing colors and row blocks gives further lower bounds
+for the full five-color padding. This removes another 11,009 cases beyond
+(3)--(5a); no maximal-rank assumption on generic linear quotients is used.
+
+For each tuple the script takes the strongest available lower bound,
+using (4) directly when valid for the full `s`. It verifies both endpoints of
 
     4(gamma_pure-b)+c(tau_lower-6b)>=0,
     c in [311/250,249/200]=[1.244,1.245].             (6)
@@ -146,29 +154,28 @@ every `1<=a<min(N/2,35)`, and every even `4<=N<=15000`, discarding
 |---|---:|---:|---:|
 | `2a<=N-5s` (exact padding) | 322,798 | 322,798 | 0 |
 | `N>=5s`, outside exact padding | 7,033 | 7,033 | 0 |
-| `N<5s` | 662,233 | 645,821 | 16,412 |
-| Total | 992,064 | 975,652 | 16,412 |
+| `N<5s` | 662,233 | 656,830 | 5,403 |
+| Total | 992,064 | 986,661 | 5,403 |
 
-Of the 172,896 tuples with an actual pure-mark gate deficit, 156,582 are
-excluded by (6); 16,314 remain. The other 98 remaining tuples have
-`gamma_pure>=b`, but the present padding lower bounds are too weak.
+Of the 172,896 tuples with an actual pure-mark gate deficit, 167,493 are
+excluded by (6); 5,403 remain. Every admissible tuple with
+`gamma_pure>=b` is now excluded as well.
 
-All remaining tuples have `a<=3`. Their parameter envelopes are:
+All remaining tuples have `a<=2`. Their parameter envelopes are:
 
 | `a` | Remaining tuples | Ambient `N` range | Row-count `s` range |
 |---|---:|---:|---:|
-| 1 | 8,069 | 10--318, even | 4--163 |
-| 2 | 7,313 | 12--334, even | 3--150 |
-| 3 | 1,030 | 54--352, even | 13--92 |
+| 1 | 5,300 | 14--270, even | 6--161 |
+| 2 | 103 | 128--302, even | 42--100 |
 
 These are envelopes, not Cartesian products. The exact parameters are in
 the JSON field
 `primitive_vectors.unexcluded_parameter_intervals_N_a_smin_smax`; each
 entry `[N,a,s_min,s_max]` includes every integer row count in that range.
-The smallest remaining example is `(N,a,s)=(12,2,3)`: it has 36
-coefficients, a degree-35 curve, `(source,target,b)=(195,208,195)`,
-`rho=133`, `r=54`, and `gamma_pure=187`. Its current padding lower bound is
-1,158. Its survival means the bound is insufficient; it is not evidence
+The smallest remaining example is `(N,a,s)=(14,1,6)`: it has 84
+coefficients, a degree-83 curve, `(source,target,b)=(84,90,84)`,
+`rho=63`, `r=13`, and `gamma_pure=76`. Its current padding lower bound is
+522. Its survival means the bound is insufficient; it is not evidence
 that the actual padding rank gives a breach.
 
 The maximum **exact** pure-curve local threshold among the coefficient-
@@ -289,9 +296,9 @@ only concerns coefficient and degree feasibility.
 ## Limitations and next question
 
 The coefficient cap makes the primitive vector investigation finite and
-excludes its full `a>=4` range, but it does not eliminate the low source
+excludes its full `a>=3` range, but it does not eliminate the low source
 degrees. A useful remaining target is the primitive vector padding rank
-for `a=1,2,3` with `N<5s`. It is the quotient of the universal row-stack
+for `a=1,2` with `N<5s`. It is the quotient of the universal row-stack
 cokernel by `5s-N` generic linear forms and then `omega`. The universal
 Hilbert series alone does not determine the ranks of those linear-form
 multiplication maps; treating a formal truncated quotient series as an
