@@ -1,0 +1,62 @@
+CONTEXT UPDATE: this obstructs the earlier derivative proof only. The final
+rank-one result now uses the stronger direct partial-sum argument in
+rank_one_direct_bound.txt. Its higher-rank issue is block independence, not
+scalar versus vector Hermite interpolation.
+
+WHY THE RANK-ONE TANGENT PROOF DOES NOT EXTEND FORMALLY
+2 November 2026. This is a counterexample to an intermediate interpolation
+claim, not a counterexample to the desired square inequality.
+
+Suppose N=q*r, and let v(t)=(1,t,...,t^(N-1))^T. Form the N-by-r polynomial
+matrix
+
+    U(t)=[v(t),v'(t),...,v^(r-1)(t)].
+
+At q generic distinct points a_1,...,a_q, the square matrix
+
+    [U(a_1) ... U(a_q)]
+
+is invertible by the usual confluent Vandermonde formula: it records all
+jets of order 0,...,r-1 at each of q points, a total of N conditions on
+polynomials of degree<N. Thus this example satisfies the strongest naive
+analogue of the rank-one sampling hypothesis: exactly N/r generic blocks
+supply a basis, with no spare dimensions.
+
+However, at one point, [U(t),U'(t)] contains only
+
+    v(t),v'(t),...,v^r(t),
+
+so its rank is r+1, not 2r. At l generic distinct points,
+
+    rank [U(a_j),U'(a_j)]_{j=1}^l = min(N,l(r+1)).             (1)
+
+For q even and l=q/2, the combined double-evaluation rank is
+N/2+N/(2r), strictly below N whenever r>1. Hence vector-valued analogues of
+the scalar Hermite injectivity lemma can fail even though q ordinary
+rank-r evaluations are perfectly independent.
+
+This is precisely the loss in the rank-one proof's cross-block step.
+After normalizing q sample blocks, a component function vanishing on l
+sample blocks can also vanish to first order there without being zero.
+The first derivative can expose only one new column direction per sampled
+block in this osculating example. The resulting commutator witness is only
+of order N/r rather than N.
+
+Using higher derivatives is not automatically a repair. For a matrix curve
+P(t)=F(t)G(t),
+
+    P^(h)(t)=sum_{j=0}^h binom(h,j) F^(j)(t)G^(h-j)(t).
+
+Only the h=1 expression has support restricted to the row and column block
+of a sampled projector. For h>=2, the middle terms can populate other blocks.
+The clean identification of the two commutator blocks with independent
+Hermite derivative matrices is then unavailable. More structure or a new
+rank argument is needed; simply replacing P' by P^(r) is not a proof.
+
+There is an earlier independent difficulty in general rank-r spaces:
+full noncommutative rank does not imply a scalar-invertible coefficient,
+whereas the rank-one curve does imply one through simultaneous row/column
+sampling. Nor does arbitrary full nc rank imply that N/r sampled rank-r
+points form a direct block basis when that integer is available.
+
+The unrestricted square estimate remains open after these deductions.

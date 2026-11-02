@@ -1,0 +1,211 @@
+SHARP-LINEAR COMMUTATOR AND INTERFACE BOUNDS FOR RANK-ONE CURVES
+2 November 2026. Status: proved by elementary linear algebra.
+
+This note supersedes the weaker factor-three derivative argument in
+rank_one_commutator_bound.txt. No derivatives or degree/characteristic
+restriction are needed. All ranks below are generic algebraic ranks, computed
+over an algebraic closure when the ground field is finite.
+
+THEOREM 1 (square commutators).
+Let A be an N-by-N coefficient space spanned by a rank-one polynomial curve
+P(t), and suppose psi(A)=N. Then
+
+    max_{X,Y in A} rank[X,Y] >= 2 floor(N/2).                  (1)
+
+Thus N<=omega+1. When N is even, A contains a pair with invertible commutator.
+The conclusion holds in every characteristic, with algebraic generic ranks.
+It requires no closure assumption and no coefficient-dimension or degree bound.
+
+The bound is optimal for every N. Take the Hankel coefficient space spanned
+by u(t)u(t)^T, u(t)=(1,t,...,t^(N-1))^T. It contains an invertible anti-diagonal
+coefficient and consists of symmetric matrices. Every commutator is alternating,
+so its rank is at most 2floor(N/2), including in characteristic two. Theorem 1
+attains that upper bound. Thus the rank-one square problem is completely
+resolved at the level of the best universal lower bound on omega.
+
+Only the absence of a common kernel and of a proper common image is needed
+in place of full nc rank. For rank-one spanning curves these conditions
+already imply the existence of a scalar-invertible coefficient.
+
+PROOF.
+Factor P(t)=u(t)v(t)^T over the rational function field and avoid any poles
+in scalar evaluations. Full nc rank implies that u(t) and v(t) each span F^N.
+Let k=floor(N/2), l=N-k, and choose N generic distinct parameter values,
+partitioned into S of size k and J of size l. Put
+
+    U=[u(a_1) ... u(a_N)],       V=[v(a_1) ... v(a_N)],
+    K=V^T U.
+
+The values can be chosen so that U,V are invertible and both K_SJ,K_JS have
+rank k. Here is a detailed justification of the simultaneous genericity.
+
+First choose the k values in S so that their u-values are independent and
+their v-values are independent. Each condition is a nonempty open condition
+on S, and the parameter space is irreducible. With S fixed:
+
+* Since the u-curve spans F^N, the projected curve V_S^T u(t) spans F^k.
+  Therefore l>=k generic J-values give rank(V_S^T U_J)=k.
+* Since the v-curve spans F^N, the projected row curve v(t)^T U_S spans
+  (F^k)^*. Therefore l>=k generic J-values give rank(V_J^T U_S)=k.
+* Since both original curves span F^N, l=N-k generic new values complete
+  each already independent S-family to a basis, making both U,V invertible.
+
+These are four nonempty open conditions on the same irreducible J-parameter
+space. Their intersection is nonempty. Distinctness and avoidance of poles
+are further nonempty open conditions. No independence between the u- and
+v-curves, and no analytic Wronskian argument, is required.
+
+Now let
+
+    X=sum_{i in S} P(a_i),       Y=sum_{j in J} P(a_j).
+
+Writing D_S,D_J for the complementary diagonal coordinate projections,
+
+    X=U D_S V^T,       Y=U D_J V^T,
+    [X,Y]=U (D_S K D_J-D_J K D_S) V^T.
+
+The middle matrix has block form
+
+    [[0,K_SJ],[-K_JS,0]].
+
+Because U,V are invertible, the commutator rank is
+rank K_SJ+rank K_JS=2k. This proves (1).
+
+The left and right factors U,V are used only to COMPUTE THE RANK of the
+single original commutator [X,Y]. We are not changing the coefficient space
+and then claiming its commutator bound is preserved. This distinction removes
+the factor-three normalization loss of the earlier argument.
+
+THEOREM 2 (shared rank-one interface).
+Let B_Y:U->V2 and C_Y:V1->U depend linearly on the same coefficient parameter,
+with dim U=Delta and psi(B)=psi(C)=Delta. Suppose an irreducible spanning
+polynomial coefficient curve Y(t) satisfies
+
+    rank B(t)=rank C(t)=1
+
+at its generic point. Define
+
+    s=max_{Y,Z} rank(B_Y C_Z-B_Z C_Y).
+
+Then
+
+    s >= 2 floor(Delta/2),
+    kappa >= 4 floor(Delta/2),                               (2)
+
+where kappa is the four-direction exterior interface rank used in the archive,
+so kappa>=2s. This is a direct statement for the shared coefficient interface;
+it does not pass through a potentially large blowup or a near-full square space.
+The bound on s is optimal: take B=C equal to the symmetric Hankel rank-one
+curve space from the sharpness example above. No optimality claim is made
+for the separate four-direction bound on kappa.
+
+PROOF.
+Factor
+
+    B(t)=b(t) beta(t)^T,       C(t)=c(t) gamma(t)^T,
+
+where beta(t),c(t) take values in the Delta-dimensional middle space or its
+dual. Full nc ranks imply:
+
+    span beta(t) = U^*,       span c(t) = U,
+    dim span b(t) >= Delta,  dim span gamma(t) >= Delta.
+
+Choose Delta generic parameter values and split them into S,J of sizes
+k=floor(Delta/2), l=Delta-k. Their b-values are linearly independent, and
+their gamma-values are linearly independent, because the corresponding
+spans have dimension at least Delta. Their beta- and c-values form bases.
+The same simultaneous open-set argument as in Theorem 1 ensures that the
+two cross blocks of
+
+    K_ij=beta(a_i)^T c(a_j)
+
+both have rank k. Set Y_S=sum_{i in S}Y(a_i), Y_J=sum_{j in J}Y(a_j).
+Linearity gives
+
+    B_YS C_YJ-B_YJ C_YS
+      = B_outer (D_S K D_J-D_J K D_S) C_outer,
+
+where B_outer has the independent b-values as columns and C_outer has the
+independent gamma-values as rows. The former is injective and the latter
+surjective, so multiplication by them preserves the middle matrix's rank.
+The middle matrix has rank 2k, proving the s bound. The four-direction
+specialization (Y_S,Y_J,0,0) multiplies this rank by two, proving the kappa bound.
+
+CONSEQUENCES AND LIMITATIONS.
+For Delta>=2, (2) is much stronger than a bound by a fixed multiple of
+Delta-u-v with u=v=1. It excludes a shared interface with actual ranks one
+on both sides and sublinear exterior response. Delta=1 yields the correct
+vacuous bound zero: scalar commuting factorizations can have zero interface.
+
+For Delta odd, (1) is not claimed optimal; the construction supplies an
+(Delta-1)-rank witness. Generic rank can be larger for particular spaces.
+
+The arguments apply to any geometrically irreducible spanning parameter
+variety, not only a polynomial curve, provided the displayed rank-one
+factorizations are interpreted on a dense open set. For arbitrary higher
+curve ranks the sampled outer factors are block matrices, and the needed
+independence/cross-rank conditions are not automatic. The unrestricted
+square inequality and general shared-interface inequality remain open.
+
+VERIFICATION.
+verify_rank_one_direct.py audits the explicit X,Y witness for rational-normal
+and independently chosen polynomial factors over two small prime fields.
+The finite computations are indexing/rank audits, not the proof of genericity.
+
+EXTENSION 1: THE AMBIENT NC-RANK DEFECT CAN BE RETAINED EXPLICITLY.
+For any rank-one spanning curve P(t)=u(t)v(t)^T in N-by-N matrices, without
+fullness assumptions, set
+
+    L=span u(t), R=span v(t), a=dim L, c=dim R,
+    b=min(a,c), q=rank of the scalar pairing R^T x L -> F.
+
+Then psi(A)=rho(A)=b: both ranks are at most min(a,c) by the common image
+and common kernel, while b generic curve values give independent outer
+column and row families and hence a scalar sum of rank b.
+
+The same partial-sum argument proves
+
+    omega >= 2 min(q,floor(b/2)).                             (3)
+
+Indeed choose h=min(q,floor(b/2)) points in each of S,J. Their 2h outer
+column vectors and outer row vectors are independent. The two h-by-h cross
+pairings are generically invertible because the pairing between L and R
+has rank at least h. The same sequential nonempty-open argument proves
+simultaneous attainment. The outer column map is injective and the outer
+row map surjective on F^(2h), so the original commutator rank is 2h.
+
+Since q>=a+c-N>=2b-N, formula (3) implies
+
+    N <= 2(N-psi(A))+omega+1.                                (4)
+
+For completeness, put d=2b-N. If d<=0 the bound is immediate. Otherwise
+h=floor(d/2) is allowed in the preceding construction (2h<=b and h<=q),
+so omega>=2floor(d/2)>=d-1. Rearranging gives (4).
+
+The coefficient two on the ambient defect cannot be replaced by a smaller
+absolute coefficient in this rank-one statement with only an O(1) constant:
+the 2m-by-2m square-zero space [[0,H],[0,0]], with H an m-by-m Hankel space,
+has rank-one spanning curve, psi=m, and all commutators zero. Thus
+N=2(N-psi) there. This explains why keeping the ambient defect is essential.
+
+EXTENSION 2: ARBITRARY EXTENSIONS OF RANK-ONE CURVE CONSTITUENTS.
+Suppose a square full-nc coefficient space admits a common invariant flag
+whose diagonal block curves all have generic rank one. The diagonal blocks
+may have arbitrary sizes N_1,...,N_s, and all coefficient variables may be
+correlated. The space need not be closed under products or Lie brackets.
+Then
+
+    N <= r+omega.                                            (5)
+
+Each diagonal coefficient space has full nc rank N_i, because a full blowup
+of a block upper-triangular square matrix has invertible diagonal blocks.
+Its projected curve spans it, so Theorem 1 gives diagonal commutator rank
+at least N_i-1. A generic single pair of original coefficients simultaneously
+attains all these diagonal lower bounds: each is a nonempty open condition
+on the same irreducible pair-parameter space. Block triangularity yields
+
+    omega >= sum_i(N_i-1)=N-s.
+
+The actual curve's rank is at least the sum of its diagonal curve ranks,
+so r>=s. Therefore N<=s+omega<=r+omega. Off-diagonal extensions need not
+split, and the argument does not assume coefficient independence.

@@ -1,0 +1,13 @@
+{
+  "a": 4,
+  "b": 2,
+  "area": 8,
+  "tau_upper": "63273705/8388608",
+  "tau_upper_float": 7.542813420295715,
+  "delta_limit": "5764801/16777216",
+  "required_c_lower": "11529602/12942057",
+  "required_c_lower_float": 0.890863175768736,
+  "source_types": 1079,
+  "target_types": 1096,
+  "seconds": 0.03110317299979215
+}

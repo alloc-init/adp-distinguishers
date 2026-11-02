@@ -12,5 +12,10 @@ new deductions in `research_log/` are identified separately.
 | `draisma_small_maximal_noninvertible_spaces_math0407240.pdf` | Draisma, *Small maximal spaces of non-invertible matrices*. [arXiv:math/0407240](https://arxiv.org/abs/math/0407240). | Irreducible Lie matrix spaces and conjugation invariance. |
 | `zhang_equality_cases_commutators_2609.27928.pdf` | Zhang, *Equality cases for matrix spaces with bounded-rank commutators*. [arXiv:2609.27928](https://arxiv.org/abs/2609.27928). | A recent classification used only for a separately labeled corollary, not as an input to the new algebra/Lie proofs. |
 
+| `king_1994_moduli_representations.pdf` | King, *Moduli of representations of finite dimensional algebras* (1994). [Hosted PDF](https://www.math.uni-bielefeld.de/~sek/sem/stability/king.pdf). | Quiver semistability and projective moduli used in the affine replacement. |
+| `milne_algebraic_groups_2017_notes.pdf` | Milne, *Algebraic Groups*. [Author notes](https://www.jmilne.org/math/CourseNotes/iAG200.pdf). | Borel fixed points, smooth orbits, and maximal tori. |
+| `quiver_moduli_projectivity_arbitrary_characteristic.pdf` | Belmans, Damiolini, Franzen, Hoskins, Makarova, and Tajakka, *Projectivity and effective global generation of determinantal line bundles on quiver moduli*. [Author PDF](https://www.math.ru.nl/~vhoskins/GMS_quivers.pdf). | Projectivity and adequate quotients in arbitrary characteristic; Theorem A / 6.2.1. |
+| `sam_weyman_2011_pieri_resolutions.pdf` | Sam and Weyman, *Pieri resolutions for classical groups*. [arXiv:0907.4505](https://arxiv.org/abs/0907.4505). | Actual Pieri multiplicity maps must be checked; common irreducibles alone do not prove rank. |
+
 Searchable PDF extractions are stored with the relevant research notes.
 Duplicate copies were removed after content checks.

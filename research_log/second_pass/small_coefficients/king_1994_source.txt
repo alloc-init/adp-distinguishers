@@ -1,0 +1,701 @@
+MODULI OF REPRESENTATIONS OF FINITE
+      DIMENSIONAL ALGEBRAS
+                                  By A. D. KING
+
+                               [Received 15 February 1993]
+
+1. Introduction
+ IN this paper, we present a framework for studying moduli spaces of finite
+dimensional representations of an arbitrary finite dimensional algebra A
+over an algebraically closed field k. (The abelian category of such
+representations is denoted by mod-A.) Our motivation is twofold. Firstly,
+such moduli spaces should play an important role in organising the
+representation theory of wild algebras. Secondly, such moduli spaces can
+be identified with moduli spaces of vector bundles on special projective
+varieties. This identification is somewhat hidden in earner work ([6], [7])
+but has become more explicit recently ([4], [12]). It can now be seen to
+arise from a 'tilting equivalence' between the derived category of mod-A
+and the derived category of coherent sheaves on the variety.
+   It is well-established that mod-A is equivalent to the category of
+representations of an arrow diagram, or 'quiver', Q by linear maps
+satisfying certain 'admissible' relations. Thus, the problem of classifying
+A -modules with a fixed class in the Grothendieck group K0(mod-A),
+represented by a 'dimension vector' a, is converted into one of classifying
+orbits for the action of a reductive algebraic group GL(a) on a subvariety
+VA(a) of the representation space 9t{Q, a) of the quiver.
+   Now, the moduli spaces provided by classical invariant theory
+([1], [18]) are not interesting in this context. This is because the classical
+theory only picks out the closed GL(a)-orbits in VA{a), which corres-
+pond to semisimple /4-modules, and the quiver Q is chosen so that there
+is only one semisimple A -module of each dimension vector. On the other
+hand, we can apply Mumford's geometric invariant theory, with the
+trivial linearisation twisted by a character x of GL(a), which restricts our
+attention to an open subset of VA(a), consisting of semistable representa-
+tions. Within this open set there are more closed orbits and the
+corresponding algebraic quotient is then a more interesting moduli space.
+In fact, this approach also has a classical flavour, since it involves the
+relative (or semi-) invariants of the GL(a) action.
+   The main purpose of this paper is to show that the notions of
+semistability and stability, that arise from the geometric invariant theory,
+coincide with more algebraic notions, expressed in the language of
+mod-A Indeed, the definition is formulated for an arbitrary abelian
+category as follows:
+Quart. J. Math. Oxford (2), 45 (1994), 515-530          © 1994 Oxford University Press
+516                              A. D. KING
+
+  DEFINITION 1.1. Let si be an abelian category and 9: KQ(sf)^*U an
+additive function on the Grothendieck group. (We shall call 9 a character
+of si.) An object M e si is called 0-semistable if 9{M) = 0 and every
+subobject M' g M satisfies 9{M') 3*0. Such an M is called 0-stable if the
+only subobjects M' with 9(M') = 0 are M and 0.
+
+   In the light of the relation to vector bundles, mentioned in the first
+paragraph, it is important to note that this definition has as another
+special case Mumford's definition of stability for vector bundles on a
+smooth projective curve [15] and its subsequent generalisation, as
+/t-stability, to other projective varieties [22].
+   The central result of the paper (Theorem 4.1 together with Proposi-
+tions 4.2 and 5.2) shows that, when 9 takes integer values, there is an
+associated character Xe for GL(a) such that the algebraic quotient of
+VA(a) by GL(a) with respect to the linearisation Xe, is a coarse moduli
+space for families of 0-semistable modules up to S-equivalence. The
+notion of S-equivalence was originally introduced by Seshadri [21] for
+vector bundles on curves. Two 0-semistable modules are S-equivalent if
+they have the same composition factors in the full abelian subcategory of
+0-semistable modules. The simple objects in this subcategory are the
+0-stable modules.
+   We denote the moduli space thus constructed by MA(a, 9) and show
+that it is a projective variety (Proposition 4.3), which may be a little
+surprising, since it is constructed as the quotient of an affine variety.
+General theory also implies that MA(a, 9) contains an open set MsA(a, 9)
+which is a coarse moduli space for families of 0-stable modules up to
+isomorphism. We show (Proposition 4.4) that if A is hereditary, then
+M.'A(a, 6) is nonempty for some 9 if and only if a is a 'Schur root' (as
+defined in [9]). We also give a criterion (Proposition 5.3) for the existence
+of a universal family over MA(a, 9). Finally, when it = C, we give a more
+analytic construction of MA(a, 9) as a 'symplectic quotient' (or Marsden-
+Weinstein reduction).
+   The paper is organised as follows. In Section 2, we present the main
+results from geometric invariant theory in a form tailored to the
+applications in the rest of the paper. In Section 3, we prove the central
+result for representations of quivers. This is the key case, since there is no
+interaction between the notions of stability and the relations which
+determine the ^4-modules. In Section 4, we explain how the results of
+Section 3 apply to an arbitrary algebra A and we prove some of the
+additional properties of the moduli space mentioned above. In Section 5,
+we discuss families of /1-modules and show that MA(a, 9) is a moduli
+space in the strict sense of the term. In Section 6, we describe the
+symplectic quotient construction of the moduli space.
+        REPRESENTATIONS OF FINITE DIMENSIONAL ALGEBRAS                    517
+
+  General references for the material discussed in the paper are [2] and
+[19] for the representation theory of algebras and quivers, [16] and [17]
+for geometric invariant theory and moduli spaces, and [13] for symplectic
+quotients. In addition, [14] contains much on the application of invariant
+theory to representation theory.
+
+2. A numerical criterion
+   In this section, we describe the version of Mumford's numerical
+criterion that applies when a reductive algebraic group G acts linearly on
+a finite dimensional vector space 9L The polarising line bundle L,
+required by geometric invariant theory, is necessarily trivial, but the lift
+of the G-action to L can be given by an arbitrary character x of G. To
+the best of our knowledge, an explicit description of this case (in
+particular the statements of Propositions 2.5 and 2.6, which we subse-
+quently need) does not appear in the literature and we feel that it merits
+a separate explanation.
+   We shall write the action of C on 3? on the left as C X 9?-+
+91: (g,x)^g • x. Given a character x- G—•&*, we lift the G-action to
+the trivial line bundle L as follows. On the total space of L~\ written
+explicitly as 9L X k, G acts by g • (x, z) = (g • x, 2~'(g)z). An invariant
+section of L" is then a function f(x)zn e k[& X k], where f(x) e k[M] is a
+relative invariant of weight x"- Recall that a function / e k[9i] is a
+relative invariant of weight x if f(S'x) = X(s)f(x)- (We shall write
+A:[9?]Cz for the space of such relatively invariant functions.)
+   In this case, Mumford's definitions of semistability and stability can be
+phrased as in Definition 2.1 below. We use the terms '^-semistable'/'^-
+stable' to mean semistable/stable with respect to the linearisation
+determined, as above, by the character X-
+   Warning. We wish to allow the representation to have a kernel A, so
+we adopt a variant of the definition of 'stable' which is a compromise
+between Mumford's original definition and the more commonly used one
+which Mumford called 'properly stable'.
+   DEFINITION 2.1. (i) A point x e 9? is ^-semutaWe if there is a relative
+invariant / e Jt[9?]c*" with n 3= 1, such that f(x) ^ 0.
+   (ii) A point x e 9i is x-stable if there is a relative invariant / e k[9t]Cx"
+with n s* 1, such that f(x) 7^0 and, further, dim G • x = dim G/A and the
+G-action on {x e 911 f(x) ¥= 0} is closed.
+   Hence, the corresponding algebraic quotient of 9L by G, which we shall
+denote by 91/1(G, x) can be described as
+
+                                         n»0
+518                             A. D. KING
+
+which is projective over the ordinary quotient 91//G = Spec (&[9£]c). In
+particular, if k[9t]c = k, then 9t//(G, *) is a projective variety.
+   The central point of geometric invariant theory, is that this quotient
+has a more geometric description, as the quotient of the open set 9t% of
+^-semistable points by the equivalence relation: x ~y if and only if the
+orbit closures G • x and G • y intersect (in 9t%). We shall call two
+semistable points or orbits identified by this relation 'GIT equivalent'.
+Since each orbit closure contains a unique closed orbit, the points of the
+quotient are in one-one correspondence with the closed orbits in 9t%. In
+particular, there is an open subset of the quotient corresponding to the
+^-stable orbits, all of which are closed.
+  There is also a more geometric characterisation of when points are
+semistable or stable, which uses the action of G lifted to 9L x k, i.e. the
+total space of L~\ as described above.
+
+  LEMMA 2.2. Lift x t&to     a point It ={x, z) e 91X k with z ¥>0. Then
+   (i) x is ^-semisfaWe if and only if the orbit closure G • X^9tX k is
+       disjoint from the zero-section 91 X {0}. In particular, it is necessary
+
+  (ii) x is %-stable if and only if G • £ is closed and the stabiliser of J?
+       contains A withfiniteindex.
+
+   Proof Use the fact that G is geometrically reductive, i.e. that disjoint
+closed G-sets in affine space can be distinguished by G-invariant
+functions.
+
+   Remark Z3. The GIT equivalence relation on 9t% can also be
+described by: x ~ y if and only if there are lifts X and p for which G • i
+and G • $ intersect (in 9? X it). In particular, the orbits G • x which are
+closed in 9i% are precisely those whose lifted orbits G • i are closed in
+9txk.
+   Using Lemma 2.2, we obtain a version of Hilbert's Lemma characteris-
+ing semistable and stable points by the behaviour of their lifts under the
+action of the one-parameter subgroups of G.
+
+  LEMMA 2.4. Let i    e Six k be a lift of x e 91, as above. Then
+   (i) x is x-semistable if and only if, for all one-parameter subgroups A of
+       G, lim A(r) • £ $ 91X {0}.
+          t—O
+  (ii) x is %-stable if and only if the only one-parameter subgroups A of G,
+       for which lim A(r) • f exists, are in A.
+
+  Proof. Use the 'fundamental theorem' ([10] Theorem 1.4) that any
+        REPRESENTATIONS OF FINITE DIMENSIONAL ALGEBRAS                  519
+
+closed G-set that meets the closure of a G-orbit contains a point in the
+closure of some one-parameter subgroup orbit.
+   This result can be reformulated in terms of the original G action on 9?
+by introducing the integral pairing between one-parameter subgroups A
+and characters x, defined by (x, A) = m when £(A(f)) = F. This yields
+'Mumford's Numerical Criterion'.
+                                                                        =
+  PROPOSITION 2.5. A point x e 91 is x-semistable if and only if x(&)
+                                                                    {1}
+and every one parameter subgroup A of G, for which lim \(t) • x exists,
+                                                          (-.0
+
+satisfies (x, A) == 0. Such a point is x~stQble if and only if the only
+one-parameter subgroups A of G, for which lim \(t) • x exists and
+(X, A) = 0, are in A.                              '-0
+   It is this criterion that we will use to identify stable and semistable
+representations of quivers. Note the similarity in form with Definition 1.1.
+It will also be useful to characterise the GIT equivalence relation on
+semistable points in terms of the original G-action on 9t and its one
+parameter subgroups.
+   PROPOSITION 2.6. (i) An orbit G • x is closed in 9E[ if and only if, for
+every one parameter subgroup A with (x, A) = 0, when the limit lim A(/) • x
+exists, it is in G • x.                                       '~*°
+   (ii) If x,y e. &%, then x ~y if and only if there are one parameter
+subgroups A,, A2 such that (x, A,) = (x, A2) = 0 and limA^f)-* and
+lim A2(/) • y are in the same closed G-orbit.            '~*°
+
+   Proof Use Remark 2.3 and the fundamental theorem used in Lemma
+2.4.
+
+3. Representations of quivers
+   We now use the results of the previous section to reinterpret
+^-semistability, ^-stability and GIT equivalence for representations of
+quivers in the language of the abelian category of such representations.
+We start by recalling some basics to fix notation.
+   A quiver Q is a diagram of arrows, specified combinatorially by two
+finite sets Qo (of 'vertices') and Q, (of 'arrows') with two
+maps h,t: Q]—>Q0 which indicate the vertices at the head and tail of
+each arrow. A representation of Q consists of a collection of )t-vector
+spaces Wu, for each v e Qo, together with it-linear maps <£„: W,a-* W^,
+for each a e Qx. The dimension vector a E Z°° of such a representation
+is given by av = dim* Wu. A map between representations (Wv, <pa) and
+i.Uv, 4>a) is given by linear maps/,: W,,-» Uv, for each v e Qo, such that
+fha^a - <f>afia,foreach a s Qt. Such a map is an isomorphism if and only
+520                             A. D. KING
+
+if each /„ is. The abelian category of representations of Q will be denoted
+by mod-kQ, since it is the same as the category of finite dimensional
+representations of the path algebra kQ.
+   Having chosen vector spaces Wv of dimension av, the isomorphism
+classes of representations of Q with dimension vector a are in natural
+one-one correspondence with the orbits in the representation space
+
+                          , a) = © Horn (Wu, W^).
+                                 asQ,
+
+
+of the symmetry group
+
+                          GL(a) = [I GL(WV)
+                                        VBQO
+
+
+acting by (g • <f>)a =gha<(>agj. Note that this contains the diagonal
+one-parameter subgroup A = {(rl,..., fl): t e k*} acting trivially.
+  We now wish to apply Propositions 2.5 and 2.6 to the action of GL{a)
+on 32(2, a). We first note that the characters of GL(a) are given by
+
+                          Xe(g) = El det (£„)*•
+
+for 9 e Z°°. Such a function 8 can also be interpreted as a homomorph-
+ism K0(mod-kQ)—>Z as follows. Let M = ((/„, i/O be a representation of
+(2, set 9(M) = 2 #„ dim £/„, and observe that this is additive on short
+exact sequences. The condition ^^(A) = {1} becomes £ 9vav = 0, i.e.
+8{M) = 0 if M has dimension vector a.                    "
+   We next observe that one-parameter subgroups of GL(a) correspond
+to nitrations. This requires a small modification of the argument in [14]
+Proposition 4.3. Let A: k* -^GL(a) be a one-parameter subgroup and,
+for each v e Qo, make the decomposition
+
+                              Wv = © W(:\
+                                    HI/
+
+
+
+where A(/) acts on the weight space Wlvn) as multiplication by t", and
+define the nitrations
+                            ll/(>n) _    /Th U/("l)
+
+
+
+
+Under the action of A the components of the arrow maps <f>imn): Wj"'—»
+Wffi are multiplied by tm~". Hence, lim X.(t)<f>a exists if and only if
+<f){amn) = 0, for all m<n. This in turn happens if and only if <f>a gives a
+map W£n)-+ Wfcn\ for all n, i.e. if and only if the subspaces W["l)
+        REPRESENTATIONS OF FINITE DIMENSIONAL ALGEBRAS                 521
+
+determine subrepresentations Mn of M, for all n. Thus a one-parameter
+subgroup A, for which lim \(t)<f>a exists, determines a filtration of M,
+                       (—0
+
+
+
+
+indexed by Z and such that Mn = M for n «0 and Mn = 0 for n »0.
+Furthermore, it is clear that every such 'Z-filtration' is associated to some
+(not necessarily unique) one-parameter subgroup A for which lim \(t)<f>a
+exists. This limit is then equal to                                 '—°
+
+
+
+i.e. it is the graded representation associated to the filtration. Observe
+also that the filtration determined by A is proper, i.e. some Mn is neither
+M nor 0, unless A is in A.
+   Finally, provided X 6vau = 0, the pairing (xe, A) has a simple expres-
+sion in terms of the filtration (Mn)neZ> namely
+
+                     (Xe, A) = 2    0v 2 n dim W™
+
+                             = 2    n6{MnlMn+x)
+                              nmZ
+
+
+
+
+Note that the last equality requires the fact that 6(Mn) = 0, for all but
+finitely many n.
+  PROPOSITION 3.1. A point in 9i{Q, a) corresponding to a representation
+M e mod-kQ is Xe-semistable (resp. £e-staWe) // and only if M is
+6-semistable (resp. 8-stable).
+   Proof. The 'if part is now immediate from Proposition 2.5. For the
+'only if part, observe that a subrepresentation M'^-M induces a
+Z-filtration with M, = M', for (any) one value of i, and Mn = M or 0,
+otherwise. The filtration is proper if and only if M' is proper. For a
+corresponding one-parameter subgroup A, we have (xg, A) = O(M').
+  Now for any map between 0-semistable representations, the kernel,
+image and cokernel of the map are all 0-semistable and hence the
+0-semistable representations from an abelian subcategory of mod-kQ.
+furthermore, the simple objects in this subcategory are precisely the
+0-stable representations. Since this category is noetherian and artinian,
+522                             A. D. KING
+
+the Jordan-Holder theorem holds ([21] Theorem 2.1) and so we call two
+0-semistable representations 'S-equivalent' if they have the same com-
+position factors in the category of 0-semistable representations. We can
+thus use Proposition 2.6 to show that two 0-semistable representations
+are S-equivalent if and only if the corresponding points in 9L(Q, a) are
+GIT equivalent.
+  PROPOSITION 3.2. (i) A 6-semistable representation M corresponds to a
+GL(a)-orbit which is closed in 9^{Q, a), if and only if M is a direct sum
+of 6-stable modules.
+  (ii) Two 8-semistable representations correspond to GIT equivalent
+GL(a)-orbits if and only if they have filiations with 6-stable quotients and
+the same associated graded representation.
+   Proof. First observe that, if M is 0-semistable, then a Z-filtration {A/,}
+corresponds to a one-parameter subgroup A with (xe, A) = 0 if and only if
+each Mi is 0-semistable. Now recall the earlier observation that taking the
+limit under a one-parameter subgroup corresponds to taking the as-
+sociated gTaded representation of a filtration. Thus Proposition 2.6(i)
+becomes: M is isomorphic to the associated graded of any filtration, in
+particular a maximal filtration in which all the quotients are 0-stable.
+Proposition 2.6(ii) immediately gives part (ii) above.
+
+
+4. Representations of algebras
+   In this section, we adapt the results just proved for quivers to prove our
+main theorem for an arbitrary finite dimensional algebra A. We first
+explain the various correspondences mentioned in the statement of the
+theorem.
+   Given any finite dimensional algebra A, the subcategory ^ £ m o d - / l
+of projective i4-modules is generated by a quiver Q, subject to certain
+linear relations amongst its 'paths', i.e. formal composites of arrows. The
+vertices of Q are in one-one correspondence with the isomorphism classes
+of indecomposable projective modules. Given any M e mod-.4, the
+functor Horn,, ( - , M) restricted to 9A determines and is determined by a
+representation of Q. The module M can be recovered from this restricted
+functor, because A e <3>A, while Horn,, (A, M) = M with the natural action
+of End,, (A) = A. In this way, mod-,4 can be realised as an abelian
+subcategory of mod-A:Q. The vertices of Q are also in one-one correspon-
+dence with the isomorphism classes of simple /t-modules and thus, since
+the Jordan-H51der theorem holds in mod-A, the Grothendieck group
+K0(mod-A) is naturally the free abelian group generated by Qo. Hence an
+integer-valued character 6 of mod-A is just an element of Z°°, which
+determines a character of GL(a), as described in Section 3.
+        REPRESENTATIONS OF FINITE DIMENSIONAL ALGEBRAS                 523
+
+  THEOREM 4.1. Let A be a finite dimensional algebra over an algebrai-
+cally closed field k and let Q be the associated quiver. Let M be a finite
+dimensional A-module, a its dimension vector and x e 9i(Q, a) a point of
+the representation space that corresponds to M. Let 9: K0(mod-A) —»Z be
+a character o/mod-y4 and Xe- GL(a)—*k* the corresponding character of
+GL(a).
+  Then x is a Xo-semistable (resp. Xe-stable) point for the action ofGL(a)
+on 9l(Q, a), if and only if M is a 9-semistable (resp. 6-stable) module.
+   Proof. We first note that mod-y4, as a subcategory of mod-kQ, is
+closed under taking arbitrary subobjects. Furthermore, a character 9 of
+mod-A, being just an element of Z°°, extends to a character of mod-kQ,
+which we shall also denote by 9. It is then clear that an ,4-module M is
+0-semistable (resp. 0-stable) as an element of mod-A if and only if the
+corresponding representation of Q is 0-semistable (resp. 0-stable) as an
+element of mod-kQ. But, by Proposition 3.1, this is in turn the case if and
+only if the corresponding point x e 9i(Q, a) is ^e-semistable (resp.
+^-stable).
+   We further observe that 0-semistable modules in mod-/! are S-
+equivalent in mod-A if and only if they are S-equivalent in mod-kQ. Then
+Proposition 3.2 becomes
+  PROPOSITION 4.2. Let x,y be Xe semistable points of   9i(Q,a)
+corresponding to 9-semistable A-modules M, N. Then M and N are
+S-equivalent if and only if x and y are GIT equivalent.
+   The representations in 9i(Q, a) which are associated to A -modules
+form a closed GL(a)-invariant subvariety VA(a) and thus the quotient
+VA(a)H(GL(a), Xe) is a quasi-projective variety whose points are in
+natural one-one correspondence with the S-equivalence classes of 9-
+semistable /4-modules. We shall denote this variety by MA(a, 9) and refer
+to it as the 'moduli space of 0-semistable A -modules of dimension a'.
+The justification for using the term 'moduli space' will be given in the
+next section.
+
+  PROPOSITION 4.3. The space MA(a, 9) is a projective variety.
+
+   Proof. As observed near the beginning of Section 2,
+VA(a)H(GL(a),Xe) will be projective over the ordinary quotient
+VA(a)HGL(a). But the points of VA(a)//GL(a) correspond to GL(a)
+orbits which are closed in VA(a), which in turn correspond to semisimple
+/4-modules. The quiver Q is chosen so that there is a unique semi-simple
+/4-module with dimension vector a. Hence VA(a)//GL(a) consists of a
+single point and thus VA(a)//(GL(a), Xe) is projective.
+524                              A. D. KING
+
+   In addition, standard geometric invariant theory implies that MA(a, 6)
+contains an open set MA(a, 6), whose points correspond to isomorphism
+classes of 0-stable /4-modules. All other properties of MA(a, 6), e.g.
+normality, irreducibility, even nonemptiness, will depend on the pro-
+perties of the affine variety VA(a) and thus on A. The most special case is
+when A is a hereditary algebra, i.e. when all the representations of Q
+correspond to /^-modules. In this case, we can say that JiA(a, 6) is
+irreducible and normal and that MfA(a, 6) is smooth. We can also give a
+precise criterion for when M'A(a, 9) is non-empty.
+  PROPOSITION 4.4. / / A is a finite dimensional hereditary algebra, then
+there is some 6 for which MsA{a, 6) is nonempty if and only if a is a Schur
+root.
+   Proof. We need to know when 9l(Q, a) has a ^-stable point for some
+6. For this, it is clearly necessary for some (and hence the generic) point
+to have a zero-dimensional stabiliser in the group GL(a)/A. (This
+actually means that the stabiliser is trivial because it is always connected.)
+Now, it turns out that, by a result of Van den Bergh ([3] Proposition 6),
+this condition is also sufficient. The result states that, if there is a point
+with zero-dimensional stabiliser, then there is an invariant affine open set
+in which the generic orbit is closed. This open set will be defined by the
+non-vanishing of a relative invariant function of some weight Xe and so
+the generic point will be ^-stable.
+   A point has trivial stabiliser if and only if the endomorphism algebra of
+the corresponding module is just k. Such a module is called Schurian and
+a dimension vector, for which some (and hence the generic) module is
+Schurian, is called a Schur root [9].
+   Remark 4.5. The determination of the Schur roots was a problem
+posed by Kac and solved recently by Schofield [20]. The solution is based
+on giving a procedure for calculating the 'generic subvectors' of a, i.e.
+those dimension vectors /3 such that (i) every representation of dimension
+a has a subrepresentation of dimension /3 and (ii) the generic representa-
+tion of dimension a has subrepresentations of no other dimension
+vectors. One could, in principle, apply Proposition 4.4 in reverse to
+determine the Schur roots. However, Schofield actually proves something
+rather stronger ([20] Theorem 6.1), namely that a is a Schur root if and
+only if the generic representation of dimension a is 6o-stable, i.e.
+G a (/3)>0 for all generic subvectors /9. Here 6 Q is a 'canonical character'
+associated to a, given by Qa(fi) = e(0, a) - e(a, fi), where e is the Euler
+inner product
+         REPRESENTATIONS OF FINITE DIMENSIONAL ALGEBRAS                   525
+
+which is the natural bilinear form on K0(mod-A) induced by
+              e(M, N) = dim Horn (M, N) - dim Ext1 (M, N).
+(Note: A is hereditary so the higher Ext's vanish.)
+   Remark 4.6. The notions of generic representation and generic subvec-
+tor, described in the previous remark, are very useful. They also allow us
+to calculate when MA(a, 8) is non-empty and show that, when it is, the
+generic representations form a dense open subset. Hence, the birational
+equivalence class of MA(a, 8) is independent of 8. The birational
+transformations which occur as 8 varies have been studied in more
+general contexts in [5] and [8].
+
+
+5. Families of A-modules and representations of Q
+   To justify using the term 'moduli space' to describe MA{a, 8) we must
+show that it has a suitable universal property with respect to families of
+A -modules. The appropriate notion of family is as follows.
+   DEFINITION. 5.1. A family of /1-modules over a connected variety (or
+more generally scheme) B is a locally-free sheaf & over B together with a
+/:-algebra homomorphism A —» End (9^. On the other hand, a family of
+representations of Q is simply a representation of Q in the category of
+locally free sheaves over B, i.e. a locally free sheaf Wv, for each v e Qo,
+together with the appropriate sheaf maps, for each arrow.
+  The association between yl-modules and representations of Q extends
+naturally to families. In particular, all the /1-modules in a family, i.e. all
+the fibres &x, have the same dimension vector, given by the ranks of the
+locally free sheaves °WV.
+  PROPOSITION 5.2. MA(a, 8) is a coarse moduli space for families of
+8-semistable modules of dimension vector a, up to S-equivalence.
+   Proof. If all the modules in a family SF are 0-semistable, then there is a
+uniquely defined set-theoretic map B —* MA(a, 8), taking a point x to the
+point representing the S-equivalence class of the fibre 9X. The content of
+the proposition is that this map is algebraic. If we associate to & the
+corresponding family of representations of Q, then, about any point
+x e B, there is an affine open neighbourhood U on which each locally
+free sheaf °WU is (algebraically) trivial. Choosing particular trivialisations,
+we thus obtain an algebraic map £/—•£%£((?, a) whose image is in VA(a).
+Composing this map with the quotient map, gives the map B-^M.A(a, 8)
+described above. This map is thus algebraic on U and the sets U cover B.
+526                                 A. D. KING
+
+   The second question to ask is whether the moduli space itself carries a
+universal family, i.e. whether it is a 'fine' moduli space. One would expect
+obstructions to the existence of such a family to arise from semistable
+points and from the fact that GL(a) always acts with a kernel A. If we
+ignore the semistable points, then we can get around the second problem
+in some cases.
+ PROPOSITION 5.3. When a is an indivisible vector, MA(a, 8) is a fine
+moduli space for families of 9-stable A-modules.
+   Proof. There is a tautological family of representations of Q over
+    ?, a) given by the trivial sheaves with fibre Wv. Each total space
+     , a) X Wu carries an action of GL(a) in which A acts with weight 1
+along the fibre, i.e. the Wv factor. In the open set &?d(Q, a) of 0-stable
+representations, the stabiliser of each orbit is just A. Hence, to make the
+tautological family descend to the geometric quotient 9f£Q, a)/GL(a),
+we need to multiply the GL(a)-action on 9i{Q, a) X Wv by a homo-
+morphism GL(a)-*A (note that A is in the centre of GL{a)) so that A
+now acts trivially along the fibre. Choosing such a homomorphism
+amounts to choosing a character which has weight - 1 when restricted to
+A. Such a character is determined by i/> e Z°° such that 2 <Pvav= - 1
+                                                                   us Co
+and for such a ^ to exist it is necessary and sufficient for a to be
+indivisible, i.e. not a non-trivial multiple of another integer vector. The
+universal representation of Q thus constructed restricts to the subvariety
+M'A(a, 9) of 9?d(Q, a)/GL(a) and induces the required universal family
+of /4-modules.
+   Remark 5.4. If a is indivisible then for a set of values of 9 e ROu which
+is open (and dense in the set of values for which M.'A(a, 9) is nonempty)
+there will be no strictly semistable points. For such values of 9, we see
+that MA(a, 6) = MA(a, 9) and hence is a projective variety. When A is
+hereditary then it is also smooth. It is then natural to ask how much of
+the cohomology of this smooth projective variety comes from the Chern
+classes of (the summands of) the universal bundle—and natural to
+conjecture that the cohomology ring is generated by these Chern classes.*
+
+
+6. The symplectic quotient construction of the moduli space
+  In this section, the base field k = C. We give an analytic criterion for
+determining which representations of a quiver Q are direct sums of
+0-stable representations, i.e., by Proposition 3.2(i), correspond to closed
+* This conjecture has been proved by the author and C Walter in "On Chow Rings of Fine
+Moduli Spaces of Modules".
+         REPRESENTATIONS OF FINITE DIMENSIONAL ALGEBRAS                  527
+
+GL(a) orbits in 9£%{Q, a). This enables us to give an alternative
+construction of the moduli space MA{a, 6) as a 'symplectic quotient'.
+   We present the initial result in the more general context of Section 2
+and as such it generalises a celebrated result of Kempf & Ness [11], which
+is the special case * = 0. Thus, let 92, G and x be as in Section 2. Let K be
+a maximal compact subgroup of G (since G is reductive, it is isomorphic
+to the complexification of K), let f be the Lie algebra of K and let ( , ) be
+a Hermitian inner product on 92, preserved by K. Let \L: 92—>(if)*,
+where * denotes the real linear dual, be the 'moment map' for the action
+of K, given by p-x{A) = {Ax, x) for A e it, and let d% be the restriction to
+it of the derivative of x a t the identity in G (which takes real values as
+required).
+  THEOREM 6.1. The set /t~'(d^) meets each G-orbit, which is closed in
+9£Jf, in precisely one K-orbit and meets no other G-orbit.
+                                         x
+  COROLLARY 6.2. The natural map yL~ {dx)lK-+ 92//(G, x) is a bijection.
+  Proof of Theorem. We introduce the function N: 92 X C-» [0, °°),
+denned by
+                             N{x, z) = \z\e&*
+where ||JC|| is the norm coming from the chosen inner product. (The
+function N can be thought of as a norm on the line bundle L~' and, as
+such, it is the 'Kahler potential' for the metric on 92.)
+  Let i = {x, z), for some z ¥=• 0, and define, for A e it,
+
+
+
+
+                                    1-0
+
+    Clearly, mx - 0 if and only if N restricted to G • X has a critical point at
+jf. The action of K on S x C preserves N, so N induces a function on
+G -X/K. The formula for mx2) shows that this function is strictly convex
+(except in directions along the fibres {x} X C, where it is linear). Hence,
+any critical point must be a minimum and there can be at most one
+critical point. Thus, to prove the theorem, it suffices to show that N is
+minimised on an orbit G • £ if and only if that orbit is closed, which, by
+Remark 2.3, is equivalent to the orbit G • x being closed in @t%. This we
+do in the next two lemmas.
+   LEMMA 6.3. Let V be any closed subvariety o/ S x C disjoint from
+92 X {0}. Then the function N restricted to V is proper {and thus achieves its
+infimum).
+  Proof. Since V and 92 X {0} are closed and disjoint, there is a
+528                                                   A. D. KING
+
+polynomial which takes the value 1 on V and vanishes on 9? X {0}, i.e. V is
+contained in a hypersurface zP\(x) + • • • + z"Pn(x) = 1, where P, e k[9t\
+Now, N is proper if #"'([0, B]) is compact for all B, i.e. when
+N(x, z)^B and (x, z) e V, then |z|s£/J, and ||JC|| «/? 2 , for some /?,, fl2
+depending only on B and V. We can clearly take R]= B, so it remains to
+bound ||JC||. But, if \z\<Be~&*, then
+      | z P , ( j t ) + • • • + Z " / » , ( J C ) | « B \ P , { x ) \ e - * * + --- + B " \ P t t ( x ) \   e ~ " ^ .
+
+We can certainly choose R2, depending only on B and {P,}, so that, if
+Hxll > R2, then \P,(x)\ <-B-'eir2u* for i = 1,.. ., n. But we would then
+                           n
+have Iz/^Oc) + • • • + z"Pn(x)\ < 1 and so (x, z) £ V.
+  LEMMA 6.4. Let O be a G-orbit in 9t X C disjoint from 5?X {0}. // f/je
+restriction of N to O achieves its infimum, then O is closed.
+  Proof. Suppose that the infimum is achieved at a point (x, z). If the
+orbit is not closed, then we can find a one-parameter subgroup A such
+that lim A(f) • (x, z) exists but is not in O, i.e. if we make the
+decomposition x = 2 xn so that A(/) • x = X t"xn, then xn = 0 for all
+                                  neZ                                        neZ
+n < 0, xn T^ 0 for some n > 0 and (£, A) =s 0. By conjugating A if necessary,
+we may also assume that this decomposition of x is orthogonal. But then
+                          N(X(t) • (x, z)) = \z\e*"* |r|-<*. A^K^wv.f
+and this will clearly decrease as f-»0, contradicting the assumption that
+the infimum of N was achieved at (x, z). Thus the orbit O must have been
+closed.
+   This completes the proof of Theorem 6.1.
+   We now apply Theorem 6.1 when 9? = 9?(Q, a), G = GL(a) and
+X = Xe- In order to define an inner product on 0?((2, o), we choose one
+on each vector space Wv and then use the standard operator inner
+product induced on each summand Hom(W,a,Wha), i.e. (<f>ay<pa) =
+tr (<f>aip*), where * now denotes the adjoint map. The maximal compact
+subgroup K of GL(a) which preserves this inner product is U(a) =
+Y\U(WV), so if is ©„ Herm (W,,), where Herm(W;,) is the space of
+v
+hermitian endomorphisms of Wv. The action of A e if on <f> e &l(Q, a) is
+(A<f>)a = Ata<f>a - fyaAha and hence the moment map is given by
+         REPRESENTATIONS OF FINITE DIMENSIONAL ALGEBRAS                            529
+
+On the other hand
+
+                            dXe(A)= 2 ft.tr (A,)
+
+                                     = 2 tr(Avdvl)
+                                        vaQ0
+
+
+Thus, the equation /i(<£) = dxe becomes
+
+                2    4>a*S - 2 ttta =            ft,l   for all v 6 Go              (M)
+
+  Combining Theorem 6.1 and Proposition 3.2(i), we obtain.
+  PROPOSITION 6.5. A representation d> e 9l(Q, a) is a direct sum of
+d-stable representations if and only if it satisfies (M) for some choice of
+inner products on Wv. This choice is unique up to an automorphism of the
+representation, i.e. up to a scale factor in each 6-stable summand.
+  Corollary 6.2 translates into the fact that the moduli space MA{a, 6)
+can be constructed by taking the solution space of (M) inside the variety
+VA(a) £ 9l(Q, a) and dividing by U(a). Notice that, by taking the trace
+of each equation in (A/) and summing over all v e Qo, we recover the
+condition 2 6vau = 0.
+           V
+
+
+
+
+A cknowledgements
+   This work was supported by a Senior Research Assistantship funded by
+the S.E.R.C. It has also benefitted considerably from visits to T.I.F.R. in
+Bombay, S.P.I.C. in Madras and the Mathematical Institute in Basel. I
+am very grateful to each institution for its hospitality and a stimulating
+mathematical environment. In addition, I would like to thank Peter
+Newstead for discussions about Section 2 and for pointing out the
+reference [3] in Proposition 4.4.
+
+                                   REFERENCES
+
+1. M. Artin, 'On Azumaya algebras and finite dimensional representations of rings', J.
+   Algebra 11 (1969), 532-563.
+2. D. J. Benson, Representations and Cohomology I, Camb. Stud, in Adv. Math., vol. 30,
+   C.U.P., 1991.
+3. C. Bessenrodt & L, Le Bruyn, 'Stable rationality of certain PGLn-quotients', Invent.
+   Math 104(1991), 179-199.
+4. A. I. Bondal, Helices, representations of quivers and Koszul algebras, Helices and
+   Vector Bundles (A. N. Rudakov, ed.), L.M.S. Lecture Notes 148, C.U.P., 1990, pp.
+   75-95.
+530                                    A. D. KING
+
+ 5. M. Brion and C. Procesi, 'Action d'un tore dans une varied projective', BirkhSuser,
+    Prog, in Math. 92 (1990), 509-539.
+ 6. J.-M. Drezet and J. Le Potier, 'Fibres stables et fibres exceptionnels sur P 2 ', Ann. Sci.
+    Ec. Norm. Sup. 18 (1985), 193-244.
+ 7. K. Hulek, 'On the classification of stable rank-r vector bundles over the projective
+    plane', Birkhauser, Prog, in Math. 7 (1980), 113-144.
+ 8. V. Guillemin & S. Sternberg, 'Birational equivalence in symplectic geometry', Invent.
+    Math. 106 (1989), 485-522.
+ 9. V. Kac, 'Infinite root systems, representations of graphs and invariant theory', Invent.
+    Math. 56 (1980), 57-92.
+10. G. Kempf, 'Instability in invariant theory', Ann. Math. 108 (197K). 299-316.
+11. G. Kempf & L. Ness, On the lengths of vectors in representation spaces. Springer L.N.M.
+    732 (1982), 233-243.
+12. A. D. King, 'Tilting bundles on some rational surfaces', preprint.
+13. F. C. Kirwan, Cohomology of Quotients in Symplectic and Algebraic Geometry,
+    Princeton U.P., 1984.
+14. H. Kraft, Geometric methods in representation theory, Representations of Algebras (M.
+    Auslander and E. Luis, eds.), L.N.M. 944, 1980, pp. 180-258.
+15. D. Mumford, Projective invariants of projective structures and applications, Proc.
+    I.C.M., Stockholm (1962), 526-530.
+16. D. Mumford & J. Fogarty, Geometric Invariant Theory, 2nd ed., Springer-Verlag, 1982.
+17. P. E. Newstead, Introduction to Moduli Problems and Orbit Spaces, T.I.F.R. Lecture
+    Notes, Springer-Verlag, 1978.
+18. C Procesi, 'Finite dimensional representations of algebras', Israel J. Math. 19 (1974),
+    169-182.
+19. C. M. Ringel, Tame Algebras and Integral Quadratic Forms, L.N.M. 1099, Springer-
+    Verlag, 1984.
+20. A. Schofield, 'General representations of quivers', Proc. Lond. Math. Soc. 65 (1992),
+    46-64.
+21. C. S. Seshadri, 'Space of unitary vector bundles on a compact Riemann surface', Ann.
+    Math. 85 (1967), 303-336.
+22. F. Takemoto, 'Stable vector bundles on an algebraic surface', Nagoya Math. J. 47
+    (1972), 29-48.
+
+Department of Pure Maths,
+University of Liverpool, P.O. Box 147,
+Liverpool, L69 3BX, U.K.
+

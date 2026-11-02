@@ -1,0 +1,1061 @@
+ON NON-COMMUTATIVE RANK AND TENSOR RANK
+
+arXiv:1606.06701v1 [math.RA] 21 Jun 2016
+
+HARM DERKSEN AND VISU MAKAM
+Abstract. We study the relationship between the commutative and the non-commutative
+rank of a linear matrix. We give examples that show that the ratio of the two ranks comes
+arbitrarily close to 2. Such examples can be used for giving lower bounds for the border
+rank of a given tensor. Landsberg used such techniques to give nontrivial equations for the
+tensors of border rank at most 2m − 3 in K m ⊗ K m ⊗ K m if m is even. He also gave such
+equations for tensors of border rank at most 2m − 5 in K m ⊗ K m ⊗ K m if m is odd. Using
+concavity of tensor blow-ups we show non-trivial equations for tensors of border rank 2m− 4
+in K m ⊗ K m ⊗ K m for odd m for any field K of characteristic 0. We also give another proof
+of the regularity lemma by Ivanyos, Qiao and Subrahmanyam.
+
+1. Introduction
+1.1. Linear matrices. We fix an infinite field K. A linear matrix (or matrix pencil) A over
+K is a matrix whose coefficients are linear expressions in variables t1 , t2 , . . . , tm . The commutative rank crk(A) is defined as the rank over the commutative function field K(t1 , t2 , . . . , tm ).
+On the other hand, one can take t1 , t2 , . . . , tm to be independent non-commuting variables
+and compute the rank over the free skew field K <( t1 , t2 , . . . , tm )> . This is called the noncommutative rank, and is denoted ncrk(A). See [11] for details.
+Over a skew field, the rank of a matrix is defined as the (left) row rank, which is equal
+to the (right) column rank. In particular, adding left multiplied rows to other rows and
+right multiplied columns to other columns does not affect the rank. Note also that a square
+matrix is invertible over a skew field if and only if it is of full rank. We refer to [12, 15] for
+several equivalent definitions of non-commutative rank.
+The following well-known example shows that the commutative and non-commutative
+rank of a linear matrix may differ.
+Example 1.1. This example is based on skew symmetric matrices. Let
+
+
+0
+1 t1
+A =  −1 0 t2  .
+−t1 −t2 0
+
+It is easy to see that crk(A) = 2. However, over the free skew field K <( t1 , t2 )> , we can do
+row and column transformations to transform A to
+
+
+0 1
+0
+−1 0
+0 ,
+0 0 [t2 , t1 ]
+
+which is clearly of full rank since [t2 , t1 ] = t2 t1 −t1 t2 is non-zero over the skew field K <( t1 , t2 )> .
+
+The first author was supported by NSF grant DMS-1302032 and the second author was supported by
+NSF grant DMS-1361789.
+1
+
+Example 1.2. In [9], several low rank examples can be found. For example, they show that
+
+
+
+
+−b −d 0
+0
+c
+d
+0
+0
+0
+0
+0 −c −d
+0
+c
+d
+
+
+
+
+−a 0 −b 0  and −d 0
+b
+0 
+c
+a
+0
+b
+0 −a 0 −b
+are linear matrices that have commutative rank 3, and non-commutative rank 4. Here
+a, b, c, d are variables.
+
+There are very few examples known where there is a discrepancy between commutative
+and non-commutative rank. One well known family is based on skew symmetric matrices for
+odd m (see Example 1.1). In [7, Section 4], a more interesting family is given based on the
+Cayley-Hamilton theorem.
+1.2. Linear subspaces of matrices. Linear matrices can also be studied from the point of
+view of linear subspaces and their tensor blow-ups. We denote by Matp,q the space of p × q
+matrices over the field K.
+Definition 1.3. We define the rank of a linear subspace X ⊆ Matp,q to be the maximal
+rank among its members, and denote it by rk(X ).
+The set of matrices in X having this maximal rank is Zariski open. Since the underlying
+field K is infinite, we can relate the commutative rank of a linear matrix to the rank of a
+linear subspace (see [11, Lemma 3.1]) as follows:
+Lemma 1.4 ([11]). Let A = X0 + t1 X1 + t2 X2 + · · · + tm Xm be a linear matrix and let
+X = span(X0 , X1 , X2 , . . . , Xm ). Then
+crk(A) = rk(X ).
+
+It turns out that non-commutative rank can be understood from the perspective of linear
+subspaces. In order to do this, we require the notion of tensor blow-ups for linear subspaces.
+Definition 1.5. Let X be a linear subspace of Matk,n . We define its (p, q) tensor blow-up
+X {p,q} to be
+nX
+o
+X ⊗ Matp,q =
+Xi ⊗ Ti Xi ∈ X , Ti ∈ Matp,q
+i
+
+viewed as a linear subspace of Matkp,nq . We will write X {d} = X {d,d} .
+
+Given X ∈ X having rank r = rk(X ), observe that X ⊗ I ∈ X {d} has rank rd. Hence
+rk(X {d} ) is at least d · rk(X ).
+
+Example 1.6. Let X denote the linear subspace of skew symmetric 3 × 3 matrices. The
+rank of
+is 2. Let
+ thissubspace 
+ X1 , X2 ,X3 be any basis of X . Domokos showed in [8] that
+1 0
+0 1
+0 0
+X1 ⊗
++ X2 ⊗
++ X3 ⊗
+∈ X {2} has full rank 6, which is larger than
+0 0
+1 0
+0 1
+2 · 2 = 4.
+
+The above example shows rk(X {d} ) could be larger than d · rk(X ). However, Ivanyos,
+Qiao and Subrahmanyam showed that there is a very strong restriction on the possible
+ranks of tensor blow-ups. They proved the following regularity lemma ([15, Lemma 11 and
+Remark 10]).
+2
+
+Proposition 1.7 ([15], Regularity Lemma). If X is a linear subspace of matrices, then
+rk(X {d} ) is a multiple of d.
+In [15], this is proved by giving an algorithm that takes a matrix of rank ≥ rd + 1 in X {d}
+and produces another matrix in X {d} of rank ≥ (r + 1)d. Analyzing their algorithm (see
+[15, 16]), they show that it runs in polynomial time. We give another proof of the regularity
+lemma using Amitsur’s universal division algebras. While our proof is less constructive than
+the original proof, it is conceptually more satisfying.
+The following characterization of non-commutative rank in terms of ranks of tensor blowups appears in [15].
+Lemma 1.8 ([15]). Let A = X0 + t1 X1 + t2 X2 + · · · + tm Xm be a linear matrix and let
+X = span(X0 , X1 , X2 , . . . , Xm ). Then:
+rk(X {d} )
+rk(X {d} )
+= lim
+.
+d
+d→∞
+d
+d
+We observe that we can define non-commutative ranks for linear subspaces of matrices,
+and do so.
+ncrk(A) = max
+
+Definition 1.9. For a linear subspace of matrices X , define
+
+rk(X {d} )
+rk(X {d} )
+= lim
+.
+d→∞
+d
+d
+rk(X {d} )
+rk(X {d} )
+and lim
+follows from the following partial inThe existence of max
+d→∞
+d
+d
+d
+creasing property of ranks of blow-ups (see [15, Corollary 12]), along with the aforementioned
+regularity lemma.
+ncrk(X ) = max
+
+Lemma 1.10 ([15]). Let X be a linear subspace of matrices, Then for d ≥ n,
+weakly increasing.
+
+rk(X {d} )
+is
+d
+
+Observe that ncrk(X ) ≥ rk(X ), since rk(X {d} ) is at least d · rk(X ). On the other hand, it
+is shown in [11] that ncrk(X ) ≤ 2 rk(X ). In fact, modifying their argument, one can show
+that the ratio must be < 2.
+Proposition 1.11. For any linear subspace X , we have ncrk(X ) < 2 rk(X ).
+
+The authors of [15] comment that the statement of Lemma 1.10 is perhaps true for d < n
+as well, but are unable to prove it. Making use of the proposition above, we are able to
+show:
+rk(X {d} )
+Proposition 1.12. Let X be a linear subspace of matrices, Then for d ≥ n2 − 1,
+d
+is weakly increasing.
+
+We also show that the increasing property need not hold for small values of d. We combine
+a construction of Bergman in [4] of a rational identity satisfied by 3 × 3 matrices but not by
+2×2 matrices, with a construction of Hrubeš and Wigderson in [14] to give a counterexample.
+Proposition 1.13. There exists a linear subspace X such that
+rk(X {2} )
+rk(X {3} )
+>
+.
+2
+3
+3
+
+In fact, using an existential result in [4], we can show:
+Theorem 1.14. For any n, m ∈ Z>0 such that n ∤ m, there is a linear subspace X such that
+
+rk(X {n} )
+rk(X {m} )
+>
+.
+n
+m
+1.3. Ratio of non-commutative rank to commutative rank. We have seen in Proposition 1.11 that the ratio of non-commutative rank to commutative rank is bounded by 2.
+In [11], Fortin and Reutanauer comment that the bound of 2 is perhaps not sharp, and
+suggest that 3/2 might be the right bound based on the examples available. In this paper,
+we give a family of examples for which the ratio comes arbitrarily close to 2, thus showing
+that the sharpest possible bound is actually 2! We have seen above that linear matrices can
+be studied through the linear subspaces of matrices they define, and we give our examples
+in the language of linear subspaces of matrices.
+V
+V
+Given an element in v ∈ K n , we can define a map Lv : i K n → i+1 K n given by
+V
+V
+x 7→ v ∧ x. This gives a linear map L : K n → Hom( i K n , i+1 K n ). The image is a linear
+subspace.
+V
+V
+Theorem 1.15. Let X (p, 2p+1) denote the image of L : K 2p+1 → Hom( p K 2p+1 , p+1 K 2p+1 ).
+We have
+ncrk(X (p, 2p + 1))
+2p + 1
+=
+.
+rk(X (p, 2p + 1))
+p+1
+The linear subspaces in the theorem above provide a family of examples for which the
+ratio approaches 2. In fact, these linear subspaces give rise to more examples which have a
+discrepancy between the commutative and non-commutative rank.
+V
+V
+Corollary 1.16. Let X (i, n) denote the image of the linear map L : K n → ( i K n , i+1 K n ).
+Then
+(1) ncrk(X (i, n)) is full;
+(2) If i 6= 0, n − 1, then rk(X (i, n)) is not full.
+1.4. Applications to tensor rank. Let char K = 0. A simple dimension counting argument shows that there is an open dense subset containing tensors of border rank ≥
+n3 /(3n − 2). However, the polynomial equations that are satisfied by tensors of border
+rank ≤ m get very complicated as m becomes large. In [21], Landsberg gives non-trivial
+equations for tensors in K m ⊗ K m ⊗ K m of border rank 2m − 3 when m is even, and 2m − 5
+when m is odd.
+We show that Landsberg’s methods are essentially an investigation of ranks of tensor blowups for the linear subspaces in Theorem 1.15. In [7], we showed a concavity property for
+the ranks of tensor blow-ups. For odd m, using the concavity property, we give non-trivial
+equations for tensors of border rank 2m − 4 in K m ⊗ K m ⊗ K m (see Theorem 6.1). We
+use our equations to prove that certain explicit tensors have border rank ≥ 2m − 3 (see
+Proposition 6.3).
+2. Tensor blow-ups and Universal division algebras
+2.1. Tensor blow-ups. Let A = X0 + t1 X1 + t2 X2 + · · · + tm Xm be an p × q linear matrix.
+The (i, j)th entry of A is a linear function in the indeterminates tk ’s with coefficients in K.
+4
+
+In fact if ck ∈ K is the (i, j)th entry of Xk , then the (i, j)th entry of A is given by Ai,j =
+c0 +c1 t1 +· · ·+cm tm . Suppose S1 , . . . , Sm are d×d matrices, then X0 ⊗I+X1 ⊗S1 +· · ·+Xm ⊗Sm
+is a p × q block matrix and the size of each block is d × d. Moreover, the (i, j)th block is
+c 0 I + c 1 S1 + · · · + c m Sm .
+In effect X0 ⊗ I + X1 ⊗ S1 + · · · + Xm ⊗ Sm is simply the block matrix obtained by
+substituting Sk for tk in the linear matrix A. Hence, we make the following definition.
+Definition 2.1. Let A = X0 + t1 X1 + · · · + tm Xm be a linear matrix. For any m-tuple of
+matrices S = (S1 , S2 , . . . , Sm ), we define
+A(S) = X0 ⊗ I + X1 ⊗ S1 + · · · + Xm ⊗ Sm .
+2.2. The ring of generic matrices. Let {tij,k |1 ≤ j, k ≤ d, i ∈ Z>0 } be a collection of
+independent commuting indeterminates. For each i ∈ Z>0 , define the d × d matrix Ti = [tij,k ].
+By a generic matrix, we will refer to a matrix of indeterminates. Let K[{tij,k }] denote the
+polynomial ring in the variables tij,k for 1 ≤ j, k ≤ d, i ∈ Z>0 . Observe that for each i, the
+generic matrix Ti lies in Matd,d (K[{tij,k }]).
+Definition 2.2. The ring of generic matrices Rd ⊆ Matd,d (K[{tij,k }]) is defined as the subalgebra generated by {Ti |i ∈ Z>0 }.
+Lemma 2.3. Let A = X0 +t1 X1 +· · ·+tm Xm be a linear matrix, and let X = span(X1 , X2 , . . . , Xm ).
+Then, we have
+rk(X {d} ) = rk(X0 ⊗ I + X1 ⊗ T1 + · · · + Xm ⊗ Tm ),
+where Ti is a generic matrix for i = 1, 2, . . . , m.
+
+Proof. We first show rk(X {d} ) ≤ rk(X0 ⊗I +X1 ⊗T1 +· · ·+Xm ⊗Tm ). For S = (S0 , S1 , . . . , Sm )
+in a non-empty Zariski open subset of Matm+1
+d,d , we have rk(X0 ⊗S0 +X1 ⊗S1 +· · ·+Xm ⊗Sm ) =
+{d}
+rk(X ) = r, since K is infinite. There is an S in this Zariski open subset for which S0 is
+invertible. For such an S, observe that rk(X0 ⊗ I + X1 ⊗ S0−1 S1 + · · · + Xm ⊗ S0−1 Sm ) = r.
+The corresponding r × r minor in X0 ⊗ I + X1 ⊗ T1 + · · · + Xm ⊗ Tm must be a non-zero
+polynomial.
+The other inequality, i.e., rk(X {d} ) ≥ rk(X0 ⊗I +X1 ⊗T1 +· · ·+Xm ⊗Tm ) is straightforward.
+
+
+
+0
+1 t1
+Example 2.4. Let A = X0 + t1 X1 + t2 X2 =  −1 0 t2  . Then for generic matrices
+−t1 −t2 0
+T1 , T2 , we have:
+
+
+0
+I
+T1
+0 T2  .
+A(T1 , T2 ) = X0 ⊗ I + X1 ⊗ T1 + X2 ⊗ T2 =  −I
+−T1 −T2 0
+As observed in the introduction, we can do row and column transformations to transform
+
+
+
+
+0
+I
+T1
+0 I
+0
+ −I
+.
+0 T2  −→  −I 0
+0
+−T1 −T2 0
+0 0 [T2 , T1 ]
+5
+
+Hence the rk A(T1 , T2 ) = 2d + rk([T1 , T2 ]). If the Ti are generic matrices of size 1 × 1,
+then [T1 , T2 ] = 0, and if T1 , T2 are generic matrices of size d × d for d ≥ 2, then [T1 , T2 ] is
+invertible, and hence of full rank. Thus for T1 , T2 generic matrices of size d × d, we have
+(
+2 if d = 1,
+rk A(T1 , T2 ) =
+3d if d ≥ 2.
+In particular, observe that rk A(T1 , T2 ) is always a multiple of d. Using Lemma 2.3, one
+sees that the regularity lemma is satisfied in for the linear subspace of 3 × 3 skew symmetric
+matrices.
+2.3. Universal division algebras. Observe, as in Example 2.4, that for generic d × d
+matrices, the expression [T1 , T2 ] was either identically zero, or invertible depending upon
+the value of d. This is a special case of a surprising general phenomenon, namely that any
+non-zero non-commutative rational expression in some d × d generic matrices must in fact be
+invertible! This follows from the fact that Amitsur’s universal division algebras are division
+algebras. We describe these universal division algebras.
+Recall the ring of generic matrices Rd ⊆ Matd,d (K[{tij,k }]). Let Zd denote the center of
+Rd , and let its field of fractions be Qd . The following result is due to Amitsur (see [1, 2, 3]).
+One can also find it in standard texts (for example [6, Section 7.2]).
+Theorem 2.5 (Amitsur). UD(d) := Qd ⊗Zd Rd is a division algebra and is called a universal
+division algebra of degree d.
+Proof. Posner proved that the central quotient of a prime PI-ring is a simple algebra (see
+[24]). The ring Rd satisfies a polynomial identity, namely the Amitsur-Levitzki polynomial.
+Amitsur showed (see [1, Theorem 4]) that Rd is in fact an integral domain, and in particular
+a prime ring. Hence its central quotient UD(d) is a simple algebra. By the WedderburnArtin theorem (see [18, Section 3.13]), it must be a matrix algebra over a division algebra,
+i.e., UD(d) ∼
+= Matr,r (D) for some division algebra D and r ∈ Z>0 . Further, since Rd is an
+integral domain, UD(d) has no nilpotents. Hence UD(d) ∼
+
+= Mat1,1 (D) ∼
+= D.
+Note that UD(d) ⊆ Matd,d (K({tij,k })). We now give another proof of the regularity lemma,
+as we mentioned in the introduction.
+Proof of Theorem 1.7. Let X0 , X1 , X2 , . . . , Xm span the linear subspace X ⊆ Matp,q , and set
+A = X0 + t1 X1 + · · · + tm Xm . Then by Lemma 2.3, we have
+rk(X {d} ) = rk(X0 ⊗ I + X1 ⊗ T1 + · · · + Xm ⊗ Tm ).
+
+A(T1 , T2 , . . . , Tm ) = X0 ⊗I + X1 ⊗T1 + · · ·+ Xm ⊗Tm can be viewed as a p ×q block matrix
+whose blocks are linear expressions in the generic matrices Ti , and in particular elements of
+UD(d), a division algebra. By row and column operations in UD(d) ⊆ Matd,d (K({tij,k })), we
+can make the transformation:
+
+
+I
+..
+
+
+.
+
+
+
+
+I
+
+
+(X0 ⊗ I + X1 ⊗ T1 + · · · + Xm ⊗ Tm ) −→ 
+
+
+
+
+
+
+
+
+0
+
+0
+
+6
+
+0
+
+Since each I denotes a d × d identity matrix, it is clear that rk(A(T1 , . . . , Tm )) = rk(X {d} )
+is a multiple of d.
+
+3. Combinatorics of ranks of tensor blow-ups
+3.1. Weakly increasing property of blow-ups. We modify the argument used by Fortin
+and Reutenauer (see [11]) to prove Proposition 1.11.
+Proof of Proposition 1.11. Let r be the smallest non-negative integer such that we have a
+linear subspace X ⊆ Matp,q of rank r for some p, q, such that ncrk(X ) = 2r. We have r > 1
+since rk(X ) = 1 implies ncrk(X ) = 1 (see [11, Remark 1] and [7, Lemma 2.9]).
+We use a result
+ofFlanders (see [10, Lemma 1]) to see that X is equivalent to a subspace
+
+A 0
+of the form
+with C of size r × r (see also [11, Corollary 2]). Since ncrk(X ) = 2r,
+C B
+we must have ncrk(A) ≥ r, since we must have at least 2r linearly independent rows. But A
+has only r columns, and hence ncrk(A) = r. A similar argument considering columns shows
+that ncrk(B) = r.
+We have rk(A), rk(B) ≥ r/2 because the ratio is at most 2. We cannot have rk(A) = r/2 or
+rk(B) = r/2 as that would violate the minimality of r. Thus rk(A), rk(B) > r/2. However,
+this means that rk(X ) ≥ rk(A) + rk(B) > r.
+
+To prove Proposition 1.12, we improve the proof of Proposition 1.10 given in [15] by
+making use of Proposition 1.11.
+{d}
+Proof of Proposition 1.12. Suppose rk(X
+)/d = r. Choose a basis X1 , . . . , Xm of X . There
+P
+exist T1 , . .P
+. , Tm ∈ Matd,d such that i Xi ⊗ Ti ∈ X {d} has rank rd. Choose a1 , . . . , am ∈ K
+such that i ai Xi ∈ X has rank equal to rk(X ).
+Then let Tei ∈ Matd+1,d+1 be given by
+
+
+0
+.. 
+
+Ti
+. .
+Tei = 
+
+0 
+
+0 ...
+
+0
+
+ai
+
+Then it is easy to see that
+Pm
+Pm
+P
+e
+rk( m
+i=1 ai Xi ) = rd + rk(X )
+i=1 Xi ⊗ Ti ) + rk(
+i=1 Xi ⊗ Ti ) ≥ rk(
+Furthermore, we have
+
+rk(X ) > 21 ncrk(X ) ≥ 12 r.
+In the above, the first inequality follows from Proposition 1.11, and the second follows
+from the Definition 1.9. Hence, we have
+P
+rk(X {d+1} ) ≥ rk( i Xi ⊗ Tei ) > rd + 12 r.
+
+Since d ≥ n2 − 1 ≥ 2r − 1, we have rk(X {d+1} ) > rd + 21 r ≥ (r − 1)(d + 1). Now, by the
+regularity lemma (Proposition 1.7) we must have rk(X {d+1} )/(d + 1) ≥ r = rk(X {d} )/d. 
+The following result follows from the concavity of tensor blow-ups (see [7, Proposition 2.10]).
+7
+
+Proposition 3.1. Let n ≥ 2 and suppose d ≥ n − 1, and assume rk(X {d+1} )/(d + 1) = r.
+Then rk(X {d} )/d ≥ r.
+Combining Proposition 1.12 with the above proposition, we get
+Corollary 3.2. Let n ≥ 2. Then rk(X {d} )/d is constant for d ≥ n − 1.
+3.2. Rational identities. In [4, 5], Bergman proved a number of remarkable results on
+rational relations and rational identities in division rings. In particular, he came up with
+an explicit construction of a rational expression which is an identity on 3 × 3 matrices,
+but invertible on general 2 × 2 matrices. We introduce some notation. Let Y ′ denote the
+commutator [X, Y ], and let δ(Y ) denote (Y 2 )′ [(Y −1 )′ ]−1 . In [4], Bergman proves the following
+result (see also [6, Theorem 7.4.3]).
+Theorem 3.3 ([4]). Let n = 2 or 3. For X, Y ∈ Matn,n (K), we have:
+(
+1 if n = 3,
+ψ = δ(Y ′ )δ(Y ′′ )[(δ(Y ′′ )−1 )′ ][(δ(Y ′′′ )−1 )′ ] =
+0 if n = 2.
+Corollary 3.4. The rational expression ψ − 1 is an identity for 3 × 3 matrices, but is
+invertible for general choices of 2 × 2 matrices.
+Bergman also showed the existence of such rational functions more generally. Let E(d) be
+the set of rational expressions that can be evaluated on generic d × d matrices.
+Theorem 3.5 ([4]). Assume n, m ∈ Z>0 . Then E(n) ⊆ E(m) if and only if n | m.
+3.3. Non-commutative arithmetic circuits with division. A non-commutative arithmetic circuit is a directed acyclic graph, whose vertices are called gates. Gates of in-degree
+0 are elements of K or variables ti . The other allowed gates are inverse, addition and multiplication gates of in-degrees 1, 2 and 2 respectively. The edges going into an multiplication
+gate are labelled left and right to indicate the order of multiplication. A formula is a circuit, where every node has out-degree at most 1. The number of gates in a circuit is called
+its size. Let Φ be a circuit in m variables. It is easy to observe that each output gate
+b ) the evaluation of Φ at
+of a circuit Φ computes a rational expression. We denote by Φ(T
+m
+T = (T1 , T2 , . . . , Tm ) ∈ Matp,p . In the process of evaluation, if the input of an inverse gate
+b ) is undefined. Φ is called a correct circuit if Φ(T
+b ) is defined for
+is not invertible, then Φ(T
+some T . For further details, we refer to [14].
+In [14], Hrubeš and Wigderson reduce non-commutative rational identity testing to deciding the invertibility of linear matrices. A deterministic algorithm over Q for deciding the
+invertibility of linear matrices was given by Garg, Gurvits, Oliviera and Wigderson in [12]
+by analyzing an algorithm of Gurvits in [13]. In [7], we give bounds for the size of matrices
+required to detect invertibility, and this gives another proof that over Q, invertibility of linear matrices can be decided in polynomial time. Moreover, the bounds in [7] immediately
+show that invertibility of a linear matrix can be decided in randomized polynomial time over
+arbitrary characteristic. In [16], Ivanyos, Qiao and Subrahmanyam use the bounds in [7] to
+give a deterministic algorithm that works over arbitrary characteristic.
+Given a non-commutative formula of size n, Hrubeš and Wigderson construct a family of
+linear matrices Au for each gate u of the formula. We refer to [14, Theorem 2.5] for details.
+8
+
+We are content to remark that these matrices can be constructed explicitly in time which is
+polynomial in n. We recall [14, Propostion 7.1].
+Proposition 3.6 ([14]). Let R be a ring which contains K in its center. For a formula Φ,
+and a1 , a2 , . . . , am ∈ R, the following are equivalent:
+(1) b
+Φ(a1 , a2 , . . . , am ) is defined.
+(2) For every gate u, the Au (a1 , a2 , . . . , am ) is invertible.
+Now, we can put Bergman’s results together with Hrubeš and Wigderson’s results to give
+a proof of Proposition 1.13.
+
+Proof of Proposition 1.13. Let Φ be the non-commutative formula that computes the rational expression (ψ −1)−1 . By the construction of Hrubeš and Wigderson mentioned above, we
+have linear matrices Au for each gate u. Observe that b
+Φ(T ) is defined for T = (T1 , T2 , . . . , Tm )
+where the Ti are generic 2 × 2 matrices by Theorem 3.3. Thus, the Au (T ) is invertible for
+all u.
+On the other hand, if the Ti are generic 3 × 3 matrices, then once again by Theorem 3.3,
+b
+Φ(T ) is not defined. Thus, for some u, Au is not invertible. For this u, write Au = X0 +
+t1 X1 + · · · + tm Xm and let X = span(X0 , X1 , . . . , Xm ). Then, using Lemma 2.3, we conclude
+rk(X {2} )
+rk(X {3} )
+>
+.
+2
+3
+
+
+For the general case, we use Theorem 3.5.
+Proof of Theorem 1.14. If n ∤ m, then there exists r ∈ E(n) such that r ∈
+/ E(m). Let Φ be the
+non-commutative formula that computes r. The argument in the proof of Proposition 1.13
+applied to Φ gives the required conclusion.
+
+4. Ratio of non-commutative and commutative ranks
+V
+V
+n
+We assume char K = 0 for this section. For v ∈ K n , define Lv : p (KV
+) → p+1 (K n ) by
+w 7→ v ∧ w. Let e1 , e2 , . . . , en be a basis for K n . Note that a basis for p (K n ) is given by
+{ei1 ∧ ei2 ∧ · · · ∧ eip |1 ≤ i1 < i2 < · · · < ip ≤ n}.
+Let A(p, n) denote the linear matrix given by t1 Le1 + t2 Le2 + · · · + tn Len .
+Lemma 4.1. For a particular choice of basis, the linear matrix A(p, n) has the form
+
+
+
+Proof. Let
+
+
+
+
+
+tn I
+
+A(p, n − 1)
+
+A(p − 1, n − 1) 
+
+
+
+0
+
+A = {(ei1 ∧ ei2 ∧ · · · ∧ eip−1 ) ∧ en | 1 ≤ i1 < · · · < ip−1 ≤ n − 1}, and
+
+B = {ei1 ∧ ei2 ∧ · · · ∧ eip | 1 ≤ i1 < · · · < ip ≤ n − 1}.
+9
+
+Then clearly A ∪ B is a basis for
+
+Vp
+
+(K n ). Similarly, let
+
+C = {(ei1 ∧ ei2 ∧ · · · ∧ eip ) ∧ en | 1 ≤ i1 < · · · < ip ≤ n − 1}, and
+
+D = {ei1 ∧ ei2 ∧ · · · ∧ eip+1 | 1 ≤ i1 < · · · < ip+1 ≤ n − 1}.
+V
+n
+Then C ∪ D is a basis for p+1 (KV
+). It is easy to see that there Len : B → C is a bijection.
+Now, order the basis elements for p (K n ) by taking the basis vectors from B first, and then
+V
+from A. For p+1 (K n ), order the basis vectors by taking the basis vectors from C first, and
+then from D. Within the basis vectors of C, we order them in the same order as the vectors
+from B via the aformentioned bijection given by Le1 .
+
+Remark 4.2. The description in [20, Section 4] is the same as the one above. See also
+[22, 23, Section 2].
+Corollary 4.3. If A(p, n) has full column rank, then so does A(p − 1, n − 1). Similarly, if
+A(p, n) has full row rank, then so does A(p, n − 1).
+
+Corollary 4.4. For any non-zero v ∈ K n , rk(Lv ) = n−1
+.
+p
+
+Proof.
+Assume
+without loss of generality that v = en . By the above choice of basis Len =
+
+
+I 0
+. Hence
+0 0
+
+
+n−1
+.
+rk(Lv ) = |B| = |C| =
+p
+
+
+Corollary 4.5. We have crk(A(p, n)) = rk(X (p, n)) = n−1
+.
+p
+Proof. This follows from Lemma 1.4.
+
+
+
+Observe
+in
+it suffices to prove that ncrk(A(p,2p + 1)) =
+ that
+ order to prove TheoremV1.15,
+V
+p
+2p+1
+2p+1
+= p . Further note that dim (K
+) = dim p+1 (K 2p+1 ) = 2p+1
+. In other
+p
+words, we want to show that the non-commutative rank of A(p, 2p + 1) is full. We will use
+a result of Landsberg in [21].
+2p+1 2p
+p+1 p
+
+Proposition 4.6 ([21]). Let e1 , e2 , . . . , e2p+1 be a basis for C2p+1 . For −p ≤ r ≤ p, let Sr be
+the (p + 1) × (p + 1) matrix such that
+(
+1 if j = k + r,
+Sr (j, k) =
+.
+0 otherwise.
+Then, we have that Le1 ⊗ S−p + Le2 ⊗ S−p+1 + · · · + Le2p+1 ⊗ Sp is invertible.
+The set {S−p , S−p+1, . . . , Sp } is a basis for the space of Toeplitz matrices of size (p + 1) ×
+(p + 1). Any other basis of the Toeplitz matrices would work as well.
+Corollary 4.7. The linear matrix A(p, 2p + 1) has full non-commutative rank.
+Proof of Theorem 1.15. Observe that the linear subspace associated to A(p, 2p+1) is X (p, 2p+
+1). Hence Corollary 4.5 and Corollary 4.7 give us the required conclusion.
+
+10
+
+Proof of Corollary 1.16. To prove (1), consider A(i, n). If i < n/2, then let k = n − 2i − 1.
+The linear matrix A(i+k, n+k) has full column rank by Corollary 4.7, since 2(i+k)+1 = n+k.
+By repeated application of Corollary 4.3, we conclude that A(i, n) has full column rank. Since
+i < n/2, the matrix A(i, n) has more rows than columns, and hence has full non-commutative
+rank.
+If i ≥ n/2, then we observe that A(i, 2i + 1) has full non-commutative rank. Once again
+by repeated application of Corollary 4.3, we conclude that A(i, n) has full row rank. Since
+A(i, n) has more columns than rows, it has full non-commutative rank.
+Finally, observe that the linear subspace defined by A(i, n) is the linear subspace X (i, n).
+To prove (2), use Corollary 4.5.
+
+5. Lower bounds on border rank
+Definition 5.1. For a tensor T ∈ K a1 ⊗ K a2 ⊗ · · · ⊗ K al , we define its tensor rank trk(T )
+as the smallest m such that T can be written as a sum of m pure tensors.
+Let Zm denote the set of tensors with tensor rank ≤ m. The set Zm need not be a Zariski
+closed subset, and we can consider its Zariski closure Zm .
+Definition 5.2. For a tensor T ∈ K a1 ⊗ K a2 ⊗ · · · ⊗ K al , we define its border rank brk(T )
+as the smallest m such that T ∈ Zm .
+Tensor rank and border rank have been studied extensively, especially with respect to the
+matrix multiplication tensor. See [19] for details.
+We consider tensor product spacesPwith three tensor factors. Given a tensor in T ∈
+a
+b
+c
+K a ⊗ K b ⊗ K c , we can write T =
+i si ⊗ Xi , with si ∈ K and Xi ∈ K ⊗ K . Let
+L : K a → Matp,q be a linear map, and denote the image by XL . We identify K b ⊗ K c with
+Matb,c and identify Matp,q ⊗ Matb,c with Matpb,qc . This gives the following map.
+ψL : K a ⊗ K b ⊗ K c −→ Matpb,qc
+X
+X
+si ⊗ Xi 7−→
+L(si ) ⊗ Xi .
+i
+
+i
+
+Lemma 5.3. For a tensor T ∈ K a ⊗ K b ⊗ K c we have rk(ψL (T )) ≤ brk(T ) rk(XL ).
+Proof. Let T = s ⊗ b ⊗ c be a tensor of rank 1. Then ψL (T ) = L(a) ⊗ (b ⊗ c), and hence
+rk(ψL (T )) ≤ rk(L(a)) ≤ rk(XL ). Therefore, if we take a tensor T ∈ K a ⊗ K b ⊗ K c of rank
+r, then rk(ψL (T )) ≤ r rk(XL ) = D. Observe that the (D + 1) × (D + 1) minors of ψL (T ) are
+polynomial equations that vanish all tensors of rank ≤ r, i.e they vanish on Zr . Hence these
+equations vanish on Zr as well.
+Hence if brk(T ) = r, we must have rk(ψL (T )) ≤ D = r rk(XL ) = brk(T ) rk(XL ).
+
+rk(ψL (T ))
+is a lower bound for brk(T ). Further, observe that
+rk(XL )
+{p,q}
+{b,c}
+ψL (T ) ∈ XL , and hence rk(ψL (T )) ≤ rk(XL ). Hence in order to get a good lower
+bound, it would be useful for the blow-up to have large rank, which in turn is only possible
+if XL has a large ratio of non-commutative rank to commutative rank.
+Remark 5.4. In particular,
+
+11
+
+Corollary 5.5. Let D = r rk(XL ). Then the (D+1)×(D+1) minors of ψL (T ) give equations
+that are satisfied by all tensors of border rank ≤ r.
+
+Landsberg’s technique (see [21]) for obtaining lower bounds for border rank is the same as
+the one we describe above. For any r, the above corollary gives polynomials that are satisfied
+by all tensors having border rank ≤ r. It follows that if these polynomials do not vanish on
+a tensor T , then we must have brk(T ) > r, providing a possible method for showing lower
+bounds for border rank. However, this method is only useful if these polynomials are nontrivial, i.e., not identically zero. The non-triviality of these equations essentially depends on
+{b,c}
+the rank of the blow-up XL .
+
+Lemma 5.6. One of the d × d minors of ψL (T ) is a non-trivial polynomial if and only if
+{b,c}
+rk(XL ) ≥ d.
+{b,c}
+
+{b,c}
+
+Proof. Suppose rk(XL ) ≥ d. Since im(ψL ) = XL , there exists T1 ∈ K a ⊗ K b ⊗ K c such
+{b,c}
+that rk(ψL (T1 )) = rk(XL ) ≥ d. Hence there is a d × d minor in ψL (T1 ) that is non-zero,
+and hence that d × d minor is a non-trivial polynomial.
+The converse follows immediately since the underlying field K is infinite.
+
+We discuss a few results that can help in finding lower bounds for the ranks of blow-ups.
+Lemma 5.7. For a linear subspace X , if X {d} has full rank, then X {kd} has full rank for
+any k ∈ Z>0 .
+P
+Proof. If rk(X {d} ) is full,
+Pthen we have some i Xi ⊗ Si is invertible for some Xi ∈ X and
+Si ∈ Matd,d . Clearly, P
+( i Xi ⊗ Si ) ⊗ Ik is also invertible, where Ik ∈ Matk,k denotes the
+identity matrix. Thus i Xi ⊗ (Si ⊗ Ik ) ∈ X {kd} is invertible.
+
+
+In view of Corollary 5.5 and Lemma 5.6, it would be useful to show lower bounds on the
+rank of blow-ups. For this, the concavity properties of blow-ups that we showed in [7] will
+be very useful.
+
+Proposition 5.8 ([7]). For a linear subspace of matrices X , let r(p, q) = rk(X {p,q} ). Then
+we have:
+(1) r(p, q + 1) ≥ r(p, q);
+(2) r(p + 1, q) ≥ r(p, q);
+(3) r(p, q + 1) ≥ 12 (r(p, q) + r(p, q + 2));
+(4) r(p + 1, q) ≥ 12 (r(p, q) + r(p + 2, q)).
+In particular, this shows that that r(p, q) is increasing and concave down in either variable
+independently.
+
+6. Border rank of tensors in K m ⊗ K m ⊗ K m for odd m
+V
+V
+Let m = 2p + 1 be a positive odd integer. Let L : K m → Hom( p K m , p+1 K m ) be the
+linear map defined in Theorem 1.15. For, this L, we define ψL as in the previous section,
+i.e.,
+ψL : K m ⊗ K m ⊗ K m −→ Mat(2p+1)m,(2p+1)m
+p
+p
+X
+X
+si ⊗ Xi 7→
+L(si ) ⊗ Xi .
+i
+
+i
+
+12
+
+
+Theorem 6.1. Let ψL be as above, and let D = 2p
+(2m − 4). Then at least one of the
+p
+(D + 1) × (D + 1) minors of ψL gives a non-trivial equation for tensors in K m ⊗ K m ⊗ K m
+of border rank ≤ 2m − 4.
+
+Proof. Observe that rk(XL ) = 2p
+by Corollary 4.5. Hence, by Corollary 5.5 and Lemma 5.6,
+p
+{m}
+
+it suffices to show that rk(XL ) ≥ D + 1.
+{p+1}
+By Proposition 4.6, we know that XL
+has full rank and as a consequence of Lemma 5.7,
+{2p+2}
+{2p+1}
+we have XL
+has full rank as well. To find lower bounds on rk(XL
+), we use the
+properties from V
+Proposition 5.8.
+
+V
+Let M = dim p K m = dim p+1 K m = 2p+1
+, and let r(p, q) = rk(X {p,q}). Then we have
+p
+r(p + 1, p + 1) = (p + 1)M, and r(2p + 2, 2p + 2) = (2p + 2)M by the above discussion. We
+have
+r(p + 1, 2p + 1) ≥ r(p + 1, p + 1) ≥ (p + 1)M.
+Further, by concavity in the second variable, we have
+
+(2p + 1)r(2p + 2, 2p + 2) + r(2p + 2, 0)
+2p + 2
+(2p + 1)(2p + 2)M
+≥
+2p + 2
+= (2p + 1)M.
+
+r(2p + 2, 2p + 1) ≥
+
+Now, by concavity in the first variable, we have
+pr(2p + 2, 2p + 1) + r(p + 1, 2p + 1)
+p+1
+p(2p + 1)M + (p + 1)M
+≥
+p+1
+2
+2p + 2p + 1
+=
+M.
+p+1
+
+r(2p + 1, 2p + 1) ≥
+
+Hence, we have
+{2p+1}
+
+rk(XL
+
+2p
+p
+
+{m}
+
+Thus rk(XL
+
+)>
+
+
+
+
+
+)
+
+
+(2p2 + 2p + 1) 2p+1
+p
+
+≥
+(p + 1) 2p
+p
+
+(2p2 + 2p + 1)(2p + 1)
+(p + 1)(p + 1)
+> 4p − 2
+= 2m − 4
+=
+
+2p
+(2m − 4) as required.
+p
+
+Recall that the non-commutative rank is at most twice the commutative rank. Hence
+{m}
+
+m · ncrk(XL )
+rk(XL )
+≤
+< 2m.
+crk(XL )
+crk(XL )
+13
+
+
+
+This alone shows that there is very little room for improvement for the lower bounds we
+obtain using this method.
+{m}
+
+Remark 6.2. For m = 5 i.e., p = 2, Landsberg shows that in fact XL has full rank, thus
+giving non-trivial equations for tensors of border rank 8. Experimental evidence shows that
+in fact this is true for p = 3 and 4 as well, suggesting that it is perhaps true for all p, which
+would give non-trivial equations for tensors of border rank 2m − 2.
+In K m ⊗ K m ⊗ K m , Landsberg gives explicit tensors having border rank ≥ 2m − 2 (resp.
+2m − 4) when m is even (resp. odd) (see [21]). For m odd, we can give explicit tensors whose
+border rank is ≥ 2m − 3.
+Let m = 2p + 1 be odd, and let Sr ∈ Matp+1,p+1 for −p ≤ r ≤ p be as in Proposition 4.6.
+er ∈ Mat2p+1,2p+1 be the matrix
+For each r, consider Qr = Sr ⊕ Sr ∈ Mat2p+2,2p+2, and let Q
+obtained from Qr by removing the last column and last row of Qr . Identifying Mat2p+1,2p+1
+m
+P
+ei−p−1 ∈ K m ⊗ K m ⊗ K m , where
+with K m ⊗ K m , we can consider the tensor T =
+ei ⊗ Q
+i=1
+
+e1 , e2 , . . . , em is the standard basis for K m .
+
+Proposition 6.3. The tensor T =
+≥ 2m − 3.
+
+m
+P
+
+i=1
+
+ei−p−1 ∈ K m ⊗ K m ⊗ K m has border rank
+ei ⊗ Q
+
+V
+V
+Proof. Let L : K m → Hom( p K m , p+1 K m ) be the linear map defined in Theorem 1.15. We
+m
+m
+P
+P
+ei−p−1 ∈ Mat 2p+1
+.
+Observe
+that
+A
+=
+L(ei ) ⊗ Qi−p−1 ∈
+have ψL (T ) =
+L(ei ) ⊗ Q
+2p+1
+m
+m,
+( p ) ( p )
+i=1
+i=1
+Mat(2p+1)(m+1),(2p+1)(m+1) has full rank by Proposition 4.6 and Lemma 5.7. Observe that
+p
+p
+
+
+ψL (T ) is obtained by removing 2p+1
+columns and 2p+1
+rows from A. Hence, we have
+p
+p
+
+
+2p + 1
+rk(ψL (T )) ≥ rk(A) − 2
+p
+
+
+
+
+2p + 1
+2p + 1
+−2
+= (m + 1)
+p
+p
+
+
+2p + 1
+(2p).
+=
+p
+
+Thus, we have
+
+
+2p+1
+(2p)
+p
+
+brk(T ) ≥
+
+rk(XL )
+
+2p+1
+(2p)
+p
+
+2p
+p
+
+=
+
+> 2m − 4.
+Hence brk(T ) ≥ 2m − 3 as required.
+
+14
+
+References
+[1] S. A. Amitsur, The T -ideals of the free ring, J. London Math. Soc. 30 (1955), 470-475.
+[2] S. A. Amitsur, On central division algebras, Israel J. Math. 12 (1972), 408-420.
+[3] S. A. Amitsur, The generic division rings, Israel J. Math. 17 (1974), 241-247.
+[4] G. Bergman, Rational relations and rational identities in division rings. I, Journal of Algebra 43, (1976),
+252-266.
+[5] G. Bergman, Rational relations and rational identities in division rings. II, Journal of Algebra 43,
+(1976), 267-297.
+[6] P. M. Cohn Skew fields. Theory of general division rings, Encyclopedia of Mathematics and its Applications 57, Cambridge University Press, Cambridge, 1995.
+[7] H. Derksen and V. Makam Polynomial degree bounds for matrix semi-invariants, arXiv:1512.03393
+[math.RT], 2015.
+[8] M. Domokos, Relative invariants of 3 × 3 matrix triples, Linear and Multilinear Algebra 47 (2000),
+175-190.
+[9] D. Eisenbud and J. Harris, Vector spaces of matrices of low rank, Adv. in Math. 70, (1988), 135-155.
+[10] H. Flanders, On spaces of linear transformations with bounded rank, J. London Math. Soc. 37 (1962),
+10-16.
+[11] M. Fortin and C. Reutenauer, Commutative/non-commutative rank of linear matrices and subspaces of
+matrices of low rank, Sém. Lothar. Combin. 52:B52f, 2004.
+[12] A. Garg, L. Gurvits, R. Oliveira and A. Widgerson, A deterministic polynomial time algorithm for
+non-commutative rational identity testing, arXiv:1511.03730, 2015.
+[13] L. Gurvits, Classical complexity and quantum entanglement, J. Comp. Syst. Sci. 69 (2004), 448-484.
+[14] P. Hrubeš and A. Wigderson, Non-commutative arithmetic circuits with division, ITCS’14, Princeton,
+NJ, USA, 2014.
+[15] G. Ivanyos, Y. Qiao and K. V. Subrahmanyam, Non-commutative Edmonds’ problem and matrix semiinvariants arXiv:1508.00690 [cs.DS], 2015.
+[16] G. Ivanyos, Y. Qiao and K. V. Subrahmanyam, Constructive noncommutative rank computation in
+deterministic polynomial time over fields of arbitrary characteristics, tt arXiv:1512.03531 [cs.CC], 2015.
+[17] N. Jacobson, PI-algebras, Lecture Notes in Mathematics, Vol. 441, Springer-Verlag, Berlin-New York,
+1975.
+[18] N. Jacobson, Basic algebra. II, Second Edition, W. H. Freeman and Company, New York, 1989.
+[19] J. M. Landsberg, Tensors: Geometry and Applications, Graduate Studies in Mathematics 128, American Math. Soc., Providence, RI, 2012.
+[20] J. M. Landsberg, New lower bounds for the rank of matrix multiplication, SIAM Journal on Computing 43 (2014), 144-149.
+[21] J. M. Landsberg, Nontriviality of equations and explicit tensors in Cm ⊗ Cm ⊗ Cm of border rank at
+least 2m − 2, J. Pure Appl. Algebra 219 (2015), 3677-3684.
+√ 3
+[22] A. Massarenti and E. Ravioli, The rank of n × n matrix multiplication is at least 3n2 − 2 2n 2 − 3n,
+Linear Algebra Appl. 438 (2013), 4500-4509
+[23] A. Massarenti
+√ 3 and E. Ravioli, Corrigendum to “The rank of n × n matrix multiplication is at least
+3n2 − 2 2n 2 − 3n” [Linear Algebra Appl. 438 (11) (2013) 4500–4509], Linear Algebra Appl. 445
+(2014), 369-371.
+[24] E. C. Posner, Prime rings satisfying a polynomial identity, Proc. Amer. Math. Soc. 11 (1960), 180-184.
+
+15
+
+

@@ -1,0 +1,113 @@
+ONE RANK-ONE ACTUAL CURVE ALREADY CONTROLS THE SHARED INTERFACE
+2 November 2026. Status: proved. Algebraic generic ranks, every characteristic.
+
+SETUP.
+Let B_Y:U->V2 and C_Y:V1->U depend linearly on the same coefficient parameter
+Y in W. Put dim U=Delta and assume
+
+    psi(B)=psi(C)=Delta.
+
+Let Y(t) be a polynomial curve spanning W. Assume ONLY
+
+    rank B_Y(t)=1 generically.
+
+No bound or constant-rank property is imposed on C_Y(t). Define
+
+    s=max_{Y,Z in W} rank(B_Y C_Z-B_Z C_Y).
+
+THEOREM.
+For every Delta>=1,
+
+    s >= floor(Delta/2),                                      (1)
+    Delta <= 1+2s,
+    Delta <= 1+kappa,                                        (2)
+
+where kappa is the four-direction exterior interface rank, so kappa>=2s.
+For Delta=1 the bound (1) is zero. The same conclusions hold if C_Y(t),
+rather than B_Y(t), has rank one, by transposing and interchanging B,C.
+
+Thus one actual curve rank equal to one excludes a sublinear shared-interface
+response at large middle dimension. In particular, if the other actual curve
+rank is v>=1, this supplies the target form
+
+    kappa >= Delta-1-v
+
+and actually the stronger kappa >= Delta-1.
+
+LEMMA: A RANK-h MINOR CAN BE WITNESSED USING h CURVE POINTS.
+If a polynomial curve C(t) spans a coefficient space C and rho(C)>=h, then
+a weighted sum of h generic curve points has rank at least h.
+
+Proof. A nonzero h-by-h minor is a nonzero homogeneous degree-h polynomial
+f on C. Choose a finite basis of C consisting of curve values. Expanding f
+in the corresponding linear coordinates gives a nonzero degree-h polynomial.
+Some monomial involves at most h of these coordinates. Restricting all other
+coordinates to zero preserves that monomial, hence gives a nonzero polynomial.
+Consequently a weighted sum of at most h curve values attains a nonzero
+h-minor. The same condition is open on the irreducible parameter/weight space
+of h values, so generic h values and weights attain it. Repetitions can be
+removed by the nonempty open distinctness condition. This proof uses no
+polarization or division by h!, so is characteristic-independent.
+
+PROOF OF THE THEOREM.
+Write B(t)=b(t) beta(t)^T. Full nc rank implies
+
+    dim span b(t) >= Delta,       span beta(t)=U^*.
+
+Assume Delta>=2 and put
+
+    l=floor(Delta/2),      k=Delta-l.
+
+Then 1<=l<=k. The ordinary inequality psi(C)<=2rho(C) gives
+rho(C)>=ceil(Delta/2)>=l. By the minor-witness lemma, choose l generic
+parameter values a_j, j in J, and generic nonzero weights z_j, so that
+
+    Z=sum_{j in J} z_j Y(a_j),       rank C_Z >= l.             (3)
+
+The same J-values can be chosen with their b-values independent, because
+the b-curve spans at least Delta dimensions. These are nonempty open
+conditions on the irreducible J/weight parameter space.
+
+Now FIX this choice of J and Z. Because beta(t) spans U^*, its restrictions
+to im(C_Z) span the entire dual of im(C_Z). Thus k>=l generic additional
+values a_i, i in S, give a row matrix Beta_S with
+
+    rank(Beta_S C_Z) >= l.                                   (4)
+
+Simultaneously the b-values at S complete the independent J-values to a
+Delta-element independent family: the b-curve spans at least Delta
+dimensions. Again these are nonempty open conditions on the same irreducible
+S-parameter space. No generic position of an arbitrary fixed projection is
+assumed; the beta evaluation rows are selected AFTER C_Z has been fixed.
+
+Let Y=sum_{i in S} y_i Y(a_i), with all y_i nonzero. Choose a linear quotient
+Q on V2 killing span{b(a_j):j in J} and injective on span{b(a_i):i in S}.
+This is possible because those two spans form a direct sum. Then
+
+    Q B_Z=0,
+    Q(B_Y C_Z-B_Z C_Y)
+      =Q B_Y C_Z
+      =(Q B_outer,S) diag(y_i) Beta_S C_Z.
+
+The left two factors are injective on F^k, so this rank equals
+rank(Beta_S C_Z), which is at least l by (4). The unprojected interface rank
+is no smaller, proving (1).
+
+The Delta=1 case is vacuous. Finally 2 floor(Delta/2)>=Delta-1 gives
+Delta<=1+2s. Since kappa>=2s, (2) follows.
+
+IMPORTANT RANK-ADDITION DETAIL.
+When only B has rank-one actual curve, the disjoint output images of
+B_Y C_Z and B_Z C_Y do NOT imply that their ranks add: their source supports
+may overlap. The proof uses one quotient and one product only. The stronger
+rank addition in rank_one_direct_bound.txt is valid because that result has
+rank-one curves on BOTH sides and constructs independent outer row factors
+as well as independent outer column factors.
+
+SCOPE.
+This theorem is direct for the original shared coefficient interface. It
+uses no square blowup reduction, no associative or Lie closure, and no degree
+bound. It is a local interface bound; connecting it to a particular assembled
+q=0 tester still requires the corresponding interface to appear as a lower
+bound for the exact exterior residual with the appropriate rank bookkeeping.
+It does not prove the unrestricted gate/curve inequality for arbitrary ranks.

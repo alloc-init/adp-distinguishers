@@ -1,0 +1,401 @@
+{
+  "elapsed_seconds": 0.04120521699996971,
+  "cases": [
+    {
+      "n": 2,
+      "prime": 65521,
+      "seed": 1002,
+      "kind": "rational_normal",
+      "rank_F": 1,
+      "rank_G": 1,
+      "commutator_rank": 2
+    },
+    {
+      "n": 2,
+      "prime": 65521,
+      "seed": 1002,
+      "kind": "random_polynomial",
+      "rank_F": 1,
+      "rank_G": 1,
+      "commutator_rank": 2
+    },
+    {
+      "n": 3,
+      "prime": 65521,
+      "seed": 1003,
+      "kind": "rational_normal",
+      "rank_F": 1,
+      "rank_G": 1,
+      "commutator_rank": 2
+    },
+    {
+      "n": 3,
+      "prime": 65521,
+      "seed": 1003,
+      "kind": "random_polynomial",
+      "rank_F": 1,
+      "rank_G": 1,
+      "commutator_rank": 2
+    },
+    {
+      "n": 4,
+      "prime": 65521,
+      "seed": 1004,
+      "kind": "rational_normal",
+      "rank_F": 2,
+      "rank_G": 2,
+      "commutator_rank": 4
+    },
+    {
+      "n": 4,
+      "prime": 65521,
+      "seed": 1004,
+      "kind": "random_polynomial",
+      "rank_F": 2,
+      "rank_G": 2,
+      "commutator_rank": 4
+    },
+    {
+      "n": 5,
+      "prime": 65521,
+      "seed": 1005,
+      "kind": "rational_normal",
+      "rank_F": 2,
+      "rank_G": 2,
+      "commutator_rank": 4
+    },
+    {
+      "n": 5,
+      "prime": 65521,
+      "seed": 1005,
+      "kind": "random_polynomial",
+      "rank_F": 2,
+      "rank_G": 2,
+      "commutator_rank": 4
+    },
+    {
+      "n": 6,
+      "prime": 65521,
+      "seed": 1006,
+      "kind": "rational_normal",
+      "rank_F": 3,
+      "rank_G": 3,
+      "commutator_rank": 6
+    },
+    {
+      "n": 6,
+      "prime": 65521,
+      "seed": 1006,
+      "kind": "random_polynomial",
+      "rank_F": 3,
+      "rank_G": 3,
+      "commutator_rank": 6
+    },
+    {
+      "n": 7,
+      "prime": 65521,
+      "seed": 1007,
+      "kind": "rational_normal",
+      "rank_F": 3,
+      "rank_G": 3,
+      "commutator_rank": 6
+    },
+    {
+      "n": 7,
+      "prime": 65521,
+      "seed": 1007,
+      "kind": "random_polynomial",
+      "rank_F": 3,
+      "rank_G": 3,
+      "commutator_rank": 6
+    },
+    {
+      "n": 8,
+      "prime": 65521,
+      "seed": 1008,
+      "kind": "rational_normal",
+      "rank_F": 4,
+      "rank_G": 4,
+      "commutator_rank": 8
+    },
+    {
+      "n": 8,
+      "prime": 65521,
+      "seed": 1008,
+      "kind": "random_polynomial",
+      "rank_F": 4,
+      "rank_G": 4,
+      "commutator_rank": 8
+    },
+    {
+      "n": 9,
+      "prime": 65521,
+      "seed": 1009,
+      "kind": "rational_normal",
+      "rank_F": 4,
+      "rank_G": 4,
+      "commutator_rank": 8
+    },
+    {
+      "n": 9,
+      "prime": 65521,
+      "seed": 1009,
+      "kind": "random_polynomial",
+      "rank_F": 4,
+      "rank_G": 4,
+      "commutator_rank": 8
+    },
+    {
+      "n": 10,
+      "prime": 65521,
+      "seed": 1010,
+      "kind": "rational_normal",
+      "rank_F": 5,
+      "rank_G": 5,
+      "commutator_rank": 10
+    },
+    {
+      "n": 10,
+      "prime": 65521,
+      "seed": 1010,
+      "kind": "random_polynomial",
+      "rank_F": 5,
+      "rank_G": 5,
+      "commutator_rank": 10
+    },
+    {
+      "n": 11,
+      "prime": 65521,
+      "seed": 1011,
+      "kind": "rational_normal",
+      "rank_F": 5,
+      "rank_G": 5,
+      "commutator_rank": 10
+    },
+    {
+      "n": 11,
+      "prime": 65521,
+      "seed": 1011,
+      "kind": "random_polynomial",
+      "rank_F": 5,
+      "rank_G": 5,
+      "commutator_rank": 10
+    },
+    {
+      "n": 12,
+      "prime": 65521,
+      "seed": 1012,
+      "kind": "rational_normal",
+      "rank_F": 6,
+      "rank_G": 6,
+      "commutator_rank": 12
+    },
+    {
+      "n": 12,
+      "prime": 65521,
+      "seed": 1012,
+      "kind": "random_polynomial",
+      "rank_F": 6,
+      "rank_G": 6,
+      "commutator_rank": 12
+    },
+    {
+      "n": 2,
+      "prime": 65537,
+      "seed": 1002,
+      "kind": "rational_normal",
+      "rank_F": 1,
+      "rank_G": 1,
+      "commutator_rank": 2
+    },
+    {
+      "n": 2,
+      "prime": 65537,
+      "seed": 1002,
+      "kind": "random_polynomial",
+      "rank_F": 1,
+      "rank_G": 1,
+      "commutator_rank": 2
+    },
+    {
+      "n": 3,
+      "prime": 65537,
+      "seed": 1003,
+      "kind": "rational_normal",
+      "rank_F": 1,
+      "rank_G": 1,
+      "commutator_rank": 2
+    },
+    {
+      "n": 3,
+      "prime": 65537,
+      "seed": 1003,
+      "kind": "random_polynomial",
+      "rank_F": 1,
+      "rank_G": 1,
+      "commutator_rank": 2
+    },
+    {
+      "n": 4,
+      "prime": 65537,
+      "seed": 1004,
+      "kind": "rational_normal",
+      "rank_F": 2,
+      "rank_G": 2,
+      "commutator_rank": 4
+    },
+    {
+      "n": 4,
+      "prime": 65537,
+      "seed": 1004,
+      "kind": "random_polynomial",
+      "rank_F": 2,
+      "rank_G": 2,
+      "commutator_rank": 4
+    },
+    {
+      "n": 5,
+      "prime": 65537,
+      "seed": 1005,
+      "kind": "rational_normal",
+      "rank_F": 2,
+      "rank_G": 2,
+      "commutator_rank": 4
+    },
+    {
+      "n": 5,
+      "prime": 65537,
+      "seed": 1005,
+      "kind": "random_polynomial",
+      "rank_F": 2,
+      "rank_G": 2,
+      "commutator_rank": 4
+    },
+    {
+      "n": 6,
+      "prime": 65537,
+      "seed": 1006,
+      "kind": "rational_normal",
+      "rank_F": 3,
+      "rank_G": 3,
+      "commutator_rank": 6
+    },
+    {
+      "n": 6,
+      "prime": 65537,
+      "seed": 1006,
+      "kind": "random_polynomial",
+      "rank_F": 3,
+      "rank_G": 3,
+      "commutator_rank": 6
+    },
+    {
+      "n": 7,
+      "prime": 65537,
+      "seed": 1007,
+      "kind": "rational_normal",
+      "rank_F": 3,
+      "rank_G": 3,
+      "commutator_rank": 6
+    },
+    {
+      "n": 7,
+      "prime": 65537,
+      "seed": 1007,
+      "kind": "random_polynomial",
+      "rank_F": 3,
+      "rank_G": 3,
+      "commutator_rank": 6
+    },
+    {
+      "n": 8,
+      "prime": 65537,
+      "seed": 1008,
+      "kind": "rational_normal",
+      "rank_F": 4,
+      "rank_G": 4,
+      "commutator_rank": 8
+    },
+    {
+      "n": 8,
+      "prime": 65537,
+      "seed": 1008,
+      "kind": "random_polynomial",
+      "rank_F": 4,
+      "rank_G": 4,
+      "commutator_rank": 8
+    },
+    {
+      "n": 9,
+      "prime": 65537,
+      "seed": 1009,
+      "kind": "rational_normal",
+      "rank_F": 4,
+      "rank_G": 4,
+      "commutator_rank": 8
+    },
+    {
+      "n": 9,
+      "prime": 65537,
+      "seed": 1009,
+      "kind": "random_polynomial",
+      "rank_F": 4,
+      "rank_G": 4,
+      "commutator_rank": 8
+    },
+    {
+      "n": 10,
+      "prime": 65537,
+      "seed": 1010,
+      "kind": "rational_normal",
+      "rank_F": 5,
+      "rank_G": 5,
+      "commutator_rank": 10
+    },
+    {
+      "n": 10,
+      "prime": 65537,
+      "seed": 1010,
+      "kind": "random_polynomial",
+      "rank_F": 5,
+      "rank_G": 5,
+      "commutator_rank": 10
+    },
+    {
+      "n": 11,
+      "prime": 65537,
+      "seed": 1011,
+      "kind": "rational_normal",
+      "rank_F": 5,
+      "rank_G": 5,
+      "commutator_rank": 10
+    },
+    {
+      "n": 11,
+      "prime": 65537,
+      "seed": 1011,
+      "kind": "random_polynomial",
+      "rank_F": 5,
+      "rank_G": 5,
+      "commutator_rank": 10
+    },
+    {
+      "n": 12,
+      "prime": 65537,
+      "seed": 1012,
+      "kind": "rational_normal",
+      "rank_F": 6,
+      "rank_G": 6,
+      "commutator_rank": 12
+    },
+    {
+      "n": 12,
+      "prime": 65537,
+      "seed": 1012,
+      "kind": "random_polynomial",
+      "rank_F": 6,
+      "rank_G": 6,
+      "commutator_rank": 12
+    }
+  ]
+}

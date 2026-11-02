@@ -1,0 +1,1845 @@
+          ON LINEAR SPACES OF MATRICES OF BOUNDED RANK
+
+                                HANG HUANG AND J. M. LANDSBERG
+
+
+       Abstract. Motivated by questions in theoretical computer science and quantum information
+       theory, we address the classical problem of determining linear spaces of matrices of bounded
+       rank. Spaces of bounded rank three were classified in 1983, and it has been a longstanding
+       problem to classify spaces of bounded rank four. Before our study, no non-classical example
+       of such a space was known. We exhibit two non-classical examples of such spaces and give
+       the full classification of basic spaces of bounded rank four. There are exactly four such up to
+       isomorphism. We also take steps to bring together the methods of the linear algebra community
+       and the algebraic geometry community used to study spaces of bounded rank. A linear space
+       of matrices has an associated tensor. We discuss the geometry of the tensors associated to the
+       new examples and consequences for complexity theory.
+
+
+
+
+                                           1. Introduction
+A linear subspace E ⊂ Cb ⊗Cc is of bounded rank if for all e ∈ E, rank(e) < min{b, c}. A space of
+bounded rank has bounded rank r if r is the maximal rank of an element of E. Fix a = dim E.
+1.1. History. The study of spaces of bounded rank dates back at least to Dieudonné in 1949
+[15, Thm. 1], who determined the maximal dimension of such a space. (The result was later
+reproved by Flanders in 1962 [21].)
+In 1980 Atkinson and Lloyd [4] reduced the classification problem to classifying what they named
+primitive spaces (see §2.2), and classified primitive spaces when r ≤ 2. In 1983 Atkinson [2] went
+on to classify primitive spaces of bounded rank at most three.
+Sylvester [42] introduced language from geometry (vector bundles, Chern classes) to study the
+more restrictive problem of spaces of constant rank r.
+Eisenbud-Harris [18] independently introduced these tools, where for the general question one
+must deal with sheaves rather than vector bundles. They proposed a refinement of the classifica-
+tion problem to the study of what they named basic spaces (see §2.3) and stated that they were
+unaware of a non-classical example of a basic space of bounded rank four. They also observed
+that there are many basic spaces for r large by observing that such spaces arise as matrices
+appearing in linear parts of the minimal free resolutions of sufficiently general projective curves.
+In particular, there are nontrivial moduli of basic spaces for r large inherited from the moduli
+spaces of the curves.
+To our knowledge, the first example of a proven non-classical space of bounded rank is due to
+Westwick in 1996 [43], which is even of constant rank, namely constant rank r = 8. A sequence
+of such spaces appears in the paper. The sequence is based on an earlier sequence due to
+Beasely [6], which in turn was based on Westwick’s first example. Since then numerous explicit
+examples with r ≥ 8 have been found, and the Westwick example is now understood in terms of
+  2010 Mathematics Subject Classification. 68Q17; 14L30, 15A69, 15A30.
+  Huang supported by NSF grant DMS2302375, Landsberg supported by NSF grant AF-2203618.
+                                                     1
+2                               HANG HUANG AND J. M. LANDSBERG
+
+objects in algebraic and differential geometry (instanton bundles) [7] and is known to occur in
+a family, i.e., there is a positive dimensional moduli space of such. See [19], [29], [33], and [34]
+for contributions in the special case of constant rank.
+
+1.2. Brief overview of our contributions. Our main result may be informally stated as:
+Theorem 1.1 (Main theorem, informal statement). There are four basic spaces of bounded
+rank four, two of which were previously unknown.
+
+The new examples have led to further new examples of spaces of bounded rank as described in
+Propositions 3.3 and 3.5, and §9.
+Our proof opens new doors to advancing the subject by introducing tools from commutative
+algebra. Explicitly, in the proof of our main theorem, we use the Buchsbaum-Eisenbud char-
+acterization of when a complex is exact [9] and their characterization of Gorenstein ideals in
+codimension three [10].
+Previous work on the subject either emphasized tools from classical linear algebra or tools from
+algebraic geometry. Our work uses both and we establish connections between the two techniques
+in §6. In particular, we show how the classical methods may be used to define invariants that
+are closely related to the Chern classes of the sheaves used by algebraic geometers in the study.
+This synthesis was critical for our study and we expect it to be useful in future work on the
+problem.
+We correct a misconception in the literature, see §5.
+Our motivation for this work comes from the geometry of tensors, especially the complexity of
+matrix multiplication and quantum information theory. Our results have consequences for these
+areas that we discuss in the next paragraphs. Let A, B, C be complex vector spaces of dimensions
+a, b, c. There is a 1-1 correspondence between tensors T ∈ A⊗B⊗C, up to GL(A) × GL(B) ×
+GL(C) equivalence where the induced map TA ∶ A∗ → B⊗C is injective, and a-dimensional
+linear subspaces of B⊗C, i.e., points of the Grassmanian G(a, B⊗C), up to GL(B) × GL(C)
+equivalence, given by T ↦ TA (A∗ ) =∶ E. Tensors where TA (A∗ ) has bounded rank are of interest
+and are little understood. Such tensors are called 1A -degenerate.
+The exponent of matrix multiplication ω is a fundamental constant governing the complexity of
+linear algebra. It is generally conjectured that ω = 2, which would say that one may multiply
+large matrices essentially as easily as one may add them. The last major advance on the exponent
+was in 1988, where it was proved that ω < 2.38 [14]. This was done using Strassen’s laser method
+[40] which requires as input an auxiliary tensor. In 2014 [1] it was shown that the main tensor
+utilized in the laser method could not be used to prove ω < 2.3. An important consequence of
+our work is a concrete path to proving ω < 2.37 using a variant of one of our new examples
+expressed as a tensor, see §8.2.
+We examine the geometry of our two new examples and their corresponding tensors. There
+is a scarcity of examples of tensors with interesting geometry. We compute the border ranks
+and symmetry Lie algebras of the tensors associated to our new examples. Both calculations
+reveal interesting geometry and give rise to new questions. One of our two new examples is
+related to the sextonions [28], a six dimensional algebra that sits between the quaternions and
+the octonions and is related to the geometry of the exceptional groups. For any algebra, one
+has its structure tensor (see §8.1), and the tensor corresponding to our case (III) below is the
+structure tensor of the sextonions.
+                      ON LINEAR SPACES OF MATRICES OF BOUNDED RANK                               3
+
+1.3. Overview. In §2 we review results and definitions that we use throughout the paper. In §3
+we state our main results. In §4 we present preparatory results using linear algebra and in §5 we
+present geometric characterizations of primitive and basic spaces and point out a misconception
+in the literature. In §6 we bring together the linear algebra and algebraic geometry literature
+and clarify statements in [18], in preparation for the proof of our main theorem. The proof of the
+main theorem is given in §7. We discuss consequences of our work for the geometry of tensors
+in §8 and we conclude in §9 with additional examples of spaces of bounded rank. We include
+Appendix A collecting facts about cohearent sheaves and their Chern classes and Appendix B
+with Macaulay 2 code.
+Acknowledgements. We thank Austin Conner, Harm Derksen, Jan Draisma, David Eisenbud,
+Mark Green, Joe Harris, Laurent Manivel, Mihnea Popa, Jerzy Weyman, Derek Wu, and Zijin
+Xiao for useful conversations. We thank the anonymous referee for suggestions regarding the
+exposition. Landsberg especially thanks Joe Harris for inviting him to Harvard where this
+project began to take shape.
+
+            2. Definitions and context needed to state the main results
+2.1. Classically known spaces of bounded rank.
+                                                           ∗ ∗
+Example 2.1. Let E ⊂ Cb ⊗Cc = B⊗C be of the form (             ) where the blocking is (k1 , b −
+                                                           ∗ 0
+k1 ) × (k2 , c − k2 ). Then E has bounded rank (at most) k1 + k2 . These are called compression
+spaces, or more precisely (k1 , k2 )-compression spaces. Given E ⊂ B⊗C, we may consider E ⊂
+Hom(B ∗ , C). The (k1 , k2 )-compression spaces may be described invariantly as: there exist
+B ′ ⊂ B ∗ of codimension k1 , C ′ ⊂ C of dimension k2 such that E(B ′ ) ⊂ C ′ . This notion is
+                                                                 ⊥     ⊥
+symmetric as when we consider E ⊂ Hom(C ∗ , B), one has E(C ′ ) ⊂ B ′ .
+Example 2.2. Let E = Λ2 C2p+1 ⊂ C2p+1 ⊗C2p+1 be the space of 2p + 1 × 2p + 1 skew symmetric
+matrices. Then E is of bounded rank 2p as the rank of a skew-symmetric matrix is always even.
+Example 2.3. Let E = Ca ⊂ Hom(E, Λ2 E) be given by e ↦ {v ↦ e ∧ v}, which has bounded
+rank a − 1, the kernel of the map associated to e is the line through e.
+
+We will refer to these examples as the classical spaces of bounded rank.
+2.2. Work of Atkinson-Lloyd and Atkinson [4, 3, 2]. Since compression spaces are “un-
+derstood”, one would like to pose the classification problem in a way that eliminates them, as
+well as spaces that are constructed from compression spaces, from consideration. To do this,
+Atkinson and Lloyd make the following definitions [3]:
+Definition 2.4. A bounded rank r space is imprimitive if, considering E ⊂ Hom(B ∗ , C), there
+exists a hyperplane H ⊂ B ∗ such that E∣H is of bounded rank r − 1 or if, considering E ⊂
+Hom(C ∗ , B), there exists a hyperplane H ⊂ C ∗ such that E∣H is of bounded rank r − 1. In this
+case the bounded rank condition is inherited from the smaller space. Otherwise it is primitive.
+
+Thus to classify spaces of bounded rank, it suffices to classify the primitive ones.
+As was known for a long time, the spaces of bounded rank r = 1 consist of the (0, 1) and (1, 0)
+compression spaces. Atkinson and Lloyd classified the r = 2 case, where the only primitive space
+is Example 2.2 with p = 1. In [2] Atkinson carried out the classification for r = 3, the only
+primitive examples are Example 2.3 and its projections. In particular, there are no non-classical
+4                                HANG HUANG AND J. M. LANDSBERG
+
+examples of spaces of bounded rank when r ≤ 3. In the same paper he observed that if one
+allows r to be large, there are positive dimensional moduli of such spaces for certain b = c, in
+fact moduli of skew-symmetric primitive spaces.
+
+2.3. Work of Eisenbud and Harris [18]. Given E ⊂ B⊗C of bounded rank r, Sylvester
+[42], and independently Eisenbud and Harris [18], observed that one gets a map between vector
+bundles
+
+(1)                                     ϕ ∶ B ∗ Ð→ C⊗OPE (1)
+                                             ↘    ↙
+                                               PE.
+
+The notation and conventions are such that H 0 (OPE (1)) ≅ E ∗ and C ∶= C⊗OPE is the trivial
+vector bundle with fiber C. Here and throughout we identify locally free sheaves with their
+corresponding vector bundles. Let E denote the image sheaf and F the image sheaf of the map
+with the roles of B, C reversed. The sheaves E, F are locally free off of a codimension at least two
+subset (see Appendix A). Write ϕ for the horizontal map (1). To further eliminate redundancies
+such as E being a subspace of a primitive space or a projection of a larger primitive space,
+Eisenbud and Harris defined a vector space of bounded rank r, E ⊂ B⊗C to be basic if
+
+      (1) it is strongly indecomposable: E and F are indecomposable. This is is a strengthening of
+          primitivity in the sense that primitivity only excludes E, F from having trivial summands.
+          It says that E is not a projection of some direct sum of spaces of bounded rank summing
+          to r to a space of matrices of smaller size of the same dimension.
+
+      (2) it is unexpandable: ϕ and ϕ∗ (1) are the linear parts of kernels of maps of graded free
+          modules over the polynomial ring on E. This says the space is not a projection of a
+          space of bounded rank in some larger space of matrices.
+
+          To see this, consider the sheaf cokerϕ and let M = Mcokerϕ be the associated Sym(E ∗ )-
+          module (see, e.g., [38, II.6.3.2]). Then ϕ corresponds to linear syzygies in the minimal
+          free resolution of M . If ϕ does not capture all the linear syzygies, then one could expand
+          it to be the matrix of all the linear syzygies.
+
+      (3) it is unliftable: E is not a proper subspace of a family of the same rank in B⊗C.
+
+The following proposition summarizes the reduction of the classification problem to classifying
+basic spaces.
+Proposition 2.5. Any space of bounded rank may be constructed from primitive and compres-
+sion spaces as described in [4, Thm. A]. Any primitive space may be constructed from basic
+spaces by a combination of the following operations:
+
+       ● A direct sum of disjoint basic spaces of bounded rank, or the projection of such to a
+         smaller ambient matrix space.
+
+       ● Taking a subspace of a rank r basic space that is still of bounded rank r
+
+       ● Projecting a space of bounded rank r < min b, c in some space of b′ × c′ matrices to a
+         space of b × c matrices of the same bounded rank r with b ≤ b′ , c ≤ c′ and at least one
+         inequality strict.
+                       ON LINEAR SPACES OF MATRICES OF BOUNDED RANK                                5
+
+                                        3. Main Results
+By Proposition 2.5, all spaces of bounded rank may be obtained from the basic spaces by sums,
+linear projections and linear intersections, so it suffices to classify basic spaces.
+Theorem 3.1 (Main Theorem). Up to isomorphism, there are exactly four basic spaces of
+bounded rank four:
+    (I) E ≅ Λ2 C5 ⊂ C5 ⊗C5 ,
+   (II) E ≅ C5 ⊂ Hom(C5 , Λ2 C5 ),
+  (III)
+                              ⎛a1           −a3 −a5 ⎞
+                              ⎜   a1        −a4 −a6 ⎟
+                              ⎜                  0 ⎟
+                              ⎜      a1     a2      ⎟
+                            E=⎜                     ⎟ ⊂ C6 ⊗C6 ,
+                              ⎜         a    0   a  ⎟
+                              ⎜           1       2 ⎟
+                              ⎜a2 0 a3 a5 0      0 ⎟
+                              ⎝0 a a a       0   0 ⎠
+                                   2  4   6
+
+  (IV)
+                              ⎛a1    a2 0     0 −a5 −a6 ⎞
+                              ⎜0     a1 0     0  0 −a5 ⎟
+                              ⎜0                     a4 ⎟
+                              ⎜      0 a1     a2 a3     ⎟
+                            E=⎜                         ⎟ ⊂ C6 ⊗C6 .
+                              ⎜0     0 0      a1 0   a3 ⎟
+                              ⎜                         ⎟
+                              ⎜a3    a4 a5    a6 0   0 ⎟
+                              ⎝0     a3 0     a5 0   0 ⎠
+
+The proof is given in §7.
+As mentioned in the introduction, the smallest previously known non-classical space of bounded
+rank has r = 8. In §9 we present generalizations of (III) that give non-classical spaces of bounded
+rank for all r ≥ 4 and of (IV) that give non-classical spaces of bounded rank for all even r ≥ 4. We
+also present several additional constructions. Like the Westwick family, our examples III, IV and
+some of their generalizations are skew-symmetrizable. Our examples have larger dimensional
+E’s than the 4-dimensional E’s of the Westwick family so it is possible some specialization of
+them could give rise to the Westwick family, see Remark 5.5.
+Question 3.2. Eisenbud-Harris [18] show that once r is “large”, the basic spaces of bounded
+rank r have moduli. We computed that r = 55 suffices for their argument. What is the smallest
+r where moduli appear?
+
+To our knowledge, the smallest known rank for a moduli of space of bounded rank spaces is the
+one parameter family of 4-dimensional spaces of 10 × 10 matrices of constant rank 8 generalizing
+the Westwick example [7, Thm. 5.2]. As explained in [7], the Westwick example is the “most
+degenerate” member of the family.
+Our new examples are part of a general construction:
+Proposition 3.3. Let E ⊂ Cb ⊗Cc be an a-dimensional space of bounded rank r and let F ⊂
+End(Ck ) be a collection of a commuting linear form valued endomorphisms {fi }, where each
+element of F is an endomorphism with entries linear forms in a different set of variables. Take
+                              Id 0
+a basis {ei } of E with e1 = ( r ). For each matrix ei = (ci,gt ), 1 ≤ g ≤ b, 1 ≤ t ≤ c, replace the
+                               0 0
+6                               HANG HUANG AND J. M. LANDSBERG
+
+
+entry ci,gt with the k × k matrix of linear forms ci,gt fi . Let Ẽ ⊂ Cbk ⊗Cck denote the resulting
+space. Say fj depends on ℓj variables. Set ℓ = ∑ ℓj Then E   ̃ is an ℓ-dimensional space of bounded
+rank at most kr.
+
+The space E  ̃ of Proposition 3.3 is interesting only if the k×k matrices of F are not simultaneously
+diagonalizable, as otherwise it is isomorphic to the direct sum of copies of E. The proposition
+still holds if the fi are not in disjoint sets of variables but then the resulting space is liftable.
+The two new examples in the Main Theorem are when E = Λ3 C3 ⊂ C3 ⊗C3 , i.e.,
+                           ⎛ 0 1 0⎞        ⎛ 0 0 1⎞        ⎛0 0 0⎞
+                      e1 = ⎜−1 0 0⎟ , e2 = ⎜ 0 0 0⎟ , e3 = ⎜0 0 1⎟ ,
+                           ⎝ 0 0 0⎠        ⎝−1 0 0⎠        ⎝0 −1 0⎠
+
+and F is respectively spanned by the commuting triples of endomorphisms with entries linear
+forms in different sets of variables
+      a  0           a  0           a a                a a            a a            a a
+f1 = ( 1   ) , f2 = ( 2   ) , f3 = ( 3 5 ) , and f1 = ( 1 2 ) , f2 = ( 3 4 ) , f3 = ( 5 6 ) .
+      0 a1           0 a2           a4 a6              0 a1           0 a3           0 a5
+The first gives
+                                 ⎛ 0  0   a1  0 a2 0 ⎞
+                                 ⎜ 0  0   0   a1  0 a2 ⎟
+                                 ⎜−a          0 a3 a5 ⎟
+                                 ⎜ 1 0    0              ⎟
+                                 ⎜                       ⎟.
+                                 ⎜ 0 −a1 0    0   a   a  ⎟
+                                 ⎜                  4  6 ⎟
+                                 ⎜−a2 0 −a3 −a5 0 0 ⎟
+                                 ⎝ 0 −a −a −a     0 0⎠
+                                        2   4   6
+Changing the signs in the first two columns and then swapping the first two columns with the
+third and fourth gives (III). The second triple gives (IV), after applying the same modification.
+As mentioned in the introduction, our original motivation for this project was the geometry of
+tensors. We give a few definitions regarding tensors to prepare for a different construction that
+generalizes case (IV) (but not (III)).
+Definitions 3.4. A tensor T ∈ A⊗B⊗C has (tensor) rank one if it is of the form T = a⊗b⊗c. The
+rank of T is the smallest r such that T may be written as a sum of r rank one elements, and the
+border rank of T , R(T ) is the smallest r such that T is a limit of tensors of rank r. In geometric
+language, R(T ) is the smallest r such that [T ] ∈ σr (Seg(PA × PB × PC)) ⊂ P(A⊗B⊗C), where
+σr (Seg(PA×PB ×PC)) denotes the r-th secant variety of the Segre variety. If TA ∶ A∗ → B⊗C is
+injective, then R(T ) ≥ a. The tensor T is called concise when all three such maps are injective.
+When T is concise, if it has border rank max{a, b, c}, one says that T has minimal border rank.
+
+                                       ′    ′                                                ′     ′
+For matrices X ∈ Cb ⊗Cc and Y ∈ Cb ⊗Cc , define their Kronecker product X ⊠ Y ∈ Cbb ⊗Ccc .
+Formally this is their tensor product (a four way tensor) flattened to a two-way tensor (matrix).
+Expressed in matrices, one replaces each entry of Y with the matrix X times that entry. The
+same construction applies when the entries of X are linear forms.
+Given T ∈ A⊗B⊗C and T ′ ∈ A′ ⊗B ′ ⊗C ′ , their Kronecker product is just their tensor product
+considered as a three-way tensor: T ⊠ T ′ ∈ (A⊗A′ )⊗(B⊗B ′ )⊗(C⊗C ′ ).
+Case (IV) is a special case of the following construction:
+                       ON LINEAR SPACES OF MATRICES OF BOUNDED RANK                                  7
+
+Proposition 3.5. Let T ∈ A⊗B⊗C be such that T (A∗ ) has bounded rank r and let T ′ ∈
+                                                                                              ∗
+A′ ⊗B ′ ⊗C ′ with a′ ≤ b′ = c′ = m be concise of minimal border rank m. Then (T ⊠ T ′ )(A∗ ⊗A′ )
+has bounded rank at most rm.
+
+Case (IV) is the special case where T is the unique up to scale skew symmetric tensor in
+C3 ⊗C3 ⊗C3 and T ′ ∈ C2 ⊗C2 ⊗C2 is a general tangent vector to the Segre variety, called the
+W -state in the physics literature. In bases W = a1 ⊗b1 ⊗c2 + a1 ⊗b2 ⊗c1 + a2 ⊗b1 ⊗c1 .
+Proposition 3.5 is proved in §8.1.
+Neither construction strictly contains the other: Case (III) does not arise from the construction
+of Proposition 3.5.
+Minimal border rank tensors where T (A∗ ) is not of bounded rank are such that T (A∗ ) may be
+identified with a space of commuting matrices [39], but if T (A∗ ) is of bounded rank one does not
+have this property. For m ≥ 5 there exists minimal border rank tensors with T (A∗ ) of bounded
+rank [26].
+For m = 5 these are the tensors associated to the spaces (15). Taking T = TO58 of Example 6.5
+and T ′ to be the unique up to scale skew symmetric tensor in C3 ⊗C3 ⊗C3 , and applying the
+construction of Proposition 3.5, one obtains the space
+
+      ⎛                                x1           x2  x3      x5   y1        y2 y3 y5 ⎞
+      ⎜                                x5    x1     x4 −x2           y5 y1     y4 −y2    ⎟
+      ⎜                                                                                  ⎟
+      ⎜                                             x1                         y1        ⎟
+      ⎜                                                                                  ⎟
+      ⎜                                            −x5 x1                     −y5 y1     ⎟
+      ⎜                                                                                  ⎟
+      ⎜                                                                                  ⎟
+      ⎜                                                 x5                        y5     ⎟
+      ⎜                                                                                  ⎟
+      ⎜−x1          −x2 −x3 −x5                                      z1        z2  z3 z5 ⎟
+      ⎜                                                                                  ⎟
+      ⎜−x5 −x1      −x4 x2                                           z5 z 1    z4 −z2    ⎟
+      ⎜                                                                                  ⎟
+      ⎜             −x1                                                                  ⎟,
+      ⎜                                                                        z1        ⎟
+      ⎜             x5 −x1                                                    −z5 z1     ⎟
+      ⎜                                                                                  ⎟
+      ⎜                                                                                  ⎟
+      ⎜                 −x5                                                        z5    ⎟
+      ⎜                                                                                  ⎟
+      ⎜ −y1         −y2 −y3 −y5 −z1                −z2   −z3   −z5                       ⎟
+      ⎜                                                                                  ⎟
+      ⎜ −y5 −y1     −y4 y2      −z5 −z1            −z4                                   ⎟
+      ⎜                                                  z2                              ⎟
+      ⎜             −y1                            −z1                                   ⎟
+      ⎜                                                                                  ⎟
+      ⎜                                                                                  ⎟
+      ⎜              y5 −y1                         z5   −z1                             ⎟
+      ⎝                 −y5                              −z5                             ⎠
+
+which is a 15-dimensional space of 15 × 15 matrices of bounded rank 10 that does not arise from
+the construction of Proposition 3.3 as the space TO58 (A∗ ) is not abelian.
+The two constructions coincide when the following two conditions are satisfied: in Proposition
+3.3 each fi is the same linear form-valued matrix just with different variables, and in Proposition
+           ∗
+3.5 T ′ (A′ ) is not of bounded rank.
+
+Remark 3.6. Yet another method for constructing larger spaces of bounded rank from smaller
+ones is given in [29, §5].
+
+In §8.3 we give a geometric interpretation of the tensor associated to case (III): it is the structure
+tensor of the sextonion algebra, a six dimensional algebra that sits between the quaternions and
+the octonions.
+8                               HANG HUANG AND J. M. LANDSBERG
+
+In both cases, we determine the border ranks of the associated tensors: the tensor associated
+to (IV) has border rank 9 (Proposition 8.4) and the tensor associated to (III) has border rank
+10 (Proposition 8.5). Case (IV) has opened a new door in the study of the exponent of matrix
+multiplication as we now explain.
+One always has R(T ⊠T ′ ) ≤ R(T )R(T ′ ) and cases where the inequality is strict are of particular
+interest and potentially useful for Strassen’s laser method. See [11] for a discussion. The tensor
+associated to example (IV) is the Kronecker product of a tensor of border rank five with a tensor
+of border rank two, so one would expect a border rank of 10 as opposed to the above stated 9.
+Previous to this paper, the focus had been on studying Kronecker squares of tensors, i.e., when
+T = T ′ . Such cases quickly become to large for current technology to handle. However when
+T ′ = W defined above, one is only doubling the size of the first vector space instead of squaring
+it. This has led to a realistic path to proving further upper bounds on the exponent that we are
+currently investigating. See §8 for more details.
+We prove several technical results about invariants of spaces of bounded rank that will be useful
+for future work. We introduce Atkinson invariants which arise naturally in the study of Atkinson
+normal form for spaces of bounded rank, and show that they upper bound the first Chern classes
+of the sheaves introduced in [18] (Proposition 6.1).
+
+                                  4. Linear algebra results
+4.1. Bounds on sizes of matrices depending on r. Atkinson and Llyod [3, Thm. 1] showed
+that for primitive spaces of bounded rank r in B⊗C, with b ≤ c, either b = r + 1 and c ≤ (r+1      2
+                                                                                                     )
+                                                           r2 +1                  r1 +1
+or there exist r1 , r2 ≥ 2 with r1 + r2 = r, b ≤ r1 + 1 + ( 2 ) and c ≤ r2 + 1 + ( 2 ). In particular,
+we have:
+Lemma 4.1. (consequence of [3, Thm. 1]) In order to classify primitive spaces of bounded rank
+4, it suffices to classify them in C6 ⊗C6 , and C5 ⊗Cc , with 5 ≤ c ≤ 10.
+
+Atkinson further showed:
+Theorem 4.2. [2, Thm. B] Let E ⊂ Cr+1 ⊗Cm be a primitive space of bounded rank r and let
+m > r + (r−1
+          2
+             ). Then E is a specialization of Cr+1 ⊂ Hom(Cr+1 , Λ2 Cr+1 ).
+
+Theorem 4.2 implies:
+Proposition 4.3. In order to classify basic spaces of bounded rank 4, it suffices to classify them
+in C5 ⊗C5 , C5 ⊗C6 , C6 ⊗C6 , and C5 ⊗C7 .
+
+4.2. Atkinson normal form. Variants of the following normal form have appeared several
+times in the linear algebra literature:
+Lemma 4.4. [2, Lemma 3] Let E ⊂ Cb ⊗Cc be of bounded rank r and suppose we have chosen
+bases so that some matrix X1 ∈ E is of the form
+                                                   Idr 0
+                                          X1 = (         ).
+                                                    0 0
+Then for any X ∈ E we have, with the same blocking,
+                                                x     W
+(2)                                        X =(         )
+                                               U      0
+and U xk W = 0 for all k ≥ 0.
+                        ON LINEAR SPACES OF MATRICES OF BOUNDED RANK                                   9
+
+It is sufficient to check U xk W = 0 for 0 ≤ k ≤ r − 1 because higher powers of x may be expressed
+as linear combinations of x0 , . . . , xr−1 .
+
+Proof. That X has the bottom right block equal to zero follows by considering appropriate
+minors of X + εX1 . Consider X1 + tX and the size r + 1 minor
+                                                   Idr +tx tWj
+                                       0 = det (               )
+                                                     tU k   0
+where Wj is the j-th column of W and U k is the k-th row of U . Using the formula for a block
+determinant and assuming t is sufficiently small,
+                                                                     ∞
+                     Id +tx tWj
+(3)             det ( r k       ) = t2 U k (Idr +tx)−1 Wj = t2 U k ( ∑ (−1)s ts xs )Wj .
+                       tU    0                                      s=0
+The coefficient of each power of t must vanish. Since this holds for all j, k, we conclude.           □
+
+We add the observation that the normal form is sufficient as well:
+Example 4.5. Westwick’s example in Atkinson normal form is
+                        ⎛ x0   0  0  0             0   0  0 0 x1 0 ⎞
+                        ⎜ x1   x0 0  0             0   0  0 0 0 x2 ⎟
+                        ⎜                                           ⎟
+                        ⎜ 0    x1 x0 0             0   0  0 0 x2 x3 ⎟
+                        ⎜                                           ⎟
+                        ⎜ x2   0 −x1 x0                   0 0 x3 0 ⎟
+                        ⎜                          0   0            ⎟
+                        ⎜−x                               0 0 0 0⎟
+                        ⎜ 3    x2 0  0             x0  0            ⎟
+                        ⎜                                           ⎟.
+                        ⎜ 0    x3 0  0             x1 x0  0 0 0 0⎟
+                        ⎜                                           ⎟
+                        ⎜ 0    0 x3 −x2            0 −x1 x0 0 0 0 ⎟
+                        ⎜                                           ⎟
+                        ⎜ 0                            0 x1 x0 0 0 ⎟
+                        ⎜      0  0  x3            x2               ⎟
+                        ⎜ 0                        x3 −x2 0 x1 0 0 ⎟
+                        ⎜      0  0  0                              ⎟
+                        ⎝ 0    0  0  0             0 −x3 x2 0 0 0 ⎠
+
+Proposition 4.6. Let E ⊂ Cb ⊗Cc admit a presentation in Atkinson normal form (2). Then E
+is of bounded rank r.
+
+Proof. The normal form assures all size r + 1 minors containing the upper-left r × r block are
+zero. Say there were a size r + 1 minor having rank s in its U block and t in its W block. We
+may normalize
+                                       Id 0           0 0
+                                  U = ( s ),W = (           ),
+                                        0 0          Idt 0
+where the blockings are respectively (s, r − s) × (s, b − r − s) and (t, c − r − t) × (r − t, t). The
+U W = 0 equation implies the first s rows of W and the last t columns of U are zero, so s + t ≤ r.
+Write r + 1 = s + t + u. There must be a size u minor in the x block contributing, and that minor
+must be in the upper right (r −s)×(r −t) block of x. But the U xW = 0 equation implies that the
+x block must be zero in the first s rows of this upper right block and the last t columns of this
+block. So the contribution must lie in a block of size (r − s − t) × (r − s − t). But u = r − s − t + 1,
+a contradiction.                                                                                      □
+
+Proof of Proposition 3.3. First assume f1 = λ Idk +f̂1 for some linear form λ. Put E in Atkinson
+                           Id 0             ̃ will be in Atkinson normal form with the matrix
+normal form keeping e1 = ( r ). Then E
+                             0 0
+10                               HANG HUANG AND J. M. LANDSBERG
+
+
+                              Id    0
+corresponding to λ equal to ( kr ). This is because the U xj W = 0 equations hold for matrices
+                               0    0
+                                                                  ̃ as a space of b × c matrices
+whose entries are elements of an abelian algebra, and we may view E
+with entries in the abelian algebra generated by F .
+In the general case, we may expand f1 , adding a linear form times λ Idk and apply the procedure.
+We get a space of bounded rank kr that degenerates to E.   ̃
+
+                                                                                                  □
+
+
+Call a triple of bases B of B, C, E admissible if it realizes E as a space of b × c matrices in
+Atkinson normal form. Atkinson essentially observes that the equations U xj W = 0 may be
+encoded as
+
+                          ⎛ U ⎞
+                          ⎜ Ux ⎟
+                          ⎜       ⎟
+(4)                       ⎜ U x2 ⎟ (W     xW    x2 W    ⋯ xr−1 W ) = (0),
+                          ⎜       ⎟
+                          ⎜ ⋮ ⎟
+                          ⎝U xr−1 ⎠
+
+where (0) is (r(b − r)) × (r(c − r)). Call the first matrix on the left AtL (B) and call the second
+AtR (B).
+Since matrix rank drops on Zariski closed sets, the maximum value of rank(AtL (B)) will be
+obtained on a Zariski open subset of choices of admissible B, and similarly for rank(AtR (B)).
+The intersection of these Zariski open subsets is still Zariski open in the variety of admissible B.
+
+Definition 4.7. Notations as above. Define atL (E) ∶= max rank(AtL (B)), and atR (E) ∶=
+max rank(AtR (B)) where the maximum is taken over all admissible B. Call these the Atkinson
+numbers associated to E, and note that the maximums are simultaneously obtained on a Zariski
+open subset of admissible B.
+
+Proposition 4.8. Let E ⊂ B⊗C be a space of bounded rank r. Then the invariants atL (E), atR (E)
+satisfy
+
+(5)                                     atL (E) + atR (E) ≤ r.
+
+
+Proof. If X, Y are respectively p × r and r × q matrices, with p, q ≥ r and rank(XY ) ≤ s then
+dim Lker(X) + dim Rker(Y ) ≥ r − s. When s = 0, this gives (r − rank(X)) + (r − rank(Y )) ≥ r,
+i.e. rank(X) + rank(Y ) ≤ r. Apply this to (4) to conclude.                                  □
+
+
+                                                                                   Idr 0
+Let E ⊂ B⊗C be a space of bounded rank r. Fix an admissible B. Set X1 = (                ). The map
+                                                                                    0 0
+X1 ∶ B ∗ → C defines subspaces
+
+(6)                              C1 ∶= ImHom(B ∗ ,C) (X1 ) ⊂ C, and
+                                 B1 ∶= kerHom(B ∗ ,C) (X1 )⊥ ⊂ B.
+
+Note that we also have B1 = ImHom(C ∗ ,B) (X1 ) and C1 = kerHom(C ∗ ,B) (X1 )⊥ .
+                       ON LINEAR SPACES OF MATRICES OF BOUNDED RANK                                 11
+
+Consider the projections:
+                                  ProjB                   ⊥ ∗
+                                      (B ⊥ )∗ ⊗C1 ∶ E → (B1 ) ⊗C1
+                                        1
+
+                                  ProjB                   ⊥ ∗
+                                      (C1⊥ )∗ ⊗B1 ∶ E → (C1 ) ⊗B1
+
+                       ProjB                                ⊥ ∗         ⊥ ∗
+                           (B ⊥ )∗ ⊗C1 ⊕(C ⊥ )∗ ⊗B1 ∶ E → (B1 ) ⊗C1 ⊕ (C1 ) ⊗B1
+                              1         1
+
+Let dB    B    B                                                           B
+     U , dW , dU W denote the dimensions of the images. In plain language dU is the number of
+independent linear forms appearing in the U block of E.
+Define
+                                   dU (E) ∶= maxB∶admissible dB
+                                                              U
+
+                                   dW (E) ∶= maxB∶admissible dB
+                                                              W
+
+                                   dU W (E) ∶= maxB∶admissible dB
+                                                                UW
+and observe that the maxima are simultaneously achieved on a Zariski open subset of the
+admissible B.
+We will use the following two propositions in the proof of our classification result in §7.
+Proposition 4.9. If r = b − 1 and dU (E) = 1 or r = c − 1 and dW (E) = 1 then E is imprimitive.
+More generally, for any b, c, r, if U can be normalized to be zero except in one column or W
+can be normalized to be zero except in one row, then E is imprimitive.
+
+Proof. Say r = c − 1 and dW (E) = 1. Then in Atkinson normal form we may normalize W =
+(w1 , 0, . . . , 0)t , so
+                                                 ⎛ ∗ w1 ⎞
+                                            E = ⎜∗ 0 ⎟
+                                                 ⎝U 0 ⎠
+where the blocking is (c − 1, 1) × (1, c − 2, b − c + 1). If we strike out the first row the corank is
+unchanged. In the general case, the same argument holds when
+                                           ⎛∗    w1 ⋯ wk ⎞
+                                       E = ⎜∗    0 ⋯ 0 ⎟.
+                                           ⎝U    0 ⋯ 0⎠
+                                                                                                    □
+                                                                                         ∗
+Corollary 4.10. Assume a ≤ b = c. A concise tensor T ∈ A⊗B⊗C such that T (A ) is corank
+one and primitive cannot have minimal border rank b.
+
+Proof. By [26, Prop. 3.3], a tensor of minimal border rank as in the hypothesis must have
+dU (E) = dW (E) = 1.                                                                   □
+
+We often slightly abuse notation and let U, x, W denote the matrices of linear forms induced by
+E rather than individual matrices.
+We next describe a testable condition for expandability.
+                                    x W
+Put E in Atkinson normal form (          ). Note that examples III,IV have the property that
+                                    U 0
+the columns of xj W are all linear combinations of linear forms times column vectors in W . We
+show that in this situation, one can sometimes prove expandability.
+12                                 HANG HUANG AND J. M. LANDSBERG
+
+Proposition 4.11. Let E ⊂ B⊗C be concise of bounded rank r and primitive and expressed in
+Atkinson normal form. If the columns of xj W are all linear combinations of linear forms times
+column vectors in W , and the dimension of the space of linear forms annihilating W is greater
+than b − r, then E is expandable.
+
+Proof. Let u1 , . . . , ub−r denote the rows of U . So ⟨u1 , . . . , ub−r ⟩ is contained in the space of linear
+forms annihilating W . Let u be another vector in the space of linear forms annihilating W not
+                                              ⎛x W⎞
+                                          ̃
+in the span of the rows of U . Then E = ⎜ U 0 ⎟ is also of bounded rank r by Proposition 4.6
+                                              ⎝ut 0 ⎠
+as it satisfies the conditions of Atkinson normal form.                                                      □
+
+      5. Algebraic geometry characterizations of primitive and basic spaces
+See Appendix A for references and basic facts about Chern classes of cohearent sheaves. Let
+ck (E) denote the k-th Chern class of the sheaf E, which we view as an integer since for k ≤ n,
+H 2k (Pn , C) = Z.
+Eisenbud and Harris show:
+Proposition 5.1. [18, Cor. 2.5] that if E is primitive and c1 (E) = 1, then the space is obtained
+as a projection of the classical Example 2.3. That is, B ⊆ E and C ⊆ Λ2 E ∗ .
+
+They assert E ∗∗ ≅ F ∗ (1) and by symmetry F ∗∗ ≅ E ∗ (1), but this is false in general, see Example
+6.5. Their assertion would imply c1 (E) + c1 (F) = r, which they do not assert but instead just
+assert c1 (E) + c1 (F) ≤ r, which we verify and identify the failure of equality to hold (Proposition
+6.3).
+Remark 5.2. When one has a space of constant rank the assertion is correct as will be clear by
+Proposition 6.3. Moreover in this case one has E ≅ F ∗ (1) as when E is a vector bundle, E ≅ E ∗∗ .
+
+In particular, to classify the case r = 4, it suffices to understand when c1 (E) = c1 (F) = 2.
+We always have B ∗ ⊆ H 0 (E) and C ∗ ⊆ H 0 (F). Explicitly, the first inclusion is β ↦ ([α] ↦
+ϕ[α] (β).
+Proposition 5.3. E is primitive if and only if h0 (E ∗ ) = h0 (F ∗ ) = 0.
+
+Proof. As pointed out by Eisenbud and Harris [18, Prop. 2.3(iii)], imprimitivity is equivalent to
+E or F having a trivial summand (namely H ⊥ ), where H is a hyperplane as in Definition 2.4.
+To see this, take a complement L to H ⊂ B ∗ and consider ϕ∣L ∶ L → E. It is injective as ϕ has
+bounded rank r > r − 1, giving the desired splitting.
+Since H 0 (E) surjects onto E, we can equally well have a trivial quotient of E, i.e., a surjection
+E → O as this induces a surjection H 0 (E) → O which is just a linear map between vector spaces
+giving the splitting of E. But this in turn is equivalent to having an inclusion O → E ∗ , i.e., that
+h0 (E ∗ ) > 0.                                                                                     □
+
+Eisenbud and Harris [18, p153, para. 2] remark that the only basic r = 4 case they know of with
+c1 (E) = c1 (F) = 2 is B ≅ C = C5 and E = Λ2 B ⊂ B⊗B.
+                         ON LINEAR SPACES OF MATRICES OF BOUNDED RANK                                   13
+
+Draisma [16] gives a sufficient condition for a space to be unliftable (he calls unliftability rank
+criticality): for E ⊂ Hom(B ∗ , C) a linear space of morphisms of bounded rank r, define the
+space of rank neutral directions
+             RN D(E) ∶ = {X ∈ Hom(B ∗ , C), X(Ker(e)) ⊂ Im(e) ∀e ∈ E, rank(e) = r}
+                       =     ⋂    T̂[e] σr (Seg(PB × PC)).
+                           e∈E,rank(e)=r
+
+Here σr (Seg(PB×PC)) denotes the variety of rank at most r elements and T̂[e] σr (Seg(PB×PC))
+its affine tangent space at [e].
+Proposition 5.4. [16] RN D(E) always contains E and in case of equality, E is rank critical.
+Remark 5.5. In the Westwick example, dim(RN D(E)) = 11, so it does not pass Draisma’s test.
+This alone does not show it is liftable, but we checked that it may be lifted to a 9 dimensional
+unliftable unexpandable space.
+
+  6. Towards uniting the linear algebra and algebraic geometry perspectives
+As mentioned above, there are two approaches in the literature to classify primitive (basic) spaces
+of matrices of bounded rank 3. Key ingredients in Atkinson’s approach using classical linear
+algebra are Equations (4) and (5). In the approach of Eisenbud and Harris, where tools from
+algebraic geometry are used, a key ingredient is the fact c1 (E) + c1 (F) ≤ r. The methods from
+classical linear algebra have the advantage that they give rise to very concrete presentations
+of spaces that are easy to deal with computationally. The methods from algebraic geometry
+have the advantage of having powerful theorems at one’s disposal to prove general results. In
+this section, we take steps to utilize both these perspectives. In particular, we show that the
+Atkinson numbers atL (E), atR (E) are closely related to the Chern classes c1 (E), c1 (F). Our
+proof of the main theorem utilizes both perspectives and the relations between them.
+6.1. Chern classes and Atkinson numbers. For any torsion sheaf τ , c1 (τ ) ≥ 0, see Appendix
+A.
+Proposition 6.1. Notations as in §2.3, then c1 (E) = atR (E) − c1 (τR ) and c1 (F) = atL (E) −
+c1 (τL ), where τR , τL are torsion sheaves that are described explicitly in the proof. In particular,
+c1 (E) ≤ atR (E) and c1 (F) ≤ atL (E).
+
+Proof. Put the matrix of ϕ ∶ B ∗ → C(1) in Atkinson normal form:
+                                                 ϕ     ϕW
+                                                ( x       ).
+                                                 ϕU     0
+
+                                                ), let B1∗ ⊂ B ∗ denote ker(ϕ[α] ) and let B2∗ be a
+                                          Idr 0
+Over the point [α] ∈ PE where ϕ[α] = (
+                                           0 0
+complement in B ∗ . (This is different from, but closely related to (6).) In other words, B ∗2 is the
+trivial subbundle of B ∗ generated by the first r basis vectors. Similarly write C = C1 ⊕ C2 .
+We analyze c1 (E). Consider the following maps:
+        ϕi    ∶   B ∗1 (−1) ⊕ B ∗1 (−2) ⊕ ⋯ ⊕ B ∗1 (−i) → C 2
+                                           t1 ⊕ ⋯ ⊕ ti ↦ ϕW (t1 ) + ϕx ϕW (t2 ) + ⋯ + ϕxi−1 ϕW (ti ).
+Note that Im(ϕi ) = Im(ϕi+1 ) for all i ≥ r. Denote the image sheaf of ϕr by K2 and cokernel sheaf
+of ϕr by Q2 . Then rank K2 = atR (E).
+14                                   HANG HUANG AND J. M. LANDSBERG
+
+We have an isomorphism ϕ[α] ∣B2∗ ∶ B2∗ → C2 and we may use (ϕ[α] ∣B2∗ )−1 to view K2 as a subsheaf
+of B ∗2 .
+
+Since for all k ≥ 0 and all t ∈ B2∗ , ϕU ϕkx ϕW (t) = 0, we obtain, viewing K2 first as a subsheaf of B ∗2
+and then as a subsheaf of C 2 , that ϕ(K2 ) ⊆ K2 (1) ⊂ C 2 (1) and rank ϕ ∣K2 = rank K2 = atR (E).
+We have the following commutative diagram that defines ϕQ :
+
+
+
+(7)                 0       / K2                  / B∗ ⊕ B∗             / Q2 ⊕ B ∗             /0
+                                                     2           1                    1
+
+                                  ϕ∣K2                       ϕ                   ϕQ
+                                                                           
+                    0     / K2 (1)             / C (1) ⊕ C (1)       / Q2 (1) ⊕ C (1)          /0
+                                                 2               1                    1
+
+
+Since ϕ ∣K2 is of full rank, ker(ϕ ∣K2 ) is torsion, but since it is a subsheaf of the torsion free sheaf
+B ∗2 , it is zero, and coker(ϕ ∣K2 ) is a torsion sheaf. The first Chern classes in the short exact
+sequence 0 → K2 → K2 (1) → coker(ϕ ∣K2 ) → 0 show
+
+                                    c1 (coker(ϕ ∣K2 )) = rank K2 = atR (E).
+
+Since coker(ϕ ∣K2 ) is torsion, any subsheaf i ∶ S → coker(ϕ ∣K2 ) of it has first Chern class no
+larger than atR (E) as the cokernel sheaf of i is a torsion sheaf and thus has non-negative first
+Chern class.
+Claim: c1 (ker ϕQ ) ≥ 0. To see this, since ϕ(B ∗1 ) = ϕW (B ∗1 ) ⊆ K2 (1), we have B ∗1 ⊆ ker ϕQ . The
+kernel of the map ϕQ ∣Q2 ∶ Q2 → Q2 (1) ⊕ C 1 (1) is torsion because ϕQ ∣Q2 is of full rank (since
+ϕ ∣B2∗ is of full rank). Hence c1 (ker ϕQ ∣Q2 ) ≥ 0. Together we have c1 (ker ϕQ ) ≥ 0.
+
+Thus c1 (Im(ϕQ )) = c1 (Q2 ⊕ B ∗1 ) − c1 (ker ϕQ ) = c1 (Q2 ) − c1 (ker ϕQ ).
+Applying the snake lemma to (7) and keeping the inclusions of kernels into the top line of (7),
+we obtain following commutative diagram:
+0      / ker(ϕ ∣K )     / ker ϕ       / ker ϕQ    / coker(ϕ ∣K )      / cokerϕ     / cokerϕQ                 /0
+               2
+                _            _             _                2
+
+
+
+                                                                                                
+0            / K2          / B∗ ⊕ B∗              / Q2 ⊕ B ∗           /0                 /0        /0       /0
+                              2          1                       1
+
+whose rows are exact.
+Define A∶ = ker(cokerϕ ∣K2 → cokerϕ) and let B denote the corresponding quotient. We have
+
+(8)                                 0 Ð→ A Ð→ coker(ϕ ∣K2 ) Ð→ B Ð→ 0.
+
+Recall that ker(ϕ ∣K2 ) = 0. Consider the exact sequence
+
+(9)                                  0 Ð→ ker ϕ Ð→ ker ϕQ Ð→ A Ð→ 0.
+
+and recall
+
+(10)                                         0 Ð→ ker ϕ Ð→ B ∗ Ð→ E Ð→ 0
+                         ON LINEAR SPACES OF MATRICES OF BOUNDED RANK                           15
+
+Thus
+                  c1 (E) = −c1 (ker ϕ)                                        by(10)
+                         = −c1 (ker ϕQ ) + c1 (A)                              by(9)
+                                                Q
+                         = atR (E) − c1 (ker(ϕ )) − c1 (B)                     by(8)
+
+The case of c1 (F) is similar.                                                                  □
+Example 6.2. Let E ⊂ B⊗C correspond to a maximal dimension (k1 , k2 ) compression space of
+                                                                                            ∗ ∗
+rank r = k1 + k2 so that a = bk1 + ck2 − k1 k2 . A standard way to write such a space is (       )
+                                                                                            ∗ 0
+where the blocking is (k1 , b − k1 ) × (k2 , c − k2 ). Permute basis vectors to put it in Atkinson
+normal form
+                                             ⎛z1 z2 z3 ⎞
+(11)                                         ⎜ 0 z4 0 ⎟
+                                             ⎝ 0 z5 0 ⎠
+where the blocking is (k1 , k2 , b − r) × (k1 , k2 , c − r). Then
+                                       ⎛    (0, z5 )      ⎞
+                             ⎛ U ⎞ ⎜   ⎜          z   z2 ⎟⎟
+                             ⎜ U x ⎟ ⎜ (0, z5 ) ( 0 z3 ) ⎟ ⎛ (0, z5 ) ⎞
+                                                    1
+                             ⎜    2 ⎟ ⎜                   ⎟
+                             ⎜ Ux ⎟ = ⎜                 2 ⎟ = ⎜(0, z5 z3 )⎟
+                             ⎜       ⎟ ⎜                  ⎟
+                             ⎜ ⋮ ⎟ ⎜(0, z5 ) (z1 z2 ) ⎟ ⎝           ⋮     ⎠
+                                       ⎜
+                             ⎝U xr−1 ⎠ ⎜          0 z3 ⎟  ⎟
+                                       ⎝         ⋮        ⎠
+Since the entries of z5 are independent, we obtain atL (E) = k2 . Since det(z1 ) will factor out
+of the matrix of size r minors from the first r columns of (11), but the remaining minors are
+independent because the entries of z4 , z5 are independent, we also get c1 (E) = k2 . Similarly
+atR (E) = c1 (F) = k1 . If we specialize to a subspace of PE, then the Atkinson numbers and
+Chern classes may drop.
+
+6.2. Chern class defects. Consider
+(12)                                     0 → E → C(1) → QE → 0
+and the analogous QF .
+Proposition 6.3. Notations as in §2.3, then c1 (E)+c1 (F) = r−c1 (Ext1 (QE , OPE )). In particular
+c1 (Ext1 (QE , OPE )) = c1 (Ext1 (QF , OPE )).
+
+We thank M. Popa for suggesting Proposition 6.3 and an outline of the proof.
+
+Proof of Proposition 6.3. Dualize (12) and use the fact that Ext1 (C(1), OPE ) = 0 to get the
+short exact sequence
+(13)                       0 → Q∗E → C ∗ (−1) → E ∗ → Ext1 (QE , OPE ) → 0.
+Since rank is additive in short exact sequences and rank(F ∗ ) = rank(F) for any coherent sheaf
+F, we have rank(Ext1 (QE , OPE )) = 0. Hence Ext1 (QE , OPE ) is a torsion sheaf and therefore
+c1 (Ext1 (QE , OPE )) ≥ 0.
+Consider the following diagram:
+16                                 HANG HUANG AND J. M. LANDSBERG
+
+
+B∗
+
+               "
+      E        / C(1).
+
+Dualize it to get:
+ Bc
+      O
+
+ ?
+E∗ o           C ∗ (−1).
+Now the image of C ∗ (−1) → E ∗ is the same as the image of C ∗ (−1) → B, which is F(−1). That
+is, we may view F(−1) as a subsheaf of E ∗ . Hence we get an exact sequence
+(14)                            0 → F(−1) → E ∗ → Ext1 (QE , OPE ) → 0
+Thus c1 (E ∗ ) = c1 (F) − r + c1 (Ext1 (QE , OPE )), i.e.,
+                                c1 (E) + c1 (F) = r − c1 (Ext1 (QE , OPE )).
+                                                                                                    □
+Remark 6.4. Dualizing (14), we see the error in the assertion about E ∗∗ and F ∗ (1) is measured
+by
+          0 → E ∗∗ → F ∗ (1) → Ext1 (Ext1 (QE , OPE ), OPE )) → Ext1 (E ∗ , OPE ) → . . . .
+Example 6.5. Consider the following spaces from [26], which as tensors form a complete list
+of minimal border rank tensors in (C5 )⊗3 with T (A∗ ) of bounded rank:
+Represented as spaces of matrices, the tensors may be presented as:
+(15)
+       ⎛x1       x2    x3 x5 ⎞            ⎛x1      x2 x3 x5 ⎞
+       ⎜x5 x1 x4 −x2          ⎟           ⎜    x1 x4 −x2       ⎟
+       ⎜                      ⎟           ⎜                    ⎟
+TO58 = ⎜         x1           ⎟ , TO57 = ⎜         x1          ⎟,
+       ⎜                      ⎟           ⎜                    ⎟
+       ⎜        −x5 x1        ⎟           ⎜             x1     ⎟
+       ⎝               x5     ⎠           ⎝             x5     ⎠
+
+       ⎛x1         x2         x3 x5 ⎞          ⎛x1    x2          x3 x5 ⎞          ⎛x1    x2     x3 x5 ⎞
+       ⎜   x1 + x5            x4    ⎟          ⎜   x1 x5          x4    ⎟          ⎜   x1        x4    ⎟
+       ⎜                            ⎟          ⎜                        ⎟          ⎜                   ⎟
+TO56 = ⎜           x1               ⎟ , TO55 = ⎜      x1                ⎟ , TO54 = ⎜      x1           ⎟.
+       ⎜                            ⎟          ⎜                        ⎟          ⎜                   ⎟
+       ⎜                      x1    ⎟          ⎜                  x1    ⎟          ⎜             x1    ⎟
+       ⎝                      x5    ⎠          ⎝                  x5    ⎠          ⎝             x5    ⎠
+
+These spaces are all bounded rank four. The Chern classes (c1 (E), c1 (F)) equal the Atkinson
+numbers and are respectively (2, 2), (1, 1), (1, 1), (1, 1), (1, 1).
+To compute the Chern classes, in general c1 (E) = −c1 (K) thanks to the exact sequence 0 →
+K → B ∗ → E → 0. When K has rank one, as is the case with these examples, its first Chern
+class is just the negative of the degrees of the entries of a generator of K once one pulls out
+all common factors. For example, for TO58 , K is generated by (0, 0, x25 , −x1 x5 , x21 ) and thus one
+obtains c1 (K) = −2 = −c1 (E). For TO57 , a generator of K is (0, 0, 0, −x5 , x1 ).
+These are all compression spaces, as permuting the third and fifth columns makes the lower 3 × 3
+block zero. They are degenerations of the general such compression space over P15 where the
+                        ON LINEAR SPACES OF MATRICES OF BOUNDED RANK                                  17
+
+kernel sheaves are isomorphic and move in a Seg(P1 × P2 ) ⊂ P5 , which means K = OP15 (−2). In
+particular the Chern classes can decrease under specialization.
+Note in the (1, 1) cases we have c1 (E) = 1, c1 (E ∗∗ ) = c1 (F ∗ (1)) = 4−1 = 3, so the Eisenbud-Harris
+assertions about E and F ∗ (1) fail in these cases.
+
+                                7. Proof of the Main Theorem
+Outline of the proof: In §7.1, we make general remarks on the c1 (E) = 2 corank one case. In §7.2,
+we treat the (5, 5) case, showing the only basic case is Λ2 C5 . In §7.3 we translate the Kronecker
+normal form for pencils of matrices to tensor language to study properties of the U, W spaces
+in the corank two Atkinson normal form. In §7.4, resp. §7.5, we show that there are no basic
+corank four spaces in C5 ⊗C6 resp. C5 ⊗C7 . In §7.6 we use our analysis in §7.3 to reduce to two
+(6, 6)-spaces that are potentially new and basic. In §7.7 we go to a slightly more general setting
+and observe the Chern classes in the two (6, 6) examples are all two. In §7.8 we prove the two
+(6, 6) examples are indeed basic.
+7.1. Zero sets and syzygies of spaces of quadrics. In this subsection we analyze the corank
+one case with c1 (E) = c1 (F) = 2, describing the structure of such cases. In the next subsection
+we show that in this set-up a basic space with bounded rank four must be the skew-symmetric
+5 × 5 matrices.
+Continuing the notation of §2.3, write
+                                        0 → KE → B ∗ → C(1),
+and
+                                       0 → KF → C ∗ → B(1),
+which we dualize and twist to get
+                                        B ∗ → C(1) → KF
+                                                      ∗
+                                                        (1).
+Since the maps B ∗ → C(1) agree we obtain
+(16)                               0 → KE → B ∗ → C(1) → KF
+                                                          ∗
+                                                            (1),
+which is a complex but not in general exact. Write the maps as d3 , d2 , d1 respectively.
+Recall the dictionary between coherent sheaves on projective space and finitely generated graded
+modules (see, e.g, [38, II.6.3]). Write R = C[E ∗ ] for the ring of polynomials on E and adopt the
+usual convention that R(k) is R with the grading shifted by k. In terms of modules, assuming
+c1 (E) = c1 (F) = 2, the corank one (m, m) case becomes:
+
+                                                                              ker ϕt
+         F●   ∶            R(−2)
+                                      ker ϕ
+                                              / R⊗B ∗       ϕ
+                                                                 / R(1)⊗C              / R(3).
+
+Here the row vector ker(ϕ) is the degree two annihilator of the columns of ϕ and the column
+vector ker(ϕt ) is the degree two annihilator of the rows. The sheaves KE and KF are reflexive
+since every second syzygy module over a normal domain is reflexive [20, Thm 3.6], thus they
+are line bundles on projective space (see Appendix A). They both have first Chern class −2, so
+they are isomorphic to O(−2). The entries of the vector ker ϕ are quadrics, which, by hypothesis
+have no common factor, and similarly for the entries of ker ϕt . The matrix ϕ encodes the linear
+syzygies of the space of quadrics spanned by the entries of ker ϕ. This set up enables us to view
+B ⊂ S 2 E ∗ as this space of quadrics. We next analyze spaces of quadrics and their linear syzygies
+in general.
+18                                 HANG HUANG AND J. M. LANDSBERG
+
+For B ⊂ S 2 E ∗ , let K21 (B) be the space of linear syzygies, i.e., the kernel of the multiplication
+map B⊗E ∗ → S 3 E ∗ . We will be interested in the corank one space of matrices given by the
+tensor inducing E ∗ ⊂ B⊗K21 (B)∗ =∶ B⊗C.
+Let Q1 , Q2 ∈ B be general and consider their zero set. By Bezout’s theorem, it is nondegenerate
+and either it has codimension one or it is of codimension two and degree 4. By Bertini’s theorem,
+the zero sets of the Qj are smooth away from the base locus of the space B. An algebraic set of
+degree four is either irreducible, the union of components of degrees 3 and 1, the union of two
+components of degree two, the union of a degree two component and two linear components or
+the union of four linear spaces. By the classification of varieties of minimal degree, see e.g., [17],
+the only codimension two irreducible variety of degree three not contained in a hyperplane is a
+cone over the twisted cubic v3 (P1 ).
+Thus we may have
+     (1) The zero set is a degree four codimension two irreducible complete intersection. In this
+         case intersecting with a third general quadric in B will provide a codimension three set.
+     (2) The zero set is of pure codimension two, consisting of the union of a cone over the twisted
+         cubic v3 (P1 ) and a linear space.
+     (3) The zero set is codimension two and the codimension two component consists of two
+         irreducible quadrics, each in a hyperplane. In this case the space spanned by Q1 , Q2
+         is ⟨Q, ℓm⟩, where Q is irreducible and ℓ, m ∈ E ∗ , and the two irreducible quadrics are
+         Zeros(Q, ℓ), Zeros(Q, m). Then, by the genericity hypothesis, B = ⟨Q, ℓF ⟩ where dim F =
+         b − 1 and dim K21 (B) = (b−1
+                                    2
+                                      ).
+     (4) The zero set is codimension two and the codimension two components consist of four
+         linear spaces. I.e., Q1 = ℓ1 ℓ2 , Q2 = m1 m2 and the four linear spaces are ℓi mj . Then
+         B = ⟨ℓ1 F1 , m1 F2 ⟩, for some linear subspaces F1 , F2 ⊂ E ∗ .
+    (5) The zero set has codimension one: then B = ℓF where ℓ ∈ E ∗ and F ⊂ E ∗ and then
+        dim K21 (B) = (b2 ).
+Proposition 7.1. Notations as above. Let E ⊂ B⊗C be of bounded rank 4 and assume dim B = 5
+and c2 (E) = 2. Then the zero set of the ideal generated by the entries of ker ϕ has codimension
+at least three in PE.
+
+Proof. Case (2) cannot occur because in this case dim K21 (B) = 2. Cases (3), (4), and (5) are
+ruled out because in each case there will be vectors of linear forms in the kernel of ϕ, contrary
+to our assumption that ker ϕ is given by quadrics. For example, in case (5), B = ℓF , where
+dim F = 5 if (ℓf1 , ℓf2 , ℓf3 , ℓf4 , ℓf5 )X = 0, then (f1 , f2 , f3 , f4 , f5 )X = 0. Thus only case (1) can
+occur.                                                                                                      □
+
+7.2. Conclusion of the (5, 5) case. We show:
+Lemma 7.2. The only basic space of 5 × 5 matrices of linear forms of bounded rank four with
+c1 (E) = c1 (F) = 2 up to isomorphism is the space of skew-symmetric matrices.
+
+For the proof, we will need the following theorem, known as Buchsbaum–Eisenbud Acyclicity
+Criterion:
+Theorem 7.3 ([9]). Let
+                                      S = k[x0 , . . . , xn ]
+                           ON LINEAR SPACES OF MATRICES OF BOUNDED RANK                                  19
+
+be the standard–graded polynomial ring over a field k. Consider a complex of finitely generated
+graded free S-modules with homogeneous differentials:
+                                               φn         φn−1        φ1
+                            C∶      0 Ð→ Fn ÐÐ→ Fn−1 ÐÐÐ→ ⋯ ÐÐ→ F0 Ð→ 0.
+For each i = 1, . . . , n, set
+                  n
+        ri = ∑(−1) j−i rankS (Fj ),           Iri (φi ) = ⟨all ri × ri minors of any matrix for φi ⟩.
+               j=i
+
+Then C is exact if and only if for every i,
+                                         codim(Zeros(Iri (φi ))) ≥ i.
+
+Proof of Lemma 7.2. We use the notation of (1). Let I1 (ker ϕ) denote the ideal generated by
+the quadrics in ker ϕ. By Proposition 7.1, codim Zeros(I1 (ker ϕ)) ≥ 3.
+Let Ik (ϕ) denote the ideal generated by the size k minors of ϕ. We claim that the size four
+minors of ϕ have no common factor. To see this, these minors are the entries of Λ4 ϕ, but this
+matrix factors as (ker ϕt )(ker ϕ) and c1 (E) = c1 (F) = 2 assures that the entries of the vector
+ker ϕt have no common factors and similarly for ker ϕ. This implies codim(Zeros(I4 (ϕ))) ≥ 2.
+Consider the complex F● :
+                                                                                      ker ϕt
+        F●    ∶       0            / R(−2)   ker ϕ
+                                                     / B ∗ ⊗R     ϕ
+                                                                           / C⊗R(1)            / R(3).
+
+Since we assume ϕ is primitive, the entries in ker ϕt are linearly independent. By the discussion
+in §7.1, we have codim Zeros(I1 (ker ϕt )) ≥ 3. Theorem 7.3 implies that both F● and its dual F∗●
+are exact. We conclude that F● is a resolution of a Cohen-Macaulay ring.
+An ideal in a polynomial ring is Gorenstein if and only if it is Cohen-Macaulay and the last Betti
+number is one, see [37, Thm 25.7]. Hence F● is self dual (up to shift) and it defines a Gorenstein
+ideal of depth 3. By the characterization of Gorenstein ideals of depth 3 [10, Thm. 2.1(2)], ϕ is
+skew-symmetrizable.                                                                             □
+
+7.3. 2 × k spaces of linear forms and their linear annihilators. Recall the Kronecker
+normal form for pencils of matrices [22, Chap. XII], i.e., tensors in A⊗B⊗F with dim F = 2: all
+are block matrices with blocks
+                                                  ⎛s 0 0 ⋯ 0 ⎞
+                ⎛s t 0 ⋯ 0 ⎞                      ⎜t s 0 0 ⋯ ⎟
+                ⎜0 s t 0 ⋯ ⎟                      ⎜                 ⎟
+   Lk (F ∗ ) ∶= ⎜                ⎟ , Ltk (F ∗ ) = ⎜    ⋱            ⎟ , Jork,λ (F ∗ ) = s Idk +tJλ
+                ⎜    ⋱           ⎟                ⎜                 ⎟
+                ⎝                ⎠                ⎜    ⋱            ⎟
+                         s t                      ⎝         t s ⎠
+where the matrices are respectively (k + 1) × k, k × (k + 1), k × k and in the last case Jλ is a single
+Jordan block with eigenvalue λ. We adopt the convention that the rows are indexed by A and
+the columns by B. Rewritten as a linear subspace of F ⊗B these become:
+                                  a a ⋯ ak 0                  a a ⋯ ak
+                      Lk (A∗ ) = ( 1 2       ) , Ltk (A∗ ) = ( 1 2         ),
+                                  0 a1  ⋯ ak                  a2 a3 ⋯ ak+1
+
+                                                              ⋯
+                                 Jork,λ (A∗ ) = ( 1
+                                                  a    a2           ak
+                                                                           ).
+                                                 λa1 λa2 + a1 ⋯ λak + ak−1
+20                                       HANG HUANG AND J. M. LANDSBERG
+
+Note the special cases
+
+L1 (A∗ ) = (       ) , Lt1 (A∗ ) = ( 1 ) , Jor1,0 (A∗ ) = ( ) , Jor1,λ (A∗ ) = ( ) , Jor2,0 = ( 1 2 ) .
+               a 0                  a                      a                    a              a a
+               0 a                  a2                     0                    λa             0 a1
+
+Let 0 ≤ u ≤ v ≤ f , Write A = A1 ⊕ ⋯ ⊕ Af . The general form is,
+     (Lk1 (A∗1 ), . . . , Lku (A∗u ), Lℓ1 (A∗u+1 ), . . . , Lℓv (A∗v ), Joriv+1 ,λiv+1 (A∗v+1 ), . . . , Jorif ,λif (A∗f )).
+To describe possible general forms, we will use partitions and subcases within the partition type.
+For example, if we are studying 2 × 4 spaces, the partitions of 4 are (4), (3, 1), (2, 2), (2, 1, 1),
+and (1, 1, 1, 1). A “1” can only correspond to a Lt1 or a Jor1,λ . A “2” could correspond to an
+L1 , an Lt2 , or a Jor2,λ , etc..
+Now we study linear annihilators.
+A basis of the linear annihilator of a vector of linear forms (a1 , . . . , ak ) is
+                                                    ⎛ 0 ⎞ ⎛ 0 ⎞      ⎛ 0 ⎞
+                   ⎛−a2 ⎞ ⎛−a3 ⎞            ⎛−ak ⎞ ⎜−a3 ⎟ ⎜−a4 ⎟     ⎜−ak ⎟     ⎛ 0 ⎞
+                   ⎜ 1⎟ ⎜
+                     a       0  ⎟           ⎜ 0  ⎟ ⎜a ⎟ ⎜ 0 ⎟        ⎜ 0 ⎟      ⎜ ⋮ ⎟
+                   ⎜    ⎟ ⎜     ⎟           ⎜    ⎟ ⎜ 2⎟ ⎜      ⎟     ⎜    ⎟     ⎜     ⎟
+                   ⎜ 0 ⎟ , ⎜ a1 ⎟ , . . . , ⎜ ⋮ ⎟ , ⎜   ⎟,⎜    ⎟,...,⎜    ⎟,...,⎜ 0 ⎟.
+                   ⎜    ⎟ ⎜     ⎟           ⎜    ⎟ ⎜ 0 ⎟ ⎜ a2 ⎟      ⎜ ⋮ ⎟      ⎜     ⎟
+                   ⎜ ⋮ ⎟ ⎜ 0 ⎟              ⎜ 0 ⎟ ⎜     ⎟ ⎜    ⎟     ⎜    ⎟     ⎜ −ak ⎟
+                   ⎝ ⋮ ⎠ ⎝ ⋮ ⎠              ⎝ a1 ⎠  ⎜ ⋮ ⎟ ⎜ 0  ⎟     ⎜ 0  ⎟     ⎝ak−1 ⎠
+                                                    ⎝ ⋮ ⎠ ⎝ ⋮ ⎠      ⎝a ⎠
+                                                                        2
+
+In particular, it has dimension (k2).
+First note that if a space consists of a single block, it has no linear annihilator. We next consider
+pairs of blocks. Label the linear forms in the first block with aj ’s and those in the second with
+bj ’s. We have the following cases:
+An Lk and an Lq , or an Lk and a Jorq,0 with q > 1, or a Jork,0 , k > 1 and a Jorq,0 , q > 1: one
+respectively gets annihilators of dimensions min{k + 1, q + 1}, min{k, q}, min{k, q}. Assuming
+k ≤ q the annihilators are respectively:
+                                              ⎛ −bk ⎞
+       ⎛−b2 ⎞  ⎛−bk ⎞                         ⎜−bk−1 ⎟                    ⎛ −bk ⎞
+ −b    ⎜−b  ⎟  ⎜  ⋮  ⎟          −b     −b     ⎜      ⎟      −b     −b     ⎜−bk−1 ⎟
+⎛ 1⎞ ⎜ 1⎟      ⎜ ⎟ ⎛ ⎞   0     ⎛ 1⎞ ⎛ 2⎞      ⎜ ⋮ ⎟        ⎛ 1⎞ ⎛ 2⎞      ⎜      ⎟
+       ⎜    ⎟  ⎜     ⎟                        ⎜      ⎟                    ⎜ ⋮ ⎟
+⎜ 0 ⎟ ⎜ 0 ⎟
+⎜ ⎟ ⎜ ⎟        ⎜−b1 ⎟ ⎜⎜
+                         ⋮ ⎟
+                            ⎟
+                               ⎜ 0 ⎟ ⎜−b1 ⎟
+                               ⎜    ⎟ ⎜    ⎟  ⎜ −b1 ⎟      ⎜ 0 ⎟ ⎜−b1 ⎟
+                                                           ⎜    ⎟ ⎜    ⎟  ⎜      ⎟
+⎜ ⋮ ⎟ ⎜ ⋮ ⎟    ⎜ 0 ⎟ ⎜ 0 ⎟     ⎜ ⋮ ⎟ ⎜ 0 ⎟    ⎜      ⎟     ⎜ ⋮ ⎟ ⎜ 0 ⎟    ⎜ −b1 ⎟
+⎜ ⎟ ⎜ ⎟        ⎜ ⎟ ⎜ ⎟         ⎜    ⎟ ⎜    ⎟  ⎜ 0 ⎟        ⎜    ⎟ ⎜    ⎟  ⎜      ⎟
+⎜ 0 ⎟ ⎜ 0 ⎟    ⎜ a ⎟ ⎜−b ⎟     ⎜ 0 ⎟ ⎜ ⋮ ⎟    ⎜      ⎟     ⎜ 0 ⎟ ⎜ ⋮ ⎟    ⎜ a ⎟
+⎜ ⎟ , ⎜ ⎟ , ⋯, ⎜   k ⎟ ⎜ q⎟    ⎜    ⎟ ⎜    ⎟  ⎜      ⎟     ⎜    ⎟ ⎜    ⎟  ⎜ k ⎟
+               ⎜ ⎟ , ⎜ ⎟ , and ⎜ ⎟ , ⎜ ⎟ , ⋯, ⎜ ak ⎟ , and ⎜ ⎟ , ⎜ ⎟ , ⋯, ⎜      ⎟.
+⎜ a1 ⎟ ⎜ a2 ⎟  ⎜ ⋮ ⎟ ⎜ 0 ⎟                    ⎜      ⎟                    ⎜ ak−1 ⎟
+⎜ ⎟ ⎜ ⎟        ⎜ ⎟ ⎜ ⎟         ⎜ a1 ⎟ ⎜ a1 ⎟  ⎜ ak−1 ⎟     ⎜ a1 ⎟ ⎜ a1 ⎟  ⎜      ⎟
+⎜ 0 ⎟ ⎜a ⎟     ⎜ a1 ⎟ ⎜ ⋮ ⎟    ⎜    ⎟ ⎜    ⎟  ⎜      ⎟     ⎜    ⎟ ⎜    ⎟  ⎜ ⋮ ⎟
+⎜ ⎟ ⎜ 1⎟       ⎜ ⎟ ⎜ ⎟         ⎜ 0 ⎟ ⎜ a2 ⎟   ⎜ ⋮ ⎟        ⎜ 0 ⎟ ⎜ a2 ⎟   ⎜      ⎟
+⎜ ⎟ ⎜ ⎟        ⎜ 0 ⎟ ⎜ 0 ⎟     ⎜    ⎟ ⎜    ⎟  ⎜      ⎟     ⎜    ⎟ ⎜    ⎟  ⎜ a1 ⎟
+⎜ ⋮ ⎟ ⎜ 0 ⎟    ⎜ ⎟             ⎜ ⋮ ⎟ ⎜ 0 ⎟    ⎜ a ⎟        ⎜ ⋮ ⎟ ⎜ 0 ⎟    ⎜      ⎟
+⎝ 0 ⎠ ⎜     ⎟  ⎜ ⋮ ⎟ ⎝a ⎠      ⎝    ⎠ ⎝  ⋮ ⎠  ⎜ 1 ⎟        ⎝    ⎠ ⎝  ⋮ ⎠  ⎜ 0 ⎟
+       ⎜ ⋮ ⎟   ⎜ ⎟               0            ⎜      ⎟       0            ⎜      ⎟
+       ⎝ 0 ⎠   ⎝ 0 ⎠
+                          k
+                                              ⎜ 0 ⎟                       ⎝ ⋮ ⎠
+                                              ⎝ ⋮ ⎠
+
+An Lk with a Jor1,λ has a one-dimensional linear annihilator. A Jork,0 (any k) with a Jor1,λ
+also has a one-dimensional linear annihilator. In both cases the annihilator is
+                                             ⎛b⎞
+                                             ⎜λb⎟
+                                             ⎜ ⎟
+                                             ⎜ 0 ⎟.
+                                             ⎜ ⎟
+                                             ⎜⋮⎟
+                                             ⎝ a1 ⎠
+                        ON LINEAR SPACES OF MATRICES OF BOUNDED RANK                                       21
+
+With the same λ, J1,λ J1,λ has a one-dimensional annihilator but is normalizable to J1,0 J1,0 , and
+this will not be relevant for our study because it would give rise to an E with a row of zeros.
+
+An L1 and an Ltq or a Jorq,λ : one gets a q dimensional space. Respectively:
+
+              ⎛−b1 ⎞          ⎛ −bq ⎞     ⎛ −b1 ⎞ ⎛ −b2 ⎞          ⎛   −bq      ⎞
+              ⎜−b2 ⎟          ⎜−bq+1 ⎟    ⎜−λb1 ⎟ ⎜−λb2 − b1 ⎟     ⎜−λbq − bq−1 ⎟
+              ⎜ ⎟             ⎜      ⎟    ⎜     ⎟ ⎜          ⎟     ⎜            ⎟
+              ⎜ 0 ⎟           ⎜ 0 ⎟       ⎜ 0 ⎟ ⎜     0      ⎟     ⎜     0      ⎟
+              ⎜ ⎟             ⎜      ⎟    ⎜     ⎟ ⎜          ⎟     ⎜            ⎟
+              ⎜ ⋮ ⎟           ⎜ ⋮ ⎟       ⎜ ⋮ ⎟ ⎜      ⋮     ⎟     ⎜     ⋮      ⎟
+              ⎜ ⎟             ⎜      ⎟    ⎜     ⎟ ⎜          ⎟     ⎜            ⎟
+              ⎜ 0 ⎟ , . . . , ⎜ 0 ⎟ , and ⎜ 0 ⎟ , ⎜          ⎟,...,⎜            ⎟.
+              ⎜ ⎟             ⎜      ⎟    ⎜     ⎟ ⎜   0      ⎟     ⎜     0      ⎟
+              ⎜a ⎟            ⎜ 0 ⎟       ⎜ a ⎟ ⎜            ⎟     ⎜            ⎟
+              ⎜ 1⎟            ⎜      ⎟    ⎜ 1 ⎟ ⎜     0      ⎟     ⎜     0      ⎟
+              ⎜ ⎟             ⎜      ⎟    ⎜     ⎟ ⎜          ⎟     ⎜            ⎟
+              ⎜ 0 ⎟           ⎜ 0 ⎟       ⎜ 0 ⎟ ⎜ a1         ⎟     ⎜     0      ⎟
+              ⎜ ⎟             ⎜      ⎟    ⎜     ⎟ ⎜          ⎟     ⎜            ⎟
+              ⎜ ⋮ ⎟           ⎜ ⋮ ⎟       ⎜ ⋮ ⎟ ⎜     0      ⎟     ⎜     ⋮      ⎟
+              ⎝ 0 ⎠           ⎝ a1 ⎠      ⎝ 0 ⎠ ⎝      ⋮     ⎠     ⎝    a1      ⎠
+
+
+All other pairs have no linear annihilator.
+
+We summarize the cases we will use:
+Proposition 7.4. Let u ⊂ C2 ⊗Ck be in Kronecker normal form with both rows nonzero and no
+column equal to zero. Then
+
+   (1) If k ≤ 2, then u has no annihilator.
+
+   (2) If k = 3, there is no annihilator unless the space is (L1 , Lt1 ), or (L1 , Jor1,λ ), in which
+       case there is a 1-dimesional annihilator.
+
+   (3) If k = 4, then there is no annihilator unless the space is one of (L2 , J1,0 ), (J3,0 , J1,0 ),
+       (J2,0 , J1,0 , Lt1 ), or (J1,0 , J1,0 , Lt1 , Lt1 ), in which case there is a 1-dimesional annihilator.
+
+In what follows, in the corank two cases we will use the Kronecker normal form. Note that if
+      X W                                                               gXg −1 gW
+E=(          ) is in Atkinson normal form then for all g ∈ GLr , so is (          ), so if W is
+      U 0                                                                U g −1 0
+r × 2 or U is 2 × r, we may assume it is in Kronecker normal form.
+
+7.4. Case C5 ⊗C6 . We show there are now basic rank four spaces in C5 ⊗C6 . In this and sub-
+sequent sections we assume bases have been chosen generically for Atkinson normal form so in
+particular, they realize the Atkinson numbers.
+
+By Proposition 4.9, W cannot have three rows of zeros.
+
+If W has two rows of zeros, write, with blocking (2, 2, 1) × (2, 2, 2),
+
+                                               ⎛x1 x2 w⎞
+                                           E = ⎜x3 x4 0 ⎟ .
+                                               ⎝ 0 u 0⎠
+
+Here the zero in the U block must occur as by Proposition 7.4, w has no linear annihilator.
+For the same reason, x3 u = 0. Using Proposition 4.9 again, u cannot have a column of zeros,
+so x3 u = 0 implies x3 = 0. Then E is compression (move the first two columns over to the last
+two).
+22                                 HANG HUANG AND J. M. LANDSBERG
+
+If W has one row of zeros, write, with blocking (3, 1, 1) × (3, 1, 2)
+                                                 ⎛x1 x2 w⎞
+                                             E = ⎜x3 x4 0 ⎟ .
+                                                 ⎝ u u4 0 ⎠
+Since w must have at least a one-dimensional annihilator (otherwise u = 0 and the space is
+imprimitive by Proposition 4.9), and at most a one-dimensional annihilator by Proposition 7.4,
+its annihilator must be u. Examining U X, we see ux1 + u4 x3 = λu for some linear form λ, so
+comparing homogeneities, we have x3 is a constant times u and we may normalize x3 = 0. Then
+we obtain x1 = µ Id3 for some linear form µ and the space is expandable as we may add the row
+(0, u4 , 0).
+If W has no row of zeros, since it must have an annihilator, by Proposition 7.4, there are
+four cases with a one-dimensional linear annihilator: (L2 , J1,0 ), (J3,0 , J1,0 ), (J2,0 , J1,0 , Lt1 ), and
+(J1,0 , J1,0 , Lt1 , Lt1 ). All these, after re-ordering rows, may be written as
+                                                   1   1
+                                                ⎛w1 w2 ⎞
+                                                ⎜w 2
+                                                     w22 ⎟
+                                             W =⎜ 1      ⎟.
+                                                ⎜    −u4 ⎟
+                                                ⎝    u3 ⎠
+where the annihilator is (0, 0, u3 , u4 ).
+Now we use more precise information about the Kronecker normal form: in none of the cases do
+                             w1 w21
+we have the determinant of ( 12     ) of the form ℓ3 u3 + ℓ4 u4 for some linear forms ℓ3 , ℓ4 . Write
+                             w1 w22
+det(w) for this determinant.
+On the other hand, the degree two annihilator of W is spanned by λ(0, 0, u3 , u4 ), (u4 w12 , −u4 w11 , − det(w), 0)
+and (−u3 w12 , u3 w11 , 0, − det(w)).
+             x x2
+Write X = ( 1       ) with blocking (2, 2) × (2, 2). To conclude ((u3 , u4 )x3 , (u3 , u4 )x4 ) must
+             x3 x4
+annihilate W . It cannot be a multiple of (0, 0, u3 , u4 ) as AtL > 1, so it would have to be in
+the span of degree two annihilator of W , a contradiction, since the other vectors both contain
+det(w).
+7.5. Case C5 ⊗C7 . We show that a bounded rank four space of matrices in C5 ⊗C7 cannot be
+basic.
+Assume we had such a space. A basic space must have AtL = AtR = 2, so the three columns of
+W cannot be independent (over linear forms). By the classification of spaces of bounded rank
+two [4], up to isomorphism there are two cases for W :
+                                                  ⎛ 0   0  0 ⎞
+                                 w1 w2 w3         ⎜−u3 −u4 0 ⎟
+                               (          ) , and ⎜           ⎟
+                                 0  0 w3          ⎜ u2  0 −u4 ⎟
+                                                  ⎝ 0   u2 u3 ⎠
+where in the first case the row blocking is (1, 3) and w1 , w2 are independent linear forms. In
+the first case there are subcases with w3 having one, two or three nonzero entries, but they may
+                                                                  x x2
+be treated uniformly. Say we are in the first case. Write X = ( 1        ) where the blocking is
+                                                                  x3 x 4
+                       ON LINEAR SPACES OF MATRICES OF BOUNDED RANK                                  23
+
+(1, 3) × (1, 3). Since the columns of XW must be in the span of linear forms times the columns
+of W , we have x3 = λw3 for some linear form λ. Then we may change bases to make x3 = 0.
+Thus the space is imprimitive as we may strike the first row to obtain a space of bounded rank
+three.
+Now consider the second case. We may assume u2 , u3 , u4 are independent otherwise we are back
+                                                           x x2
+in the first case. Then U = (0, u2 , u3 , u4 ). Write X = ( 1     ) where the blocking is (1, 3)×(1, 3)
+                                                           x3 x 4
+             0
+and W = ( ) with row blocking (1, 3). Since AtR = 2 the columns of XW must be in the span
+             w
+of the columns of W so x2 w = 0, which implies x2 is a multiple of (u2 , u3 , u4 ) which spans
+Ann (w) and we may set it to zero by changing bases. Then striking the first column we obtain
+a space of bounded rank three and thus E is imprimitive.
+
+7.6. Case C6 ⊗C6 . We show that there are at most two basic spaces of bounded rank four in
+C6 ⊗C6 , corresponding to cases III, IV. In §7.8 below, we show the spaces are indeed basic.
+Say U has two columns of zeros. By the classification in §7.3, the last two columns of U either
+are normalizable to have a row of zeros, in which case E is not concise so we do not consider
+this case, or has no annihilator. Write, with blocking (2, 2, 2) × (2, 2, 2),
+
+                                             ⎛x1 x2 w⎞
+                                         E = ⎜x3 x4 0 ⎟ .
+                                             ⎝ 0 u 0⎠
+
+Write x3 = x3,u + x3,w + x′3 , where entries of x3,u are linear combinations of the entries of U , and
+the entries of x3,w are linear combinations of entries of W modulo the entries of U , and x′3 the
+rest. The equation ux3 w = 0 implies x′3 = 0. Since we may assume neither u, nor w has linear
+annihilators, the equation (ux3,u )w + u(x3,w w) = 0 can only be satisfied if x3 = 0, in which case
+E is compression.
+If U has one column of zeros, by the classification in §7.3, the truncated U has at most a
+                                                                                        1    1
+                                                                                     ⎛w1 w2 ⎞
+                                                                                     ⎜ 0 µ1 ⎟
+one-dimensional annihilator. Arguing as above, after normalization W = ⎜                       ⎟ where
+                                                                                     ⎜ 0 µ2 ⎟
+                                                                                     ⎝ 0 µ3 ⎠
+(µ1 , µ2 , µ3 ) is either zero or (if it exists) the unique up to scale annihilator of U . Then, using
+               t
+
+the U xW = 0 equation, the truncated first column of x must be a scalar times the annihilator
+of U (if there is one, otherwise it is zero). If it is zero or if it is the annihilator of U and the
+annihilator of U also appears in the last column, we may normalize it to zero and can strike
+the first row to get a space of bounded rank three. Even in the case we cannot normalize the
+truncated first column to zero we may strike the first row of X to get a space of bounded rank
+three: after striking the first row, cyclicly permute the columns moving the first to the last to
+get bounded rank three space in Atkinson normal form.
+
+Now assume U has no columns equal to zero. The discussion in §7.3 implies the linear annihilator
+is at most two-dimensional, and examining the normal forms by partitions, we see there must
+be at least two parts.
+The case of (3, 1) is ruled out because then there is at most a one-dimensional annihilator.
+24                                     HANG HUANG AND J. M. LANDSBERG
+
+We consider the (2, 2) and (2, 1, 1) cases together. Thus we have U = (u1 , u2 ), where the variables
+                                                                                           −u
+appearing in u1 are independent of those in u2 and each has two columns, then W = ( 2 ). By
+                                                                                            u1
+our analysis above, in order to have a two dimensional linear annihilator, either u1 = L1 = µ Id
+and u2 can be anything, or u1 and u2 are J2,0 ’s. In either case, u1 , u2 must commute. We have
+the following possibilities:
+u1 = L1 and u2 anything, i.e., one of L1 , J2,0 , J2,λ , Lt1 Lt1 , Lt1 J1,λ , J1,λ J1,λ′ , J1,λ J1,0 Lt1 J1,0 , J1,0 J1,0
+where λ, λ′ ≠ 0, or
+u1 = J2,0 and u2 = J2,0 .
+The only cases with u2 non-invertible are u2 = J1,0 J1,0 and u2 = J1,λ J1,λ (same λ in both).
+           x x2
+Write x = ( 1     ) with each xj 2 × 2, then the U xW = 0 equation gives the equation of 2 × 2
+           x3 x4
+matrices with cubic entries:
+                                   −u1 x1 u2 − u2 x3 u2 + u1 x2 u1 + u2 x4 u1 = 0
+
+Write xj = yj + xj (u1 ) + xj (u2 ) where the variables in yj are independent of those in u1 , u2 and
+xj (ui ) has entries linear in the entries of ui . We immediately obtain y2 = x2 (u1 ) = 0 and if
+u2 ≠ J1,0 J1,0 , y3 = x3 (u2 ) = 0.
+We are free to modify x1 (resp. x3 ) by a multiple of u1 as long as we modify x2 (resp. x4 ), by
+the same multiple of u2 , and x1 (resp. x2 ) by a multiple of −u2 as long as we modify x3 (resp.
+x4 ) by the same multiple of u1 .
+Consider the case u1 = u2 = J2,0 . The centralizer (among matrices of linear forms) of a J2,0
+is spanned by t Id and J2,0 . Separating the equations by the variables involved, we obtain
+y1 = y4 = t Id +J2,0 , and we may absorb the t Id into the J2,0 . Taking into account the other
+homogeneities and our allowed modifications, we obtain Case (IV).
+Next consider the case u1 = L1 and u2 has centralizer t Id, which occurs when u2 is any of
+J2,λ , Lt1 Lt1 , Lt1 J1,λ , Lt1 J1,0 . In all these cases we are reduced to x = t Id4 , but the resulting spaces
+are all specializations of the case u2 = Lt1 Lt1 , and thus not basic unless u2 = Lt1 Lt1 , which is Case
+(III).
+Case (u1 , u2 ) = (L1 , L1 ): the solutions to the homogeneous parts of the equations, after admis-
+sible modifications, give y1 = y4 , and all other terms in x are zero. The resulting space is a
+permuted version of Case (III).
+Case u1 = L1 , u2 = J2,0 . This case gives a specialization of Case (IV).
+Case u1 = L1 , u2 = J1,0 J1,0 . The U xW = 0 equation implies x22 is the only nonzero entry in the
+second row, so this case is not primitive.
+The case (1, 1, 1, 1) is easily ruled out.
+7.7. Good Chern classes. By construction the Atkinson numbers in our examples are all 2,
+here we see the Chern classes are as well. We work in a slightly more general setting:
+Proposition 7.5. Let E be a space of matrices of bounded rank obtained from the construction
+of Proposition 3.3 applied to C3 ⊂ Hom(C3 , Λ2 C3 ), with associated sheaves E, F. Then c1 (E) =
+c1 (F) = k.
+                           ON LINEAR SPACES OF MATRICES OF BOUNDED RANK                                        25
+
+Proof. Our space is
+                                          ⎛x1       −u2 ⎞
+                                          ⎜     x1 u1 ⎟
+                                          ⎝u1 u2         ⎠
+where u1 , u2 , x1 are commuting k × k matrices of linear forms in different sets of variables. The
+left kernel is the k × 3k matrix of linear forms (−u1 , −u2 , x1 ), and the right kernel is the 3k × k
+         ⎛ u2 ⎞
+matrix ⎜−u1 ⎟. Since the blocks u1 , u2 , x1 are each in different sets of variables, each of the
+         ⎝ x1 ⎠
+matrices of size k minors of the left and right kernels have no common factor and we conclude
+c1 (E) = c1 (F) = k.                                                                                □
+
+7.8. Proof that our two new examples are basic.
+
+Proof. By the Buchsbaum-Eisenbud criterion for exactness [9] (Theorem 7.3), the following
+complexes are exact as well as their duals:
+
+
+                                                       / B ∗ ⊗R
+                                             d3                    Case(III)                  d1
+            0              / R2 (−1)                                            / C⊗R(1)           / R2 (2).
+
+
+                                               ′                                               ′
+                                                                   Case(IV )
+                                                       / B ∗ ⊗R
+                                             d3                                               d1
+            0              / R2 (−1)                                            / C⊗R(1)           / R2 (2).
+
+Here R = C[a1 , . . . , a6 ],
+           a3 a5                                                     a5    a6
+       ⎛ −a
+          a4 a6 ⎞                                             ⎛ 0 a5 ⎞
+                                                               −a3 −a4            −a3 −a4 −a5 −a6 a1 a2
+  d3 = ⎜ 0 2 a2 ⎟ , d1 = ( −a0 2 −a0 2 −a3 −a5 a1 0
+             0                                            ′                  ′
+                                       −a4 −a6 0 a1 ) , d 3 ⎜ 0 −a3 ⎟ , and d1 = ( 0 −a3 0 −a5 0 a1 ) .
+                                                            =
+       ⎝ a1 0 ⎠                                               ⎝ 1 2 ⎠
+                                                                a   a
+            0 a1                                                      0    a1
+
+This proves Case (III) and Case (IV) are unexpandable.
+The spaces Case (III) and Case (IV) are strongly indecomposable if and only if the image sheaves
+         ′                                       ′
+of d1 , d1 as well as the image sheaf of dt3 , (d3 )t are indecomposable. In the case corresponding
+to Case (III), we compute the ideal generated by maximal minors of d3 as well as d1 . They each
+have 12 minimal generators. However, if their image sheaf were decomposable, the matrices
+involved will be equivalent to a matrix of the form
+                                       ( ∗0 ... ∗ 0 ... 0
+                                            ... 0 ∗ ... ∗ )   or     ( ∗∗ ... ∗ 0 ... 0
+                                                                          ... ∗ 0 ... 0 ) ,
+where in the second case there is at least one column of zeros. Thus in the decomposable case,
+the number of minimal generators of the ideal of maximal minors can be at most (52) = 10, which
+occurs in the second case when one has one zero column. (In the first case, the nonzero minors
+must have a column of each type.) In the case corresponding to Case (IV), the entries of the
+                     ′                                                        ′
+first row vector of d1 as well as the entries of the second column vector of d3 are algebraically
+independent (even after any possible row operations). Hence up to row/column operations and
+                                                                     ′
+GL(A) actions, we cannot have a zero entry in the first row of d1 (respectively, the second
+            ′                                 ′       ′
+column of d3 ). Thus the image sheaves of d1 and d3 are indecomposable.
+Finally, to show Case (III) and Case (IV) are unliftable, we used code in Macaulay2 implementing
+Proposition 5.4. The code is in Appendix B.                                                   □
+26                             HANG HUANG AND J. M. LANDSBERG
+
+        8. Interpretations and generalizations via the associated tensors
+In this section we show that the tensors corresponding to cases (III), (IV) of Theorem 3.1 have
+many interesting properties and generalizations.
+
+8.1. Brief discussion of tensors and their geometry. Given a tensor T ∈ A⊗B⊗C, define
+its (extended) symmetry group
+                        ̂T = {g ∈ GL(A) × GL(B) × GL(C) ∣ g ⋅ T = T }
+                        G
+
+and the corresponding symmetry Lie algebra g     ̂T . The actual symmetry group GT has dimension
+two less as the map GL(A) × GL(B) × GL(C) → GL(A⊗B⊗C) has a two dimensional kernel.
+Let {ai }, {bj }, {ck } respectively denote bases of A, B, C.
+Several important (classes of) tensors are:
+                         ⊕m
+     ● The unit tensor: M⟨1⟩ ∶= ∑m
+                                 j=1 aj ⊗bj ⊗cj ∈ C ⊗C ⊗C = A⊗B⊗C. One has σm (Seg(PA×
+                                                   m  m  m
+
+                                           ⊕m
+       PB × PC) = GL(A) × GL(B) × GL(C) ⋅ M⟨1⟩ (see Definitions 3.4).
+
+     ● The W -state, also known as a general tangent vector to the Segre variety: W = a1 ⊗b1 ⊗c2 +
+       a1 ⊗b2 ⊗c1 + a2 ⊗b1 ⊗c1 ∈ C2 ⊗C2 ⊗C2 .
+     ● Given an algebra A, one may form its structure tensor TA obtained from the bilinear
+       map A × A → A given by multiplication.
+                                                    2     2     2
+     ● The matrix multiplication tensor M⟨n⟩ ∈ Cn ⊗Cn ⊗Cn is the special case of TA when A
+       is the algebra of n × n matrices.
+     ● Let G ⊂ GL(A) × GL(B) × GL(C) be a subgroup and let L ⊂ A⊗B⊗C be a trivial
+       G-submodule. Any nonzero T ∈ L is a G-invariant tensor, i.e., G ⊆ G          ̂T . Such are
+       particularly interesting when G is large. In particular, such have given rise to new spaces
+       of bounded rank, see [29]. However, already when G is a regular one-dimensional torus
+       these tensors (called tight tensors in this case) can have interesting properties. Strassen
+       conjectures that such tensors have minimal asymptotic rank. See, e.g., [31, 12, 41].
+     ● A special case of the previous class is when A = B = V , C = Λ2 V ∗ , G = SL(V ) and
+       T ∈ Hom(Λ2 V, V ⊗V ) is the inclusion map. When dim V is odd, the corresponding
+       tensor realizes two distinct spaces of bounded rank, which are cases (I), (II) of the main
+       theorem when dim V = 5. When dim V is even, the generalization of (3.1) is still of
+       bounded rank.
+     ● A special case of the previous is when dim V = 3, as then Λ2 V ∗ ≃ V and one obtains
+       Tskewcw,2 ∈ Λ3 C3 ⊂ C3 ⊗C3 ⊗C3 .
+
+     ● Tcw,q ∶= ∑qj=1 aq+1 ⊗bj ⊗cj + aj ⊗bq+1 ⊗cj + aj ⊗bj ⊗cq+1 ∈ Cq+1 ⊗Cq+1 ⊗Cq+1 , which has been
+       useful for the laser method, see below.
+
+                                                                      ⊕m
+Proof of Proposition 3.5. The proposition clearly holds when T ′ = M⟨1⟩  has rank m, as then
+one just obtains the sum of m copies of T . Being of bounded rank is a Zariski closed condition
+                                                                                        ⊕m
+and all concise minimal border rank m tensors are contained in GLm × GLm × GLm ⋅ M⟨1⟩      . □
+                       ON LINEAR SPACES OF MATRICES OF BOUNDED RANK                                 27
+
+8.2. Opportunities for new upper bounds on the exponent of matrix multiplication.
+A promising path that has been attempted for new upper bounds for the exponent is when one
+has a tensor with a known utility for the laser method, and one can show the border rank of its
+Kronecker square or cube is strictly submultiplicative.
+As of this writing, there are reasonable techniques for upper-bounding border ranks of explicit
+                                                                  ⊠3    ⊠3
+tensors in Cm ⊗Cm ⊗Cm for m up to around 15. So despite, e.g., Tcw,2 , Tskewcw,2 ∈ C27 ⊗C27 ⊗C27
+being potentially useful for upper bounds, we do not have techniques for dealing with them.
+Our example (IV) uncovers a “cheaper” way to potentially prove upper bounds on the exponent,
+namely by showing strict sub-multiplicativity of border rank under the Kronecker product of a
+valuable tensor T with the tensor W ∈ C2 ⊗C2 ⊗C2 .
+Consider tensors T1 , T2 with border ranks r1 , r2 that respectively may be used in the laser method
+to obtain upper bounds ω ≤ τ , ω ≤ µ. Then one has the bound (see, e.g., [13] for the explicit
+calculation, although this can be extracted from elsewhere in the literature):
+                                            log2 (R(T1 ⊠ T2 ))
+                                    ω≤ 1                               .
+                                         τ log 2 (r1 ) + 1
+                                                         µ log 2 (r2 )
+Specialize to T2 = W , which has border rank 2 and µ ≤ 2.4. Assume further, that like example
+(IV), one has R(T1 ⊠ W ) = 2r1 − 1 =∶ 2r − 1. We obtain
+                                            log (2r − 1)
+                                        ω≤ 1 2              .
+                                           τ log2 (r) + 2.4
+                                                         1
+
+
+For example, say we found a tensor T ∈ C6 ⊗C6 ⊗C6 of border rank 7 with the same τ as Tcw5 ,
+i.e. τ = 2.441, with R(T ⊠ W ) = 13. One would get the upper bound 2.362 on ω. Similarly, for
+a tensor with the same τ as Tcw6 in C7 ⊗C7 ⊗C7 one would obtain a 2.356 upper bound. By [11,
+Prop. 4.1] or in more detail [13], this is more likely to occur for tensors T giving rise to spaces of
+bounded rank as Strassen’s equations and Koszul flattenings give weaker lower bounds for such
+tensors.
+8.3. A geometric interpretation of Case (III) and generalizations. The matrix multi-
+plication tensor may be defined as follows: Let U, V, W be vector spaces and let A = U ∗ ⊗V , B =
+V ∗ ⊗W , C = W ∗ ⊗U . Then the (possibly rectangular) matrix multiplication tensor is the (up to
+scale) unique GL(U ) × GL(V ) × GL(W )-tensor in A⊗B⊗C, namely M⟨U,V,W ⟩ ≅ IdU ⊗ IdV ⊗ IdW
+(with factors re-ordered). In bases we may write the 2 × 2 matrix multiplication tensor M⟨2⟩ as
+                                                1   1
+                                              ⎛x1 x2          ⎞
+                                         ∗    ⎜x1 x22
+                                                2
+                                                              ⎟
+                                  M⟨2⟩ (A ) = ⎜               ⎟.
+                                              ⎜       x11 x12 ⎟
+                                              ⎝       x21 x22 ⎠
+
+Consider the following construction which may be considered as an augmentation of the matrix
+multiplication tensor (see §9 for an even further generalization): let U, V, W be even dimensional
+vector spaces equipped with symplectic forms ωU , ωV , ωW . Let A = U ⊗V ⊕ W , B = V ⊗W ⊕ U ,
+C = W ⊗U ⊕ V . The space A⊗B⊗C has a four dimensional space of Sp(U ) × Sp(V ) × Sp(W )
+invariant tensors with basis ωU ⊗ωV ⊗ωW (which, identifying U ≃ U ∗ etc. using the symplectic
+form, is IdU ⊗ IdV ⊗ IdW ), ωU ⊗ωV , ωV ⊗ωW , and ωU ⊗ωW . Here Sp(U ) = Sp(U, ωU ) is the
+symplectic group preserving ωU . Let
+(17)                        TU V W = ωU ⊗ωV ⊗ωW + ωU ⊗ωW + ωV ⊗ωW
+28                                  HANG HUANG AND J. M. LANDSBERG
+
+so GTU V W ⊃ Sp(U ) × Sp(V ) × Sp(W ). Then when dim U = dim V = dim W = 2 we obtain
+Case (III). Explicitly, Case (III) may be rewritten, setting {u1 , u2 } a basis of U ≃ U ∗ etc. and
+xij = ui ⊗vj ,
+                                        1
+                                     ⎛ x1 x2
+                                            1
+                                                     −w2     ⎞
+                                     ⎜ x1 x22            −w 2⎟
+                                        2
+                                     ⎜                       ⎟
+                                     ⎜        x1
+                                                 x 1
+                                                     w       ⎟
+                                     ⎜         1   2   1     ⎟.
+                                     ⎜         2   2
+                                                         w1 ⎟
+                                     ⎜        x1 x2          ⎟
+                                     ⎜                       ⎟
+                                     ⎜w1      w2             ⎟
+                                     ⎝    w1     w2          ⎠
+This construction shows in particular that Case (III) has Z2 symmetry by exchanging the B
+and C factors. The space of matrices T (B ∗ ) is not of bounded rank.
+The quaternion algebra is isomorphic to the algebra of 2 × 2 matrices, so its structure tensor is
+M⟨2⟩ . There is a six dimensional algebra S that sits between the quaternions and the octonions,
+called the sextonions [28]. We thank L. Manivel for observing that Case (III) is related to the
+sextonions.
+Proposition 8.1. The tensor TU V W of (17) when dim U = dim V = dim W = 2 is the structure
+tensor of the sextonions, i.e., TS (A∗ ) is Case (III).
+
+
+Proof. This will be more transparent if we instead examine TS (B ∗ ) (which is isomorphic to
+TS (C ∗ )). Take bases {v1 ⊗w1 , v1 ⊗w2 , v2 ⊗w1 , v2 ⊗w2 , u1 , u2 } of B and {u1 ⊗v2 , u2 ⊗v2 , u1 ⊗v1 , u2 ⊗v1 , w1 , w2 }
+of A and write yij = ui ⊗wj . Then
+
+                                      ⎛ y22 −y21                    ⎞
+                                      ⎜−y12 y11                     ⎟
+                                      ⎜          −y22 y21           ⎟
+                                 ∗    ⎜                             ⎟
+(18)                        TS (B ) = ⎜                             ⎟.
+                                      ⎜          y    −y            ⎟
+                                      ⎜            12    11         ⎟
+                                      ⎜     −v2        v1 y22 y12 ⎟
+                                      ⎝ v        −v1        y21 y11 ⎠
+                                          2
+
+On the other hand the multiplication in S ≃ U ∗ ⊗U ⊕U is given by [28, Def. 3.11] (X, µ)∗(X ′ , µ′ ) =
+(XX ′ , (trace(X) Id −X)µ′ + X ′ µ). Writing the matrix representing the action of (X, µ) out in
+bases and permuting, we obtain the result.                                                          □
+
+
+8.4. Degeneracy loci and symmetry Lie algebras. Let T (A∗ ) ⊂ B⊗C be of bounded rank r,
+where in this paragraph we allow that possibly r is full rank. Let ΣA ∶= {α ∈ A∗ ∣ rank(T (α)) < r}
+denote the degeneracy locus of the space. Let GΣA ⊂ GL(A) denote its symmetry group and
+gΣA ⊂ gl(A) its symmetry Lie algebra. Let πA (gT ) ⊂ gl(A) denote the projection of gT onto the
+first factor. Then πA (gT ) ⊂ gΣA . Thus in general one obtains that
+
+                                            gT ⊆ gΣA ⊕ gΣB ⊕ gΣC .
+
+
+Case (II) is a space of constant rank, and has been well-studied. Case (I) drops rank over the
+Grassmannian G(2, 5) ⊂ P(Λ2 C5 ). (Here and below we are interested in the projective geometry
+of the map so we work projectively.) The symmetry group of G(2, 5) is SL5 which is indeed the
+symmetry group of this tensor.
+                      ON LINEAR SPACES OF MATRICES OF BOUNDED RANK                               29
+
+Case (IV) is Z3 -invariant as it is the Kronecker product of two Z3 -invariant tensors, namely
+Tskewcw,2 ⊠ W . Here Tskewcw,2 ∈ Λ3 C3 and W ∈ S 2 C2 . One has gTskewcw,2 = sl3 and
+                λ   λ12        µ   µ12        ν   ν12
+         ̂W = {( 1
+         g                 ), ( 1         ), ( 1         ) ∣ λ12 + µ12 + ν12 = 0}
+                0 −µ1 − ν1     0 −λ1 − ν1     0 −µ1 − λ1
+Here the degeneracy locus in each factor is just a linear space, e.g., ΣA = {α1 = α3 = α5 = 0}, so
+its Lie algebra in each factor is the parabolic stabilizing the three plane, which has dimension
+27. This is perhaps easier to see when we write the space as
+                                                 X Y
+                                             (       )
+                                                 Y
+where X, Y are spaces of skew-symmetric 3 × 3 matrices, and the degeneracy locus is where
+Y = 0. Explicitly we have the 21-dimensional Lie algebra
+                                 a b      a b     a b
+               ̂Tskewcw,2 ⊠W = {(
+               g                     ), (     ), (                             ̂W ).
+                                                      ) ∣ a, b ∈ sl3 } ⊕ (Id ⊠ g
+                                  0 a     0 a      0 a
+                                             ̂W ) is striking.
+The large increase over 8 + 5 (where 5 = dim g
+Question 8.2. How to characterize situations where under Kronecker product, the dimension
+of the symmetry Lie algebra is larger than expected?
+
+
+The symmetry Lie algebra of Case (III) is 20-dimensional, and it contains sl⊕3
+                                                                            2 . Explicitly, it is
+                            ̂TS = gl(U ) × gl(V ) × gl(W ) ⊕ U ⊗V ⊗W
+                            g
+where on A = U ⊗V ⊕ W , the action of U ⊗V ⊗W is u⊗v⊗w.(u′ ⊗v ′ + w′ ) = ωU (u, u′ )ωV (v, v ′ )w,
+and on B = V ⊗W ⊕ U , the action is u⊗v⊗w.(v ′ ⊗w′ + u′ ) = ωU (u, u′ )v⊗w and the action on C is
+u⊗v⊗w.(w′ ⊗u′ + v ′ ) = ωV (v, v ′ )u⊗w. To see U ⊗V ⊗W ⊂ g
+                                                          ̂TS , write out TS in bases
+        TS = (u1 ⊗v1 )⊗(v2 ⊗w1 )⊗(u2 ⊗w2 ) − (u2 ⊗v1 )⊗(v2 ⊗w1 )⊗(u1 ⊗w2 )
+           − (u1 ⊗v2 )⊗(v1 ⊗w1 )⊗(u2 ⊗w2 ) + (u2 ⊗v2 )⊗(v1 ⊗w1 )⊗(u1 ⊗w2 )
+           − (u1 ⊗v1 )⊗(v2 ⊗w2 )⊗(u2 ⊗w1 ) + (u2 ⊗v1 )⊗(v2 ⊗w2 )⊗(u1 ⊗w1 )
+           + (u1 ⊗v2 )⊗(v1 ⊗w2 )⊗(u2 ⊗w1 ) − (u2 ⊗v2 )⊗(v1 ⊗w2 )⊗(u1 ⊗w1 )
+           + w1 ⊗u1 ⊗(u2 ⊗w2 ) − w2 ⊗u1 ⊗(u2 ⊗w1 ) − w1 ⊗u2 ⊗(u1 ⊗w2 ) + w2 ⊗u2 ⊗(u1 ⊗w1 )
+           + w1 ⊗(v1 ⊗w2 )⊗v2 − w2 ⊗(v1 ⊗w1 )⊗v2 − w1 ⊗(v2 ⊗w2 )⊗v1 + w2 ⊗(v2 ⊗w1 )⊗v1
+and apply a basis vector ui ⊗vj ⊗wk to TS . One gets a sum of six terms that cancel in pairs.
+Here the degeneracy locus in PTS (A∗ ) is the quadric surface {x11 x22 − x12 x21 } ⊂ P3 ⊂ PA∗ . The
+parabolic preserving this is 12 + 6 dimensional and by the above calculation, the nilpotent part
+of the Lie algebra projected onto each factor is isomorphic to U ⊗V ⊗W which is contained in
+the parabolic.
+In the general case where U, V, W are 2k-dimensional, one obtains a (2k)2 +2k dimensional space
+of bounded rank (2k)2 . That the space is of bounded rank is transparent from the Atkinson
+normal form.
+Question 8.3. This construction gives rise to a series of algebras generalizing the sextonions.
+What properties do these algebras have? Is there interesting representation theory associated
+to them? (Using the sextonions, one may construct the Lie algebra e7 1 .)
+                                                                         2
+30                              HANG HUANG AND J. M. LANDSBERG
+
+8.5. Border ranks. We thank Austin Conner for providing the decompositions in the results
+below:
+Proposition 8.4. The tensor Tskewcw,2 ⊠ W corresponding to Case (IV) has border rank nine.
+The following is a Z3 -invariant border rank nine decomposition:
+
+
+ Tskewcw,2 ⊠ W =
+          1             3       3         2                     4     2   2       2        1
+      lim 6 Z3 ⋅ [(a1 − t2 a3 − t3 a4 )⊗(− b1 + tb2 − t3 b4 )⊗( c1 − tc2 + t2 c3 + t3 c4 + t5 c6 )
+      t→0 t             4       4         3                     9     3   3       3        3
+                            1                                 1     1 2
+                  + t (a1 − ta2 − t a5 )⊗(−b3 + tb4 )⊗(c1 + tc2 − t c3 + t c5 )
+                     2             4                                       4
+                            2                                 2     2
+                      2     1 2     3 3              2                  1      2
+                  + ( a1 − t a3 − t a4 + t a6 )⊗( b1 − tb2 + t b3 − t5 b6 )⊗( c1 + tc2 )].
+                                            5                     2
+                      3     4       4                3                  2      3
+Here the Z3 indicates cyclically permuting the factors to obtain nine terms.
+
+Proof. Verifying the decomposition is a routine calculation. The lower bound follows from
+computing the rank of the p = 1 Koszul flattening (see, e.g., [27, Ch. 2, §2.4]).       □
+Proposition 8.5. The tensor TS associated to Case (III) has border rank 10.
+
+Proof. The upper bound comes from the following decomposition:
+                  TS =
+                   1
+               lim 5 [(a1 − t2 a3 + t4 a6 )⊗(tb2 + t3 b3 + t4 b4 − tb5 + b6 )⊗(tc4 − c6 )
+               t→0 t
+                                                            1
+                     +(a1 + ta2 )⊗(t4 b4 + b6 )⊗(−t3 c1 + t2 c3 + c6 )
+                                                            2
+                     +(−a1 + t a3 )⊗(t b1 + tb2 + t b3 + b6 )⊗(−t4 c2 + tc4 − tc5 − c6 )
+                               2         2            3
+
+                                                                    1
+                     +(−a1 + t4 a6 )⊗(tb5 − b6 )⊗(t3 c1 − t4 c2 − t2 c3 − c6 )]
+                                                                    2
+                   1                                1
+                 + 4 [(−a1 + ta2 + t3 a5 )⊗b5 ⊗(− tc5 + c6 )
+                   t                                2
+                                                1
+                     +a2 ⊗(tb5 + b6 )⊗(t c1 + tc5 − c6 )
+                                           3
+                                                2
+                     +(a1 − t2 a3 + t3 a5 )⊗(tb1 + b5 )⊗(t3 c1 − t2 c3 + tc4 − c6 )
+                      −(a1 − t2 a3 + t3 a4 )⊗(tb2 + b6 )⊗c5 ]
+                    1                                1
+                  + 3 [(a1 − t3 a5 )⊗(−tb1 − t2 b3 − b5 )⊗(2t3 c2 − tc3 + c5 )
+                    t                                2
+                                                  1
+                      +(−a2 + 2t2 a4 )⊗(−t3 b3 + b6 )⊗(−2t3 c2 + tc3 + c5 )].
+                                                  2
+To obtain the lower bound we use the border substitution method [30, 32]. Already from
+Strassen’s commutation conditions applied to TS (B ∗ ), after changing bases so one basis element
+is the identity and using it to identify TS (B ∗ ) as a space of endomorphisms, the commutator
+has full rank which implies R(TS ) ≥ 9. The border substitution method says that if for every
+Borel fixed hyperplane the commutator still has full rank, one obtains an improvement of one
+in the estimate. Here there are two Borel fixed hyperplanes, obtained respectively by setting
+v2 = 0 and y22 = 0. In both cases the commutator is still of full rank.                        □
+                         ON LINEAR SPACES OF MATRICES OF BOUNDED RANK                                  31
+
+                                      9. Additional Examples
+We first give two corank two examples generalizing the new rank four cases: If there are exactly
+two L1 blocks and at most one Jor1,0 block, then there is a 2b − 6 dimensional kernel, and the
+resulting space of bounded rank b − 2 size b × (2b − 6) matrices is a specialization of the case
+with b − 4 Lt1 ’s, so it is sufficient consider that space. That is, set p = b − 3,the space is
+                                 a  0 a2 0 a3 a5 ⋯ a2p−1
+(19)                            ( 1                      )
+                                 0 a1 0 a2 a4 a6 ⋯ a2p
+and after permuting rows of the kernel matrix to make it in Atkinson normal form one obtains
+                    ⎛ a1                    −a3 −a5 ⋯ −a2p−1 ⎞
+                    ⎜    a                  −a 4 −a6 ⋯ −a2p ⎟
+                    ⎜      1
+                                                             ⎟
+                    ⎜        ⋱               a2              ⎟
+                    ⎜                                        ⎟
+                    ⎜           a                a           ⎟
+                    ⎜             1                2         ⎟
+(20)                ⎜                                ⋱       ⎟
+                    ⎜               a1                       ⎟
+                    ⎜                                   a2 ⎟
+                    ⎜                  a1                    ⎟
+                    ⎜                                        ⎟
+                    ⎜−a2 0 −a3 −a5 ⋯ −a2p−1 0     ⋯     0 ⎟
+                    ⎝ 0 −a2 −a4 −a6 ⋯ −a2p   0    ⋯     0 ⎠
+This is a 2b − 6-dimensional space of b × (2b − 6) matrices of bounded rank b − 2 generalizing
+Case (III).
+The example Case (IV) generalizes to a 3q-dimensional space of [2q + (2q )] × [2q + 2] matrices of
+bounded rank 2q.
+More generally, going beyond corank two using the same construction,
+                                        ⎛a1 Idk         −X ⎞
+                                        ⎜       a1 Idk a2 Idk ⎟
+                                        ⎝a2 Idk   X      0 ⎠
+where X is a k × k matrix of linear forms, gives a k 2 + 2 dimensional space of 3k × 3k matrices
+of bounded rank 2k. L. Manivel points out that this suggests (after permuting the blocks):
+                                ⎛a1 Idk a2 Idk a3 Idk                ⎞
+                                ⎜ X                   (a2 − a3 ) Idk ⎟
+                                ⎜                                    ⎟
+                                ⎜         X           (a3 − a1 ) Idk ⎟
+                                ⎝                X    (a1 − a2 ) Idk ⎠
+and more generally p blocks with X and (a1 , . . . , ak ), (b1 , . . . , bk ) linear forms such that
+                                                             ⎛b1 ⎞
+                                          (a1 , . . . , ak ) ⎜ ⋮ ⎟ = 0.
+                                                             ⎝bk ⎠
+
+                       Appendix A. Sheaves and their Chern classes
+Basic information about Chern classes in terms of differential-geometric invariants and deRham
+cohomology may be found in [23, p400-409] and [8, §20], and more algebraically in [36, §1.2] and
+[24, Appendix A.3]. We state basic facts about them for the convenience of the reader.
+Let X be an irreducible projective variety and F a coherent sheaf on X (see, e.g., [38, II.6.3.2]
+for basic definitions). The sheaf F is torsion free if every stalk Fx is a torsion free OX,x -module.
+Thus subsheaves of torsion free sheaves are torsion free. At the other extreme, F is torsion if its
+32                               HANG HUANG AND J. M. LANDSBERG
+
+support is distinct from X. Torsion free sheaves are locally free off of a codimension two subset
+(see, e.g., [36, Cor. p148]).
+The first Chern class of a torsion sheaf τ is always (rank of the sheaf) ×(first Chern class of the
+support variety). To see this, first note that if the support of τ is not of codimension one, the
+first Chern class is zero, so we may assume τ is supported on a divisor. Since every coherent
+sheaf is generically free [35, Lem 22.A], it is free off a set of codimension one in the divisor, but
+this has codimension two in the ambient space so we may assume that on the divisor τ is free
+as far as c1 is concerned. That is, as far as first Chern classes are concerned, we may consider
+      ⊕rank(τ )
+τ = Osupp(τ ) and the result follows.
+
+If E is a sheaf over a smooth variety X that is rank one and reflexive, then it is locally free (i.e.
+the sheaf associated to a line bundle), see [25, Prop.1.9] or [5, Lemma 1].
+
+                                 Appendix B. Computer code
+In this section, we exhibit the computer code used in Section 7.8. The computations are per-
+formed over Q.
+S = QQ[c_1..c_36];
+S1 = S[a_1..a_6];
+M = genericMatrix(S,6,6);
+k = 100;
+exmpIII = matrix{{a_1,0,0,0,-a_3,-a_5},{0,a_1,0,0,-a_4,-a_6},{0,0,a_1,0,a_2,0},
+{0,0,0,a_1,0,a_2},{a_2,0,a_3,a_5,0,0},{0,a_2,a_4,a_6,0,0}};
+L = {};
+apply(k,i->(
+ temp = sub(exmpIII,{a_1=>random(QQ),a_2=>random(QQ),a_3=>random(QQ),a_4=>random(QQ),
+ a_5=>random(QQ),a_6=>random(QQ)});
+ L = L | (flatten entries ((M* (sub(mingens ker temp,S)))% sub(temp,S)));
+ ));
+--check Case(III) is unliftable.
+assert(hilbertFunction(1,ideal L) == 6);
+
+exmpIV = matrix{{a_1,a_2,0,0,-a_5,-a_6},{0,a_1,0,0,0,-a_5},{0,0,a_1,a_2,a_3,a_4},
+{0,0,0,a_1,0,a_3},{a_3,a_4,a_5,a_6,0,0},{0,a_3,0,a_5,0,0}};
+L = {};
+apply(k,i->(
+ temp = sub(exmpIV,{a_1=>random(QQ),a_2=>random(QQ),a_3=>random(QQ),a_4=>random(QQ),
+ a_5=>random(QQ),a_6=>random(QQ)});
+ L = L | (flatten entries ((M* (sub(mingens ker temp,S)))% sub(temp,S)));
+ ));
+--check Case(IV) is unliftable.
+assert(hilbertFunction(1,ideal L) == 6);
+
+                                            References
+ 1. Andris Ambainis, Yuval Filmus, and François Le Gall, Fast matrix multiplication: limitations of the
+    Coppersmith-Winograd method (extended abstract), STOC’15—Proceedings of the 2015 ACM Symposium
+    on Theory of Computing, ACM, New York, 2015, pp. 585–593. MR 3388238
+                          ON LINEAR SPACES OF MATRICES OF BOUNDED RANK                                          33
+
+ 2. M. D. Atkinson, Primitive spaces of matrices of bounded rank. II, J. Austral. Math. Soc. Ser. A 34 (1983),
+    no. 3, 306–315. MR MR695915 (84h:15017)
+ 3. M. D. Atkinson and S. Lloyd, Large spaces of matrices of bounded rank, Quart. J. Math. Oxford Ser. (2) 31
+    (1980), no. 123, 253–262. MR 587090
+ 4.         , Primitive spaces of matrices of bounded rank, J. Austral. Math. Soc. Ser. A 30 (1980/81), no. 4,
+    473–482. MR 621563
+ 5. W. Barth, Some properties of stable rank-2 vector bundles on Pn , Math. Ann. 226 (1977), no. 2, 125–150.
+    MR 429896
+ 6. LeRoy B. Beasley, Spaces of matrices of equal rank, Linear Algebra Appl. 38 (1981), 227–237. MR 636039
+ 7. Ada Boralevi, Daniele Faenzi, and Emilia Mezzetti, Linear spaces of matrices of constant rank and instanton
+    bundles, Adv. Math. 248 (2013), 895–920. MR 3107531
+ 8. Raoul Bott and Loring W. Tu, Differential forms in algebraic topology, Graduate Texts in Mathematics,
+    vol. 82, Springer-Verlag, New York-Berlin, 1982. MR 658304
+ 9. David A. Buchsbaum and David Eisenbud, What makes a complex exact?, J. Algebra 25 (1973), 259–268.
+    MR 314819
+10.         , Algebra structures for finite free resolutions, and some structure theorems for ideals of codimension
+    3, Amer. J. Math. 99 (1977), no. 3, 447–485. MR 453723
+11. Austin Conner, Fulvio Gesmundo, Joseph M. Landsberg, and Emanuele Ventura, Rank and border rank of
+    Kronecker powers of tensors and Strassen’s laser method, Comput. Complexity 31 (2022), no. 1, Paper No.
+    1, 40. MR 4356227
+12. Austin Conner, Fulvio Gesmundo, Joseph M. Landsberg, Emanuele Ventura, and Yao Wang, Towards a geo-
+    metric approach to Strassen’s asymptotic rank conjecture, Collect. Math. 72 (2021), no. 1, 63–86. MR 4204580
+13. Austin Connner, Fulvio Gesmundo, Hang Huang, and J. M. Landsberg, Drops of border rank under kronecker
+    products, in preparation.
+14. Don Coppersmith and Shmuel Winograd, Matrix multiplication via arithmetic progressions, J. Symbolic Com-
+    put. 9 (1990), no. 3, 251–280. MR 91i:68058
+15. Jean Dieudonné, Sur une généralisation du groupe orthogonal à quatre variables, Arch. Math. 1 (1949), 282–
+    287. MR 29360
+16. Jan Draisma, Small maximal spaces of non-invertible matrices, Bull. London Math. Soc. 38 (2006), no. 5,
+    764–776. MR 2268360 (2007j:17010)
+17. David Eisenbud and Joe Harris, On varieties of minimal degree (a centennial account), Algebraic geometry,
+    Bowdoin, 1985 (Brunswick, Maine, 1985), Proc. Sympos. Pure Math., vol. 46, Amer. Math. Soc., Providence,
+    RI, 1987, pp. 3–13. MR 927946
+18.         , Vector spaces of matrices of low rank, Adv. in Math. 70 (1988), no. 2, 135–155. MR MR954659
+    (89j:14010)
+19. Ph. Ellia and P. Menegatti, Spaces of matrices of constant rank and uniform vector bundles, Linear Algebra
+    Appl. 507 (2016), 474–485. MR 3536970
+20. E. Graham Evans and Phillip Griffith, Syzygies, London Mathematical Society Lecture Note Series, vol. 106,
+    Cambridge University Press, Cambridge, 1985. MR 811636
+21. H. Flanders, On spaces of linear transformations with bounded rank, J. London Math. Soc. 37 (1962), 10–16.
+    MR 136618
+22. F. R. Gantmacher, The theory of matrices. Vols. 1, 2, Translated by K. A. Hirsch, Chelsea Publishing Co.,
+    New York, 1959. MR MR0107649 (21 #6372c)
+23. Phillip Griffiths and Joseph Harris, Principles of algebraic geometry, Wiley Classics Library, John Wiley &
+    Sons Inc., New York, 1994, Reprint of the 1978 original. MR 95d:14001
+24. Robin Hartshorne, Algebraic geometry, Springer-Verlag, New York, 1977, Graduate Texts in Mathematics,
+    No. 52. MR MR0463157 (57 #3116)
+25.         , Stable reflexive sheaves, Math. Ann. 254 (1980), no. 2, 121–176. MR 597077
+26. Joachim Jelisiejew, J. M. Landsberg, and Arpan Pal, Concise tensors of minimal border rank, Math. Ann.
+    388 (2024), no. 3, 2473–2517. MR 4705743
+27. J. M. Landsberg, Geometry and complexity theory, Cambridge Studies in Advanced Mathematics, vol. 169,
+    Cambridge University Press, Cambridge, 2017. MR 3729273
+28. J. M. Landsberg and L. Manivel, The sextonions and E7 1 , Adv. Math. 201 (2006), no. 1, 143–179.
+                                                                     2
+    MR 2204753 (2006k:17017)
+29. J. M. Landsberg and Laurent Manivel, Equivariant spaces of matrices of constant rank, Pure Appl. Math. Q.
+    21 (2025), no. 3, 1209–1244. MR 4852032
+34                                   HANG HUANG AND J. M. LANDSBERG
+
+30. J. M. Landsberg and Mateusz Michalek, On the geometry of border rank decompositions for matrix multipli-
+    cation and other tensors with symmetry, SIAM J. Appl. Algebra Geom. 1 (2017), no. 1, 2–19. MR 3633766
+31. J. M. Landsberg and Mateusz Michalek, Towards finding hay in a haystack: explicit tensors of border rank
+    greater than 2.02m in Cm ⊗ Cm ⊗ Cm , 2019, arXiv1912.11927.
+32. Joseph M. Landsberg and Mateusz Michalek, A 2n2 − log2 (n) − 1 lower bound for the border rank of matrix
+    multiplication, Int. Math. Res. Not. IMRN (2018), no. 15, 4722–4733. MR 3842382
+33. L. Manivel and E. Mezzetti, On linear spaces of skew-symmetric matrices of constant rank, Manuscripta
+    Math. 117 (2005), no. 3, 319–331. MR 2154253
+34. L. Manivel and R. M. Roig, Matrices of linear forms of constant rank from vector bundles on projective space,
+    2023.
+35. Hideyuki Matsumura, Commutative algebra, second ed., Mathematics Lecture Note Series, vol. 56, Ben-
+    jamin/Cummings Publishing Co., Inc., Reading, MA, 1980. MR 575344
+36. Christian Okonek, Michael Schneider, and Heinz Spindler, Vector bundles on complex projective spaces,
+    Progress in Mathematics, vol. 3, Birkhäuser Boston, Mass., 1980. MR 81b:14001
+37. Irena Peeva, Graded syzygies, Algebra and Applications, vol. 14, Springer-Verlag London, Ltd., London, 2011.
+    MR 2560561
+38. Igor R. Shafarevich, Basic algebraic geometry. 2, second ed., Springer-Verlag, Berlin, 1994, Schemes and
+    complex manifolds, Translated from the 1988 Russian edition by Miles Reid. MR 1328834 (95m:14002)
+39. V. Strassen, Rank and optimal computation of generic tensors, Linear Algebra Appl. 52/53 (1983), 645–685.
+    MR 85b:15039
+40.         , Relative bilinear complexity and matrix multiplication, J. Reine Angew. Math. 375/376 (1987),
+    406–443. MR MR882307 (88h:11026)
+41.         , Algebra and complexity, First European Congress of Mathematics, Vol. II (Paris, 1992), Progr. Math.,
+    vol. 120, Birkhäuser, Basel, 1994, pp. 429–446. MR 1341854
+42. John Sylvester, On the dimension of spaces of linear transformations satisfying rank conditions, Linear Algebra
+    Appl. 78 (1986), 1–10. MR 840165
+43. R. Westwick, Spaces of matrices of fixed rank. II, Linear Algebra Appl. 235 (1996), 163–169. MR 1374258
+    (97g:15001)
+
+
+Department of Mathematics, Texas A&M University, College Station, TX 77843-3368, USA
+Email address, J.M. Landsberg: jml@math.tamu.edu
+Email address, Hang Huang: hhuang235@tamu.edu
+

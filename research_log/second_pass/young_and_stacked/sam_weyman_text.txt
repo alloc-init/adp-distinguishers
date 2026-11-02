@@ -1,0 +1,2235 @@
+                                                                   Pieri resolutions for classical groups
+                                                                         Steven V Sam                Jerzy Weyman
+
+                                                                                        May 19, 2012
+
+
+
+
+arXiv:0907.4505v5 [math.AC] 26 May 2012
+                                                        Dedicated to Corrado De Concini on the occasion of his 60th birthday.
+                                                                                            Abstract
+                                                    We generalize the constructions of Eisenbud, Fløystad, and Weyman for equivariant minimal
+                                                free resolutions over the general linear group, and we construct equivariant resolutions over the
+                                                orthogonal and symplectic groups. We also conjecture and provide some partial results for the
+                                                existence of an equivariant analogue of Boij–Söderberg decompositions for Betti tables, which
+                                                were proven to exist in the non-equivariant setting by Eisenbud and Schreyer. Many examples
+                                                are given.
+
+
+                                          Contents
+                                          1 Background.                                                                                              4
+                                            1.1 Partitions and representation theory. . . . . . . . . . . . . . . . . . . . . . . . . . . .          4
+                                            1.2 Olver’s description of Pieri inclusions. . . . . . . . . . . . . . . . . . . . . . . . . . .         5
+
+                                          2 Equivariant resolutions for the general linear group.                                              8
+                                            2.1 Pure free resolutions. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+                                            2.2 Critical boxes and admissible subsets. . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+                                            2.3 Pieri resolutions for the general linear group. . . . . . . . . . . . . . . . . . . . . . . 12
+                                            2.4 Examples. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+
+                                          3 Equivariant resolutions for other classical groups.                                                     19
+                                            3.1 Notation. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       20
+                                            3.2 General setup. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        22
+                                            3.3 Type Bn : Odd orthogonal groups. . . . . . . . . . . . . . . . . . . . . . . . . . . . .            24
+                                            3.4 Type Cn : Symplectic groups. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          28
+                                            3.5 Type Dn : Even orthogonal groups. . . . . . . . . . . . . . . . . . . . . . . . . . . . .           28
+
+                                          4 Toward equivariant Boij–Söderberg cones.                                                               29
+                                            4.1 Boij–Söderberg cones in general. . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         29
+                                            4.2 An equivariant conjecture. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        30
+                                            4.3 Examples. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       34
+
+
+                                          Introduction.
+                                          In this paper we define new families of equivariant free resolutions. These extend the equivariant
+                                          resolutions defined in [EFW] over the general linear group, which gave the first proof in charac-
+                                          teristic 0 of the existence of the “pure” resolutions conjectured by Boij and Söderberg [BS]. The
+
+                                                                                               1
+proof of acyclicity of the pure resolutions in [EFW] was indirect and used the Borel–Weil–Bott
+theorem. Here we give a more direct proof based on an explicit description of the differentials
+due to Olver [Olv]0 . We also extend the constructions of [EFW] to more general resolutions, and
+give constructions for other groups. We also provide some evidence for an equivariant form of the
+Boij–Söderberg conjectures that would have striking consequences for Schur functions.
+    Let us describe the setup more precisely and give an overview of the paper.
+    We work over a field K of characteristic zero, and let V be an n-dimensional vector space over
+K. We set A = Sym(V ) ∼  = K[x1 , . . . , xn ] to be a polynomial ring in n variables, and we consider the
+general linear group GL(V ) as an algebraic group over K. In this paper, all modules are assumed
+to be graded. We consider finitely generated equivariant A-modules M . This means that one has
+an (algebraic) action of GL(V ) on M denoted g.m for g ∈ GL(V ) and m ∈ M , and an action of
+A on M denoted p · m for p ∈ A such that the identity g.(p · m) = (g.p) · (g.m) holds, where g.p
+denotes the canonical action of GL(V ) on Sym(V ). Note that since GL(V ) (and other classical
+groups used below) are linearly reductive, the category of GL(V )-representations is semisimple, so
+every graded equivariant A-module M has a minimal graded equivariant resolution whose terms are
+direct sums of free modules of type A ⊗ Sλ V where Sλ V denotes the irreducible representation of
+GL(V ) of highest weight λ. The above statements remain true when we replace GL(V ) by SO(V )
+or Sp(V ) whenever V has a nondegenerate orthogonal or symplectic form.
+    Section 2 extends the results of [EFW]. In that paper, pure free resolutions are constructed in
+characteristic 0 using representation theory. One of the main constructions was the minimal free
+resolution of the cokernel of a nonzero map of the form
+
+                                             ϕ(α, β) : A ⊗ Sβ V → A ⊗ Sα V                                           (0.1)
+
+where α and β are partitions satisfying α1 < β1 , and αi = βi for i > 1. In Section 2.1, we give a
+simpler proof of the correctness of the terms of the minimal resolution of coker ϕ(α, β). Then in
+Section 2.3, we extend the construction of minimal free resolutions in Theorem 2.12 by removing
+the restrictions on α and β. In particular, we only assume that Sβ V is a subrepresentation of
+A ⊗ Sα V , so that a nonzero equivariant map of the form (0.1) exists. We call such maps Pieri
+maps. The decomposition of the modules in the resolution in terms of GL(V ) representations can
+be described purely combinatorially in terms of partitions. We also present a simple combinatorial
+algorithm for writing down a free resolution of the cokernel of a map of the form
+                                                                r
+                                                                M
+                                   ϕ(α; β 1 , . . . , β r ) :         A ⊗ Sβ i V → A ⊗ Sα V                          (0.2)
+                                                                i=1
+
+in Theorem 2.7 (under the natural assumption that Sβ i V is a subrepresentation of A ⊗ Sα V for
+i = 1, . . . , r). In general, the resolution we give may not be minimal, see Example 2.21. However,
+we give an explicit closed form description for the minimal free resolution in Corollary 2.10 for the
+special case when β i and α differ in only one entry for each i = 1, . . . , r. We call the minimal
+resolutions of maps of the form (0.2) Pieri resolutions.
+    The map ϕ(α, β) (and hence ϕ(α; β 1 , . . . , β r )) can be calculated (up to a scalar multiple) in
+Macaulay 2 using the PieriMaps package (see [Sam]).
+
+Example 0.3. Let n = 3, α = (3, 1, 0), r = 2, and β 1 = (5, 1, 0) and β 2 = (3, 2, 0). Representing
+the module A ⊗ Sλ V by the Young diagram of λ (our convention for partitions: the diagram of λ
+  0
+      In a previous version of this article, we overlooked that Olver did this in [Olv, §8] before the appearance of [EFW]!
+
+
+
+
+                                                                      2
+has λi boxes in the ith column), we get the following resolution:
+
+                         0→         →      ⊕       →       ⊕       →       →M →0
+
+
+where M = S(3,1,0) V ⊕ S(4,1,0) V ⊕ S(3,1,1) V ⊕ S(4,1,1) V .
+     We remark that the techniques of [EFW] are limited to characteristic 0 because of the failure
+of the Borel–Weil–Bott theorem in positive characteristic, and our techniques are limited to char-
+acteristic 0 because semisimplicity of the general linear group fails otherwise, which means that
+nonzero equivariant maps of the form (0.1) often do not exist.
+     Also included in Section 2.3
+                              V is how equivariant resolutions can be constructed when A is replaced
+by the exterior algebra B = V . The resolutions one obtains are infinite in length, but still simple
+to describe combinatorially.
+     In Section 3 we generalize the results of [EFW] to other classical groups. When G is an orthog-
+onal or symplectic group, we have a standard representation F (a vector space with a symmetric or
+skew-symmetric nondegenerate bilinear form). The highest weights of irreducible representations of
+the group G occurring in the tensor powers on F still correspond to partitions. The constructions
+in the case of the general linear group are functorial and hence extend to vector bundles. We con-
+struct the analogues of a family of graded equivariant Sym(F )-modules M which is analogous to the
+cokernel of Pieri maps in the GL(V ) case by considering Pieri resolutions of homogeneous bundles
+over certain homogeneous spaces for G. Then we use the geometric technique (see Theorem 3.5)
+and the Borel–Weil–Bott theorem for the group G to describe the minimal free resolution of the
+module M . They are not pure but can still be considered to be the analogues of the complexes
+from [EFW]. The Lie types Bn , Cn , and Dn are treated in separate subsections. The arguments
+here are more delicate, since the resolutions are constructed as iterated mapping cones, and for
+example, in the calculations for type B, one must analyze a connecting homomorphism in a long
+exact sequence to prove that some repeating representations cancel.
+     Section 4 is concerned with a possible equivariant analogue of the Boij–Söderberg conjectures
+which were proved in [ES]. If M is an equivariant module, let F• be its equivariant
+                                                                                  L        minimal free
+resolution. We define its equivariant Betti table B(M ) as follows: if Fi = j A(−j) ⊗ Vi,j , then
+B(M )i,j is the character of Vi,j .
+     The strong version of the conjecture says that given any finite length equivariant module M
+with equivariant resolution F• , there exist representations W, W1 , . . . , Wr such that W ⊗ F• has a
+filtration with associated graded
+                                                   r
+                                                   M
+                                   gr(W ⊗ F• ) ∼
+                                               =         Wi ⊗ F(αi , β i )• ,                     (0.4)
+                                                   i=1
+
+where F(αi , β i )• is the minimal free resolution of the map ϕ(αi , β i ).
+    The weak version of the conjecture replaces the isomorphism of complexes in (0.4) with an
+equality of equivariant Betti tables. If we remove the adjective “equivariant,” then the weak
+version of the conjecture is a theorem of Eisenbud and Schreyer [ES, Theorem 0.2]. Furthermore,
+their result holds over any field, and the finite length condition can be replaced by an arbitrary
+codimension. The weak form of the conjecture would already be interesting from the point of view
+of cohomology tables of homogeneous bundles on projective space. In [ES], a bilinear pairing is
+defined between minimal resolutions over Sym(V ) and vector bundles on the projective space P(V )
+which reveals a duality between the two. This bilinear pairing can also be defined in an equivariant
+way, and one hopes that a similar kind of duality holds in an equivariant sense.
+
+                                                     3
+    We present some examples of decompositions predicted by the weak version of the conjecture in
+Section 4. We also provide some partial results in this direction (see Proposition 4.11) and discuss
+some of the difficulties in trying to extend the proof of Eisenbud and Schreyer to the equivariant
+setting and in trying to find counterexamples to the existence of such decompositions.
+
+New in this version.
+In previous versions of this article (including the published version), we mistakingly passed over
+some of Olver’s results in §1.2. We added a footnote to the introduction, added some remarks to
+the beginning of §2.1, and changed some text in §1.2 to correct this mistake.
+
+Acknowledgements.
+The authors would like to thank David Eisenbud and an anonymous referee for reading previous
+drafts of this article and for making numerous helpful suggestions. We also thank David Handel-
+man for pointing out the reference [Han]. Steven Sam was supported by an Akamai Presidential
+Fellowship while this work was done. Jerzy Weyman was partially supported by NSF grant 0901185.
+
+
+1     Background.
+In Section 1.1, we define our notation for partitions and representations of GL(V ) (which is slightly
+nonstandard). In Section 1.2 we give Olver’s explicit description of the inclusion arising from a
+Pieri-type tensor product decomposition.
+
+1.1    Partitions and representation theory.
+Let α denote a partition, i.e., a sequence α = (α1 , . . . , αn ) with αi ∈ Z and α1 ≥ α2 ≥ · · · ≥ αn ≥ 0.
+We let ℓ(α) denote the length of α, which is defined to be the largest m such that αm 6= 0. We
+represent α by its Young diagram D(α) with αi boxes in the ith column.1 The dual partition
+α∗ is defined by setting α∗i to be the number of j such that αj ≥ i, or equivalently, the number of
+boxes in the ith row of D(α). The notation α ⊆ β means that αi ≤ βi for all i, or equivalently,
+D(α) ⊆ D(β), and in this case, β/α = D(β/α) refers to the skew diagram D(β) \ D(α).
+     For brevity, we will say (β, α) ∈ VS to mean that β ⊇ α and β/α is a vertical strip, i.e.,
+βi ≤ αi−1 for all i, or equivalently, that there is at most one box in each row of β/α. Analogously,
+(β, α) ∈ HS will mean that β/α is a horizontal strip, i.e., β ∗ /α∗ is a vertical strip. The notation
+(β, α) ∈/ VS shall mean that either α 6⊆ β, or that α ⊆ β but β/α is not a vertical strip, and
+similarly for (β, α) ∈
+                     / HS.
+     The union of two partitions β ∪ β ′ is defined to have ith part max(βi , βi′ ), so that D(β ∪ β ′ ) =
+D(β) ∪ D(β ′ ). We will also use the notation α < β (lexicographic ordering) to mean that the
+first nonzero entry of (β1 − α1 , β2 − α2 , . . . ) is positive. Note that < is a total ordering which
+extends ⊆.
+     Fix a vector space V with an ordered basis x1 , . . . , xn . This ordered basis determines a maximal
+torus and Borel subgroup T ⊂ B ⊂ GL(V ). We identify partitions α with dominant weights of
+GL(V ), and let Sα V denote the irreducible representation of GL(V ) with highest weight α, thought
+of as a factor module of Symα (V ) = Symα1 (V ) ⊗ · · · ⊗ Symαn (V ). We identify the elements of Sα V
+with linear combinations of fillings of D(α) using elements of {1, . . . , n}, where i is identified with
+   1
+     We remark here that the usual (English) convention of drawing partitions is to have αi boxes in the ith row, but
+this transposed way gives a compact notation for writing down resolutions.
+
+
+                                                         4
+the basis element xi , which are weakly increasing top to bottom along columns modulo certain
+relations (see [Sam] for more details). A basis is given by semistandard Young tableaux, i.e., those
+fillings which are strictly increasing from left to right along rows. Under this identification, a highest
+weight vector is given by the tableau with all boxes in column i labelled with an i. We refer to this
+tableau as the canonical tableau. By the Weyl character formula, see [Mac, I, Appendix A.8],
+the character of Sα V is given by the Schur polynomial
+
+                                                               det(xαj i +n−i )ni,j=1
+                                sα = sα (x1 , . . . , xn ) =                            .           (1.1)
+                                                                 det(xjn−i )ni,j=1
+
+In Section 3, we will need to know that the definition of Sα V is functorial with respect to V and
+extends to vector bundles.
+     Let R(GL(V )) be the Grothendieck ring of the tensor category of finite-dimensional rational
+representations of GL(V ). By semisimplicity, every          V representation can be written uniquely as a
+direct sum of irreducible representations Sα V ⊗ ( V )⊗r where α = (α1 ≥ α2 ≥ · · · ≥ αn = 0)
+and r ∈ Z. Let Z[x1 , . . . , xn ]Sn denote the ring of symmetric functions, and define the character
+ch : R(GL(V )) → Z[x1 , . . . , xn ]Sn [(x1 · · · xn )−1 ], which is a ring isomorphism given by
+                         M                 ^            ⊕c  X
+                     ch            Sλ V ⊗ ( V )⊗rλ λ =                 cλ sλ · (x1 · · · xn )rλ .    (1.2)
+                            λ                                        λ
+
+
+1.2   Olver’s description of Pieri inclusions.
+The following formula is crucial for the existence of our equivariant resolutions.
+
+Theorem 1.3 (Pieri’s formula). Let α be a partition, and let b be a positive integer. We have
+isomorphisms of GL(V )-modules
+                                                 M
+                                Sb V ⊗ Sα V ∼
+                                            =         Sβ V,
+                                                             (β,α)∈VS
+                                                              |β/α|=b
+                                        b
+                                        ^                       M
+                                            V ⊗ Sα V ∼
+                                                     =                   Sβ V.
+                                                             (β,α)∈HS
+                                                              |β/α|=b
+
+Proof. See [Mac, (5.16), (5.17)] or [Wey, Corollary 2.3.5]. Note that in both sources, the convention
+for Young diagrams is transpose to ours, and that in [Wey], Lλ E is an irreducible representation
+with highest weight λ∗ .
+
+    In particular, we get inclusions Sβ V → Sb V ⊗ Sα V , which are well-defined up to a (nonzero)
+scalar multiple. We call such maps Pieri inclusions.
+    In fact, one can describe this map explicitly with respect to the basis of semistandard Young
+tableaux. The following description for the case when b = 1, i.e., β/α is a single box, and we have a
+map Sβ V → V ⊗ Sα V , comes from [Olv, §6] where they are called polarization maps. The general
+case is developed from this case in [Olv, §8] by a careful choice of coefficients. We offer a similar,
+but alternative derivation from the b = 1 case which does not involve as much attention to the
+coefficients.
+    First, we work with more general “shapes.” That is, diagrams D(λ) obtained by dropping the
+requirement that λ1 ≥ λ2 ≥ · · · . Given a tableau T with underlying shape λ and indices i < j, set
+
+
+                                                         5
+τij (T ) to be the sum of all fillings of shapes obtained by removing a box along with its label from
+the jth column (and the boxes below it are shifted up to fill in the hole) and appending it to the
+end of the ith column. There are of course λj such ways to do so counting multiplicity. If i = 0,
+then we consider the box to be in the “0th column” (this will correspond to the V in V ⊗ Sα V ).
+Given an increasing sequence J = (j1 < j2 < · · · < jr ), we define τJ = τjr−1 jr ◦ · · · ◦ τj1 j2 , and
+define #J = r. The fillings obtained need not be semistandard, but they are well-defined elements
+of V ⊗ Sα V (see Section 1.1).
+     Now suppose that β/α is a single box in the kth column. Given our basis {x1 , . . . , xn } of V , the
+basis elements of Sβ V are identified with semistandard tableaux of shape β with labels {1, . . . , n},
+and the basis elements of V ⊗ Sα V are identified with elements xi ⊗ T where 1 ≤ i ≤ n and T is
+a semistandard tableau of shape α (the variable can be thought of as the “0th column.”) Let Bk
+be the set of strictly increasing sequences j1 < j2 < · · · < jr (of all lengths r) such that j1 = 0 and
+jr = k. For J ∈ Bk , define the coefficients
+                                                 #J−1
+                                                  Y
+                                          cJ =         (βji − βk + k − ji )                             (1.4)
+                                                 i=2
+
+(the empty product is 1). Then the Pieri inclusion is
+                                                  X (−1)#J τJ
+                                                                   .                                    (1.5)
+                                                              cJ
+                                                 J∈Bk
+
+Essentially, the Pieri inclusion is obtained by summing “all possible ways to remove a box from a
+semistandard tableau of shape β to get a variable in V , times the remaining filling of α.” Of course,
+in general, this filling will not be semistandard but we can use the relations in Sα V to write them
+in terms of a semistandard basis. Details and some examples can be found in [Sam].
+    In order to get the general case, one first picks a filtration of partitions β = α0 ⊃ α1 ⊃ · · · ⊃
+αb = α where b = |β/α| and each αj /αj+1 is a single box. Composing the Olver maps, one gets a
+map
+                                 Sβ V → V ⊗ Sα1 V → · · · → V ⊗b ⊗ Sα V.
+To get the desired inclusion, we compose this with V ⊗b ⊗ Sα V → Sb V ⊗ Sα V where the map on
+the first component is the canonical projection of a tensor power onto a symmetric power, and the
+second component is the identity map.
+    The following lemma explains one way to extend the above definition of Olver maps to the case
+that |β/α| > 1.
+
+Lemma 1.6 (Olver). With the above notation, the composition Sβ V → Sb V ⊗ Sα V is nonzero. In
+fact, up to nonzero scalar multiples, the following diagram
+
+      Sβ V              V ⊗6 V ⊗ Sα2 V
+                                           p⊗ψ
+                                                / · · · p⊗ψ / Sb−2 V ⊗ V ⊗ S b−1 V p⊗ψ / Sb−1 V ⊗ V ⊗ Sα V
+                                                 8                          α
+                1⊗ψ ♥♥♥♥
+                          ♥            1⊗ψ qqq
+                                              qq
+                                                                                  1⊗ψ✐✐✐✐✐
+                                                                                           ✐✐4
+      ψ             ♥      p⊗1            qq                         p⊗1            ✐✐         p⊗1
+                 ♥♥♥                    qq                                       ✐✐✐
+             ♥♥♥                   qqq                                   ✐✐✐✐                   
+   V ⊗ Sα1 V             S2 V ⊗ Sα2 V            ···           Sb−1 V ⊗ Sαb−1 V           Sb V ⊗ Sα V
+
+commutes, where p : Si V ⊗ V → Si+1 V is the usual projection map, and ψ denotes the Olver
+map as described above. Furthermore, the map Sβ V → Sb V ⊗ Sα V is nonzero for all filtrations
+β = α0 ⊃ α1 ⊃ · · · ⊃ αb = α.
+
+
+                                                          6
+Proof. Let V have an ordered basis x1 , . . . , xn so that we may identify symmetric powers of V
+with monomials in the xi . Suppose that α is obtained from β by removing boxes in columns
+c1 ≥ c2 ≥ · · · ≥ cb .
+    We first show that if the filtration is picked such that αi−1 /αi is a single box in column ci , then
+the composition is nonzero. Let Tλ be the canonical tableau in Sλ V . The image of Tβ under the
+composition Sβ V → Sb V ⊗ Sα V is
+
+                                 βc1 βc2 · · · βcb xc1 xc2 · · · xcb ⊗ Tα + o(Tα )
+
+where o(Tα ) is a sum of tensors whose Sα V component is a vector with weight lower than Tα .
+This is clear by induction on b from Olver’s description: of all the increasing sequences J in (1.5)
+involved in the map Si−1 V ⊗ Sαi−1 → Si−1 V ⊗ V ⊗ Sαi , only J = (0 < ci ) has the property
+that xc1 · · · xci−1 ⊗ τJ (Tαi−1 ) is written as a linear combination of basis vectors which can contain
+xc1 xc2 · · · xci ⊗ Tα with a nonzero coefficient when mapped to Si V ⊗ Sα V .
+    Now we show that the map is nonzero independent of the chosen filtration. We first assume
+that b = 2. Let i = c1 and j = c2 . We may assume that i < j or there is nothing to show. Then of
+course βi > βj because β/α is a vertical strip. Let β ′ be β with a box in column j removed. Let
+ϕ1 be the first map Sβ V → V ⊗ Sβ ′ V , and let ϕ2 be the second map V ⊗ Sβ ′ V → V ⊗ V ⊗ Sα V ,
+where the map on the first factor of V under ϕ2 is the identity.
+    There are two basis elements of V ⊗ Sβ ′ V with nonzero coefficient in ϕ1 (Tβ ) which can map to
+xi xj ⊗ Tα . Namely, the first is C1 xj ⊗ Tβ ′ , and the second is C2 xi ⊗ L for some coefficients C1 , C2 ,
+where L is the tableau with βk k’s in the kth column if k 6= i and k 6= j, contains βi − 1 i’s and 1 j
+in the ith column, and βj − 1 j’s in the jth column. Using Olver’s description, the coefficients are
+
+                                                                 βi βj
+                                    C1 = βj ,    C2 = −                     .
+                                                            βi − βj + j − i
+
+Now, we also have
+                          ϕ2 (Tβ ′ ) = βi xi Tα + o(Tα ),    ϕ2 (L) = xj Tα + o(Tα ),
+so putting it all together,
+
+                      ϕ2 (ϕ1 (Tβ )) = C1 xj ϕ2 (Tβ ′ ) + C2 xi ϕ2 (L) + o(Tα )
+                                                             βi βj
+                                    = βi βj xj xi Tα −                  xi xj Tα + o(Tα )
+                                                        βi − βj + j − i                                  (1.7)
+                                                                        
+                                                                1
+                                    = βi βj xi xj 1 −                       Tα + o(Tα ).
+                                                        βi − βj + j − i
+
+Finally, we know that βi − βj + j − i ≥ 2, so the coefficient of Tα in the last expression is nonzero.
+Hence for r = 2, both ways of composing Olver maps give nonzero maps, and hence must be scalar
+multiples of each other.
+    For the general case r ≥ 2, note that any permutation of the order of box removals is valid
+because β/α is a vertical strip. Hence, any two permutations of compositions are scalar multiples
+of each other because the symmetric group is generated by transpositions.
+
+    We take a minute to discuss the scalar multiples that appear in the above proof. Let f1 be
+the composition Sβ V → Sb V ⊗ Sα V obtained by removing the boxes in increasing order of column
+index c1 ≤ c2 ≤ · · · ≤ cb , and for a permutation σ ∈ Sb , let fσ be the composition obtained by
+removing the boxes in the order cσ−1 (1) , cσ−1 (2) , . . . , cσ−1 (b) . If β/α has bi boxes in the ith column,
+then fσ = fτ if σ and τ represent the same left coset in Sb /(Sb1 ×· · ·×Sbn ), where Sb1 ×· · ·×Sbn is
+
+                                                        7
+the subgroup of permutations which maps {b1 + · · · + bi−1 + 1, . . . , b1 + · · · + bi } amongst themselves
+for i = 1, . . . , n. We have seen that if si is the transposition (i, i + 1) and ci 6= ci+1 , then
+                                                                       
+                                                           1
+                                  f si = 1 −                              f1 .
+                                                βci − βci+1 + ci+1 − ci
+
+The formula for fσ in terms of f1 is complicated in general, so we content ourselves with this
+special case. It is possible to make a careful choice of normalization of the Olver maps so that we
+get commutative squares, see [Olv, §8] for details.
+    The above proof also shows that we can replace symmetric powers with exterior powers.
+
+Corollary 1.8. Using                                                     ⊗b
+     ⊗b
+                    Vb the notation of this section, replacing the map
+                                                                    Vb V ⊗ Sα V → Sb V ⊗ Sα V
+by V ⊗ Sα V →         V ⊗ Sα V gives a nonzero composition Sβ V →       V ⊗ Sα V whenever β/α is
+a horizontal strip.
+                                                                                      V
+Proof. It is enough to note that in modifying the proof of Lemma 1.6 to work for V , the only
+                                       1                                   1
+change is in (1.7), where 1 −                   is replaced by 1 +                  , which is also
+                                βi − βj + j − i                     βi − βj + j − i
+nonzero.
+
+
+2     Equivariant resolutions for the general linear group.
+In Section 2.1, we recall the construction of Eisenbud, Fløystad, and Weyman for pure free equiv-
+ariant resolutions (Theorem 2.2) which resolves a special class of Pieri inclusions. We generalize
+this construction to the case of an arbitrary Pieri inclusion ϕ(α, β) and to direct sums of Pieri inclu-
+sions. In order to describe our resolution we introduce some combinatorial notions in Section 2.2.
+The actual resolution (and some generalizations) are given in Section 2.3, and examples are given
+in Section 2.4.
+
+2.1    Pure free resolutions.
+In this section, we describe the equivariant pure resolutions of [EFW] and prove their acyclicity
+using Lemma 1.6. We note that Lemma 2.1 and Theorem 2.2 can also be found in [Olv, §8] and
+[Olv, Theorem 8.11], respectively.
+    First we recall the notion of a pure free resolution. Every graded A-module M has a minimal
+graded free resolution F• → M → 0 which is unique up to isomorphism. The number of minimal
+generators of degree i of Fj is B(M )i,j , which are the graded Betti numbers of M . The usual
+convention for representing Betti numbers is via a Betti diagram/table: this is an array of
+numbers whose ith column and jth row contains B(M )i,j−i . Thinking of K = A/(x1 , . . . , xn )
+as a trivial A-module, we note that B(M )i,j = dimK TorA      j (M, K)i . Then M has a pure free
+resolution if for each i, B(M )i,j is nonzero for at most one value of j, i.e., each syzygy module of
+a minimal free resolution of M is generated in a single degree. We also say that B(M )i,j is a pure
+Betti diagram/table. In this case, we define di to be the degree of Fi , and the sequence d = (di )
+is the degree of F• .
+    Let α and β be partitions such that β/α is a vertical strip of size b > 0. By choosing a scalar
+multiple for the Pieri inclusion Sβ V → Sb V ⊗ Sα V , we get a uniquely determined (up to a nonzero
+scalar) equivariant map of A-modules
+
+                                  ϕ(α, β) : A(−b) ⊗ Sβ V → A ⊗ Sα V
+
+
+                                                     8
+of degree 0. (Here A(a) denotes a grading shift by a.) Our goal is to describe an equivariant minimal
+free resolution of the A-modules coker(ϕ(α, β)). First, we recall the case when the cokernel has
+finite length. This corresponds to the case when β/α contains boxes only in the first column.
+    Set e1 = β1 − α1 ; for i > 1 set ei = αi−1 − αi + 1. Define a sequence d = (d0 , . . . , dn ) by d0 = 0
+and di = e1 + · · · + ei for i ≥ 1, and define some partitions
+
+                         α(d, i) = (α1 + e1 , α2 + e2 , . . . , αi + ei , αi+1 , . . . , αn )
+
+for 1 ≤ i ≤ n. Define graded A-modules F(d)i for 0 ≤ i ≤ n by
+
+                         F(d)0 = A ⊗ Sα V
+                         F(d)i = A(−e1 − · · · − ei ) ⊗ Sα(d,i) V,              (1 ≤ i ≤ n).
+                                         L
+The natural action of GL(V ) on A =         i≥0 Si V and of GL(V ) on Sα(d,i) V gives an action of
+GL(V ) on F(d)i . Picking a Pieri inclusion
+
+                                     ψ : Sα(d,i) V → Sei V ⊗ Sα(d,i−1) V
+
+and identifying Sei V = Symei V gives a degree 0 map ∂i : F(d)i → F(d)i−1 defined by ∂i (p(x)⊗ v) =
+p(x) · ψ(v) where p(x) ∈ A and v ∈ Sα(d,i) V .
+   Olver’s description of the Pieri inclusion gives the following lemma, which greatly simplifies the
+proof of Theorem 2.2 compared to the original proof found in [EFW].
+
+Lemma 2.1 (Olver). Pick µ/ν ∈ VS. Given a partition λ such that λ/µ ∈ VS and λ/ν ∈ VS, the
+composition Sλ V → A ⊗ Sµ V → A ⊗ Sν V , where the first map is a Pieri inclusion and the second
+map is induced by a Pieri inclusion, is nonzero.
+
+Proof. Pick a filtration of partitions λ = λ0 ⊃ λ1 ⊃ · · · ⊃ λs = ν such that λr = µ for r = |λ/µ|,
+and such that λj /λj+1 is a single box for all j. By Lemma 1.6, ∂i : A ⊗ Sµ V → A ⊗ Sν V is equal
+to a composition of nonzero scalar multiples of Olver maps, one for each piece of the filtration
+λr ⊃ λr+1 ⊃ · · · ⊃ λs . Again by Lemma 1.6, the composition of ∂i with the composition of Olver
+maps Sλ V → A ⊗ Sµ V corresponding to the filtration λ0 ⊃ λ1 ⊃ · · · ⊃ λr is nonzero, which proves
+the claim.
+
+    For the following theorem, we point out that the notation (λ, β) ∈
+                                                                     / VS means that either β 6⊆ λ,
+or that β ⊆ λ, but λ/β is not a vertical strip.
+
+Theorem 2.2 (Olver, Eisenbud–Fløystad–Weyman). With the notation above,
+
+                                                ∂n               ∂2             ∂1
+                            0        / F(d)n         / ···            / F(d)1        / F(d)0
+
+is a GL(V )-equivariant minimal graded free resolution of M (d) = coker ∂1 = coker ϕ(α, β), which
+is pure of degree d. Furthermore, there is an isomorphism (as GL(V )-representations)
+                                                 M
+                                       M (d) ∼
+                                             =         Sλ V.
+                                                        (λ,α)∈VS
+                                                        (λ,β) /
+                                                             ∈VS
+
+   The proof in [EFW] uses the Borel–Weil–Bott theorem. However, we appeal only to Olver’s
+description of the Pieri inclusion.
+
+
+                                                             9
+Proof of Theorem 2.2. That F(d)• is a complex is obvious: we have picked the partitions α(d, i) so
+that for any partition λ such that (λ, α(d, i + 1)) ∈ VS, we have (λ, α(d, i − 1)) ∈
+                                                                                   / VS, and then we
+use that the Sλ V are irreducible representations of GL(V ). That it is acyclic follows from almost
+the same reason: if (λ, α(d, i − 1)) ∈
+                                     / VS and (λ, α(d, i)) ∈ VS, then we have (λ, α(d, i + 1)) ∈ VS
+by our choices of α(d, i). However, one needs to know that the image of Sλ V under the map
+F(d)i+1 → F(d)i is not zero, and this is the content of Lemma 2.1.
+
+Example 2.3. Let α = (3, 1, 0, 0) and β = (5, 1, 0, 0), so that d = (0, 2, 5, 7, 8) and e = (2, 3, 2, 1).
+Then α(d, i) is the partition such that D(α(d, i)) is the subdiagram of the following diagram con-
+sisting of boxes with labels ≤ i:
+                                            0 0 3 4
+                                            0 2 3
+                                            0 2         ,
+                                            1 2
+                                            1
+and the complex F(d)• looks like (where we use λ as shorthand for Sλ V )
+
+                 0 → (5, 4, 2, 1) → (5, 4, 2, 0) → (5, 4, 0, 0) → (5, 1, 0, 0) → (3, 1, 0, 0).
+                                               V                V
+Remark 2.4 (Pure free resolutions over V ). Let B = V be the exterior algebra of V . Given
+α and β as before such that β/α contains boxes only in the first column. Define α(d, 1) = β, and
+α(d, i) for i > 1 by                  
+                                      
+                                        β1 ,         if j = 1,
+                                      
+                                      
+                                      α
+                                           j−1 + 1, if 2 ≤ j ≤ min(i, n + 1),
+                           α(d, i)j =
+                                      
+                                        αj ,         if i < j ≤ n + 1,
+                                      
+                                      
+                                      1,             if n + 1 < j ≤ i.
+Also, set F′0 = B ⊗ Sα∗ V and F′i = B(−|α(d, i)/α|) ⊗ Sα(d,i)∗ V for i > 1. Picking Pieri inclusions
+                                                  ei
+                                                  ^
+                                   Sα(d,i)∗ V →        V ⊗ Sα(d,i−1)∗ V
+
+where ei = |α(d, i)/α(d, i − 1)| gives B-linear equivariant differentials F′i → F′i−1 . An analogue of
+Lemma 2.1 using Corollary 1.8 shows that F′• is a free resolution of the cokernel of F′1 → F′0 .
+
+2.2   Critical boxes and admissible subsets.
+We consider partitions with at most n parts and identify their Young diagrams as subsets of a grid
+L of boxes with n columns, going infinitely downwards. The boxes in this grid can be thought of
+as pairs (j, i) with j = 0, 1, . . . and 1 ≤ i ≤ n. In this case, i is the column index of (j, i). Recall
+that the notation λ > µ refers to lexicographic ordering of partitions (see Section 1.1).
+    Let α and β be partitions such that (β, α) ∈ VS. Let c1 < c2 < · · · < cm denote the indices of
+the columns of the skew shape β/α. Define the set of critical boxes as follows
+
+                             C(α, β) = {(αj−1 + 1, j) ∈ L | c1 < j ≤ n}
+
+We shall sometimes refer to the critical boxes by their column indices. Given a subset J ⊆ C(α, β),
+we denote by β(J) the smallest partition whose Young diagram contains both β and J. The
+subsets J ⊆ C(α, β) whose column indices are unions of subsets of consecutive integers of the form
+
+
+                                                   10
+{ci + 1, ci + 2, . . . , j} are admissible. By convention, the empty set is admissible. The set of all
+admissible subsets is denoted Ad(α; β), and we define
+
+                                Ad(α; β)i = {J ∈ Ad(α; β) | #J + 1 = i},
+
+where #∅ = 0. This definition will only be used in Theorem 2.12.
+
+Example 2.5. Let n = 8, α = (4, 4, 3, 2, 1, 0, 0, 0), and β = (5, 4, 3, 2, 2, 1, 0, 0). In the following
+picture, α is the set of white boxes, β/α is the set of framed boxes, and the critical boxes are
+marked with the symbol ×. The black boxes are holes and are not part of the diagram.
+
+                                                                 × ×
+                                                             ×
+                                                         ×
+                                                     ×
+                                               × ×
+
+From this, we can see that the column indices of the admissible subsets are arbitrary unions of the
+subsets {2}, {2, 3}, {2, 3, 4}, {2, 3, 4, 5}, {6}, {7}, and {7, 8}.
+
+    We will need the combinatorics of admissible subsets in one other setting. Suppose we are given
+partitions α and β 1 > · · · > β r such that (β j , α) ∈ VS for all j, and β j 6⊆ β k for j 6= k. Suppose
+also that β j /α only contains boxes in a single column cj for j = 1, . . . , r. By our assumptions,
+c1 < · · · < cr and r ≤ n.
+    From before, we have already defined the sets Ad(α; β j ) for j = 1, . . . , r. Set S = {(I, (Ji )i∈I ) |
+I ⊆ {1, . . . , r}, Ji ∈ Ad(α; β i )}. Note that the Ji may be empty. For an element J = (I, (Ji )i∈I ) ∈
+S, we define
+                                          [                    X
+                                  β(J) =     β i (Ji ), s(J) =  (#Ji + 1).
+                                         i∈I                     i∈I
+
+    We will define the sets Ad(α; β)i and Ad(α; β)i by induction on i. First, we have Ad(α; β)1 =
+Ad(α; β)1 = {({1}, ∅), . . . , ({r}, ∅)}. In general, let Ad(α; β)i be the set of J = (I, (Ji )i∈I ) ∈ S such
+that #I = i and such that there does not exist J ′ ∈ Ad(α; β)i′ with i′ < i and β(J ′ ) = β(J). We
+will refer to this last condition as the irredundancy condition. In our setting, this is equivalent
+to asking that β(J)/α have exactly s(J) columns. Finally, let Ad(α; β)i denote the admissible
+sets J ∈ Ad(α; β)i such that β(J) is a minimal partition (with respect to inclusion) of the set
+{β(J ′ ) | J ′ ∈ Ad(α; β)i }.
+    We claim that if J, J ′ ∈ Ad(α; β)i , then β(J) 6= β(J ′ ). To see this, let ci1 be the first column
+index of β(J)/α which is nonempty, and let Ji1 = {ci1 , ci1 +1, . . . , ci1 +k1 } be the longest consecutive
+sequence of indices such that the bottom box of column ci1 + j in β(J) is in row αci1 +j−1 + 1 for
+j = 1, . . . , k1 . Define ci2 to be the next column index of β(J)/α, and define Ji2 similarly, etc. We
+set J = ({i1 , . . . , it }, (Ji1 , . . . , Jit )). Our procedure minimizes t, which we need to do since we are
+assuming that J ∈ Ad(α; β). Furthermore, the choice of indices {i1 , . . . , it } uniquely determines
+the corresponding partitions β j1 , . . . , β jt for which β jk /α is a single column in column index ik .
+Namely, we need to take ik = jk for all k by our assumptions on α and β 1 , . . . , β r , so the claim
+follows.
+    This definition will be used in Corollary 2.10 and in the proof of Theorem 2.12.
+
+
+
+
+                                                      11
+2.3    Pieri resolutions for the general linear group.
+Let α and β 1 > · · · > β r be partitions such that (β i , α) ∈ VS for i = 1, . . . , r such that β i 6⊆ β j if
+i 6= j. In this section we are concerned with the minimal free resolution of the cokernel of
+                                   r
+                                   M
+                                         A(−|β i /α|) ⊗ Sβ i V → A ⊗ Sα V,                               (2.6)
+                                   i=1
+
+where the maps are induced by Pieri inclusions. The maps of this form give presentations of
+arbitrary equivariant factors of the free module A ⊗ Sα V . Let us briefly explain our choice of
+assumptions on α and the β i . The assumption on the ordering of the β i is of course harmless as >
+is a total order, and the assumption that (β i , α) ∈ VS is necessary to ensure that a nonzero map
+of the form A(−|β i /α|) ⊗ Sβ i V → A ⊗ Sα V exists. The assumption β i 6⊆ β j is made to eliminate
+nonminimality: if β i ⊆ β j , then the image of A(−|β j /α|) ⊗ Sβ j V will be contained in the image of
+A(−|β i /α|) ⊗ Sβ i V .
+    We will denote this minimal resolution by F(α; β)• := F(α; β 1 , . . . , β r )• and call it a Pieri
+resolution even though we do not yet have the precise knowledge of its terms.
+    We first give an inductive procedure for building a free resolution using just the knowledge of the
+structure of Pieri resolutions in the case r = 1. We use this inductive procedure in Corollary 2.10
+to give an explicit description in the case where each β i /α is a single column. Finally we use this
+special case to describe explicitly the Pieri resolutions when r = 1.
+
+Theorem 2.7. Let α and β 1 > · · · > β r be partitions such that (β i , α) ∈ VS for i = 1, . . . , r and
+β i 6⊆ β j for i 6= j. An equivariant free graded resolution F′ (α; β)• of
+                                           r
+                                           M                                             
+                           M = coker             A(−|β i /α|) ⊗ Sβ i V → A ⊗ Sα V
+                                           i=1
+
+can be expressed as an iterated mapping cone of Pieri resolutions coming from the case r = 1. The
+length of F′ (α; β)• is ≤ n + 1 − c, where c denotes the index of the first column of β 1 /α.
+
+   The resolution F′ (α; β)• may not be minimal, see Example 2.21. But see Corollary 2.10 for a
+case when it will be minimal. In general, it will contain F(α; β)• as a subcomplex.
+
+Proof. We do a double induction, first on n − c, and secondly on r. The base case n = c implies
+that r = 1, in which case there is nothing to do.
+   So suppose n > c and r > 1. We first note that
+                                                M
+                                     M=                  Sλ V
+                                                        (λ,α)∈VS
+                                                 (λ,β i ) /
+                                                         ∈VS, (1≤i≤r)
+
+(as GL(V )-representations) by Lemma 2.1. Define
+                                           r
+                                           M                            M
+                                                       
+                            N = coker            βi → α =                            Sλ V.               (2.8)
+                                           i=2                       (λ,α)∈VS
+                                                              (λ,β i ) /
+                                                                      ∈VS, (2≤i≤r)
+
+Both N and M are generated over A by Sα V . Choosing an inclusion Sα V → M , we get a
+surjection N → M ; let N ′ be the kernel of this map. Then N ′ is the direct sum of representations
+
+
+                                                         12
+Sλ V corresponding to λ such that (λ, α) ∈ VS, (λ, β 1 ) ∈ VS, and (λ, β i ) ∈ / VS for i = 2, . . . , r. We
+                                1
+describe all λ such that (λ, β ) ∈ VS which do not appear in N .     ′
+
+    If (λ, β 1 ) ∈ VS and (λ, α) ∈
+                                 / VS, then (λ, β 1 (j)) ∈ VS for some {j} ∈ Ad(α, β 1 ). If (λ, β 1 ) ∈ VS
+and (λ, β ) ∈ VS for some i ≥ 2, then in particular λ ⊇ β 1 ∪ β i , so (λ, β 1 ∪ β i ) ∈ VS. These are the
+           i
+
+only possibilities, and one can write
+                          M                                 r
+                                                            M                        M                         
+          ′
+        N =                                    Sλ V = coker   (β 1 ∪ β i ) ⊕                      β 1 (j) → β 1 .
+                       (λ,β 1 )∈VS                             i=2               {j}∈Ad(α,β 1 )
+              (λ,β 1 (j)) /
+                         ∈VS, (j∈Ad(α,β 1 ))
+                (λ,β 1 ∪β i ) /
+                             ∈VS, (2≤i≤r)
+
+In fact, in the above presentation, we only need to take those partitions of
+                                                                [
+                             {β 1 ∪ β 2 , . . . , β 1 ∪ β r } ∪   β 1 (j)
+                                                                {j}∈Ad(α,β 1 )
+
+which are minimal with respect to inclusion. So let
+                                       M                  M               
+                          N ′ = coker      (β 1 ∪ β i ) ⊕   β 1 (j) → β 1                                           (2.9)
+
+be such a minimal presentation.
+    For N , the number of relations is r −1, so the Pieri resolution has been constructed by induction
+on r. For N ′ , the first column index of any (β 1 ∪ β i )/β 1 or any β 1 (j)/β 1 is strictly bigger than
+c because β 1 is largest in lexicographic order, and by definition of critical boxes. Hence the Pieri
+resolution of N ′ has been constructed by induction on n−c. Let (P• , d) and (P•′ , d′ ) be the associated
+Pieri resolutions for the presentation (2.8) of N and presentation (2.9) of N ′ , respectively. Extend
+the inclusion f : N ′ ⊆ N to an equivariant map of resolutions f• : P•′ → P• , and let F• be the
+mapping cone of f• . We have F0 = P0 = α and Fi = Pi−1    ′   ⊕ Pi for i > 0. The differentials of F• are
+                                   ′ 
+                                   −d 0
+                                            : Pi′ ⊕ Pi+1 → Pi−1
+                                                              ′
+                                                                  ⊕ Pi ,
+                                   −fi d
+
+using the convention that P−1 ′ = 0, so it is clear that they are GL(V )-equivariant. The Pieri
+resolution of M is a direct summand of F• . Writing P•′ [−1] to mean Pi′ [−1] = Pi−1
+                                                                                  ′ , we have a short
+
+exact sequence of chain complexes
+
+                                            0 → P• → F• → P•′ [−1] → 0
+
+whose long exact sequence of homology shows that F• is acyclic.
+    The claim about the length of the resolution follows by induction, which gives the easily checked
+fact that P•′ has length ≤ n − c.
+
+  While general Pieri resolutions may have complicated inductive constructions which involve
+many cancellations, there are some special cases when the explicit description can be written down.
+Corollary 2.10. Let α and β 1 > · · · > β r be partitions with at most n columns such that β i /α
+only contains boxes in the ci th column. Using the definitions from Section 2.2, define
+
+                F(α; β)0 = A ⊗ Sα V,
+                             M
+                F(α; β)i =           A(−|β(J)/α|) ⊗ Sβ(J) V                (1 ≤ i ≤ n + 1 − c1 ).
+                               J∈Ad(α;β)i
+
+
+
+                                                          13
+Then there exist differentials such that F(α; β)• is a minimal free graded resolution of
+                                            r
+                                            M                                     
+                            M = coker             A(−|β i /α|) ⊗ Sβ i V → A ⊗ Sα V .
+                                            i=1
+
+Proof. We can use the inductive procedure of Theorem 2.7. First, this description agrees with that
+of Theorem 2.2 in the case that r = 1 and c1 = 1, which is clear from the definition of admissible
+subsets. The case of general c1 can also be deduced from Theorem 2.2. In particular, suppose
+that β/α consists of m boxes in the second column. Let α                 e = (α2 + m − 1, α2 , α3 , . . . , αn ). Then
+F(α; β)i = F(e         α; α)i+1 for i ≥ 0. In other words, the resolution is obtained by removing the first
+term of the resolution of Theorem 2.2. We leave it to the reader to formulate the easy generalization
+when “second column” is replaced by “c1 th column.”
+     Using the notation from the proof of Theorem 2.7, N is generated by α with relations β 2 , . . . , β r ,
+so satisfies the inductive hypothesis. Also, N ′ is generated by β 1 with relations γ 1 = β 1 (c1 +1), γ 2 =
+β 1 ∪ β 2 , . . . , γ r = β 1 ∪ β r . If c2 > c1 + 1, then these are minimal relations. Otherwise, if c2 = c1 + 1,
+we throw out β 1 (c1 + 1) since it contains β 1 ∪ β 2 . For notation, let β − = {β 2 , . . . , β r } so that we
+can write Ad(α; β − ) in place of Ad(α; β 2 , . . . , β r ), etc.
+     By induction, the minimal free resolution of N ′ is described by the admissible sets Ad(β 1 ; γ).
+The partitions appearing in the kth term of the resolution of M obtained from the mapping cone
+construction are the partitions of the form β − (J) or γ(J ′ ) for J ∈ Ad(α; β − )k or J ′ ∈ Ad(β 1 ; γ)k−1 .
+So we only need to show that this set is equal to {β(J) | J ∈ Ad(α; β)k }.
+     Supposing that this has been done, no two partitions which appear in N or N ′ can be the
+same because the partitions λ of N ′ have the property that λc1 > αc1 , while those of N do not.
+Hence no cancellations occur, and the mapping cone of an equivariant chain map between the Pieri
+resolutions of N ′ and N lifting the inclusion N ′ ⊆ N will be the Pieri resolution of M . This finishes
+the construction.
+     To finish the proof, we establish the promised bijection. First we construct a bijection
+                                             ∼
+                                             =
+                                                            a
+                           ϕ : Ad(α; β)k −   → Ad(α; β − )k    Ad(β 1 ; γ)k−1 (disjoint union)
+
+for k ≥ 1 such that β(J) = β − (ϕ(J)) or β(J) = γ(ϕ(J)) depending on which set ϕ(J) lives in. If
+c2 = c1 + 1 so that γ 2 , . . . , γ r are minimal relations for N ′ , then we use subsets of {2, . . . , r} to
+index admissible subsets of Ad(β 1 ; γ) and Ad(β 1 ; γ) for consistency. Pick J ∈ Ad(α; β) and write
+                         / I, then J ∈ Ad(α; β − )i , and we set ϕ(J) to be this copy of itself.
+J = (I, (Ji )i∈I ). If 1 ∈
+    If 1 ∈ I and J1 6= ∅, then we set ϕ(J) = (I, (ϕ(J)i )i∈I ) where ϕ(J)1 = J \ {c1 + 1}. If 1 ∈ I
+and J1 = ∅, we set ϕ(J) = (I \ {1}, (ϕ(J)i )i∈I\{1} ). In both cases, we set ϕ(J)i = Ji for i > 1, so
+that ϕ(J) ∈ Ad(β 1 ; γ).
+    To check that ϕ is well-defined, we need to know that given ϕ(J) and ϕ(J ′ ) with s(ϕ(J)) <
+s(ϕ(J ′ )) and β − (ϕ(J)) = β − (ϕ(J ′ )), we have β(J) = β(J ′ ), and we also need to show a similar
+statement with β − replaced by γ. Both of these statements are immediate.
+    Also ϕ is injective by definition. To see that ϕ is surjective, we have to check that given
+J = (I, (Ji )i∈I ) and J ′ = (I ′ , (Ji′ )i∈I ′ ) with #I < #I ′ and β(J) = β(J ′ ), we have equality of the
+partitions associated with ϕ(J) and ϕ(J ′ ). If both I and I ′ contain 1 or if neither I nor I ′ contains
+1, then this is clear. If only one of I and I ′ contains 1, we cannot have β(J) = β(J ′ ) by our
+assumption that only β 1 /α contains boxes in the c1 th column.
+    Therefore ϕ has the desired properties. Now we show that ϕ restricts to a bijection
+                                                   ∼
+                                                   =
+                                                                  a
+                               ϕ : Ad(α; β)k −     → Ad(α; β − )k   Ad(β 1 ; γ)k−1 .
+
+                                                         14
+First, if β − (ϕ(J)) ⊂ β − (ϕ(J ′ )), then we have β(J) ⊂ β(J ′ ) and a similar statement holds when we
+replace β − with γ. This implies that ϕ is well-defined.
+    Now we establish surjectivity of ϕ. First pick ϕ(J) ∈ Ad(α; β − )k , we have to show that
+J ∈ Ad(α; β)k . Suppose not, so that there exists J ′ ∈ Ad(α; β)k with β(J ′ ) $ β(J). Since
+β(J)/α contains no boxes in the c1 th column, the same is true for β(J ′ )/α, so we know that
+ϕ(J ′ ) ∈ Ad(α; β − )k , and that β − (ϕ(J ′ )) $ β − (ϕ(J)), a contradiction.
+    Now pick ϕ(J) ∈ Ad(β 1 ; γ)k−1 , we have to show that J ∈ Ad(α; β)k . Again, suppose not so that
+there exists J ′ ∈ Ad(α; β)k such that β(J ′ ) $ β(J). Write J = (I, (Ji )i∈I ) and J ′ = (I ′ , (Ji′ )i∈I ′ ).
+We know that 1 ∈ I. If 1 ∈ I ′ , then ϕ(J ′ ) ∈ Ad(β 1 ; γ), and we get a contradiction as before. So
+suppose that 1 ∈  / I ′ . By the irredundancy condition in the definition of Ad, we have that s(J) is the
+number of columns of β(J)/α, and similarly for J ′ . Hence s(J) > s(J ′ ), which is a contradiction.
+We conclude that J ∈ Ad(α; β)k , so ϕ is surjective. Injectivity of ϕ is immediate from injectivity
+of ϕ, so we have the desired bijection.
+
+   Now we specialize to the case that r = 1, and write β = β 1 . Define equivariant A-modules
+F(α; β)• as follows:
+
+                     F(α; β)0 = A ⊗ Sα V,
+                                  M
+                     F(α; β)i =           A(−|β(J)/α|) ⊗ Sβ(J) V,                (0 < i ≤ n).
+                                  J∈Ad(α;β)i
+
+Theorem 2.12 will show that one can choose equivariant differentials so that F(α; β)• becomes a
+minimal free resolution. Note that F(α; β)1 = A(−|β/α|) ⊗ Sβ V , and that these modules agree
+with those defined in Section 2.1 in the case that β/α consists of just boxes in the first column.
+
+Remark 2.11. The definition of F(α; β)• is natural from the following point of view. The idea is
+to consider which representations appear in the kernel of the map
+
+                                      A(−|β/α|) ⊗ Sβ V → A ⊗ Sα V,
+
+i.e., those representations of highest weight λ where (λ, α) ∈ / VS, and (λ, β) ∈ VS. Then we
+find a minimal generating set of such representations, and then surject onto them using other
+representations. This explains the F(α; β)2 term, and we continue in this way; the language of
+critical boxes and admissible sets is a convenient way to describe such minimal partitions.
+
+Theorem 2.12. Let α and β be partitions with at most n columns such that β ⊃ α and β/α is
+a vertical strip. Then there exist equivariant differentials F(α; β)i+1 → F(α; β)i making F(α; β)•
+a minimal free graded resolution of M = coker(ϕ(α, β)). Furthermore, the length of F(α; β)• is
+n + 1 − c, where c denotes the index of the first column of β/α.
+
+Proof. First note that M is the direct sum (as GL(V ) representations) of Sλ V over all λ such that
+(λ, α) ∈ VS and (λ, β) ∈
+                       / VS. This follows from Lemma 2.1. Write β = α + ai1 ei1 + · · · + aib eib to
+mean that β is obtained from α by adding aij boxes in column ij . We proceed by induction on b.
+The case b = 1 follows from Corollary 2.7.
+    Now assume b > 1. Set α′ = α + ai1 ei1 + · · · + aib−1 eib−1 and define
+                                                     M
+                                    N=                                   Sλ V,
+                                                   (λ,α′ )∈VS
+                                                      (λ,β) /
+                                                           ∈VS
+                                          (λ,α′ (ij +1)) /
+                                                        ∈VS, (1≤j≤b−1)
+
+
+
+                                                      15
+which is an A-submodule of M . For clarity, we will abuse notation and abbreviate A(−|β(J)/α|) ⊗
+Sβ(J) V by simply β(J). The minimal free resolution Q• of N has been constructed in Corollary 2.7.
+Namely, set γ j = α′ (ij + 1) for 1 ≤ j ≤ b − 1 and γ b = β. We have γ b ⊂ γ b−1 if and only if
+ib = ib−1 + 1, and there are no other inclusions. Let          1        b−2 b
+        1         b
+                                                    L γ = {γ , . . . , γ , γ } in the first case, and
+γ = {γ , . . . , γ } in the second case. Then Qk =    J∈Ad(α′ ;γ)k γ(J), where we are adopting the
+shorthand above.
+    The quotient N ′ = M/N is the direct sum (as a representation of GL(V ); N ′ is not an A-
+submodule of M in general)                      M
+                                          N′ =        Sλ V,
+                                                      (λ,α)∈VS
+                                                      (λ,α′ ) /
+                                                             ∈VS
+
+which is also the cokernel of a Pieri inclusion A(−|α′ /α|) ⊗ Sα′ V → A ⊗ Sα V . The minimal free
+resolution Q′• of N ′ is
+                             M                           M
+                   0→                  α′ (J) → · · · →         α′ (J) → α′ → α,
+                           J∈Ad(α;α′ )n−c+1                    J∈Ad(α;α′ )2
+
+which follows by induction since α′ /α has b − 1 columns. Using the short exact sequence
+
+                                            0 → N → M → N ′ → 0,
+
+we can construct a GL(V )-equivariant resolution Pe• of M whose terms are coordinatewise direct
+sums of the resolutions of N and N ′ . So the partitions generating the module Pek are
+                                                  a
+                       {α′ (J) | J ∈ Ad(α; α′ )k } {γ(J) | J ∈ Ad(α′ ; γ)k }.
+
+However, Pe• is not a minimal resolution of M . In particular, any partition that appears as a
+generator of a module in the minimal resolution of M (and which is not α) must contain β. The
+terms generated by partitions which do not contain β form a subcomplex of Pe• . After a change
+of basis, we can show that the positive degree terms of this subcomplex (so excluding the degree
+0 term generated by α) is also a subcomplex. Let P• be the quotient of Pe• by this subcomplex.
+Then P• contains as generators only α in degree 0 and those generators of Pe• which contain β. We
+claim that P• is the minimal resolution of M .
+    To show this, it is enough to show that the terms of P• agree with the terms of F(α; β)• since
+the generating partitions of the latter are all distinct. So we will be finished if we can establish a
+bijection
+                          ∼
+                          =
+                                                           a
+           ψ : Ad(α; β)k −→ {J ∈ Ad(α; α′ )k | α′ (J) ⊇ β} {J ∈ Ad(α′ ; γ)k | γ(J) ⊇ β}
+
+for all k. So pick J ∈ Ad(α; β)k . We can uniquely write J = {ij1 + 1, . . . , ij1 + k1 } ∪ · · · ∪ {ijt +
+1, . . . , ijt + kt } so that ir + 1 ∈
+                                     / [ijs + 1, ijs + ks ] unless r = s. Then k1 + · · · + kt = k − 1. If ib ∈ J,
+then J ∈ Ad(α; α′ )k and α′ (J) ⊇ β, so we define ψ(J) to be this copy of J.
+      Otherwise, if ib ∈   / J, we first define I = {j1 , . . . , jt , b} and ψ(J)js = {ijs + 2, . . . , ijs + ks } for
+s = 1, . . . , t − 1, and do the same for s = t if b 6= jt . If b 6= jt , set ψ(J)b = ∅, and if b = jt , set
+ψ(J)b = {ijt + 1, . . . , ijt + kt }. Now set ψ(J) = (I, (ψ(J)i )i∈I ), which we claim is an element of
+Ad(α′ ; γ)k . To see that it is an element of Ad(α′ ; γ)k , it is enough to show that γ(ψ(J))/α′ has
+exactly k columns. This is true because the column indices of γ(ψ(J))/α′ are precisely J ∪ {ib }.
+Now since γ(ψ(J)) = β(J), if J ′ ∈ Ad(α′ ; γ)k existed so that γ(J ′ ) $ γ(ψ(J)), one could use J ′
+
+
+                                                          16
+to find a corresponding J ′′ ∈ Ad(α; β) so that β(J ′′ ) $ β(J). The argument is similar to the one
+found in the proof of Corollary 2.7, so we omit the details.
+    The above establishes that ψ is well-defined, and it is injective by construction. To finish, we
+show that ψ is also surjective. First pick J ∈ Ad(α; α′ )k such that α′ (J) ⊇ β. Then ib ∈ J and J
+can also be considered an element of Ad(α; β)k , so we’re done in this case. Now pick J ∈ Ad(α′ ; γ)k
+and write J = (I, (J
+                   Si )i∈I ). By the irredundancy′ condition in the definition of    Ad, it follows that
+  ′                                                                               ′
+J = {is | s ∈ I} ∪ i∈I Ji is a set of size k. So J \ {ib } ∈ Ad(α; β)k and ψ(J \ {ib }) = J.
+    Finally, by definition the length of F(α; β)• is the size s(J) of the largest admissible set J.
+Every admissible set is a subset of {c + 1, c + 2, . . . , n}, and this set is admissible, so the second
+statement of the theorem follows.
+
+   There is a natural family of resolutions F(α; β)• which are pure.
+
+Corollary 2.13. If β/α contains boxes only in the ith column and the nth column for some i, then
+the complex F(α; β)• is pure.
+                                         V
+Remark 2.14 (Pieri resolutions over V ). Following Remark 2.4, it is not hard to see how to
+construct Pieri resolutions over the exterior algebra B. The only thing that changes is that columns
+and rows are swapped in the notion of critical boxes, and the resulting resolution will have infinite
+length and is eventually linear.
+
+Remark 2.15. In principle, one can resolve a general finitely generated equivariant module M .
+Pick any cyclic A-submodule N of M . Then M/N has less generators than M , and resolutions for
+N and M/N can be combined to give a resolution of M . We do not attempt to resolve cokernels
+of maps of the form
+                               M r              g
+                                                M
+                                   A ⊗ Sβ i V →    A ⊗ Sαj V
+                                   i=1                  j=1
+
+simply because the cokernel is not uniquely defined by the domain and codomain. It is not even
+enough to specify which maps A ⊗ Sβ i V → A ⊗ Sαj V are nonzero since for r > 1 and g > 1, the
+scalar multiples of the Olver maps used becomes important.
+
+2.4   Examples.
+Remark 2.16. Given an irreducible representation Sα V , we can think of it as a trivial A-module,
+i.e., its annihilator is the maximal ideal (x1 , . . . , xn ). Then a minimal presentation of Sα V is
+obtained as follows. Let 1 = i1 < · · · < ir ≤ n denote the indices such that αij < αij −1 for
+j = 2, . . . , r. Let β j = (α1 , . . . , αij + 1, . . . , αn ), so that
+                                          r
+                                          M
+                           Sα V = coker         A(−1) ⊗ Sβ i V → A ⊗ Sα V ),
+                                          i=1
+
+and one can write down its minimal resolution using Corollary 2.10.
+    In particular, if α = (0, . . . , 0), then Sα V = K, and the Pieri resolution in this case is the
+Koszul complex. In general, this resolution is Sα V tensored with the Koszul complex on all of the
+variables x1 , . . . , xn .
+
+
+
+
+                                                   17
+Example 2.17. Let n = 4, α = (5, 3, 1, 0), and β = (6, 4, 1, 0). The corresponding Young diagram
+is
+
+                                                               ×
+
+                                                        1 ×
+
+                                           1 ×
+The critical boxes are marked with ×, and our Pieri resolution is
+    0 → (6, 6, 4, 2) → (6, 6, 4, 0) ⊕ (6, 4, 4, 2) → (6, 6, 1, 0) ⊕ (6, 4, 4, 0) → (6, 4, 1, 0) → (5, 3, 1, 0).
+Example 2.18. Here is an example of a pure resolution of new type: n = 4, α = (5, 3, 1, 0),
+β = (6, 3, 1, 1). The corresponding Young diagram is
+                                                               1
+                                                               ×
+
+                                                           ×
+
+                                                    1 ×
+The critical boxes are marked with ×. The Pieri resolution F(α; β)• we get is
+                  0 → (6, 6, 4, 2) → (6, 6, 4, 1) → (6, 6, 1, 1) → (6, 3, 1, 1) → (5, 3, 1, 0).
+The length of the complex is 4, but the module it resolves has infinite length (the cokernel contains
+all highest weight modules for partitions (5 + d, 3, 1, 0) for d ≥ 0). Thus this module is not a
+maximal Cohen–Macaulay module.
+Example 2.19. To illustrate Corollary 2.10, let α = (4, 3, 1, 0), β 1 = (6, 3, 1, 0), and β 2 =
+(4, 3, 3, 0). Then the column indices of the admissible subsets of C(α, β 1 ) and C(α, β 2 ) are, re-
+spectively, {{2}, {2, 3}, {2, 3, 4}} and {4}. In homological degree 2, the candidates for syzygy
+generators are {β 1 (2), β 1 ∪ β 2 , β 2 (4)}, in degree 3, they are {β 1 (2, 3), β 1 (2) ∪ β 2 , β 1 ∪ β 2 (4)}, and
+in degree 4, they are {β 1 (2, 3, 4), β 1 (2, 3) ∪ β 2 , β 1 (2) ∪ β 2 (4)}.
+    Since β 1 (2, 3) ∪ β 2 = (6, 5, 4, 0) = β 1 (2, 3), we remove it from our list of candidates in degree 4.
+Finally, we pick only those candidates which are minimal in their homological degree with respect
+to inclusion. The resolution is then
+                                                         (6, 5, 1, 0)
+                                     (6, 5, 3, 0)                           (6, 3, 1, 0)
+               0 → (6, 5, 3, 2) →                  → (6, 3, 3, 0) →                      → (4, 3, 1, 0).
+                                     (6, 3, 3, 2)                           (4, 3, 3, 0)
+                                                         (4, 3, 3, 2)
+Here we are stacking partitions as shorthand for the direct sum of the free A-modules generated
+by the corresponding representations.
+Example 2.20. Here is an example to show that the representations that appear in a Pieri reso-
+lution may have nontrivial multiplicities. Let n = 3, α = (3, 1, 0), β 1 = (4, 3, 0), β 2 = (3, 3, 1), and
+β 3 = (4, 2, 1). The Pieri resolution is
+                                          (4, 4, 0)
+                                          (4, 3, 1)   (4, 3, 0)
+                              (4, 4, 1)
+                           0→           → (4, 3, 1) → (4, 2, 1) → (3, 1, 0).
+                              (4, 3, 2)
+                                          (4, 2, 2)   (3, 3, 1)
+                                          (3, 3, 2)
+
+                                                         18
+Again, we use the same shorthand from Example 2.19. Note that the partition (4, 3, 1) appears twice
+as a generator. This is reasonable: the representation (4, 3, 1) appears only once in homological
+degree 0, but appears 3 times in homological degree 1. Also note that this resolution is pure (though
+not of a Cohen–Macaulay module).
+
+Example 2.21. Here is an example to show that the mapping cone construction of Theorem 2.7
+need not return a minimal resolution. Let n = 4, α = (4, 2, 1, 0), β 1 = (5, 3, 1, 0) and β 2 = (5, 2, 2, 0).
+Working out the induction, we get the following resolution
+
+                              (5, 5, 3, 0)   (5, 5, 2, 0)
+               (5, 5, 3, 2)   (5, 5, 2, 2)   (5, 5, 1, 0)   (5, 3, 1, 0)
+            0→              →              →              →              → (4, 2, 1, 0).
+               (5, 5, 2, 2)   (5, 5, 2, 0)   (5, 3, 2, 0)   (5, 2, 2, 0)
+                              (5, 3, 2, 2)   (5, 2, 2, 2)
+
+The actual calculation can be done in Macaulay 2 using the package PieriMaps [Sam], and one
+gets the following graded Betti table:
+
+                                            0   1   2   3   4
+                                    total: 140 520 600 269 60
+                                      0:   140  .   .   .   .
+                                      1:    .  520 300  .   ..
+                                      2:    .   .  300 45   .
+                                      3:    .   .   .  224 .
+                                      4:    .   .   .   .  60
+
+In particular, the differentials between the pair of representations (5, 5, 2, 2) and the pair of repre-
+sentations (5, 5, 2, 0) are isomorphisms. The minimal resolution of the cokernel is
+
+                                                  (5, 5, 1, 0)
+                                   (5, 5, 3, 0)                  (5, 3, 1, 0)
+              0 → (5, 5, 3, 2) →                → (5, 3, 2, 0) →              → (4, 2, 1, 0).
+                                   (5, 3, 2, 2)                  (5, 2, 2, 0)
+                                                  (5, 2, 2, 2)
+
+Remark 2.22. For the sequence e = (e0 , . . . , en ) (with e0 = 0) we can produce e1 pure complexes
+with shifts e (corresponding to choices of i boxes in the first column and e1 − i boxes in the last
+column, for 1 ≤ i ≤ e1 ). For example, take n = 4, e = (0, 3, 4, 2, 1). There are three pure complexes
+in our family, corresponding to the Young diagrams
+
+                                       3 4            1              1
+                                     2 3            3 4              1
+                                     2            2 3              3 4
+                                     2            2              2 3   .
+                                   1 2            2              2
+                                   1            1 2              2
+                                   1            1              1 2
+
+3    Equivariant resolutions for other classical groups.
+In this section we generalize the resolutions from [EFW] to other classical groups in the following
+way. We use the vector representation F of an orthogonal or a symplectic group. Denote by
+Vλ the irreducible representation of the corresponding classical group whose highest weight is λ.
+
+                                                     19
+The highest weights in each case correspond to partitions with some restrictions (see Table 1
+below). Consider the polynomial ring A = Sym(F ). For a pair of representations Vλ , Vµ such
+that Vµ ⊂ Vλ ⊗ Symi F we can ask again about the resolution of the cokernel M of the Pieri map
+Vµ ⊗ A(−i) → Vλ ⊗ A. Using the Pieri resolutions discussed in the previous sections and some
+sheaf cohomology, we construct resolutions for a certain quotient N of this cokernel in the case that
+|µ| = |λ| + i (see Remark 3.1). The comments at the end of Section 3.3 explain the relationship
+between the resolutions of M and N . More generally, we can also study direct sums of Pieri maps.
+We consider the cases of odd orthogonal, symplectic, and even orthogonal groups separately.
+    This section is independent of Section 4, so the reader not comfortable with the representation
+theory of classical groups can skip this section without any loss of continuity.
+
+3.1   Notation.
+Let F be a (2n+τ )-dimensional vector space over K (where τ ∈ {0, 1}) and let ω be a nondegenerate
+symplectic or symmetric bilinear form such that we can find a basis e1 , . . . , e2n+τ for F satisfying
+1 = ω(ei , e2n+τ +1−i ) = ±ω(e2n+τ +1−i , ei ) (the sign depending on whether ω is symmetric or skew-
+symmetric) for i = 1, . . . , n + τ , and all other pairings are 0. Let G be the subgroup of SL(F )
+which preserves ω. In order to be precise let us just list the cases:
+   1. Case Bn : We have τ = 1, ω is symmetric, G = SO(F ) ∼      = SO(2n + 1).
+   2. Case Cn : We have τ = 0, ω is skew-symmetric, G = Sp(F ) ∼       = Sp(2n).
+                                                                 ∼
+   3. Case Dn : We have τ = 0, ω is symmetric, G = SO(F ) = SO(2n).
+     We identify the weight lattice of G with Zn = Zhε1 , . . . , εn i equipped with the standard dot
+product. The identification is crucial for our applications of Theorem 3.2, so we make this more
+precise. Representing elements of G as matrices in the ordered basis {e1 , . . . , e2n+τ }, we take our
+maximal torus T to be the subgroup of diagonal matrices, and our Borel subgroup B to be the
+subgroup of upper triangular matrices, so that we have a set of simple roots for G. We identify
+(λ1 , . . . , λn ) ∈ Zn with the character λ : T → K ∗ given by
+                                                                        n
+                                                                        Y
+                                         diag(d1 , . . . , d2n+τ ) 7→     dλi i
+                                                                        i=1
+To be completely explicit, we list the simple roots and the conditions for a weight to be dominant
+under this identification in Table 1. We choose this particular identification to be compatible with
+the identification of weights for GLn . In particular, whenever we have an n-tuple λ, the statement
+that λ is dominant for GLn will mean that λ is a weakly decreasing sequence, and the statement
+that λ is dominant for any other classical group G will mean that it satisfies the appropriate
+condition according to Table 1.
+
+                                            Table 1: Roots and weights
+                               SO(2n + 1)                    Sp(2n)                           SO(2n)
+                          ε1 − ε2 , ε2 − ε3 ,       ε1 − ε2 , ε2 − ε3 ,           ε1 − ε2 , ε2 − ε3 ,
+        simple roots
+                          . . . , εn−1 − εn , εn    . . . , εn−1 − εn , 2εn       . . . , εn−1 − εn , εn−1 + εn
+      dominant weights    λ1 ≥ · · · ≥ λn ≥ 0       λ1 ≥ · · · ≥ λn ≥ 0            λ1 ≥ · · · ≥ λn−1 ≥ |λn |
+                           2n−1 2n−3           1
+             ρ           ( 2 , 2 , . . . , 2)       (n, n − 1, . . . , 2, 1)        (n − 1, n − 2, . . . , 1, 0)
+
+   For λ a dominant weight of G, the notation Vλ denotes an irreducible representation of G with
+highest weight λ. For λ = (k, 0, . . . , 0), we just write Vk . In the case of the symplectic group,
+Vk = Symk F , but this is false in the orthogonal P case: in fact, Vk is the kernel of the contraction
+         k         k−2
+map Sym F → Sym F given by x1 · · · xk 7→ i<j ω(xi , xj )x1 · · · x̂i · · · xˆj · · · xk .
+
+                                                         20
+Remark 3.1. To give the reader a sense of why resolving equivariant modules over orthogonal and
+symplectic groups might be more difficult than the case of the general linear group, we recall the
+corresponding analogues of Pieri’s rule.
+    Let G be an orthogonal or symplectic group of rank n. The Newell–Littlewood rule (see [Kin,
+                                                                                L ⊕N ν              ν =
+§4]) gives, under the assumption that n ≥ ℓ(λ) + ℓ(µ), that Vλ ⊗ Vµ = ν Vν λ,µ where Nλ,µ
+P         λ    µ    ν          ∗
+   α,β,γ cα,β cα,γ cβ,γ and c∗,∗ denotes the usual Littlewood–Richardson coefficient for the general
+linear group.
+    Now specialize to the case that µ = (k), so that cµα,γ 6= 0 in the above sum only if α and γ are
+vertical strips
+             L of ⊕n  sizes l and k − l for some l ≤ k. Hence, if λ is a partition such that λn = 0, then
+Vλ ⊗ Vk ∼ = µ Vµ µ where the sum is over all µ which can be obtained from λ by first removing a
+vertical strip of size l ≤ k, and then adding a horizontal strip of size k − l to the result, and nµ is
+the number of different ways to obtain µ via this process.
+    The above formulas can still be interpreted when λn 6= 0 or n < ℓ(λ) + ℓ(µ). In this case, one
+needs to use certain modification rules to rewrite Vν where ℓ(ν) > n as Vη where ℓ(η) ≤ n. See
+[Kin, §3] and [KT, §§2.4–2.5] for more details.
+    Hence it is not clear how to give a combinatorial description of the terms in an equivariant
+resolution since in general, the same representation may appear as a generator for several different
+syzygy modules. Furthermore, the Pieri rule for orthogonal and symplectic groups is not multiplicity
+free. 
+
+    Let X ′ = {V ∈ Gr(n, F ) | ω|V = 0} be the Grassmannian of Lagrangian subspaces of F . Let
+x0 ∈ X ′ be the point representing the subspace he1 , . . . , en i, and let X be the connected component
+of X ′ which contains x0 . Then X is a homogeneous space for G, and we can identify X with G/P
+where P is the parabolic subgroup which stabilizes x0 . On X, we have the tautological subbundle
+R of the trivial bundle F × X defined by R = {(x, W ) | x ∈ W }, and also the tautological quotient
+bundle Q = (F × X)/R. Let R∨ denote the orthogonal complement of R with respect to ω, and
+define Q = (F ×X)/R∨ . Since we have perfect pairings ω : R×Q → K×X and ω : R∨ ×Q → K×X,
+                                                     ∗
+the form on F gives identifications Q∗ = R and Q = R∨ . When F is even-dimensional, R = R∨ ,
+and Q = Q.
+    We shall not make a distinction between vector bundles and locally free sheaves, so that R, Q, . . .
+will be a sheaf when we want to calculate its cohomology, and will be a vector bundle when we
+need to work with its total space.
+    There is an equivalence between homogeneous bundles over X = G/P and rational representa-
+tions of P defined by sending a homogeneous bundle E to its fiber over the point x0 , which represents
+the coset P . In the other direction, given a rational P -module U , we define a homogeneous bundle
+
+                           G ×P U = G × U/{(g, u) ∼ (gp, p−1 u) (p ∈ P )}
+
+with G acting on the first factor by multiplication on the left, and the structure map G×P U → G/P
+is given by (g, u) 7→ gP . Under this equivalence, R is associated with an isotropic subspace R ⊂ F ,
+and Q to the quotient Q = F/R∨ . Hence, Sλ Q is a homogeneous bundle over X, and we will need
+to know something about its cohomology.
+    Let W be the Weyl group of G, and let ℓ(σ) denote the length of σ ∈ W . We define a dotted
+action of W on the weights of G by σ • (λ) = σ(λ + ρ) − ρ, where ρ is given in Table 1.
+
+Theorem 3.2. With the notation above, one of two mutually exclusive cases occurs:
+  1. There exists σ ∈ W such that σ • (α) = α. In this case, Hi (G/P ; Sα Q) = 0 for all i.
+
+
+
+                                                   21
+   2. There exists a unique σ ∈ W such that β = σ • (α) is a dominant weight for G. Then
+                                                   (
+                                                     Vβ∗ if i = ℓ(σ),
+                                 Hi (G/P ; Sα Q) =
+                                                     0     otherwise.
+
+Proof. This theorem is a special case of the Borel–Weil–Bott theorem for the homogeneous space
+G/P . See [Jan, §II.5] for a proof of the Borel–Weil–Bott theorem, and see [Wey, §4.3] for more
+details regarding our special case. It should be mentioned that in [Wey, §4.3] there is an error: the
+Vα should be Vα∗ in Theorem 4.3.1, and similarly for the other results in that section.
+
+Remark 3.3. In types Bn and Cn , all representations are self-dual, so that Vβ∗ ∼            = Vβ . The same is
+true for type Dn when n is even. However, when n is odd, the dual of a representation of type Dn
+with highest weight (β1 , . . . , βn−1 , βn ) has highest weight (β1 , . . . , βn−1 , −βn ).
+
+3.2    General setup.
+Now define B = Sym(Q). Let α and β 1 , . . . , β r be partitions with at most n parts such that β i /α
+is a vertical strip for i = 1, . . . , r. Pieri’s rule extends to the setting of vector bundles, so the sheaf
+Sα Q ⊗ B contains Sβ i Q as a direct summand with multiplicity one, and hence we have a unique
+(up to nonzero scalar) GL(F )-equivariant morphism of sheaves
+                                         r
+                                         M
+                                                B ⊗ Sβ i Q → B ⊗ Sα Q.
+                                          i=1
+
+We can resolve the cokernel of this map via the relative version of the minimal Pieri resolution,
+F• := F(α; β)• defined in Section 2 (see the remarks before Theorem 2.7), obtained by substituting
+Q for V .
+    By Theorem 3.2, the sheaves that appear in F• do not have any higher cohomology, so taking
+sections, we get a G-equivariant acyclic complex
+                                  r
+                                  M
+      0 → H0 (X; Fn ) → · · · →         H0 (X; B ⊗ Sβ i Q) → H0 (X; B ⊗ Sα Q) → M (α; β) → 0,            (3.4)
+                                  i=1
+
+where M (α; β) is by definition the cokernel of the map preceding it. Letting p : F × X → X denote
+the projection onto the second factor, one has p∗ (OR ) = B by [Wey, Proposition 5.1.1(b)], so
+
+                             H0 (X; B ⊗ Sλ Q) ∼
+                                              = H0 (F × X; OR ⊗ p∗ (Sλ Q))
+
+by the projection formula. Define A = Sym(F ) to be the symmetric algebra of F . Since OR is
+a quotient of OF ×X , the above groups inherit the structure of graded A-modules. If we set the
+generator of M (α; β) to have degree 0, then the module H0 (X; B ⊗ Sλ Q) in (3.4) needs to be
+shifted by degree −|λ/α| in order for the differentials to be degree 0. However, these terms are not
+in general free A-modules. So first we find free resolutions for each H0 (X; B ⊗ Sλ Q) as A-modules.
+The maps in (3.4) will induce maps between these resolutions, and we can put these resolutions
+together to get a free resolution of M (α; β) as an A-module by taking an iterated mapping cone.
+    Motivated by this, we call modules of the form H0 (X; B ⊗ Sλ Q) geometric modules, and let
+G(λ)• denote their minimal free resolutions over A. In order to calculate G(λ)• , we will need the
+following result.
+
+
+
+                                                        22
+Theorem 3.5. Let Y be a projective variety over K and V be a vector bundle over Y . Let E =
+K N × Y denote the trivial vector bundle of rank N over Y , and let S ⊂ E be a subbundle with
+quotient bundle T = E/S. Letting A be the coordinate ring of K N , there exists a complex F(V)• of
+free A-modules with minimal differentials of degree 0 whose terms are given by
+
+                              M               i+j
+                                              ^
+                    F(V)i =         Hj (Y ;         (T ∗ ) ⊗OY V) ⊗K A(−i − j)   (i ∈ Z),
+                              j≥0
+
+and whose homology groups are concentrated in degrees i ≤ 0, given by
+
+                                 Hi (F(V)• ) ∼
+                                             = H−i (Y ; Sym(S ∗ ) ⊗ V).
+
+Proof. See [Wey, Theorem 5.1.2].
+
+    For our application, we take Y = X, V = Sλ Q, N = dim F , and S = R. By Theorem 3.2, the
+complex F(V)• is exact in degrees i 6= 0, so we get a free resolution of H0 (X; B ⊗ Sλ Q) over A. In
+fact, this resolution is G-equivariant (see [Wey,
+                                              V Theorem 5.4.1]). So we have reduced the problem
+to calculating the cohomology groups Hj (X; i+j (R∨ ) ⊗ Sλ Q). We will do this individually for the
+special orthogonal and symplectic groups in the following subsections.
+    Now we can state the main result of this section.
+
+Theorem 3.6. The iterated mapping cone of the complexes G(λ)• resolving the terms in (3.4) is
+a resolution of M (α; β). It is minimal in type C. It is minimal in types B and D if there are no
+linear differentials in (3.4).
+
+   In order to prove this, we shall make use of the following technical lemma.
+
+Lemma 3.7. Suppose F• → M → 0 is a minimal acyclic complex of graded A-modules (i.e., the
+differentials have positive degree). Let Fi• → Fi be a minimal free resolution over A with differentials
+denoted ∂ i for each i, so that we have induced differentials d : Fi• → Fi−1 • . Suppose further that
+        i                                        i          i       i
+each F• has a filtration of subcomplexes 0 = F• [−1] ⊆ F• [0] ⊆ F• [1] ⊆ · · · ⊆ Fi• such that:
+(a) Each homogeneous component of Fi• either intersects the jth graded part of the filtration in
+     zero, or is entirely contained in it.
+(b) For a homogeneous element x, let grade(x) be the number g such that x ∈ Fi• [g] \ Fi• [g − 1].
+     Then whenever x ∈ Fi• is homogeneous such that ∂ i (x) 6= 0, then deg(∂ i (x)) − deg(x) =
+     grade(x) − grade(∂ i (x)) + 1.
+(c) The induced maps d : Fi• → F•i−1 satisfy the inequality deg(d(x)) − deg(x) ≥ grade(x) −
+     grade(d(x)) + 1 whenever x is homogeneous, and that grade(D(x)) ≤ grade(x) for all dif-
+     ferentials D in the iterated mapping cone of the Fi• .
+Then the iterated mapping cone of the Fi• forms a minimal resolution of M .
+
+Proof. The differentials in the mapping cone have the form D : Fik → Fi−j
+                                                                      k−1+j . It is enough to prove
+that each such map is either 0, or has positive degree. More specifically, we will show by double
+induction on j and k that
+
+                         deg(D(x)) − deg(x) ≥ grade(x) − grade(D(x)) + 1                           (3.8)
+
+whenever D(x) 6= 0.
+
+
+
+
+                                                          23
+   The case j = 0 is the content of (b) and the case j = 1 is the content of (c). Now suppose
+j > 1. In general, if a nonzero differential D : Fik → Fi−j
+                                                        k−1+j exists, then it was induced from a
+diagram
+                                                     d1                   d2
+                                    Fi−j
+                                     k−2+j
+                                           o                 Fi−ℓ
+                                                              k−1+ℓ
+                                                                    o             i
+                                                                               ❦ Fk
+                                            O                           ❦
+                                                                ❦   ❦ ❦
+                                    ∂ i−j                    ❦ ❦D
+                                                         ❦
+                                                    u❦ ❦
+                                    Fi−j
+                                     k−1+j
+
+for some ℓ with 0 < ℓ < j. So each of d1 , d2 , and ∂ i−j satisfies (3.8) by induction on j. Now we
+have for x ∈ Fik
+               (deg(D(x)) − deg(x)) + (deg(∂ i−j D(x)) − deg(D(x)))
+              =(deg(d2 (x)) − deg(x)) + (deg(d1 d2 (x)) − deg(d2 (x)))
+              ≥(grade(x) − grade(d2 (x)) + 1) + (grade(d2 (x)) − grade(d1 d2 (x)) + 1).
+By (b), we have that deg(∂ i−j D(x)) − deg(D(x)) = grade(D(x)) − grade(∂ i−j D(x)) + 1, and using
+(a), we have grade(d1 d2 (x)) = grade(∂ i−j D(x)). So we conclude that
+                        deg(D(x)) − deg(x) ≥ grade(x) − grade(D(x)) + 1,
+as desired.
+
+    To apply this lemma to our situation, we let G(λ)• [0] be the subcomplex of G(λ)• consisting of
+the H0 terms, and G(λ)• [1] = G(λ)• . We will show in each case that Hi terms are 0 for i > 1. The
+fact that the H0 terms form a subcomplex follows from minimality of the complex in Theorem 3.5.
+Also, (a) and (b) follow from the grading given by Theorem 3.5, so in each case we will only
+need to verify that (c) holds. For x homogeneous coming from an H1 term, we have to show that
+deg(d(x)) − deg(x) ≥ 2 if d(x) lies in an H0 term to verify (c). Furthermore, if x is homogeneous
+and comes from an H0 term and D is a differential in the iterated mapping cone, we have to show
+that the components of D(x) coming from H1 terms are 0. In all other cases, we only need to show
+that deg(d(x)) − deg(x) ≥ 1 to verify (c).
+
+3.3   Type Bn : Odd orthogonal groups.
+Theorem 3.9. Let G be of type Bn . If λn > 0, then
+                                                     i
+                                                     ^                    M
+                                0
+                              H (X; Sλ Q ⊗                R∨ ) =                      Vµ ,      (3.10)
+                                                                         µ⊆λ
+                                                                    |λ/µ|∈{i,i−1}
+                                                                      (λ,µ)∈HS
+
+and all higher cohomology vanishes. If λn = 0, then
+                                                i
+                                                ^                 M
+                         H0 (X; Sλ Q ⊗              R∨ ) =               Vµ                     (3.11)
+                                                                 µ⊆λ
+                                                               |λ/µ|=i
+                                                              (λ,µ)∈HS
+                                                i
+                                                ^                 M
+                         H1 (X; Sλ Q ⊗              R∨ ) =                Vµ ,    (if i ≥ 2),   (3.12)
+                                                                  µ⊆λ
+                                                              |λ/µ|=i−2
+                                                               (λ,µ)∈HS
+
+
+
+                                                             24
+and all other cohomology vanishes.
+                                                                 V
+Proof. First
+V        V    we calculate
+                    V      the cohomology groups of Sλ Q ⊗V i R. We      L use that VR = Q∗ and hence
+  i
+    R=     n−i
+               Q⊗(    n    −1
+                        Q) . So by Pieri’s formula, Sλ Q ⊗        i
+                                                                    R = µ Sµ Q ⊗ ( n Q)−1 where the
+sum is over all µ such Vthat |µ/λ| = n − i and µj − λj ≤ 1 for all j. The highest weight of the
+representation Sµ Q ⊗ ( n Q)−1 is (µ1 − 1, . . . , µn − 1). Since this is a dominant weight for G if and
+only if µn − 1 ≥ 0, we conclude from Theorem 3.2 that
+                                                    i
+                                                    ^                 M
+                                      0
+                                    H (X; Sλ Q ⊗        R) =                   Vµ .                              (3.13)
+                                                                       µ⊆λ
+                                                                     |λ/µ|=i
+                                                                    (λ,µ)∈HS
+
+Now suppose that µn = 0 (which can only happen if λn = 0). Let w ∈ W be the reflection given by
+the simple root εn , i.e., it acts on weights by changing the sign of the last coordinate. In this case,
+           2n−3         1
+ρ = ( 2n−1                        •
+        2 , 2 , . . . , 2 ). So w (µ1 − 1, . . . , µn−1 − 1, −1) = (µ1 − 1, . . . , µn−1 − 1, 0). If µn−1 ≥ 1,
+this weight is dominant. Otherwise, if µn−1 = 0, let w1 ∈ W be the reflection given by the simple
+root εn−1 − εn , which permutes the last two coordinates. Then w1• fixes (µ1 − 1, . . . , −1, 0), so there
+is no cohomology in this case. Hence we conclude that
+                                      i
+                                      ^            M
+                      H1 (X; Sλ Q ⊗       R) =               Vµ ,     (if λn = 0 and i ≥ 1).                     (3.14)
+                                                     µ⊆λ
+                                                 |λ/µ|=i−1
+                                                  (λ,µ)∈HS
+
+   There is a nonsplit exact sequence
+
+                                          0 → R → R∨ → OX → 0,
+
+where the trivialization of the cokernel comes from the fact that it has rank 1 and the corresponding
+P -module has the zero weight. This sequence gives rise to a short exact sequence
+                                          i
+                                          ^         i
+                                                    ^               i−1
+                                                                    ^
+                                    0→        R→        R∨ →              R → 0.
+
+Now we tensor with Sλ Q and take the long exact sequence of cohomology to get
+                                i
+                                ^                            i
+                                                             ^                                   i−1
+                                                                                                 ^
+                  0                         0                        ∨          0                         δ
+           0 →H (X; Sλ Q ⊗          R) → H (X; Sλ Q ⊗               R ) → H (X; Sλ Q ⊗                 R) −
+                                                                                                          →
+                                i
+                                ^                            i
+                                                             ^                                   i−1
+                                                                                                 ^
+                H1 (X; Sλ Q ⊗       R) → H1 (X; Sλ Q ⊗              R∨ ) → H1 (X; Sλ Q ⊗               R) → 0.
+
+   By (3.14), the higher cohomology vanishes if λn ≥ 1, and we conclude (3.10) by semisimplicity
+of G. For λn = 0, (3.11) and (3.12) follow from (3.13) and (3.14) if we can show that δ is an
+isomorphism, and this is the content of Lemma 3.15.
+
+Lemma 3.15. If λn = 0 and i ≥ 1, then δ is an isomorphism.
+
+Proof. Consider the short exact sequence
+                                      i
+                                      ^                 i
+                                                        ^                             i−1
+                                                                                      ^
+                        0 → Sλ Q ⊗        R → Sλ Q ⊗          R∨ → Sλ Q ⊗                   R → 0.               (3.16)
+
+
+                                                      25
+Let µ ⊆ λ be aVpartition such that (λ, µ) ∈ HSVi and |λ/µ| = i−1, so that
+                                                                      Vi Vµ is a subrepresentation of
+  0             i−1             1
+H (X; Sλ Q ⊗        R) and of H (X; Sλ Q ⊗ R).        Inside of Sλ Q ⊗ R is a subbundle isomorphic
+                                                   Vi−1
+to Sµ−εn Q (since λn = 0), and
+                            V    inside of S λ Q ⊗       R is a subbundle isomorphic to Sµ Q. Let E
+be the subbundle of Sλ Q ⊗ i R∨ which is the extension of these two subbundles:
+
+                                          0 → Sµ−εn Q → E → Sµ Q → 0.
+
+In order to show that δ is an isomorphism between the two copies of Vµ , it is enough to show that E
+is a nontrivial extension. To show this, we will use the equivalence between homogeneous bundles
+and rational P -modules, and show that the corresponding short exact sequence on the fiber over
+the P -fixed point of X is a non-split extension.
+    Let R, R∨ , and Q denote the fibers of R, R∨ , and Q, respectively, over the P -fixed point of
+X = G/P . Recall that we have a basis e1 , . . . , e2n+1 for F such that ei and e2n+2−i are dual basis
+vectors. Then
+
+        R = he1 , . . . , en i,   R∨ = he1 , . . . , en , en+1 i,   Q = he∗1 , . . . , e∗n i = he2n+1 , . . . , en+2 i.
+
+Also, let G0 be the subgroup of P which leaves hen+1 , . . . , e2n+1 i invariant. By definition, P leaves
+R invariant, so G0 ∼ = GL(R), and hence is linearly reductive. Thus any rational P -module is
+completely reducible as a G0 -module, and we will refer to such a decomposition as the associated
+graded module. To keep track of the P -action, we should write the fiber of (3.16) as
+                                    i
+                                    ^                    i
+                                                         ^                     i−1
+                                                                               ^
+                    0 → Sλ Q ⊗          R → Sλ Q ⊗           R ∨ → Sλ Q ⊗            R ⊗ R∨ /R → 0.
+
+    Let g ∈ P be defined by g(en+1 ) = en + en+1 , g(en+2 ) = − 12 en − en+1 + en+2 and g(ei ) = ei for
+i∈/ {n+1, n+2}. (We are only interested in the value of g(en+1 ), the value of g(en+2 )Vgiven is needed
+to ensure that g preserves the symplectic form.) Then Sµ Q is aVsummand of Sλ Q ⊗ i−1 R ⊗ R∨ /R,
+and hence is a summand of the associated graded of Sλ Q ⊗ i R∨ . We claim that g does not fix
+Sµ Q, which will show that E is a nontrivial extension of Sµ Q and Sµ−εn Q.
+    Consider an Olver map (see Corollary 1.8)
+                                                   n
+                                                   ^     n−i+1
+                                                           ^
+                                             Q → Sλ Q ⊗
+                                          Sµ Q ⊗               Q.
+                                                       V
+Since µn = 0, the canonical tableau T inside of Sµ Q ⊗ n Q contains a single e∗n in the nth column,
+and its image is a linear combination over possible ways to remove n − i + 1 Vboxes from T . Since
+                                                            ∗ ∧ e∗ where e∗ ∈   n−i
+λn = 0, some of these summands  Vnwill be of the form Tλ ⊗ eI    n        I          Q. Hence when
+we tensor this Olver map with              ∨                          ∗
+                                   R ⊗ R /R, we can contract this en with a copy of en for such
+summands. The main point is that under the isomorphism
+                                   n−i+1
+                                    ^            n
+                                                 ^                              i−1
+                                                                                ^
+                          Sλ Q ⊗           Q⊗        R ⊗ R /R ∼
+                                                             ∨
+                                                                     R ⊗ R∨ /R,
+                                                              = Sλ Q ⊗
+                                                                     P
+the image of the canonical tableau T is a linear combination T = j cj Tj ⊗ eI(j) ⊗ en+1 where for
+at least one value of j with cj 6= 0, we have eI(j) ∧ en+1 6= 0. But the action of g on T is given by
+replacing the en+1 factor by en + en+1 , so gT does not lie in Sµ Q, but in the span of both Sµ Q and
+Sµ−εn Q. So we have established that E is a nontrivial extension.
+    Thus, E cannot have a Vµ -isotypic component in its global sections. This follows, for example,
+from the identification of cohomology of homogeneous bundles with an induction functor (see [Jan,
+Proposition I.5.12]) and Frobenius reciprocity (see [Jan, Proposition I.3.4]) since the extension of
+Sµ Q and Sµ−εn Q has no P -submodule isomorphic to Sµ Q.
+
+                                                             26
+    We now show that the hypothesis of Lemma 3.7(c) is satisfied. Suppose that λ(i) and λ(i + 1)
+are partitions appearing in the ith and (i + 1)st degrees of the Pieri resolution F(α; β)• such that
+the differential
+                                          ^j                         ^ j
+                       H0 (X; Sλ(i+1) Q ⊗ R∨ ) → H0 (X; Sλ(i) Q ⊗ R∨ )
+is not minimal. The first term has homogeneous degree −|λ(i + 1)/α| − j and the second has
+homogeneous degree −|λ(i)/α|−j, so in order for this happen, we would need that |λ(i)| = |λ(i+1)|.
+But in this case, this differential is induced by a degree 0 map of the form Sλ(i+1) Q⊗B → Sλ(i) Q⊗B
+which is zero unless λ(i + 1) = λ(i). But in the latter case, the Pieri resolution we started with is
+not minimal.
+    If we have a horizontal map from an H1 term to an H0 term (and hence λ(i)n = λ(i + 1)n = 0),
+then it must have degree at least 2: if it had smaller degree, then |λ(i + 1)| − |λ(i)| ≤ 1, but then
+(3.11) and (3.12) show that the map must be 0. Hence the hypothesis of Lemma 3.7(c) holds.
+    Finally, we have to show that any higher differential from an H0 term to an H1 term in the
+iterated mapping cone of (3.4) is 0. Here we will use the assumption that the differentials in (3.4)
+have degree > 1. We consider a map of the form
+                                             j
+                                             ^                             j+k
+                                                                           ^
+                        H0 (X; Sλ(i+k) Q ⊗       R∨ ) → H1 (X; Sλ(i) Q ⊗         R∨ ),
+
+where k ≥ 1. This map is equivariant, so there is some µ for which Vµ appears in both modules,
+so pick such a µ. Then by (3.12), we have |µ| = |λ(i)| − j − k + 2. Also, |µ| = |λ(i + k)| − j or
+|µ| = |λ(i + k)| − j + 1 by (3.10) and (3.11). This implies that |λ(i + k)| − |λ(i)| ≤ 2 − k. The higher
+differential lifts the map A ⊗ Vλ(i+k) → A ⊗ Vλ(i) by (3.10). But such a map has degree ≤ 2 − k ≤ 1,
+so is 0 because we assumed that (3.4) does not have linear differentials.
+
+   More generally, suppose that N is the cokernel of an equivariant map of the form
+                                    r
+                                    M
+                                          A(−|β i /α|) ⊗ Vβ i → A ⊗ Vα
+                                    i=1
+
+where each of β 1 , . . . , β r is obtained
+                                          Lrby adding vertical strips to α. Let M be the sections of
+the cokernel of the map of sheaves          i=1 Sβ i Q ⊗ B → Sα Q ⊗ B. From the description above, we
+have a surjection N → M → 0. Letting N0 be the kernel, we know that N0 is generated by all
+partitions obtained by removing a box from α. If there was only one such partition, we can resolve
+N0 by induction on the size of α. Otherwise, call these partitions α′1 , . . . , α′s , and add the relations
+α′i+1 , . . . , α′s to N to get a new module Li . Then we have a short exact sequence
+
+                                       0 → L′i → Li → Li−1 → 0
+
+where L′i is generated by α′i . So we can get a resolution for Li via resolutions of both L′i and Li−1 .
+Note that L0 = M and Ls = N , so we have described a sequence of quotients
+
+                                N = Ls → Ls−1 → · · · → L1 → L0 = M
+
+for obtaining a resolution of N . Unfortunately, it will usually be far from minimal, and one must
+know something about which cancellations will occur. These remarks also apply to the cases of the
+symplectic group and the even orthogonal group.
+
+
+
+                                                     27
+3.4   Type Cn : Symplectic groups.
+Theorem 3.17. Let G be a group of type Cn . Then
+                                                    i
+                                                    ^              M
+                                     0
+                                  H (X; Sλ Q ⊗          R∨ ) =               Vµ ,                 (3.18)
+                                                                    µ⊆λ
+                                                                  |λ/µ|=i
+                                                                 (λ,µ)∈HS
+
+and all higher cohomology vanishes.
+
+Proof. The dominant weights are the same for the symplectic and odd orthogonal groups, so using
+(3.13) and the fact that R∨ = R gives (3.18).   V
+    Furthermore, if µn = 0, then Sµ Q ⊗ ( n Q)−1 has no cohomology. To see this, let w ∈ W be
+the reflection given by the simple root 2εn , which changes the sign of the last coordinate. Then w•
+fixes (µ1 − 1, . . . , µn − 1) since ρ = (n, n − 1, . . . , 2, 1).
+
+   The application of Lemma 3.7 follows as in the previous section.
+
+3.5   Type Dn : Even orthogonal groups.
+Theorem 3.19. Let G be a group of type Dn . Then
+                                         i
+                                         ^                   M
+                        H0 (X; Sλ Q ⊗        R∨ ) =                       ∗
+                                                                        V(µ 1 −1,...,µn −1)
+                                                                                            .     (3.20)
+                                                            µ⊇λ
+                                                      µn−1 −1≥|µn −1|
+                                                        |µ/λ|=n−i
+                                                         (µ,λ)∈HS
+
+If λn−1 = λn = 0 and i ≥ 2, we also have
+                                                    i
+                                                    ^              M
+                                  H1 (X; Sλ Q ⊗         R∨ ) =               Vµ ,                 (3.21)
+                                                                     µ⊆λ
+                                                                 |λ/µ|=i−2
+                                                                  (λ,µ)∈HS
+
+and all other cohomology vanishes.
+    Note that by Remark 3.3, we only need to refer to the dual in (3.20).
+                               V          L           Vn −1
+Proof. As before, Sλ Q ⊗ i R∨ =             µ Sµ Q ⊗ (     Q) where the sum is over all µ such that
+                                                                                                 V
+|µ/λ| = n − i and µj − λj ≤ 1 for all j. The highest weight of the representation Sµ Q ⊗ ( n Q)−1
+is (µ1 − 1, . . . , µn − 1). This is a dominant weight if and only if µn−1 − 1 ≥ |µn − 1|, so we conclude
+(3.20) from Theorem 3.2. Note that the condition µn−1 − 1 ≥ |µn − 1| happens in exactly two cases:
+if µn ≥ 1, or if µn = 0 and µn−1 ≥ 2. So we need to study the cases when µn = 0 and µn−1 ∈ {0, 1}.
+Of course, this forces λn = 0.
+    Let w ∈ W be the reflection given by the simple root εn−1 + εn . This acts on weights by
+
+                         w(α1 , . . . , αn−1 , αn ) = (α1 , . . . , αn−2 , −αn , −αn−1 ).
+
+Also, we have ρ = (n − 1, n − 2, . . . , 1, 0). In the case that µn−1 = 1, we see that w• (µ1 −
+1, . . . , 0, −1) = (µ1 − 1, . . . , 0, −1), so there is no cohomology. On the other hand, if µn−1 = 0
+(which can only happen if i ≥ 2 and λn−1 = 0), then we have w• (µ1 − 1, . . . , µn−2 − 1, −1, −1) =
+
+                                                        28
+(µ1 − 1, . . . , µn−2 − 1, 0, 0). There are two possibilities: either µn−2 ≥ 1 or µn−2 = 0. In the first
+case, the resulting weight is dominant. In the second case, let w1 ∈ W be the reflection given
+by the simple root εn−2 − εn−1 , which permutes the (n − 2)nd and (n − 1)st coordinates. Then
+w1• (µ1 − 1, . . . , −1, 0, 0) = (µ1 − 1,V. . . , −1, 0, 0), so there is no cohomology. We conclude (3.21) and
+all higher cohomology of Sλ Q ⊗ i R∨ vanishes.
+
+    Now we apply Lemma 3.7. There are only two possibilities for a horizontal differential to be
+non-minimal: the first is when both terms are H0 terms or both are H1 terms (and these are ruled
+out just as in the odd orthogonal case), and the second is when one term is an H0 term and the
+other is an H1 . First suppose the horizontal differential maps an H1 term to an H0 term. In this
+case, the differential has degree ≤ 1 only if the partitions from (3.4) that they resolve have the
+same size, so the corresponding map must be 0.
+    Now consider a higher differential in the iterated mapping cone of (3.4) of the form
+                                              j
+                                              ^                             j+k
+                                                                            ^
+                         H0 (X; Sλ(i+k) Q ⊗       R∨ ) → H1 (X; Sλ(i) Q ⊗         R∨ ),
+
+for k ≥ 1. We want to show that this map is identically 0. Suppose that Vµ is a representation that
+appears in both modules. By (3.21), µ is a partition with µn = 0 such that |µ| = |λ(i)| − j − k + 2.
+By (3.20), we get |µ| = |λ(i + k)| − j, so |λ(i)| + 2 − k = |λ(i + k)|. So the higher differential is 0
+by similar considerations as in Section 3.3.
+
+
+4     Toward equivariant Boij–Söderberg cones.
+To give some context, we review the non-equivariant version of Boij–Söderberg cones in Section 4.1
+and present the Boij–Söderberg algorithm for writing Betti tables as linear combinations of pure
+Betti tables. In Section 4.2, we formulate a conjectural equivariant analogue of Boij–Söderberg
+decompositions and provide some partial results. Finally, in Section 4.3, we present some examples
+of these decompositions, and show that the equivariant analogue of the Boij–Söderberg algorithm
+does not hold.
+
+4.1    Boij–Söderberg cones in general.
+Let A = K[x1 , . . . , xn ] as usual, and pick c ≤ n. The Boij–Söderberg cone, denoted ∆, is the
+cone generated by all Betti tables corresponding to Cohen–Macaulay modules of codimension c with
+pure free resolutions. Given two degree sequences d = (d0 , . . . , dc ) and d′ = (d′0 , . . . , d′c ), we say
+that d ≤ d′ if di ≤ d′i for i = 0, . . . , n. Let Π denote the poset of all degree sequences. Any maximal
+chain C in Π forms a simplicial cone inside of ∆ by taking the cone generated by the pure Betti
+tables coming from the degree sequences of C. By (4.2), these simplicial cones are well-defined.
+In fact, the union of all such C forms a simplicial fan F (see [BS, Proposition 2.9]) which we call
+the Boij–Söderberg fan. Recall from Section 2.1 that B(M ) denotes the graded Betti table of a
+module M . The following was conjectured by Boij and Söderberg:
+Theorem 4.1 (Eisenbud–Schreyer). Let K be a field of arbitrary characteristic. Let M be a finitely
+generated Cohen–Macaulay graded A-module of codimension c. Then B(M ) can be written as a
+positive rational linear combination of Betti tables of pure Cohen–Macaulay modules of codimension
+c. This linear combination is unique if we require that the degree sequences of these pure free
+diagrams form a chain in Π.
+Proof. See [ES, §7].
+
+                                                      29
+    Hence the cone ∆ contains the Betti tables of all finitely generated Cohen–Macaulay graded
+A-modules of codimension c. There is a simple algorithm for producing the linear combination
+whose idea originally appeared in [BS, §2.3]. First, define the impurity i(β) of a Betti diagram β
+to be the number of its nonzero entries minus the number of nonzero columns. So a pure diagram
+has impurity 0. Given a Betti diagram B, define di = min{j | Bi,j 6= 0} for i = 0, . . . , c. This is
+the top degree sequence of B. The bottom degree sequence can be defined by replacing min
+with max. Let D be a pure Betti diagram of degree sequence d = (d0 , . . . , dc ): the Herzog–Kühl
+equations [HK, Theorem 1] state that if B(M ) is a pure Betti table of degree d, then one has
+                                                          Y dj − d0
+                                 B(M )i,di = (−1)i+1 q                                            (4.2)
+                                                            dj − di
+                                                         j6∈{0,i}
+
+for some positive rational number q if and only if M is Cohen–Macaulay. Pick this rational multiple
+to be minimal with respect to the property of D having integral entries (this might not be the Betti
+diagram of a module), and let r be the largest rational number such that B′ = B − rD has non-
+negative entries. Then from Theorem 4.1, i(B′ ) < i(B), so we repeat the process, which must
+terminate after finitely many steps.
+    Note that our choice of D at each stage ensures that the degree sequences of the pure diagrams
+used in the resulting linear combination which expresses B will form a chain in Π. Example 4.21
+will show that the equivariant analogue of this algorithm does not hold.
+
+4.2   An equivariant conjecture.
+In this section, we study the Betti tables of equivariant Cohen–Macaulay modules. The support of
+an equivariant module is also equivariant, hence must either be all of Spec A, or the homogeneous
+maximal ideal (x1 , . . . , xn ). We conclude that a Cohen–Macaulay equivariant A-module is either
+free or has finite length.
+    Given an equivariant graded free resolution of a finite length (codimension n) Cohen–Macaulay
+A-module M , we wish to categorify the expression of B(M ) as a linear combination of pure free dia-
+grams. Without loss of generality, we will henceforth assume that M is a polynomial representation.
+In particular, by clearing denominators and taking high enough multiples, we can replace the pure
+free diagrams by the equivariant pure free diagrams of Section 2.1, and the integer coefficients r will
+be replaced by Schur positive symmetric functions (the characters of some GL(V )-representation).
+To get an equivariant Betti diagram out of an equivariant module M , we let B(M )i,j be the charac-
+ter of the minimal generating representations in degree j of the ith syzygy module of an equivariant
+graded minimal free resolution of M , as described in the introduction.
+    The equivariant Betti diagram follows the usual convention of Betti diagrams, namely that the
+ith column and jth row contains B(M )i,j−i . We will say that B(M ) is pure if each column contains
+at most one nonzero entry, just as in the non-equivariant setting.
+    In order to make things precise, first define SQ = SQ(n) to be the quotient field of the ring of
+symmetric functions Z[x1 , . . . , xn ]Sn . Every element of SQ can
+                                                                 P be written as A/B
+                                                                                  P where A and B
+are symmetric functions. Supposing that one can write A = λ aλ sλ and B = λ bλ sλ such that
+aλ ≥ 0 and bλ ≥ 0 for all λ, we say that A/B is Schur positive, and also write A/B ≥s 0 and
+A/B ∈ SQ≥0 . Note that the product of two Schur positive fractions is still Schur positive. This
+notion of Schur positive fractions seems to be the correct replacement for positive rational numbers
+in the equivariant setting.                                                   L
+    The equivariant graded Betti tables live in the SQ-vector space SB = ∞      −∞ SQ
+                                                                                       n+1 , where we
+
+think of the elements of this vector space as tables with n + 1 columns and infinitely many rows.
+
+
+                                                  30
+If d ≤ d are two degree sequences, let SBd,d be the finite dimensional subspace of SB consisting
+of those tables whose nonzero entries lie within [d, d]. We are interested in the “cone” C whose
+generators are the pure equivariant resolutions of Section 2.1. By a cone with generators, we mean
+the set of finite linear combinations of the generators using Schur positive coefficients. While C is
+not a cone in the usual sense, C is convex when we consider SB as a Q-vector space. Given a set
+of elements S ⊆ SB, we write SQ≥0 S to denote the set of finite Schur positive linear combinations
+of elements of S.
+
+Problem 4.3 (Weak version). Let K be a field of characteristic 0. Let M be an equivariant Cohen–
+Macaulay graded A-module of finite length. Is it true that B(M ) can be written as a Schur positive
+linear combination of Betti tables of pure Cohen–Macaulay modules of finite length?
+
+    It is not too hard to answer Problem 4.3 affirmatively in the case when the impurity is concen-
+trated in one column (see Proposition 4.11). If Problem 4.3 can be answered affirmatively in the
+general case, then we can further ask if the equalities hold on the level of complexes.
+
+Problem 4.4 (Strong version). Let M be a finite length equivariant A-module with equivari-
+ant minimal free resolution F• . Does there exist degree sequences d1 , . . . , dr and representations
+W, W1 , . . . , Wr such that W ⊗ F• has a filtration of subcomplexes whose associated graded is iso-
+morphic to
+                                          M r
+                                               Wi ⊗ F(di )• ,
+                                           i=1
+
+where the F(di )• is the pure resolution of degree di described in Section 2.1, and the isomorphism is
+of equivariant complexes? Can we write W ⊗ F• as a direct sum of subcomplexes instead of having
+to pass to an associated graded?
+
+   Problem 4.4 is false in the non-equivariant case as the next example shows.
+
+Example                                           2
+       4.5. LetA = K[x, y] and let M = A/(x, y ). Then M is Cohen–Macaulay and has Betti
+        1 1 −
+table             . For any positive integer n, we cannot find a filtration 0 → N → M ⊕n →
+        − 1 1
+M ⊕n /N → 0 of M ⊕n such that each piece has a pure free resolution because x would annihilate
+both N and M ⊕n /N , which means that the middle entry of the first row of their Betti tables must
+be nonzero.
+
+  We indicate some facts which may be of use in trying to answer Problem 4.3 affirmatively.
+However, we first point out a fact which makes finding a counterexample particularly difficult.
+
+Proposition 4.6. If A is any weight positive (positive in the monomial symmetric function basis)
+symmetric function, then there exists a Schur polynomial sλ such that Asλ is Schur positive.
+
+Proof. Given two Schur polynomials sλ and sµ , let W1 , . . . , WN be the weights of µ. Then for each
+λ + Wi , there either exists a nonidentity σ ∈ Sn such that σ • (λ + Wi ) = λ + Wi , or there exists a
+unique σi such that σ • (λ + Wi ) = λi is a dominant weight (a partition). Recall that σ • (λ + Wi )
+is defined to be σ(λ + Wi + ρ) − ρ where ρ = (n − 1, n −P2, . . . , 1, 0). In the second case, we say
+that λ + Wi is nondegenerate, and we claim that sλ sµ = i (−1)ℓ(σi ) sλi , the sum over i such that
+λ + Wi is nondegenerate. First, define aγ = det(xγj i +n−i )ni,j=1 for all γ ∈ Nn . For a weight W , set
+            P                              W (1)    W (n)
+oW = m−1 W    τ ∈SW
+                  n
+                    xτ (W ) where xWi = x1 i · · · xn i   and mW is the integer needed so that the
+
+
+
+                                                  31
+                                                         P
+coefficients in oW are 1. Hence we have sµ =                 W cW oW for some coefficients cW . The equation
+                       aλ+ρ oW
+            s λ oW =                                                                        (by (1.1))
+                         aρ
+                                 X                           X
+                         −1
+                   = a−1
+                      ρ mW               (−1)ℓ(σ) xσ(λ+ρ)           xτ (W )
+                                 σ∈Sn                       τ ∈Sn
+                                   X
+                                                 ℓ(σ) σ(λ+ρ+τ ′ (W ))
+                   = a−1 −1
+                      ρ mW                   (−1)    x                           (setting τ ′ = σ −1 τ )
+                                 σ,τ ′ ∈Sn
+                                 X
+                         −1
+                   = a−1
+                      ρ mW               (−1)ℓ(στ ) aστ (λ+ρ+τ (W ))
+                                 τ ∈Sn
+
+is valid for arbitrary choices of στ ∈ Sn . We have that λ + τ (W ) is degenerate (say corresponding
+to the permutation στ ) if and only if the determinant aστ (λ+ρ+τ (W )) is 0 since this corresponds
+to Pthe matrix having repeated rows. Hence only nondegenerate weights contribute to the sum
+sλ W cW oW , and in the nondegenerate case, one has aστ (λ+ρ+τ (W )) /aρ = sστ• (λ+τ (W )) assuming
+that στ has been chosen so that the subscript of s is a partition. This proves the claim.
+     In our case, we can choose λPsuch that for every P
+                                                      weight W appearing in A, we have that λ + W
+                                      W
+is dominant, and hence if A = i x , then Asλ = i sλ+Wi .
+                                        i
+
+
+
+   In particular, if A/B = A′ /B ′ and A′ and B ′ are Schur positive symmetric functions, then it is
+not necessarily the case that A and B are both Schur positive nor that both −A and −B are both
+Schur positive, as the next example shows.
+Example 4.7. Let n = 2. Then s4 − s3,1 is not Schur positive as a symmetric function, but it is
+equal to s3 (s4 −s3,1 )/s3 = s7 /s3 , which is Schur positive in our sense. In this case, s4 −s3,1 = x41 +x42
+in the monomial symmetric function basis.
+    Furthermore, Proposition 4.6 is not a necessary condition.
+Example 4.8. Let n = 2. Then s4 − s3,1 − s2,2 = x41 − x21 x22 + x42 is not positive in the monomial
+symmetric function basis, but the identity
+
+    s35 (s4 − s3,1 − s2,2 )   s19 + 2s18,1 + 2s17,2 + 2s16,3 + 3s15,4 + 4s14,5 + 2s13,6 + s11,8 + 2s10,9
+               3            =
+              s5                                                 s35
+
+holds, so x41 − x21 x22 + x42 ∈ SQ≥0 .
+    However, there do exist simple necessary conditions. For one thing, a symmetric function which
+is Schur positive in our sense must be positive when we do the substitution x1 = x2 = · · · = 1. Less
+trivially, if we partially order the weights of a symmetric function by dominance order (λ is said to
+dominate µ if λ1 + · · · + λi ≥ µ1 + · · · + µi for all i), those monomials with maximal weights must
+have a positive coefficient.
+    We mention a criterion for determining if a symmetric function is equal to a Schur positive
+fraction. However, this condition seems difficult to check      P for Ilarge examples. We need some
+notation. Let f be a polynomial in d variables. Write f = I cI x and let Log(f ) = {I | cI 6= 0} ⊂
+Nd . We
+      P define conv(Log(f )) to be the convex hull of this set. Given a face F of this polytope, let
+fF = I∈F cI xI .
+Proposition 4.9. Let f be a symmetric function in d variables. Then f is a Schur positive
+fraction if and only if fF (r1 , . . . , rd ) > 0 for all positive real numbers r1 , . . . , rd and all faces F of
+conv(Log(f )).
+
+                                                             32
+Proof. In [Han, V.6], Handelman shows that for any f (not necessarily symmetric), there ex-
+ists a polynomial g with positive coefficients such that gf has positive coefficients if and only if
+fF (r1 , . . . , rd ) > 0 for all positive real numbers r1 , . . . , rd for each face F of conv(Log(f )).
+    Now let f be a symmetric function which satisfies the hypotheses of the theorem. Then we can
+find some g such that gf has positive coefficients. We also have the identity
+
+                                           1 X σ(g)f  1     h
+                                     f=              = Q
+                                           d!  σ(g)   d! σ∈Sd σ(g)
+                                               σ∈Sd
+                                Q                                                        Q
+for some polynomial h. Since σ σ(g) is symmetric, we conclude that the same is true for f σ σ(g),
+and hence h is symmetric. In particular, we expressed f as a quotient of two monomial positive
+symmetric functions. Hence we know that f is a quotient of two Schur positive symmetric functions
+by Proposition 4.6.
+
+   Now we give the setup for an equivariant version of Boij–Söderberg cones.
+   First, C lives in a proper subspace of SB. In order to describe this
+                                                                   P subspace,dlet SM (d) = ch(Md )
+be the equivariant Hilbert function of M , and let HM (t) = d≥0 SM (d)t ∈ SQ≥0 [[t]] be the
+equivariant Hilbert series of M . Then we have
+                                                X                            tj
+                             HA(−j)(t) = tj           s d td =
+                                                                 (1 − x1 t) · · · (1 − xn t)
+                                                d≥0
+
+as elements of SQ≥0 [[t]]. We can write an equivariant resolution F• for M :
+                      M                              M
+                 0→        (A(−j) ⊗ Bn,j ) → · · · →  (A(−j) ⊗ B0,j ) → M → 0,
+                         j                                        j
+
+where Bi,j is notation for the corresponding representation with that character. Since this resolution
+has degree 0 maps, and the (equivariant) Hilbert function is an additive function on degree 0 exact
+sequences, we get                                      Pn P
+                                    Xn                                   i     j
+                                           i             i=0    j (−1) Bi,j t
+                         HM (t) =      (−1) HFi (t) =                             .
+                                                      (1 − x1 t) · · · (1 − xn t)
+                                         i=0
+
+Knowing that
+          P MPis of finite length, HM (t) must be a polynomial living in SQ≥0 [t], and hence the
+numerator ni=0 j (−1)i Bi,j tj is divisible by (1 − x1 t) · · · (1 − xn t). In particular, we conclude
+that
+                              n
+                              XX
+                                         (−1)i Bi,j x−j
+                                                     k =0             for k = 1, . . . , n,       (4.10)
+                               i=0   j
+
+which gives n linearly independent equations. The equivariant Betti diagrams live in the SQ-
+subspace defined by these equations. A simple dimension count allows us to conclude the following.
+
+Proposition 4.11. If B(M ) is an equivariant Betti table of a finite length module M which is pure
+in all degrees except possibly one, then B(M ) is a Schur positive linear combination of pure Betti
+tables.
+
+Proof. Set di = min{j | B(M )i,j 6= 0} and di = max{j | B(M )i,j 6= 0}. By our assumption, d and
+d agree except in at most one coordinate, call this coordinate k if it exists. If it does not, then M
+is pure, and there is nothing to show. Otherwise, dim SBd,d = n + 1 + dk − dk , and the subspace
+
+                                                           33
+cut out by the equivariant Herzog–Kühl equations (4.10) has codimension n. Furthermore, we
+have 1 + dk − dk linearly independent equivariant pure Betti tables B(j) coming from the degree
+sequences d(j) for dk ≤ j ≤ dk which are defined
+                                             P by d(j)i = di for i 6= k and d(j)k = j otherwise.
+Hence, B(M ) must be a linear combination j cj B(j) of these Betti tables. By comparing which
+coefficients are zero or nonzero, we immediately get cj = B(M )k,j /B(j)k,j ∈ SQ≥0 .
+
+Corollary 4.12. Every pure equivariant Betti table of a finite length module is a Schur positive
+scalar multiple of a Betti table arising from Theorem 2.2.
+
+   One could attempt to mimic the proof of Eisenbud and Schreyer to prove Conjecture 4.3. The
+main problem seems to be that in the case of the field SQ, the boundaries of cones are rather
+complicated, and so one does not have a nice description of the exterior facets as in the non-
+equivariant case.
+
+4.3    Examples.
+We now give some examples which use an equivariant analogue of the Boij–Söderberg algorithm to
+find a decomposition of Betti tables. The idea of the algorithm is the same as the one presented
+in Section 4.1 except that one uses coefficients in SQ≥0 instead of positive rational numbers. The
+correctness of the algorithm in these cases is a consequence of Proposition 4.11. First, we state
+two propositions which give some families of identities among Schur polynomials and then give
+some examples with actual numbers. In Example 4.21, we will give an example showing that this
+algorithm does not always work.
+    Pick a > b > 0. Let α = (a, b, 0), β 1 = (a + 1, b, 0), and β 2 = (a, b + 1, 0). Then the Pieri
+resolution of the cokernel of β 1 ⊕ β 2 → α is
+
+0 → (a + 1, b + 1, b + 1) → (a + 1, b + 1, 0) ⊕ (a, b + 1, b + 1) → (a + 1, b, 0) ⊕ (a, b + 1, 0) → (a, b, 0).
+
+Proposition 4.13. We have the following equivariant isomorphism of graded Betti tables:
+
+                      (a, b, 0) (a + 1, b, 0) ⊕ (a, b + 1, 0) (a + 1, b + 1, 0)
+  (b + 1, b + 1, 0) ⊗     ..                  ..                      ..                   ..          ∼
+                           .                   .                       .                    .          =
+                                                               (a, b + 1, b + 1) (a + 1, b + 1, b + 1)
+                      (b, b, 0) (b + 1, b, 0) (b + 1, b + 1, 0)
+  (a + 1, b + 1, 0) ⊗     ..         ..               ..                    ..          ⊕
+                           .          .                .                     .
+                                                                  (b + 1, b + 1, b + 1)
+                      (b, 0, 0) (b + 1, 0, 0)
+  (a, b + 1, b + 1) ⊗     ..         ..                 ..                ..        ,
+                           .          .                  .                 .
+                                                (b + 1, b + 1, 0) (b + 1, b + 1, 1)
+
+           .
+where the .. spans b − 1 rows of zeroes.
+
+
+
+
+                                                     34
+   In particular, we deduce the following three identities:
+
+                               (b + 1, b + 1, 0) ⊗ (a, b, 0) ∼
+                                                             = (a + 1, b + 1, 0) ⊗ (b, b, 0)
+                                                               ⊕ (a, b + 1, b + 1) ⊗ (b, 0, 0)
+         (b + 1, b + 1, 0) ⊗ ((a + 1, b, 0) ⊕ (a, b + 1, 0)) ∼
+                                                             = (a + 1, b + 1, 0) ⊗ (b + 1, b, 0)
+                                                              ⊕ (a, b + 1, b + 1) ⊗ (b + 1, 0, 0)
+                                                            ∼
+                  (b + 1, b + 1, 0) ⊗ (a + 1, b + 1, b + 1) = (a + 1, b + 1, 0) ⊗ (b + 1, b + 1, b + 1)
+                                                              ⊕ (a, b + 1, b + 1) ⊗ (b + 1, b + 1, 1).
+
+    Let hk = s(k) be the kth complete homogeneous symmetric function of degree k in n variables.
+We remark that all three identities can be proven from the following lemma by expressing both
+sides as 3 × 3 determinants.
+
+Lemma 4.14. The following identity holds
+
+                                      sλ sµ = det(hλi +µn+1−j −i+j )ni,j=1
+
+if we interpret h0 = 1 and hk = 0 for k < 0.
+
+Proof. See [Mac, I.3, Example 8(c)].
+
+Example 4.15. Consider the Pieri resolution with n = 3, α = (2, 1, 0), β 1 = (3, 1, 0), and β 2 =
+(2, 2, 0), which is
+                        0→        →      ⊕      →    ⊕     →     .
+
+The algorithm writes the graded Betti diagram as
+                                                             
+                8 21 15 −           5     3 8 6 −     1   1 2 − −
+                                  =                 +               .
+                − − 1 3             2 − − − 1         2 − − 2 1
+
+Multiplying both sides by 6, we can write this equation as
+                                                                  
+                   8 21 15 −                3 8 6 −            3 6 − −
+              6                     = 15                    +            ,
+                  − − 1 3                   − − − 1            − − 6 3
+
+which gives a decomposition of equivariant Betti diagrams:
+
+
+                    ⊕
+     ⊗                                    =      ⊗                           ⊕        ⊗                   .
+
+
+
+   We can instead set β 2 = (a, b, 1) and get
+
+
+
+
+                                                       35
+Proposition 4.16. Set c = a − b + 1. We have the following equivariant isomorphism of graded
+Betti tables:
+
+                      (a, b, 0) (a + 1, b, 0) ⊕ (a, b, 1)       (a + 1, b, 1)
+          (c, c, 0) ⊗     ..                ..                       ..                ..        ∼
+                           .                 .                        .                 .        =
+                                                             (a + 1, a + 1, 0) (a + 1, a + 1, 1)
+                          (a − b, a − b, 0) (c, a − b, 0) (c, c, 0)
+          (a + 1, b, 1) ⊗         ..              ..          ..              ..    ⊕
+                                   .               .           .               .
+                                                                          (c, c, c)
+                              (a − b, 0, 0) (c, 0, 0)
+          (a + 1, a + 1, 0) ⊗      ..           ..              ..        ..    ,
+                                    .            .               .         .
+                                                            (c, c, 0) (c, c, 1)
+
+           .
+where the .. spans a − b − 1 rows of zeroes.
+   We deduce the following three identities:
+
+                  (a − b + 1, a − b + 1, 0) ⊗ (a, b, 0) ∼
+                                                        = (a + 1, b, 1) ⊗ (a − b, a − b, 0)
+                                                           ⊕ (a + 1, a + 1, 0) ⊗ (a − b, 0, 0)
+                                                         ∼
+ (a − b + 1, a − b + 1, 0) ⊗ ((a + 1, b, 0) ⊕ (a, b, 1)) = (a + 1, b, 1) ⊗ (a − b + 1, a − b, 0)
+                                                           ⊕ (a + 1, a + 1, 0) ⊗ (a − b + 1, 0, 0)
+         (a − b + 1, a − b + 1, 0) ⊗ (a + 1, a + 1, 1) ∼ = (a + 1, b, 1) ⊗ (a − b + 1, a − b + 1, a − b + 1)
+                                                             ⊕ (a + 1, a + 1, 0) ⊗ (a − b + 1, a − b + 1, 1).
+
+Example 4.17. Consider the Pieri resolution with n = 3, α = (2, 1, 0), β 1 = (3, 1, 0), and β 2 =
+(2, 1, 1), which is
+                       0→        →        ⊕    →    ⊕      →       .
+
+The algorithm writes the graded Betti diagram as
+                                                           
+                  8 18 6 −               3 8 6 −        1 2 − −
+                                   =               +5             .
+                  − − 10 6               − − − 1        − − 2 1
+
+Multiplying both sides by 6, we can write this equation as
+                                                                     
+                  8 18 6 −                 3 8 6 −                3 6 − −
+             6                     =6                      + 10             ,
+                 − − 10 6                 − − − 1                 − − 6 3
+
+which gives a decomposition of equivariant Betti diagrams:
+
+
+                 ⊕
+    ⊗                                     =       ⊗                             ⊕       ⊗                       .
+
+
+
+
+                                                      36
+Example 4.18. A more complicated Pieri resolution: let n = 3, α = (3, 1, 0), β 1 = (4, 1, 0), and
+β 2 = (3, 3, 0). Then the Pieri resolution looks like
+
+                                  0→        →      ⊕          →      ⊕       →    .
+
+The algorithm writes the graded Betti diagram as
+                                                                   
+   15 24 − −                 8 15 − −                1 − − −     3 − − −
+ − 10 24 −  = 8  − − 10 −  + 8  − 5 5 −  + 3  − 10 − −  .
+                        5                        5
+   − − 3 8                   − − − 3                 − − − 1     − − 15 8
+
+The first step of the algorithm subtracts              times the first pure diagram on the right hand side
+
+from     times the Betti diagram on the left hand side, which yields the following table:
+
+    (4, 4, 0) (4, 3, 1)
+    (3, 3, 2)
+                              (6, 4, 0) (6, 3, 1) (5, 4, 1)       (6, 5, 0) (6, 4, 1)
+                                                                                                              ,
+                              (5, 3, 2) (4, 4, 2) (4, 3, 3)       (5, 5, 1) (5, 4, 2)
+                                                                  (6, 4, 2) (6, 3, 3)   (6, 5, 2) (6, 4, 3)
+                                                                  (5, 4, 3)             (5, 5, 3) (5, 4, 4)
+
+where a collection of partitions in the same entry denotes their direct sum. The associated isomor-
+phism of representations (after simplifications) is
+
+                                               T0 = T1 ⊕ T2 ⊕ T3 ,
+
+where
+
+
+
+
+        T0 =     ⊗        ⊗                             ,     T1 =       ⊗    ⊗                         ,
+
+
+
+
+                                                             
+                                                             
+                                                             
+                     T2 =         ⊕       ⊕       ⊕          ⊗                          ,
+                                                             
+
+
+
+
+                                                        37
+                                 T3 =        ⊗        ⊗                          ,
+
+
+
+
+and for T3 we have used the factorization
+
+
+                                             ⊕       ⊕         =       ⊗     .
+
+
+Example 4.19. Here is an elaboration of Example 2.20. While the module resolved is not Cohen–
+Macaulay, we can throw in an extra relation β 0 = (5, 1, 0) to make the cokernel M have finite
+length. Then the equivariant Betti diagram of M is
+
+           (3, 1, 0)
+                             (5, 1, 0)
+    T =                                                                                                        ,
+                       (4, 3, 0) (4, 2, 1)        (5, 3, 0)    (5, 2, 1) (4, 4, 0)       (5, 3, 1) (5, 2, 2)
+                       (3, 3, 1)                 2 · (4, 3, 1) (4, 2, 2) (3, 3, 2)       (4, 4, 1) (4, 3, 2)
+
+and its decomposition is
+
+
+                                                                                   ∅
+                                                                            
+           ⊗T =        ⊗                         ⊕            ⊕       ⊕     ⊗                          .
+
+
+
+
+Example 4.20. Now we give a decomposition for a non-Cohen–Macaulay equivariant module. Let
+n = 3, α = (1, 0, 0) and β = (2, 1, 0) so that the Pieri resolution is
+
+                                   0→            →        ⊕        →       → .
+
+The decomposition (after some simplifications) is
+
+                                                          ∅
+       ⊗                                     =       ⊗                           ⊕       ⊗                         ,
+                           ⊕
+
+
+where ∅ denotes the empty partition of 0, i.e., S∅ V = K is the trivial representation of GL(V ).
+
+Example 4.21. This example shows that the equivariant analogue of the Boij–Söderberg algorithm
+does not hold. Let dim V = 3 and A = Sym(V ), let M be the cokernel of the Pieri map A ⊗ S3 V →
+
+
+
+
+                                                          38
+A ⊗ S2 V , and let N be the cokernel of the Pieri map A ⊗ S3,1 V → A ⊗ S1,1 V . Then the equivariant
+Betti table of the A-module M ⊕ M ⊕ N is
+
+                              ⊕   ⊕          ⊕
+
+
+                     T =                                                             .
+
+
+                                                       ⊕            ⊕       ⊕
+
+
+The equivariant analogue of the Boij–Söderberg algorithm fails on this example. The top degree
+sequence of this diagram is (0, 1, 3, 5), whose corresponding pure Betti diagram is
+
+
+
+
+                                      T′ =                          .
+
+
+
+
+In the non-equivariant case, the algorithm says to subtract the largest rational multiple of T ′ from
+T which makes the resulting table have nonnegative entries. In this case, the rational multiple is
+4/3, and corresponds to getting rid of the entry in the first row and second column. The equivariant
+version would say to replace 4/3 by 2s3 /s3,1 . Alternatively, we can subtract 2s3 T ′ from s3,1 T . The
+second row and third column of the resulting table contains −s6,3 +s6,2,1 +s5,4 +s5,2,2 +s4,4,1 −s3,3,3 ,
+which is not in SQ≥0 because its most dominant weight (6, 3, 0) has a negative coefficient. A similar
+phenomena occurs when we replace top degree sequence with bottom degree sequence in the Boij–
+Söderberg algorithm.
+
+
+References
+[BS] Mats Boij, Jonas Söderberg, Graded Betti numbers of Cohen–Macaulay modules and the multiplicity
+     conjecture, J. Lond. Math. Soc. (2) 78 (2008), no. 1, 85–106, arXiv:math.AC/0611081v2.
+[EFW] David Eisenbud, Gunnar Fløystad, Jerzy Weyman, The existence of equivariant pure free resolutions,
+     Ann. Inst. Fourier (Grenoble) 61 (2011), no. 3, 905–926, arXiv:0709.1529v5.
+[ES] David Eisenbud and Frank-Olaf Schreyer, Betti numbers of graded modules and cohomology of vector
+     bundles, J. Amer. Math. Soc. 22 (2009), 859–888, arXiv:0712.1843v3.
+[Han] David Handelman, Positive polynomials and product type actions of compact groups, Mem. Amer.
+     Math. Soc. 54 (1985), no. 320.
+[HK] J. Herzog and M. Kühl, On the Betti numbers of finite pure and linear resolutions, Comm. Algebra 12
+     (1984), no. 13-14, 1627–1646.
+[Jan] Jens Carsten Jantzen, Representations of Algebraic Groups, second edition, Mathematical Surveys and
+     Monographs 107, American Mathematical Society, Providence, RI, 2003.
+[Kin] R. C. King, Modification rules and products of irreducible representations of the unitary, orthogonal,
+     and symplectic groups, J. Mathematical Phys. 12 (1971), 1588–1598.
+[KT] Kazuhiko Koike and Itaru Terada, Young-diagrammatic methods for the representation theory of the
+     classical groups of type Bn , Cn , Dn , J. Algebra 107 (1987), no. 2, 466–511.
+
+                                                    39
+[Mac] I. G. Macdonald, Symmetric Functions and Hall Polynomials, second edition, Oxford Mathematical
+     Monographs, Oxford, 1995.
+[Olv] Peter J. Olver, Differential Hyperforms I, University of Minnesota Mathematics Report 82-101, avail-
+     able at http://www.math.umn.edu/~olver/.
+[Sam] Steven V Sam, Computing inclusions of Schur modules, Journal of Software for Algebra and Geometry
+     1 (2009) 5–10, arXiv:0810.4666v2.
+[Wey] Jerzy Weyman, Cohomology of Vector Bundles and Syzygies, Cambridge University Press, Cambridge,
+     2003.
+
+Steven V Sam, Department of Mathematics, Massachusetts Institute of Technology, Cambridge, MA 02139,
+ssam@math.mit.edu, http://math.mit.edu/~ssam/
+
+Jerzy Weyman, Department of Mathematics, Northeastern University, Boston, MA 02115, j.weyman@neu.edu
+
+
+
+
+                                                   40
+

@@ -1,0 +1,33 @@
+SMALL OSCULATING RANK-TWO SCREEN
+2 November 2026. Exploratory exact-field lower bounds.
+
+Candidate family:
+
+    v(t)=(1,t,...,t^(N-1))^T,
+    P_h(t)=v(t) v^(h)(t)^T-v^(h)(t) v(t)^T.
+
+This curve has generic rank two for the nontrivial parameter range and has
+integer polynomial coefficient matrices. It is a natural next family after
+the rank-one result, because the osculating subspaces were an obstruction to
+the earlier derivative interpolation method.
+
+skew_rank_two_probe.py samples original-space commutators of coefficient
+combinations modulo 65521. Calibration N<=5 took about 0.0011 seconds;
+the complete screen N=3,...,21, 1<=h<=min(3,N-1) took about 0.13 seconds.
+There were 56 cases. Every case except N=4,h=3 produced rank
+2 floor(N/2), the largest possible rank of a skew-symmetric commutator over
+this odd prime field. A modular lower bound certifies the same lower bound
+for the corresponding integer model in characteristic zero.
+
+The exception N=4,h=3 is a star space: v''' is a fixed nonzero vector, so
+P_h(t) lies in span{w e_4^T-e_4 w^T}. Its scalar and nc ranks are two,
+and it is not full-nc on the four-dimensional ambient space. It is not a
+candidate for the full-nc square inequality.
+
+These results exclude low-commutator behavior in the tested finite instances.
+They are not an all-N formula, and no asymptotic upper bound was inferred
+from sampling. The screen found no candidate counterexample.
+
+No software installation was needed. The script and JSON evidence are kept
+beside this note. The direct rank-one and one-sided interface theorems are
+separate algebraic proofs, not extrapolations from this screen.

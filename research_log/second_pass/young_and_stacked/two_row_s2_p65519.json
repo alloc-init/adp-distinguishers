@@ -1,0 +1,18 @@
+{
+  "s": 2,
+  "n": 11,
+  "prime": 65519,
+  "rank": 119174,
+  "rows": 157300,
+  "columns": 157300,
+  "blocks": 5289,
+  "max_rows": 359,
+  "max_columns": 514,
+  "straightening_cache": {
+    "hits": 429308,
+    "misses": 28798,
+    "maxsize": null,
+    "currsize": 28798
+  },
+  "seconds": 2.0239944370005105
+}

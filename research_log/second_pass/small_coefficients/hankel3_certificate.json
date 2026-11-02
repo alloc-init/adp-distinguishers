@@ -1,0 +1,7 @@
+{
+  "matrix_size": 30,
+  "determinant": 1,
+  "arithmetic": "exact Python integers; fraction-free elimination",
+  "consequence": "full rank in every characteristic",
+  "elapsed_seconds": 0.000571
+}

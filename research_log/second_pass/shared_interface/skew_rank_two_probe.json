@@ -1,0 +1,397 @@
+{
+  "elapsed_seconds": 0.1284103870002582,
+  "cases": [
+    {
+      "n": 3,
+      "derivative_order": 1,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 2,
+      "trials": 4
+    },
+    {
+      "n": 3,
+      "derivative_order": 2,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 2,
+      "trials": 4
+    },
+    {
+      "n": 4,
+      "derivative_order": 1,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 4,
+      "trials": 1
+    },
+    {
+      "n": 4,
+      "derivative_order": 2,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 4,
+      "trials": 1
+    },
+    {
+      "n": 4,
+      "derivative_order": 3,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 2,
+      "trials": 4
+    },
+    {
+      "n": 5,
+      "derivative_order": 1,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 4,
+      "trials": 4
+    },
+    {
+      "n": 5,
+      "derivative_order": 2,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 4,
+      "trials": 4
+    },
+    {
+      "n": 5,
+      "derivative_order": 3,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 4,
+      "trials": 4
+    },
+    {
+      "n": 6,
+      "derivative_order": 1,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 6,
+      "trials": 1
+    },
+    {
+      "n": 6,
+      "derivative_order": 2,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 6,
+      "trials": 1
+    },
+    {
+      "n": 6,
+      "derivative_order": 3,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 6,
+      "trials": 1
+    },
+    {
+      "n": 7,
+      "derivative_order": 1,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 6,
+      "trials": 4
+    },
+    {
+      "n": 7,
+      "derivative_order": 2,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 6,
+      "trials": 4
+    },
+    {
+      "n": 7,
+      "derivative_order": 3,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 6,
+      "trials": 4
+    },
+    {
+      "n": 8,
+      "derivative_order": 1,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 8,
+      "trials": 1
+    },
+    {
+      "n": 8,
+      "derivative_order": 2,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 8,
+      "trials": 1
+    },
+    {
+      "n": 8,
+      "derivative_order": 3,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 8,
+      "trials": 1
+    },
+    {
+      "n": 9,
+      "derivative_order": 1,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 8,
+      "trials": 4
+    },
+    {
+      "n": 9,
+      "derivative_order": 2,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 8,
+      "trials": 4
+    },
+    {
+      "n": 9,
+      "derivative_order": 3,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 8,
+      "trials": 4
+    },
+    {
+      "n": 10,
+      "derivative_order": 1,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 10,
+      "trials": 1
+    },
+    {
+      "n": 10,
+      "derivative_order": 2,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 10,
+      "trials": 1
+    },
+    {
+      "n": 10,
+      "derivative_order": 3,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 10,
+      "trials": 1
+    },
+    {
+      "n": 11,
+      "derivative_order": 1,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 10,
+      "trials": 4
+    },
+    {
+      "n": 11,
+      "derivative_order": 2,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 10,
+      "trials": 4
+    },
+    {
+      "n": 11,
+      "derivative_order": 3,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 10,
+      "trials": 4
+    },
+    {
+      "n": 12,
+      "derivative_order": 1,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 12,
+      "trials": 1
+    },
+    {
+      "n": 12,
+      "derivative_order": 2,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 12,
+      "trials": 1
+    },
+    {
+      "n": 12,
+      "derivative_order": 3,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 12,
+      "trials": 1
+    },
+    {
+      "n": 13,
+      "derivative_order": 1,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 12,
+      "trials": 4
+    },
+    {
+      "n": 13,
+      "derivative_order": 2,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 12,
+      "trials": 4
+    },
+    {
+      "n": 13,
+      "derivative_order": 3,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 12,
+      "trials": 4
+    },
+    {
+      "n": 14,
+      "derivative_order": 1,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 14,
+      "trials": 1
+    },
+    {
+      "n": 14,
+      "derivative_order": 2,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 14,
+      "trials": 1
+    },
+    {
+      "n": 14,
+      "derivative_order": 3,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 14,
+      "trials": 1
+    },
+    {
+      "n": 15,
+      "derivative_order": 1,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 14,
+      "trials": 4
+    },
+    {
+      "n": 15,
+      "derivative_order": 2,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 14,
+      "trials": 4
+    },
+    {
+      "n": 15,
+      "derivative_order": 3,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 14,
+      "trials": 4
+    },
+    {
+      "n": 16,
+      "derivative_order": 1,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 16,
+      "trials": 1
+    },
+    {
+      "n": 16,
+      "derivative_order": 2,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 16,
+      "trials": 1
+    },
+    {
+      "n": 16,
+      "derivative_order": 3,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 16,
+      "trials": 1
+    },
+    {
+      "n": 17,
+      "derivative_order": 1,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 16,
+      "trials": 4
+    },
+    {
+      "n": 17,
+      "derivative_order": 2,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 16,
+      "trials": 4
+    },
+    {
+      "n": 17,
+      "derivative_order": 3,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 16,
+      "trials": 4
+    },
+    {
+      "n": 18,
+      "derivative_order": 1,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 18,
+      "trials": 1
+    },
+    {
+      "n": 18,
+      "derivative_order": 2,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 18,
+      "trials": 1
+    },
+    {
+      "n": 18,
+      "derivative_order": 3,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 18,
+      "trials": 1
+    },
+    {
+      "n": 19,
+      "derivative_order": 1,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 18,
+      "trials": 4
+    },
+    {
+      "n": 19,
+      "derivative_order": 2,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 18,
+      "trials": 4
+    },
+    {
+      "n": 19,
+      "derivative_order": 3,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 18,
+      "trials": 4
+    },
+    {
+      "n": 20,
+      "derivative_order": 1,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 20,
+      "trials": 1
+    },
+    {
+      "n": 20,
+      "derivative_order": 2,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 20,
+      "trials": 1
+    },
+    {
+      "n": 20,
+      "derivative_order": 3,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 20,
+      "trials": 1
+    },
+    {
+      "n": 21,
+      "derivative_order": 1,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 20,
+      "trials": 4
+    },
+    {
+      "n": 21,
+      "derivative_order": 2,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 20,
+      "trials": 4
+    },
+    {
+      "n": 21,
+      "derivative_order": 3,
+      "prime": 65521,
+      "commutator_rank_lower_bound": 20,
+      "trials": 4
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+SUPERSEDED: rank_one_direct_bound.txt proves omega>=2 floor(N/2) directly,
+in every characteristic, and also treats the rectangular shared interface.
+This earlier weaker argument is retained as an intermediate research record.
+
+A DIMENSION-FREE COMMUTATOR BOUND FOR RANK-ONE SPANNING CURVES
+2 November 2026. Status: proved, characteristic zero.
+
+THEOREM.
+Let A be a space of N-by-N matrices over an algebraically closed field of
+characteristic zero. Suppose a polynomial curve P(t) spans A, has generic
+rank one, and psi(A)=N. Write
+
+    omega=max_{X,Y in A} rank[X,Y].
+
+Then
+
+    3 omega >= 2 floor(N/2).                                   (1)
+
+In particular N<=1+3 omega, which implies the target N<=2r+3 omega for
+r=1. No associative closure, Lie closure, bound on coefficient dimension,
+or bound on polynomial degree is assumed. The proof actually only needs
+that the column vectors and row vectors of P(t) each span the whole N-space;
+for a rank-one spanning curve these conditions already imply scalar-fullness.
+
+The result concerns the auxiliary square-space problem. It does not settle
+actual curves of unbounded rank or the unrestricted shared-interface problem.
+
+1. FACTORIZATION AND GENERIC INTERPOLATION POINTS
+
+Over the rational function field, factor P(t)=u(t)v(t)^T. Both u and v may
+be taken rational; multiplying numerator/denominator factors does not affect
+any argument below, and all evaluation points avoid their poles. In fact a
+rank-one polynomial matrix admits a polynomial outer-product factorization
+over the PID F[t], but that extra fact is not needed.
+
+Full nc rank implies that span_t u(t)=F^N and span_t v(t)=F^N: otherwise A
+has a common proper image or a nonzero common kernel. Consequently the
+N component functions of u, and separately of v, are linearly independent.
+Choose distinct generic points a_1,...,a_N. Then both matrices
+
+    U=[u(a_1) ... u(a_N)],      V=[v(a_1) ... v(a_N)]
+
+are invertible. This follows directly from linear independence of the
+component functions: N generic evaluation functionals form a basis of the
+dual of either N-dimensional function space. The two open conditions can
+be met simultaneously. In particular
+
+    M=sum_j P(a_j)=U V^T
+
+is an invertible element of A.
+
+Normalize and conjugate the entire coefficient space by the linear map
+
+    A -> V^T M^(-1) A V^(-T).
+
+Its transformed curve is
+
+    Q(t)=f(t)g(t)^T,
+    f(t)=U^(-1)u(t),   g(t)=V^(-1)v(t),
+    f(a_j)=g(a_j)=e_j,   Q(a_j)=E_jj.                           (2)
+
+Let omega_tilde be the largest commutator rank of this transformed space.
+
+2. THE COST OF NORMALIZATION IS AT MOST THREE
+
+For X,Y in the original A, an exact identity is
+
+    M [M^(-1)X,M^(-1)Y] M
+      =[X,Y]+X M^(-1)[Y,M]-Y M^(-1)[X,M].                    (3)
+
+Thus the rank of each normalized commutator is at most 3 omega. Similarity
+by V^T does not change rank, so
+
+    omega_tilde <= 3 omega.                                  (4)
+
+This step is important: arbitrary independent source/target changes do not
+preserve commutator ranks. Formula (3) pays the required explicit loss.
+
+3. THE HERMITE INTERPOLATION FACT USED BELOW
+
+Let F be any N-dimensional space of rational functions in characteristic
+zero, and let l>=ceil(N/2). At l generic distinct regular points b_j, the
+linear map
+
+    h -> (h(b_j),h'(b_j))_{j=1}^l
+
+is injective.
+
+Here is the determinant argument in detail. Choose a basis h_1,...,h_N.
+The characteristic-zero Wronskian criterion gives a regular t_0 at which
+W=det(h_i^(q)(t_0))_{0<=q<N,1<=i<=N} is nonzero. Choose multiplicities
+q_j in {0,1,2} summing to N, and distinct scalars c_j, and put
+b_j=t_0+epsilon*c_j. Select value and derivative rows according to q_j;
+if q_j=1 select the value row. Multiply each selected derivative row by
+epsilon. Taylor expansion gives
+
+    h_i(t_0+epsilon*c_j)=sum_{q>=0} h_i^(q)(t_0)*epsilon^q*c_j^q/q!,
+    epsilon*h_i'(t_0+epsilon*c_j)
+      =sum_{q>=0} h_i^(q)(t_0)*epsilon^q*q*c_j^(q-1)/q!.
+
+The lowest possible nonzero determinant coefficient uses q=0,...,N-1.
+It equals W/(product_{q=0}^{N-1}q!) times the confluent Vandermonde
+for monomials 1,z,...,z^(N-1) with multiplicities q_j. Its determinant is
+product_{i<j}(c_j-c_i)^(q_i*q_j), up to a nonzero sign, and is nonzero.
+The epsilon exponent after undoing the derivative-row scalings is
+N(N-1)/2 minus the number of selected derivative rows. Thus this selected
+Hermite minor is a nonzero rational function of the evaluation points.
+The full value/derivative map is therefore injective generically.
+
+Equivalently, generic prescribed zeros with multiplicities at most two impose
+independent conditions until the dimension N is exhausted. This statement is
+not valid in arbitrary positive characteristic (for example p-th powers
+have zero first derivative), so characteristic zero is retained throughout.
+
+4. A LARGE COMMUTATOR FROM TANGENT DIRECTIONS
+
+Put k=floor(N/2). Partition {1,...,N} into S and J with |S|=k, |J|=N-k.
+The a_j can simultaneously be chosen so that the Hermite interpolation map
+on J is injective for each of the two N-dimensional function spaces from u
+and v. There are only finitely many nonempty open conditions to satisfy.
+Changing the function-space basis to f or g does not affect injectivity.
+
+Consider the k-by-(N-k) matrices
+
+    F_SJ=(f_i'(a_j))_{i in S,j in J},
+    G_SJ=(g_i'(a_j))_{i in S,j in J}.
+
+Both have row rank k. To prove this for F, a linear combination
+h(t)=sum_{i in S} c_i f_i(t) automatically vanishes at every a_j, j in J,
+by (2). If the same combination of derivative rows is zero, h also has
+h'(a_j)=0 at all these points. Hermite injectivity forces h=0, and linear
+independence of the f_i forces every c_i=0. The argument for G is identical.
+
+The normalized coefficient space contains
+
+    D=sum_{i in S} Q(a_i)=diag(I_S,0_J),
+    C=sum_{j in J} Q'(a_j).
+
+Derivatives belong to the same coefficient space because differentiating
+P(t)=sum_i f_i(t) A_i only changes the scalar coefficient functions.
+The off-diagonal blocks of C are exactly
+
+    C_SJ=F_SJ,       C_JS=G_SJ^T.
+
+Indeed Q'(a_j)=f'(a_j)e_j^T+e_j g'(a_j)^T. Therefore
+
+    [D,C]=[[0,F_SJ],[-G_SJ^T,0]],
+    rank[D,C]=rank F_SJ+rank G_SJ=2k.                           (5)
+
+Combining (4) and (5) proves (1).
+
+5. SCOPE AND WHAT THIS EXCLUDES
+
+A putative full-nc counterexample to a fixed-C square inequality cannot
+have rank-one actual curve and omega=o(N). This includes arbitrary constant
+left/right identifications of full rank-one Hankel-type curve spaces; the
+commutator bound is not relying on their customary symmetric presentation.
+
+The proof's two substantive ingredients are rank-one sampling (N points give
+N orthogonal rank-one projections after an explicitly controlled change) and
+scalar Hermite interpolation. For curve rank r>1, full nc need not imply
+scalar fullness, and sampled rank-r matrices need not produce a complete
+system of block projections. The scalar interpolation argument also becomes
+a vector-valued interpolation problem that can have persistent deficiencies.
+No extension to arbitrary r is claimed.
+
+Positive-characteristic bounded-degree version. Suppose P(t) has degree D
+and the characteristic is a prime p>D. The same theorem holds. To see this,
+use a polynomial factorization P=u v^T with each component degree at most D:
+take a nonzero column, divide its entries by their gcd to obtain primitive u,
+and use primitivity to see every other column is a polynomial multiple of u.
+Row-reducing either N-dimensional component-function space gives a basis
+with distinct leading degrees in {0,...,D}. The leading coefficient of its
+Wronskian is a nonzero Vandermonde in these distinct degrees modulo p.
+Therefore the Wronskian is nonzero. Also N<=D+1<=p, so all factorials through
+(N-1)! in the displayed Hermite proof are invertible. Every other step is
+pure linear algebra. Without a degree bound relative to p, first derivatives
+can vanish identically and this proof does not apply. This extension concerns
+generic ranks over the algebraic closure, not exhaustive evaluation at F_p
+rational points.
+
+No external paper is used for a new rank formula here. The Wronskian criterion
+and confluent Vandermonde argument are supplied in Section 3 to make the
+specific interpolation input explicit. No priority claim is made.

@@ -1,0 +1,145 @@
+{
+  "verified_parameters": 201,
+  "samples": [
+    {
+      "parameter": 0,
+      "psi": 10,
+      "rho": 6,
+      "tau": 100,
+      "epsilon": "2/5",
+      "surplus": "4",
+      "quadratic_coefficient": 25.0,
+      "image_dimensions": [
+        75,
+        24,
+        1
+      ]
+    },
+    {
+      "parameter": 1,
+      "psi": 315,
+      "rho": 234,
+      "tau": 2275,
+      "epsilon": "9/35",
+      "surplus": "11/9",
+      "quadratic_coefficient": 18.484224965706446,
+      "image_dimensions": [
+        1176,
+        1024,
+        75
+      ]
+    },
+    {
+      "parameter": 2,
+      "psi": 3360,
+      "rho": 2720,
+      "tau": 22176,
+      "epsilon": "4/21",
+      "surplus": "3/5",
+      "quadratic_coefficient": 16.5375,
+      "image_dimensions": [
+        9000,
+        12000,
+        1176
+      ]
+    },
+    {
+      "parameter": 3,
+      "psi": 20625,
+      "rho": 17500,
+      "tau": 131175,
+      "epsilon": "5/33",
+      "surplus": "9/25",
+      "quadratic_coefficient": 15.6816,
+      "image_dimensions": [
+        45375,
+        76800,
+        9000
+      ]
+    },
+    {
+      "parameter": 5,
+      "psi": 312130,
+      "rho": 278516,
+      "tau": 1926925,
+      "epsilon": "7/65",
+      "surplus": "17/98",
+      "quadratic_coefficient": 14.957309454394002,
+      "image_dimensions": [
+        548800,
+        1204224,
+        173901
+      ]
+    },
+    {
+      "parameter": 10,
+      "psi": 23680800,
+      "rho": 22198176,
+      "tau": 143428000,
+      "epsilon": "36/575",
+      "surplus": "73/1287",
+      "quadratic_coefficient": 14.470215569752607,
+      "image_dimensions": [
+        32955000,
+        93574624,
+        16898376
+      ]
+    },
+    {
+      "parameter": 20,
+      "psi": 3040789290,
+      "rho": 2937072446,
+      "tau": 18295308900,
+      "epsilon": "22/645",
+      "surplus": "324/19481",
+      "quadratic_coefficient": 14.295779188961824,
+      "image_dimensions": [
+        3643712325,
+        12119208024,
+        2532388551
+      ]
+    },
+    {
+      "parameter": 50,
+      "psi": 2968612060960,
+      "rho": 2925791581856,
+      "tau": 17820464989600,
+      "epsilon": "52/3605",
+      "surplus": "451/152269",
+      "quadratic_coefficient": 14.235374506658859,
+      "image_dimensions": [
+        3205411136200,
+        11866764141024,
+        2748289712376
+      ]
+    },
+    {
+      "parameter": 100,
+      "psi": 650843674114410,
+      "rho": 646057943866206,
+      "tau": 3905562645504100,
+      "epsilon": "306/41615",
+      "surplus": "20812/27058203",
+      "quadratic_coefficient": 14.225639916542477,
+      "image_dimensions": [
+        676842179207325,
+        2602936810552024,
+        625783655744751
+      ]
+    },
+    {
+      "parameter": 200,
+      "psi": 154001569178448810,
+      "rho": 153429777670792406,
+      "tau": 924039610716608100,
+      "epsilon": "202/54405",
+      "surplus": "27204/138743801",
+      "quadratic_coefficient": 14.223093609835665,
+      "image_dimensions": [
+        157079594719279575,
+        615979857674184024,
+        150980158323144501
+      ]
+    }
+  ]
+}

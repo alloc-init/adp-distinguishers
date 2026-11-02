@@ -1,0 +1,24 @@
+{
+  "lam": [
+    21,
+    21,
+    21,
+    10,
+    0,
+    0,
+    0
+  ],
+  "row": 4,
+  "m": 2276168895000,
+  "n": 2276168895000,
+  "rho": 2104631529000,
+  "tau_upper": 17390916464350,
+  "epsilon": "26/345",
+  "surplus_upper": "40171093/24488100",
+  "quadratic_upper": 288.8351557693558,
+  "epsilon_float": 0.07536231884057971,
+  "source_branch_states": 5148,
+  "target_branch_states": 5148,
+  "common_types": 21417,
+  "seconds": 0.13373203799983457
+}

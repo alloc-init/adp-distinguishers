@@ -18,9 +18,63 @@ Here `gamma` is the actual marked triangular response; it is not a generic
 unmarked response. A leading inequality alone does not pay the extra
 determinant coordinate in the finite construction.
 
-This session obtained new bounds relative to the supplied checkpoint, but
-**did not find a stronger adverse family or resolve the unrestricted
-shared-coefficient case**. No claim of priority over the literature is made.
+This session obtained new bounds relative to the supplied checkpoint. The
+continued investigation **improves the Young-family quadratic surplus
+coefficient from 16 to 128/9**, but has not increased the known necessary
+padding ratio approximately 1.24437 or resolved arbitrary shared coefficients.
+No claim of priority over the literature is made.
+
+## Continued investigation: strongest new conclusions
+
+The [second-pass index](second_pass/README.md) distinguishes final proofs,
+superseded intermediate bounds, exact certificates, and unsuccessful probes.
+
+1. **Coefficient dimension controls actual curve rank.** In characteristic
+   zero or characteristic greater than the original polynomial degree, a
+   spanning polynomial curve of rank `r` with `m` coefficient directions has
+   `psi <= r floor((m+1)/2)`. This is sharp. The proof preserves coefficient
+   dimension in an affine fixed-point replacement; the replacement has degree
+   at most `m-1`. [Proof and field scope](second_pass/curve_geometry/coefficient_dimension_bound.md).
+2. **All curves of degree at most four satisfy `gamma>=psi`, in every
+   characteristic.** Retaining the gate upper bound in the replacement proves
+   the same for every curve with at most five coefficient directions, under
+   the preceding characteristic hypothesis. Together with the four-direction
+   Koszul theorem, this settles the entire leading joint inequality for
+   `m<=4` and every `c>=0`, with additive margin `min(4,2c)` when `c>0` and
+   `psi>0`. The five-direction padding bound remains open.
+   [Degree-four proof](second_pass/small_coefficients/degree_four_gate_theorem.md);
+   [general degree-sensitive gate bound](second_pass/small_coefficients/general_degree_gate_bound.md).
+3. **A GL_5 single-cell family improves the quadratic comparison.** For
+   `S_(2p+1,2p+1,p,0,0) -> S_(2p+1,2p+1,p+1,0,0)`, write
+   `epsilon=1-rho/psi`. Then `(tau/psi-6)/epsilon^2 -> 128/9`.
+   It lies below the whole GL_3 envelope for `p>=2`. Its actual gate remains
+   favorable; this is not a larger necessary padding ratio. Characteristic
+   zero; exceptional primes are not bounded uniformly.
+   [Exact formula and proof](second_pass/young_and_stacked/gl5_plateau_family.md).
+4. **Rank-one actual curves force large shared interfaces.** If both flank
+   curves have rank one and middle dimension `Delta`, then
+   `s>=2 floor(Delta/2)` and `kappa>=4 floor(Delta/2)`. If only one curve has
+   rank one, `s>=floor(Delta/2)` still holds. These statements allow shared
+   coefficients and hold in every characteristic. The square rank-one case
+   has sharp commutator bound `omega>=2 floor(N/2)`. A common triangular
+   filtration with rank-one diagonal curves gives `N<=r+omega`, without an
+   algebra-closure assumption.
+   [Sharp direct argument](second_pass/shared_interface/rank_one_direct_bound.txt);
+   [one-sided argument](second_pass/shared_interface/one_sided_rank_one_interface.txt).
+5. **An exact infinite stacked Schur family is ruled out as an improvement.**
+   The square stack `(S_(3,2) C^(6s-1))^s -> S_(3,3) C^(6s-1)` has exact
+   gate and padding formulas. Its optimal uniform leading ratio is
+   `31250/39197`, approximately `0.797255`. The all-size conclusion is
+   certified by the actual maps on all 223 common representation types,
+   not by extrapolating a finite size scan.
+   [Proof and reproducible certificate](second_pass/young_and_stacked/area6_exact_family.md).
+
+An important obstruction to a simpler proof is now explicit: even with
+three coefficient directions, no positive universal constant can bound the
+Koszul surplus below by that constant times scalar corank. The central GL_3
+family has surplus linear in its parameter and corank quadratic. Thus the
+actual curve information cannot be discarded in a joint-budget argument.
+[Exact counterexamples to proposed kernel bounds](second_pass/small_coefficients/kernel_bound_obstructions.md).
 
 ## Results and where to read them
 
@@ -44,17 +98,17 @@ displayed result.
 If `rho(T)<psi(T)`, the stronger bound is **`tau>=6 psi(T)+2`**.
 Equality in the kernel estimate would produce two full-nc square pencils
 with an exactly zero antisymmetric interface; the commuting-family descent
-then forces full scalar rank. This also shows that no *fixed* tester in
-this coefficient-dimension class fails the leading joint budget for every
-padding ratio. The sufficient ratio can depend on the tester; a growing
-family with unbounded required ratios is not excluded.
+then forces full scalar rank. This initially excluded a fixed tester that fails for every padding ratio.
+The later coefficient-dimension and gate bounds above now exclude growing
+adverse families in this class as well, under the stated characteristic
+condition.
 
 More generally, if `dim(T)<=4` and `n>=dim(T)`, all `K_{p;n}` satisfy the
 corresponding bound `rho(K_{p;n} tensor T)>=binom(n-1,p) psi(T)`.
 This eliminates a coefficient-dimension class from the search for a
-`K_{2;5}` deficit. It does not bound the actual gate deficit or prove the
-whole joint inequality. Choosing four matrices from a larger tester does
-not preserve its nc rank automatically.
+`K_{2;5}` deficit. The actual gate is handled by the separate later theorem.
+Choosing four matrices from a larger tester does not preserve its nc rank
+automatically.
 
 ### 2. Improved independent-chain estimates
 
