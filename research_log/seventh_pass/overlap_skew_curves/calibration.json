@@ -1,0 +1,18 @@
+[
+  {
+    "p": 1,
+    "n": 2,
+    "factor_size": 5,
+    "size": 15,
+    "coefficient_dimension": 15,
+    "curve_degree": 14,
+    "mark_rank": 4,
+    "prime": 1009,
+    "seed": 20261205,
+    "scalar_lower_observed": 15,
+    "gate_at_zero_lower_observed": 18,
+    "padding_lower_observed": 150,
+    "observed_sufficient_ratio": 0,
+    "seconds": 0.015907142998912605
+  }
+]
