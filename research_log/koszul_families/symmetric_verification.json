@@ -1,0 +1,288 @@
+[
+  {
+    "s": 1,
+    "degree": 1,
+    "prime": 65521,
+    "shape": [
+      50,
+      10
+    ],
+    "rank": 10,
+    "cokernel": 40,
+    "predicted": 40,
+    "seconds": 5.7166000033248565e-05
+  },
+  {
+    "s": 1,
+    "degree": 1,
+    "prime": 65519,
+    "shape": [
+      50,
+      10
+    ],
+    "rank": 10,
+    "cokernel": 40,
+    "predicted": 40,
+    "seconds": 3.476800020507653e-05
+  },
+  {
+    "s": 1,
+    "degree": 2,
+    "prime": 65521,
+    "shape": [
+      150,
+      50
+    ],
+    "rank": 45,
+    "cokernel": 105,
+    "predicted": 105,
+    "seconds": 0.00019326699998600816
+  },
+  {
+    "s": 1,
+    "degree": 2,
+    "prime": 65519,
+    "shape": [
+      150,
+      50
+    ],
+    "rank": 45,
+    "cokernel": 105,
+    "predicted": 105,
+    "seconds": 0.00015638200011380832
+  },
+  {
+    "s": 1,
+    "degree": 3,
+    "prime": 65521,
+    "shape": [
+      350,
+      150
+    ],
+    "rank": 126,
+    "cokernel": 224,
+    "predicted": 224,
+    "seconds": 0.0005323509999470843
+  },
+  {
+    "s": 1,
+    "degree": 3,
+    "prime": 65519,
+    "shape": [
+      350,
+      150
+    ],
+    "rank": 126,
+    "cokernel": 224,
+    "predicted": 224,
+    "seconds": 0.00048178999986703275
+  },
+  {
+    "s": 2,
+    "degree": 1,
+    "prime": 65521,
+    "shape": [
+      100,
+      20
+    ],
+    "rank": 20,
+    "cokernel": 80,
+    "predicted": 80,
+    "seconds": 5.077700006950181e-05
+  },
+  {
+    "s": 2,
+    "degree": 1,
+    "prime": 65519,
+    "shape": [
+      100,
+      20
+    ],
+    "rank": 20,
+    "cokernel": 80,
+    "predicted": 80,
+    "seconds": 4.6340999915628345e-05
+  },
+  {
+    "s": 2,
+    "degree": 2,
+    "prime": 65521,
+    "shape": [
+      550,
+      200
+    ],
+    "rank": 185,
+    "cokernel": 365,
+    "predicted": 365,
+    "seconds": 0.0007078690000525967
+  },
+  {
+    "s": 2,
+    "degree": 2,
+    "prime": 65519,
+    "shape": [
+      550,
+      200
+    ],
+    "rank": 185,
+    "cokernel": 365,
+    "predicted": 365,
+    "seconds": 0.0006244010000955313
+  },
+  {
+    "s": 3,
+    "degree": 1,
+    "prime": 65521,
+    "shape": [
+      150,
+      30
+    ],
+    "rank": 30,
+    "cokernel": 120,
+    "predicted": 120,
+    "seconds": 6.822399996053718e-05
+  },
+  {
+    "s": 3,
+    "degree": 1,
+    "prime": 65519,
+    "shape": [
+      150,
+      30
+    ],
+    "rank": 30,
+    "cokernel": 120,
+    "predicted": 120,
+    "seconds": 5.926099993303069e-05
+  },
+  {
+    "s": 3,
+    "degree": 2,
+    "prime": 65521,
+    "shape": [
+      1200,
+      450
+    ],
+    "rank": 420,
+    "cokernel": 780,
+    "predicted": 780,
+    "seconds": 0.0025819759998739755
+  },
+  {
+    "s": 3,
+    "degree": 2,
+    "prime": 65519,
+    "shape": [
+      1200,
+      450
+    ],
+    "rank": 420,
+    "cokernel": 780,
+    "predicted": 780,
+    "seconds": 0.0011667509998005698
+  },
+  {
+    "s": 3,
+    "degree": 3,
+    "prime": 65521,
+    "shape": [
+      6800,
+      3600
+    ],
+    "rank": 3160,
+    "cokernel": 3640,
+    "predicted": 3640,
+    "seconds": 0.00645065000003342
+  },
+  {
+    "s": 3,
+    "degree": 3,
+    "prime": 65519,
+    "shape": [
+      6800,
+      3600
+    ],
+    "rank": 3160,
+    "cokernel": 3640,
+    "predicted": 3640,
+    "seconds": 0.007644824999943012
+  },
+  {
+    "s": 3,
+    "degree": 4,
+    "prime": 65521,
+    "shape": [
+      30600,
+      20400
+    ],
+    "rank": 16950,
+    "cokernel": 13650,
+    "predicted": 13650,
+    "seconds": 0.051988883000149144
+  },
+  {
+    "s": 3,
+    "degree": 4,
+    "prime": 65519,
+    "shape": [
+      30600,
+      20400
+    ],
+    "rank": 16950,
+    "cokernel": 13650,
+    "predicted": 13650,
+    "seconds": 0.05556623099982971
+  },
+  {
+    "s": 4,
+    "degree": 3,
+    "prime": 65521,
+    "shape": [
+      15400,
+      8400
+    ],
+    "rank": 7420,
+    "cokernel": 7980,
+    "predicted": 7980,
+    "seconds": 0.02189298600001166
+  },
+  {
+    "s": 4,
+    "degree": 3,
+    "prime": 65519,
+    "shape": [
+      15400,
+      8400
+    ],
+    "rank": 7420,
+    "cokernel": 7980,
+    "predicted": 7980,
+    "seconds": 0.03689512900018599
+  },
+  {
+    "s": 5,
+    "degree": 3,
+    "prime": 65521,
+    "shape": [
+      29250,
+      16250
+    ],
+    "rank": 14410,
+    "cokernel": 14840,
+    "predicted": 14840,
+    "seconds": 0.03605051199997433
+  },
+  {
+    "s": 5,
+    "degree": 3,
+    "prime": 65519,
+    "shape": [
+      29250,
+      16250
+    ],
+    "rank": 14410,
+    "cokernel": 14840,
+    "predicted": 14840,
+    "seconds": 0.03816973799985135
+  }
+]

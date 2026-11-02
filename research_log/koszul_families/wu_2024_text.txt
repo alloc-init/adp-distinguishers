@@ -1,0 +1,1132 @@
+                                                Border rank bounds for GL(V )-invariant tensors arising from
+                                                                matrices of constant rank
+                                                                                                 Derek Wu∗
+
+
+
+
+arXiv:2405.05895v1 [math.AG] 9 May 2024
+                                                                                                 Abstract
+                                                    We prove border rank bounds for a class of GL(V )-invariant tensors in V ∗ ⊗ U ⊗ W , where U and W
+                                                 are GL(V )-modules. These tensors correspond to spaces of matrices of constant rank. In particular we
+                                                 prove lower bounds for tensors in Cl ⊗ Cm ⊗ Cn that are not 1A -generic, where no nontrivial bounds were
+                                                 known, and also when l, m ≪ n, where previously only bounds for unbalanced matrix multiplication
+                                                 tensors were known. We give the first explicit use of Young flattenings for tensors beyond Koszul to
+                                                 obtain border rank lower bounds, and determine the border rank of three tensors.
+
+
+                                          1      Introduction
+                                          Let A, B, and C be complex vector spaces, of dimensions l, m, and n respectively. A tensor T ∈ A ⊗ B ⊗ C
+                                          has rank one if T = a ⊗ b ⊗ c for some a ∈ A, b ∈ B, and c ∈ C. The rank of T is the smallest integer r such
+                                          that T is the sum of r rank one tensors; we write R(T ) = r. The border rank R(T ) is the smallest integer r
+                                          such that T is the limit of a sum of r rank one tensors. We have R(T ) ≥ R(T ), and this inequality can be
+                                          strict.
+                                              Finding, or even bounding, the border rank of a tensor is an open problem, with applications in theoretical
+                                          computer science [10], algebraic statistics [3], and tensor decomposition [9]. Several lower bound techniques
+                                          have been developed in the last ten years, including Young ﬂattenings [14, 15], border substitution [2, 13],
+                                          and border apolarity [4, 7]. This paper advances these techniques, and applies them to an interesting class
+                                          of tensors.
+                                              A tensor is concise if the maps TA : A∗ → B ⊗ C, TB , and TC (deﬁned similarly) are all injective. To
+                                          avoid trivialities, all tensors we consider in this paper are concise. If a tensor T is concise, then R(T ) ≥
+                                          max{l, m, n}. If a concise tensor T satisﬁes R(T ) = max{l, m, n}, we say T is of minimal rank. Similarly
+                                          if T satisﬁes R(T ) = max{l, m, n}, then T is of minimal border rank. A tensor is 1A -generic if there exists
+                                          α ∈ A∗ such that TA (α) ∈ B ⊗ C is of full rank min{m, n}. Tensors following the construction in Section
+                                          2.2 are not 1A -generic.
+                                              The set of rank at most one tensors in A ⊗ B ⊗ C is the cone over the Segre variety. The set of tensors
+                                          of border rank at most r is the cone over the r-th secant variety of the Segre variety, so in particular it is
+                                          an algebraic variety deﬁned by polynomials. For a tensor T , one way of showing R(T ) > r is by ﬁnding a
+                                          polynomial that vanishes on the r-th secant variety, but is nonzero when evaluated at T .
+                                              In 1983, Strassen [17] found equations for lower bounds up to 32 m for tensors in Ck ⊗ Cm ⊗ Cm when
+                                          k ≥ 3. In 2013, Landsberg and Ottaviani [14, 15] used representation theory to ﬁnd equations given by what
+                                          they called Young flattenings. They showed Young ﬂattenings give nontrivial equations for Waring border
+                                          rank of symmetric tensors in [14, Lemma 4.2.1, Proposition 4.2.5]. In [15], they used Koszul flattenings, a
+                                          special case of Young ﬂattenings, to obtain lower bounds of 2m − log m for tensors in Ck ⊗ Cm ⊗ Cm , with
+                                          k ≤ m. In particular, they improved the border rank lower bound of the matrix multiplication tensor.
+                                              The tensors we study originate from [12, Section 4], where Landsberg and Manivel construct GL(V )-
+                                          invariant spaces of matrices of constant rank. Let V be a k-dimensional vector space over C, and µ a partition
+                                          with at most k nonzero parts. We may identify µ = (µ1 , . . . , µk ) with its Young diagram, a collection of left
+                                          and top aligned cells, with µj cells in the j-th row. Let ν be a partition obtained by adding a cell to µ such
+                                          that we still have a Young diagram after adding the cell. The partitions µ and ν give rise to GL(V )-modules
+                                              ∗ Wu partially supported by NSF grant AF-2203618
+
+
+
+
+                                                                                                    1
+Sµ V ∗ and Sν V , of dimension m and n respectively. We obtain a tensor T ∈ V ∗ ⊗Sµ V ∗ ⊗Sν V ∼
+                                                                                              = Ck ⊗Cm ⊗Cn
+that corresponds to the GL(V )-equivariant map
+                                          φ : V → Hom(Sµ V, Sν V ),
+a space of matrices of constant rank (see Section 2.2). If ν diﬀers from µ in the ﬁrst or k-th row, the space
+of matrices is full rank, and otherwise it is of bounded rank. For v ∈ V , denote the image of v under φ by
+φv . The map is φv (u) = P (u ⊗ v), where P : Sµ V ⊗ V → Sν V is the GL(V )-equivariant projection map.
+    Previously, the only known nontrivial bound for tensors T ∈ A ⊗ B ⊗ C, l ≪ m < n is that T is not
+minimal border rank if TC (C ∗ ) ⊆ A⊗B does not contain a rank one element [5, Exercise 15.14]. Additionally,
+previous results for border rank lower bounds for tensors in A⊗ B ⊗ C with l, m ≪ n were only for the matrix
+                                                   2                                2
+multiplication tensors Mh2nni ∈ C2n ⊗ C2n ⊗ Cn and Mh3nni ∈ C3n ⊗ C3n ⊗ Cn [7]. We give nontrivial
+border rank bounds for a class of tensors with larger imbalances in dimension than Mh2nni and Mh3nni .
+
+1.1    Results and conjectures
+First, we consider the case where ν is obtained from µ by adding to the ﬁrst or k-th row of µ; we state the
+result in full generality. Unlike other tensors considered in this paper, the these tensors do not correspond
+to spaces of matrices of bounded rank.
+    For a reductive group G and G-modules A and B with highest weight λ and µ respectively, the Cartan
+product C is the G-module with highest weight λ + µ. The module C occurs with multiplicity one in A ⊗ B.
+Proposition 1. Let A and B be irreducible modules of a reductive group G, and C the Cartan product of
+A and B. Then, the unique G-invariant tensor T ∈ A∗ ⊗ B ∗ ⊗ C is of minimal rank dim C.
+    We give one example of an explicit rank decomposition.
+    For the remaining results, we consider the case where ν is obtained from µ by adding a cell to neither
+the ﬁrst nor k-th row. Because of GL(V )-invariance, Young ﬂattenings of these tensors are of particular
+interest: all our ﬂattening maps are GL(V )-module maps. Our eﬀective use of Young ﬂattenings beyond
+Koszul ﬂattenings is the ﬁrst such for border rank of tensors, and are speciﬁcally adapted to the tensors we
+consider. In some cases where the ambient space is Cl ⊗ Cm ⊗ Cn , m 6= n, general Young ﬂattenings can
+give better bounds than those given by Koszul ﬂattenings.
+    With our tensor as the map T : Sν V ∗ → V ∗ ⊗ Sµ V ∗ , the p-th Koszul flattening is the composition of
+GL(V )-equivariant maps
+                      T ∧p : Λp V ∗ ⊗ Sν V ∗ → Λp V ∗ ⊗ V ∗ ⊗ Sµ V ∗ → Λp+1 V ∗ ⊗ Sµ V ∗ .                (∗)
+This map gives a border rank lower bound of
+                                                      &             '
+                                                          rk(T ∧p )
+                                            R(T ) ≥         k−1
+                                                                 ,
+                                                              p
+           ∧p
+where rk(T ) is the rank of the linear map (∗). We state the following theorem, which says that all modules
+that can appear in the image, subject to Schur’s lemma, do appear:
+Theorem 1 ([16, Lemma 2.1, Remark 2.4]). Let µ and ν be two partitions, such that ν is obtained by adding
+a cell in row j to µ. Then, the image of the p-th Koszul flattening map
+                                  T ∧p : Λp V ∗ ⊗ Sν V ∗ → Λp+1 V ∗ ⊗ Sµ V ∗
+contains all submodules appearing in both the domain and codomain. These are given by the partitions π
+with πj = µj + 1 = νj for Sπ V ∈ Λp V ⊗ Sν V .
+   The Koszul ﬂattening maps are exactly the diﬀerential maps appearing in Pieri resolutions over exterior
+algebras, which can be found in [16].
+   Introduce the Young flattening of T ∈ V ∗ ⊗ Sµ V ∗ ⊗ Sν V with partitions α and α̃, where α̃ obtained by
+adding a cell to α. It is the composition of GL(V )-equivariant maps
+                       Tα,α̃ : Sα V ∗ ⊗ Sν V ∗ → Sα V ∗ ⊗ V ∗ ⊗ Sµ V ∗ → Sα̃ V ∗ ⊗ Sµ V ∗
+
+
+                                                          2
+(see Sections 2.3, 3.2 for an explicit description). We note the p-th Koszul ﬂattening is the special case
+α = (1p ) and α̃ = (1p+1 ). The map Tα,α̃ gives a border rank lower bound of
+                                                             
+                                                   rk(Tα,α̃ )
+                                                      r
+where r is the rank of a generic matrix in the space
+
+                                            V ∗ ⊂ Hom(Sα V ∗ , Sα̃ V ∗ ).
+
+We make the following observation: if we choose α = µ and α̃ = ν, then the resulting ﬂattening map, which
+we denote Φ, has isomorphic domain and codomain. Thus, by GL(V )-invariance, Φ may be an isomorphism,
+and we conjecture this holds:
+Conjecture 1. Let V be a k-dimensional vector space, and µ and ν two partitions such that ν is obtained
+by adding a cell to µ not in the first or k-th row. Then the map
+
+                          Φ : Sµ V ∗ ⊗ Sν V ∗ → Sµ V ∗ ⊗ V ∗ ⊗ Sµ V ∗ → Sν V ∗ ⊗ Sµ V ∗
+
+given by inclusion into the intermediate space, followed by a projection to the final space, is of full rank.
+    In particular, proving this conjecture would show that no tensor obtained via the construction in Section
+2.2 is of minimal border rank. Since the nonzero matrices V ⊂ Hom(Sµ V, Sν V ) are of bounded constant
+rank r, we have
+
+                                                 r < min{m, n}.
+
+If the Young ﬂattening is full rank, then
+                                                   l mn m
+                                         R(T ) ≥              > max{m, n}.
+                                                      r
+Because of the bounded rank condition, we require that ν cannot be obtained from µ by adding to the ﬁrst
+or k-th row. If ν is obtained from µ by adding to the ﬁrst or k-th row, we use Proposition 1.
+    We have partial results for this conjecture:
+Proposition 2. If an isotypic component with highest weight π appears with the same multiplicity M in
+Sµ V ∗ ⊗ Sν V ∗ and Sµ V ∗ ⊗ V ∗ ⊗ Sµ V ∗ , then the isotypic component of π appears in the image of the flattening
+map T ′ : Sµ V ∗ ⊗ Sν V ∗ → Sν V ∗ ⊗ Sµ V ∗ with multiplicity M .
+   For small partitions we verify the conjecture computationally.
+Proposition 3. If ν fits inside a 4 × 4 square or 5 × 2 rectangle, then the Young flattening map
+
+                                      T ′ : Sµ V ∗ ⊗ Sν V ∗ → Sν V ∗ ⊗ Sµ V ∗
+
+is of full rank.
+    Thus any GL(V )-invariant tensor T ∈ V ∗ ⊗ Sµ V ∗ ⊗ Sν V with ν ﬁtting inside a 4 × 4 square or 5 × 2
+rectangle is not of minimal border rank for k > ℓ(ν). Once T ′ is full rank for dim V = k, k large enough
+such that all GL(V )-modules in Sν V ⊗ Sµ V are nonzero, then T ′ is full rank for all dim V ≥ k.
+    For most spaces in this paper there are tensors of far larger border rank than the lower bounds we obtain.
+This is typical of the state of the art, and it is diﬃcult to determine when these bounds are sharp. However,
+for the GL3 -invariant tensor T ∈ (C3 )∗ ⊗ S(2,1) (C3 )∗ ⊗ S(2,2) C3 , the dimension of its ambient space is small
+enough for the Young ﬂattening to determine is border rank.
+Theorem 2. The GL3 -invariant tensor T ∈ (C3 )∗ ⊗ S(2,1) (C3 )∗ ⊗ S(2,2) C3 ∼
+                                                                            = C3 ⊗ C8 ⊗ C6 has maximal
+border rank 10.
+   The ﬁrst Koszul ﬂattening only gives a border rank lower bound of nine.
+   We give explicit bounds for dim V = 3, and µ, ν 2-row partitions in a 5 × 2 rectangle.
+
+                                                          3
+Theorem 3. Let dim V = 3, µ = (a + b + 1, a), and ν = (a + b + 1, a + 1) for a, b ≥ 0. Border rank lower
+bounds for the tensors Ta,b ∈ V ∗ ⊗ Sµ V ∗ ⊗ Sν V ∼
+                                                  = C3 ⊗ Cm ⊗ Cn are given in the following table:
+                                  R(Ta,b ) ≥    b=0          1   2     3    4
+                                   a=0            5         10   17   26    37
+                                     1           10         19   31   46
+                                                                                 .
+                                     2           17         31   49
+                                     3           26         46
+                                     4           37
+   For comparison, we provide a table for m = dim Sµ V and n = dim Sν V :
+
+                         (m, n)    b=0          1          2             3              4
+                         a=0       (3, 3)     (6, 8)    (10, 15)      (15, 24)       (21, 35)
+                           1       (8, 6)    (15, 15)   (24, 27)      (35, 42)
+                                                                                                ,
+                           2      (15, 10)   (27, 24)   (42, 42)
+                           3      (24, 15)   (42, 35)
+                           4      (35, 21)
+
+   and a table for the border rank lower bound given by a Koszul ﬂattening:
+
+                                  R(Ta,b ) ≥    b=0          1    2   3      4
+                                   a=0            5         9    15   23    32
+                                     1            9         18   29   42
+                                                                                 .
+                                     2           15         29   46
+                                     3           23         42
+                                     4           32
+                                                        k
+    Next, let Tk ∈ V ∗ ⊗ V ∗ ⊗ Λ2 V ∼ = Ck ⊗ Ck ⊗ C(2) denote the tensor corresponding to the space of
+skew-symmetric matrices. The ﬁrst Koszul ﬂattening gives the best border rank lower bounds, no matter
+the dimension of V . Because of the imbalance of dimension, we do not obtain better bounds by restricting
+to a subspace; see Section 5.1. We also use explicit border rank decompositions to obtain upper bounds.
+                                                    k
+                                     = Ck ⊗ Ck ⊗ C(2) be the unique GL(V )-invariant tensor. For k ≥ 4,
+Theorem 4. Let Tk ∈ V ∗ ⊗ V ∗ ⊗ Λ2 V ∼
+                    2                                            
+                     k         k      k               k              k+1
+                          =       +      ≤ R(Tk ) ≤      +k−2=              − 2.
+                      2        2      2               2               2
+
+   It was previously known that R(T3 ) = 5 (see [6, Proposition 3.2]), and these bounds give R(T4 ) = 8 and
+R(T5 ) = 13.
+   Finally, we apply techniques of border apolarity [4] following [7], and use their algorithm to obtain the
+same border rank lower bounds as the ones given in Proposition 5 and Theorem 1. We also compute the
+E111 space for the unique GL4 -invariant tensor T4 ∈ (C4 )∗ ⊗ (C4 )∗ ⊗ Λ2 C4 .
+
+1.2    Acknowledgements
+I would like to thank my advisor J.M. Landsberg for reading numerous drafts and providing many helpful
+comments. I thank Giorgio Ottaviani for helpful comments and discussion towards a proof of Theorem 1,
+and Keller VandeBogert who pointed out the reference [16] for a proof of Theorem 1. I also thank Laurent
+Manivel for useful discussions and comments, and Austin Conner for providing an explicit border rank
+decomposition for the tensor T4 in §5.2.
+
+
+
+
+                                                        4
+2     Preliminaries
+2.1    Representations of GL(V )
+Throughout, let V be a complex vector space of dimension k, and let V ∗ denote the dual space. The general
+linear group GL(V ) is the group of invertible linear maps V → V . Irreducible polynomial representations
+of GL(V ) are indexed by partitions λ with at most k parts, denoted Sλ V . Two key representations are
+those given by λ = (p), which is a row of size p and corresponds to the p-th symmetric power Symp (V ), and
+λ = (1p ), which is a column of size p and corresponds to the p-th exterior power Λp (V ).
+    For two representations Sλ V and Sµ V , Sλ V ⊗ Sµ V decomposes into a direct sum of irreducible GL(V )-
+modules according to the Littlewood-Richardson Rule (see [8, Chapters 5, 8]). We state two important special
+cases. The Pieri rule states that
+                                                           M
+                                         Sλ V ⊗ Symp V =       Sν V ,
+                                                                    ν
+
+where the sum is over all partitions ν obtained by adding p cells to λ, at most one per column. The skew
+Pieri rule, states that
+                                                         M
+                                          Sλ V ⊗ Λ p V =   Sν V ,
+                                                                ν
+
+where the direct sum is over all partitions ν obtained by adding p cells to λ, at most one per row.
+
+2.2    Image of the map φ : V → Hom(Sµ V, Sν V )
+Following [12, Section 4], let λ = (1), and ν be obtained from µ by adding one cell anywhere not in the ﬁrst
+or k-th row. The tensor T ∈ V ∗ ⊗ Sµ V ∗ ⊗ Sν V corresponds to the GL(V )-equivariant map
+
+                                          φ : V → Hom(Sµ V, Sν V ).
+
+Let φv denote the image of v ∈ V under φ, and L = hvi denote the line given by the span of v. Choose a
+decomposition V = L ⊕ H, where H is a complementary hyperplane to L. Then Sµ V and Sν V decompose
+as (GL(H) × GL(L))-modules:
+                                             M M
+                                      Sµ V =         Sπ H ⊗ L j
+                                                   j≥0    j
+                                                       µ−
+                                                        →π
+                                                   MM
+                                          Sν V =               Sπ H ⊗ L j ,
+                                                   j≥0    j
+                                                         ν−
+                                                          →π
+                       j
+where the notation µ −  → π (resp. ν) means remove j cells from µ (resp. ν), at most one per column.
+    Let y denote the cell added from µ to ν, and x the cell directly above y. We say a partition π appears
+in the domain (resp. codomain) of φv if Sπ H ⊗ Lj is the domain (resp. codomain) for some j ≥ 0. If π
+appears in both the domain and codomain, then the corresponding (GL(H) × GL(L))-module given by π
+appears in the image; these are the partitions π ⊂ ν such that x ∈ π and y ∈    / π. If π only appears in the
+domain, then x ∈  / π, and the corresponding module is in the kernel of φv . Similarly, if ν appears only in the
+codomain, then y ∈ π and the corresponding module is in the cokernel of φv . In particular, φv will always
+have nonempty kernel and cokernel, so no matrix φv is of full rank. We obtain a k-dimensional space of
+m × n matrices where every nonzero matrix has rank equal to the dimension of the image described above.
+    If µ diﬀers from ν in the ﬁrst row, then every partition π that appears in the domain also must appear
+in the codomain, so every nonzero φv is injective. If µ diﬀers from ν is the k-th row, then any partition π
+appearing in the codomain that contains the cell y must have k rows, since y is in the k-th row. However,
+H is k − 1 dimensional, so any GL(H)-module Sπ H is 0. Thus the cokernel of any nonzero φv is trivial, and
+φv is surjective.
+
+
+
+                                                          5
+                                                      x                                       x
+                                         µ=                               ν=
+                                                                                              y
+
+
+
+Example 1. Let µ = (2, 1) and ν = (2, 2), with cells y and x labeled.
+   Denoting the partitions corresponding to GL(V )- and GL(H)-modules with V and H superscripts re-
+spectively, for any v ∈ V , we have the decompositions
+
+                      S(2,1) V = (S(2,1) H) ⊕ (S(2) H ⊗ L) ⊕ (S(1,1) H ⊗ L) ⊕ (S(1) H ⊗ L2 )
+                            V                 H                   H            H                                  H
+                                =                 ⊕                   ⊕                               ⊕
+
+
+and
+
+                                S(2,2) V = (S(2,2) H) ⊕ (S(2,1) H ⊗ L) ⊕ (S(2) H ⊗ L2 )
+                                     V                    H               H                               H
+                                         =                    ⊕                       ⊕                       .
+
+
+Then,
+
+                                     ker(φv ) = (S(1,1) H ⊗ L) ⊕ (S(1) H ⊗ L2 )
+                                                              H                       H
+                                                  =                   ⊕                   ,
+
+
+                                     Im(φv ) = (S(2,1) H ⊗ L) ⊕ (S(2) H ⊗ L2 )
+                                                                  H                           H
+                                                  =                   ⊕                           ,
+
+
+and
+
+                                                  coker(φv ) = S(2,2) H
+                                                                              H
+                                                                  =               .
+
+
+   When dim V = 3, we obtain a three-dimensional space of rank ﬁve 6 × 8 matrices.
+    To explicitly construct a space of matrices, let {e1 , . . . , ek } be a basis for V . Identify the bases of Sµ V
+and Sν V with semistandard Young tableaux SSYT(µ), ﬁlled with integers in {1, . . . , k} corresponding to the
+basis elements of V . Given τ ∈ SSYT(µ) a basis element of Sµ V , its image under φei , ei ∈ V , is obtained
+by adding the cell y to τ , ﬁlling y with i, acting by the Young symmetrizer, and straightening each tableau
+in the linear combination (see [8, Chapters 7, 8]).
+Example 2 (φ : V → Hom(S(2,1) V, S(2,2) V )). Let V = C3 . Consider basis elements e3 ∈ V and τ =
+
+
+
+
+                                                                  6
+ 1    2
+           ∈ S(2,1) V . Then,
+ 3
+                                             
+                                      1   2            1   2             2   1       3   2        2   3
+                          φe3                =                  +                −           −
+                                      3                 3   3             3   3       1   3        1   3
+                                                        1   2             1   2       1   2
+                                                  =              +                +           −0
+                                                        3   3             3   3       3   3
+
+                                                  =3 1          2 .
+                                                     3          3
+   After normalization, this corresponds to putting x3 in the entry of the matrix indexed by the column of
+ 1   2                  1 2
+       and the row of          . This entry is underlined in the matrix below. Doing this for all ei ∈ V and
+ 3                      3 3
+τ ∈ SSYT(λ) and normalizing constants, we have the following three-dimensional linear space of rank ﬁve
+6 × 8 matrices:
+                                                                           
+                              x2 0 −x1          0     0      0     0     0
+                            x3 x2       0     −x1 −x1       0     0     0 
+                                                                           
+                             0 x3       0      0     0    −x  1   0     0 
+                                                                           .
+                            0      0   x3      0    −x2     0    −x1    0 
+                                                                           
+                            0      0    0     x3     0    −x2     0    −x1 
+                               0    0    0      0     0      0    x3 −x2
+
+2.3       Young flattenings
+Given a tensor T ∈ A ⊗ B ⊗ C, consider representations Sα A, Sβ B, and Sγ C. Write the identity map for
+Sα A as IdSα A ∈ Sα A∗ ⊗ Sα A, and similarly for IdSβ B ∈ Sβ B ∗ ⊗ Sβ B and IdSγ C ∈ Sγ C ∗ ⊗ Sγ C. Consider
+            T ⊗ IdSα A ⊗ IdSβ B ⊗ IdSγ C ∈ A ⊗ B ⊗ C ⊗ Sα A∗ ⊗ Sα A ⊗ Sβ B ∗ ⊗ Sβ B ⊗ Sγ C ∗ ⊗ Sγ C.
+Decompose Sα A ⊗ A according to the Pieri rule, and project down to an irreducible component Sα̃ A given
+by some partition α̃ obtained by adding a cell to α. Do the same procedure with Sβ B ⊗ B and obtain Sβ̃ B,
+and decompose Sγ C ∗ ⊗ C to obtain Sγ̂ C ∗ , where now γ̂ is obtained by removing a cell from γ. Doing this
+projection for all three factors gives a tensor
+                                     T ′ = Sα A∗ ⊗ Sβ B ∗ ⊗ Sγ̂ C ∗ ⊗ Sα̃ A ⊗ Sβ̃ B ⊗ Sγ C.
+Consider this tensor as the composition of linear maps
+                                T ′ : Sα A ⊗ Sβ B ⊗ Sγ C ∗ → Sα A ⊗ Sβ B ⊗ Sγ̂ C ∗ ⊗ C ∗
+
+                                                                → Sα A ⊗ Sβ B ⊗ Sγ̂ C ∗ ⊗ A ⊗ B
+
+                                                                → Sα̃ A ⊗ Sβ̃ B ⊗ Sγ̂ C ∗ ,
+called a Young flattening. The border rank lower bound obtained from the Young ﬂattening T ′ is
+                                                  rk(T ′ )
+                                                          
+
+                                                  r1 r2 r3
+where r1 , r2 , and r3 are the generic ranks of matrices in
+                                                       A ⊂ Hom(Sα A, Sα̃ A)
+                                                       B ⊂ Hom(Sβ B, Sβ̃ B)
+                                                      C ⊂ Hom(Sγ C ∗ , Sγ̂ C ∗ )
+respectively. The special case of α = (1p ), β = ∅, and γ = (1), known as Koszul flattenings, were used to
+show border rank lower bounds for various tensors. See [14],[15] for more discussion.
+
+                                                                      7
+3     Border rank lower bounds
+3.1    Cartan product inclusions
+Proposition 1. Let A and B be irreducible modules of a reductive group G, and C the Cartan product of
+A and B. Then, the unique G-invariant tensor T ∈ A∗ ⊗ B ∗ ⊗ C is of minimal rank dim C.
+   For G = GL(V ), this proposition gives a nontrivial upper bound for all but one case. For the GL2 -
+invariant tensor T ∈ (C2 )∗ ⊗ (C2 )∗ ⊗ S2 C2 , the maximum possible rank is three, the rank given by the
+proposition, and this is the only case where the conciseness lower bound matches the upper bound. In the
+next smallest example, the proposition says the GL2 -invariant tensor T ∈ (C2 )∗ ⊗ (S2 C2 )∗ ⊗ S3 C2 has rank
+four, but there are rank ﬁve tensors in the ambient space ([11, Proposition 10.3.4.3]).
+Proof. We ﬂatten T as the space of matrices φ : C ∗ → A∗ ⊗ B ∗ .
+   Let a denote a highest weight vector of A∗ , and similarly b and c for B ∗ and C ∗ , scaled so that φ(c) = a⊗b.
+The G-orbit of c is a homogeneous variety X ⊂ PC ∗ , and any nonzero matrix in φ(X̂) is of rank one.
+   Letting dim C = n, we just need to ﬁnd n points c1 , . . . , cn ∈ X̂ such that their span is the entire ambient
+space C ∗ , which is always possible. Then, one rank decomposition is
+                                                      n
+                                                      X
+                                                T =         φ(ci ) ⊗ xi
+                                                      i=1
+
+where xi ∈ C is dual to ci ∈ C ∗ .
+    The set of such rank n decompositions of T has dimension at least n dim X.
+Example 3. We give an explicit decomposition for the GL2 -invariant tensor T ∈ (S 2 C2 )∗ ⊗ (S 2 C2 )∗ ⊗ S 4 C2 ,
+expressed in bases as the space of matrices
+                                                                   
+                                x0 x1 x2                             
+               φ((S 4 C2 )∗ ) = x1 x2 x3  x0 , x1 , x2 , x3 , x4 ∈ C ⊆ (S 2 C2 )∗ ⊗ (S 2 C2 )∗ .
+                                 x2 x3 x4
+                                                                     
+
+The orbit X of the highest weight line is the degree four rational normal curve, which gives the following set
+of rank one matrices in φ((S 4 C2 )∗ ):
+                                      4                                      
+                                               s 3 t s 2 t2
+                                                            
+                                      s                                       
+                          φ(X̂) =  s3 t s2 t2 st3  (s, t) ∈ C2 \ {(0, 0)} .
+                                      2 2
+                                        s t    st3    t4
+                                                                               
+
+Since S 4 C2 is ﬁve-dimensional, we need to pick ﬁve pairwise distinct points of P1 , and consider their images
+under the degree four Veronese embedding. Letting ζ be a third root of unity, one choice is [1 : 0], [1 : 1],
+[1 : ζ], [1 : ζ 2 ], and [0 : 1]. The matrices those ﬁve points correspond to become our ai ⊗ bi in the rank
+decomposition. Then, expressed in the original basis, we obtain the following rank ﬁve decomposition:
+
+                       T = a1 ⊗ b1 ⊗ (c1 − c4 )
+
+                           1
+                          + (a1 + a2 + a3 ) ⊗ (b1 + b2 + b3 ) ⊗ (c2 + c3 + c4 )
+                           3
+                           1
+                          + (a1 + ζa2 + ζ 2 a3 ) ⊗ (b1 + ζb2 + ζ 2 b3 ) ⊗ (ζ 2 c2 + ζc3 + c4 )
+                           3
+                           1
+                          + (a1 + ζ 2 a2 + ζa3 ) ⊗ (b1 + ζ 2 b2 + ζb3 ) ⊗ (ζc2 + ζ 2 c3 + c4 )
+                           3
+                          + a3 ⊗ b3 ⊗ (c5 − c2 ).
+
+
+
+                                                            8
+3.2     Young flattenings
+For T ∈ V ∗ ⊗ Sµ V ∗ ⊗ Sν V , using the notation from §2.3, we consider the Young ﬂattenings with β = ∅ and
+γ = (1). For partitions α and α̃, where α̃ is obtained from α by adding a cell, we have the associated Young
+ﬂattening:
+
+                        Tα,α̃ : Sα V ∗ ⊗ Sν V ∗ → Sα V ∗ ⊗ V ∗ ⊗ Sµ V ∗ → Sα̃ V ∗ ⊗ Sµ V ∗
+
+where ν “gives”one of its cells to α, to obtain µ and α̃. If a ⊗ b ⊗ c ∈ V ∗ ⊗ Sµ V ∗ ⊗ Sν V has rank one, then
+the Young ﬂattening is
+
+                                          u ⊗ v 7→ v(c)P (u ⊗ a) ⊗ b,
+
+where u ∈ Sα V ∗ , v ∈ Sν V ∗ , and P : Sα V ∗ ⊗ V ∗ → Sα̃ V ∗ is the GL(V )-equivariant projection map. Since
+v(c) is a complex number, and the image will lie in Sα̃ V ∗ ⊗ hbi, the dimension of the image of the ﬂattening
+is equal to the dimension of the image of P (u ⊗ a). The vector a is a ﬁxed element of V ∗ from the tensor,
+so we are computing the dimension of the image of the map u 7→ P (u ⊗ a) for u ∈ Sα V ∗ . This map is
+φa ∈ φ(V ∗ ) ⊂ Hom(Sα V ∗ , Sα̃ V ∗ ), the map given by a in the space of matrices corresponding to the vector
+space V ∗ and partitions α and α̃, also given by our construction from Section 2.2. This gives a border rank
+lower bound of
+                                                                   
+                                                         rk(Tα,α̃ )
+                                               R(T ) ≥                .
+                                                          rk(φa )
+
+3.2.1   Koszul flattenings
+Consider the case when α = (1p ) and α̃ = (1p+1 ), the p-th Koszul ﬂattening. The ﬂattening map is
+
+                                   T ∧p : Λp V ∗ ⊗ Sν V ∗ → Λp+1 V ∗ ⊗ Sµ V ∗ .
+
+    The domain of T ∧p contains modules given by adding p cells to ν according to the skew Pieri rule, and
+the codomain contains modules given by adding p + 1 cells to µ also according to the skew Pieri rule. Let y
+be in row j, and let µj (resp. νj ) be the number of cells of the j-th row of µ (resp. ν).
+    By Schur’s Lemma, we have the following containments:
+  (i) Possible modules in the image are given by the partitions where the j-th part is size µj + 1 = νj .
+ (ii) The kernel contains at least the modules given by partitions where the j-th part is µj + 2 = νj + 1.
+(iii) Finally, the cokernel contains at least the modules given by partitions where the j-th part is µj .
+   The following theorem states that the three containments described are all equalities.
+Theorem 1 ([16, Lemma 2.1, Remark 2.4]). Let µ and ν be two partitions, such that ν is obtained by adding
+a cell in row j to µ. Then, the image of the p-th Koszul flattening map
+
+                                   T ∧p : Λp V ∗ ⊗ Sν V ∗ → Λp+1 V ∗ ⊗ Sµ V ∗
+
+contains all submodules appearing in both the domain and codomain. These are given by the partitions π
+with πj = µj + 1 = νj for Sπ V ∈ Λp V ⊗ Sν V .
+Remark. These maps appear as diﬀerential maps of Pieri resolutions over exterior algebras. These resolutions
+ﬁt into a broader picture of Boij-Söderberg theory, looking at the semigroup structure of Betti tables of
+modules over polynomial rings under entrywise addition.
+
+
+
+
+                                                        9
+3.2.2    Young flattenings beyond Koszul
+We observe that if we choose α = µ and α̃ = ν, the Young ﬂattening
+
+                          T ′ : Sµ V ∗ ⊗ Sν V ∗ → Sµ V ∗ ⊗ V ∗ ⊗ Sµ V ∗ → Sν V ∗ ⊗ Sµ V ∗
+
+has isomorphic domain and codomain, so the map T ′ can possibly be an isomorphism. By construction, we
+have rk(φv ) < min{m, n} for φv ∈ φ(V ) ⊂ Hom(Sµ V, Sν V ), so if the map were of full rank, we have
+                                                     
+                                               mn
+                                    R(T ) ≥             > max{m, n}.
+                                              rk(φv )
+Then this particular Young ﬂattening, speciﬁcally adapted to the tensor, would show that no tensor of this
+form is of minimal border rank.
+   These Young ﬂattening maps apply to any tensor T that lies in an ambient space Cl ⊗ Cm ⊗ Cn , and
+they give new equations for border rank lower bounds. In certain cases where m 6= n they give better border
+rank lower bounds beyond those given by Koszul ﬂattenings, see Example 4.
+Conjecture 1. Let V be a k-dimensional vector space, and µ and ν two partitions such that ν is obtained
+by adding a cell to µ not in the first or k-th row. Then the map
+
+                          Φ : Sµ V ∗ ⊗ Sν V ∗ → Sµ V ∗ ⊗ V ∗ ⊗ Sµ V ∗ → Sν V ∗ ⊗ Sµ V ∗
+
+given by inclusion into the intermediate space, followed by a projection to the final space, is of full rank.
+   We state partial results towards the conjecture:
+Proposition 2. If an isotypic component with highest weight π appears with the same multiplicity M in
+Sµ V ∗ ⊗ Sν V ∗ and Sµ V ∗ ⊗ V ∗ ⊗ Sµ V ∗ , then the isotypic component of π appears in the image of the flattening
+map T ′ : Sµ V ∗ ⊗ Sν V ∗ → Sν V ∗ ⊗ Sµ V ∗ with multiplicity M .
+Proof. The ﬁrst inclusion map into the intermediate space is injective, so the full isotypic component maps
+to the full isotypic component. The second map is surjective, so the full isotypic component maps to the full
+isotypic component.
+   For an isotypic component given by π in the domain, the isotypic component may appear with higher
+multiplicity in Sµ V ∗ ⊗ V ∗ ⊗ Sµ V ∗ . We must show when the isotypic component does appear with higher
+multiplicity, that the submodules given by the inclusion of Sµ V ∗ ⊗ Sν V ∗ map nontrivially to Sν V ∗ ⊗ Sµ V ∗ .
+   We verify Conjecture 2 computationally in small cases:
+Proposition 3. If ν fits inside a 4 × 4 square or 5 × 2 rectangle, then the Young flattening map
+
+                                      T ′ : Sµ V ∗ ⊗ Sν V ∗ → Sν V ∗ ⊗ Sµ V ∗
+
+is of full rank.
+Example 4. Let dim V = 3, µ = (2, 1), and ν = (2, 2), so T ∈ V ∗ ⊗ S(2,1) V ∗ ⊗ S(2,2) V ∼
+                                                                                         = C3 ⊗ C8 ⊗ C6 .
+This is the space of matrices of constant rank ﬁve in Example 2.
+   The transpose of the ﬁrst Koszul ﬂattening is
+
+                                     (T ∧1 )t : Λ2 V ⊗ S(2,1) V → V ⊗ S(2,2) V
+                                     (T ∧1 )t :       ⊗        →     ⊗
+
+where we use the Young diagrams to represent the irreducible modules. By the skew Pieri rule, the domain
+decomposes as
+
+                                     ⊗            ∼
+                                                  =            ⊕         ⊕       ,
+
+
+
+
+                                                          10
+and the codomain decomposes as
+
+                                           ⊗         ∼
+                                                     =              ⊕        .
+
+
+By Theorem 1, we have the following:
+
+                                          Im (T ∧1 )t =             ⊕
+
+
+where the second row of the partitions contain µ2 + 1 = ν2 = 2 cells,
+
+                                               ker (T ∧1 )t =
+
+
+where the second row of the partition contains µ2 = 1 cell, and a trivial cokernel.
+   In particular, the map is surjective with rk(T ∧1 ) = 18, and
+                                                        
+                                                        18
+                                             R(T ) ≥         = 9.
+                                                         2
+
+   The Young ﬂattening T ′ is
+
+                                    T′:         ⊗          →            ⊗        .
+
+We compute this to be of full rank 6 · 8 = 48, so we obtain a border rank lower bound of
+                                                      
+                                                      48
+                                            R(T ) ≥        = 10.
+                                                       5
+
+The ﬁrst Koszul ﬂattening for any tensor in C3 ⊗ C6 ⊗ C8 can only give a border rank lower bound of at
+most nine, but the more general Young ﬂattening gives new equations that can test for border rank ten.
+    In this example, Proposition 2 does not apply. Drawn as diagrams, the domain and intermediate space
+of the Young ﬂattening T ′ decompose as follows:
+
+                            ⊗        ∼
+                                     =                ⊕                 ⊕                ⊕
+
+
+
+
+                        ⊗       ⊗          ∼
+                                           =                    ⊕                    ⊕                ⊕2
+
+
+
+
+                                                           ⊕4               ⊕3               ⊕3
+                                           ⊕                    ⊕                ⊕                .
+
+
+Every module of the domain S(2,1) V ∗ ⊗ S(2,2) V ∗ appears with higher multiplicity in the intermediate space
+S(2,1) V ∗ ⊗ V ∗ ⊗ S(2,1) V ∗ .
+Theorem 2. The GL3 -invariant tensor T ∈ (C3 )∗ ⊗ S(2,1) (C3 )∗ ⊗ S(2,2) C3 ∼
+                                                                            = C3 ⊗ C8 ⊗ C6 has maximal
+border rank 10.
+Proof. The lower bound from the ﬂattening in Example 4 is ten, and border rank ten ﬁlls the ambient space
+([1, Section 6]), so R(T ) = 10.
+
+
+                                                          11
+4      The case dim V = 3
+When dim V = 3, if we wish to obtain a space of matrices of bounded rank from a given µ with at most
+three rows, we can only add to the second row of µ. Cutting oﬀ any columns of size three, without loss of
+generality we may start with µ a two-row partition such that the ﬁrst row has strictly more cells than the
+second row. Let a be the number of columns of size two, and let b be one less than the number of columns of
+size one (b is the number of columns of size one in ν). This gives µ = (a + b + 1, a) and ν = (a + b + 1, a + 1),
+and
+                                                      (a + b + 3)(a + 1)(b + 2)
+                                 m = dim(Sµ V ) =
+                                                                  2
+                                                     (a + b + 3)(a + 2)(b + 1)
+                                    n = dim(Sν V ) =                           .
+                                                                 2
+     For any nonzero v ∈ V ,
+                                                                       
+                                               a+b+4           a+3       b+3
+                               dim(Im φv ) =               −           −
+                                                  3              3        3
+                                                                  
+                                                             a+2
+                                            dim(ker φv ) =
+                                                               2
+                                                                  
+                                                              b+2
+                                           dim(coker φv ) =          .
+                                                                2
+   Let Ta,b denote the corresponding tensor, and consider the ﬁrst Koszul ﬂattening. By Theorem 1, the
+image contains the modules given by partitions (a + b + 2, a + 1) and (a + b + 1, a + 1, 1). The kernel contains
+the module given by the partition (a + b + 1, a + 2) if a > 0, or is trivial if a = 0. The cokernel contains the
+module given by the partition (a + b + 2, a, 1) if b > 0, or is trivial if b = 0.
+   Thus
+                           ∧1
+                       rk(Ta,b ) = dim S(a+b+2,a+1) V + dim S(a+b+1,a+1,1) V
+
+                                    (a + b + 4)(a + 2)(b + 2) (a + b + 2)(a + 1)(b + 1)
+                                =                            +
+                                                2                         2
+                                = m + n + a + b + 3.
+Proposition 4. The first Koszul flattening improves the border rank lower bound of Ta,b beyond max{m, n}
+only if |a − b| ≤ 1.
+    (i) If a = b, then m = n, and R(Ta,b ) ≥ m + a + 2.
+                                                                  a
+ (ii) If a + 1 = b, then max{m, n} = n, and R(Ta,b ) ≥ n +2 + 1.
+                                                          b
+(iii) If a = b + 1, then max{m, n} = m, and R(Ta,b ) ≥ m + 2 + 1.
+Proof. We consider three cases a = b, a < b, and a > b.
+   If a = b, then m = n, and the improvement is
+                                                         
+                                      a+b+3          2a + 3
+                                                 =            = a + 2.
+                                          2             2
+     When a < b, n is larger, and we compute
+                                           ∧1
+                                       rk(Ta,b )                       a+b+3
+                                                   = n + (a − b + 2)         .
+                                          2                              4
+        a+b+3
+Since     4 is always positive, we look at a − b + 2. To improve the bound, we need a − b + 2 > 0. By
+assumption a < b, so the only possible solution is a + 1 = b. Then n must be even, and the improvement is
+                                                                l m
+                                           a+b+3           2a + 4     a
+                               (a − b + 2)             =           =     + 1.
+                                               4              4       2
+
+
+                                                           12
+    Finally, if a > b, then m is larger, and we compute
+                                             ∧1
+                                        rk(Ta,b )                   a+b+3
+                                                  = l + (b − a + 2)       .
+                                           2                          4
+To improve the bound, we need b − a + 2 > 0. By assumption a > b, so we obtain a = b + 1. Then m must
+be even, and the improvement is
+                                                            
+                                         a+b+3        2b + 4       b
+                             (b − a + 2)           =          =       + 1.
+                                            4            4         2
+
+
+
+    For Young ﬂattenings using α = µ and α̃ = ν, the best possible bound we could get is
+
+                                              (a + b + 3)2 (a + 2)(b + 2)
+                                                                       
+                                   mn
+                                           =                                .
+                                  rk(φv )            2(a + b + 4)
+
+   We also obtain new equations for border rank lower bounds for tensors that lie in the same ambient
+space.
+   Computing the Young ﬂattenings for small values of a and b, we obtain the following lower bounds.
+Theorem 3. Let dim V = 3, µ = (a + b + 1, a), and ν = (a + b + 1, a + 1) for a, b ≥ 0. Border rank lower
+bounds for the tensors Ta,b ∈ V ∗ ⊗ Sµ V ∗ ⊗ Sν V ∼
+                                                  = C3 ⊗ Cm ⊗ Cn are given in the following table:
+                                       R(Ta,b ) ≥     b=0         1   2     3   4
+                                        a=0             5        10   17   26   37
+                                          1            10        19   31   46
+                                                                                     .
+                                          2            17        31   49
+                                          3            26        46
+                                          4            37
+    These bounds are obtained by verifying that each corresponding Young ﬂattening map is full rank.
+
+
+5     The case V → Hom(V, Λ2V )
+5.1    Koszul flattenings
+For this section, let
+                            X
+                   Tk =             αi ⊗ αj ⊗ (ei ∧ ej ) − αj ⊗ αi ⊗ (ei ∧ ej ) ∈ V ∗ ⊗ V ∗ ⊗ Λ2 V
+                          1≤i<j≤k
+
+
+denote the tensor corresponding to V → Hom(V, Λ2 V ) where dim V = k, {ei } is a basis for V , and {αi } is
+the dual basis.
+   The p-th Koszul ﬂattening is the map
+
+                                        Tk∧p : Λp V ∗ ⊗ Λ2 V ∗ → Λp+1 V ∗ ⊗ V ∗ .
+
+The codomain contains only two modules, those given by the partitions (1p+2 ) and (2, 1p ). Both these
+modules are also in the domain, so by Theorem 1 the map Tk∧p is surjective, and its rank is dim(Λp+1 V ∗ ⊗
+           k
+V ∗ ) = k p+1
+             
+              . The border rank lower bound obtained from the ﬂattening is
+
+                                                        k
+                                                &          ' 
+                                                    k p+1        k2
+                                                                    
+                                                     k−1
+                                                             =        .
+                                                                p+1
+                                                          
+                                                       p
+
+
+
+
+                                                            13
+    Restricting to an h-dimensional subspace H ⊂ V ∗ does not improve the bounds. The map Tk∧p is
+surjective, so the restricted ﬂattening map
+
+                                       Λp H ⊗ Λ2 V ∗ → Λp+1 H ⊗ V ∗
+                                                  h
+                                                     
+is also surjective. The codomain has dimension k p+1  , which gives a border rank lower bound of
+
+                                                   h
+                                           &          ' 
+                                               k p+1
+                                                               
+                                                            kh
+                                                h−1
+                                                      =         .
+                                                  p
+                                                           p+1
+
+           h
+Maximize p+1 , we choose h = k and p = 1, giving the best lower bound we can obtain from any Koszul
+ﬂattening:
+                      l 2m
+Corollary 1. R(Tk ) ≥ k2 = k2 + k2 .
+                                 
+
+
+Remark. The p = 1 Koszul ﬂattening is the same map as the Young ﬂattening constructed for this tensor
+described in §3.2.2.
+Proposition 5. R(T3 ) = 5.
+   This was already known, see [6, Proposition 3.2].
+Proof. From Corollary 1,
+
+                                                  R(T3 ) ≥ 5,
+
+and border rank ﬁve ﬁlls the ambient space ([17, Theorem 4.6]).
+Proposition 6. R(T4 ) = 8.
+Proof. From Corollary 1,
+
+                                                  R(T4 ) ≥ 8,
+
+and border rank eight ﬁlls the ambient space ([17, Corollary 3.10]).
+
+5.2    Upper bounds
+We give an explicit border rank ﬁve decomposition for T3 :
+                                        1
+                              T3 = lim     tα1 ⊗ α2 ⊗ (e1 ∧ e2 )
+                                    t→0 t
+                                         −tα2 ⊗ α1 ⊗ (e1 ∧ e2 )
+                                         +(α3 + tα1 ) ⊗ (α3 − tα1 ) ⊗ (e1 ∧ e3 )
+                                         +(α3 + tα2 ) ⊗ (α3 − tα2 ) ⊗ (e2 ∧ e3 )
+                                                                        
+                                         −α3 ⊗ α3 ⊗ (e1 ∧ e3 + e2 ∧ e3 ) .
+
+
+
+
+                                                       14
+   We thank Austin Conner for the border rank eight decomposition of T4 :
+             "
+           1
+ T4 = lim 3 (α1 + 2α3 ) ⊗ α1 ⊗ e2 ∧ e4 − 2t3 e1 ∧ e3
+                                                     
+                                                                                                                       (1)
+      t→0 4t
+
+
+              +α1 ⊗ (α1 + 2α3 ) ⊗ e2 ∧ e4 + 2t3 e1 ∧ e3
+                                                              
+
+
+              −4 α1 + α3 + tα2 + t2 α4 ⊗ α1 + α3 − tα2 + t2 α4 ⊗ e2 ∧ e4 − t2 (e1 ∧ e2 + e1 ∧ e4 )
+                                                                                                
+
+
+              +2 α1 + α3 + 2tα2 + 2t2 α4 ⊗ α1 + α3 − 2tα2 + 2t2 α4 ⊗ e2 ∧ e4 − t2 (2e1 ∧ e2 + e1 ∧ e4 )
+                                                                                                     
+
+
+              −2 (α3 − 2tα2 ) ⊗ (α3 + 2tα2 ) ⊗ e2 ∧ e4 + 2t2 (e1 ∧ e2 + e2 ∧ e3 )
+                                                                                 
+
+
+              +4 (α3 − tα2 ) ⊗ (α3 + tα2 ) ⊗ e2 ∧ e4 + t2 (e1 ∧ e2 + e1 ∧ e4 + e2 ∧ e3 − e3 ∧ e4 )
+                                                                                                  
+
+
+              −2 (α1 + α3 + 2tα4 ) ⊗ (α1 + α3 − 2tα4 ) ⊗ t2 e1 ∧ e4
+                                                                              
+
+                                                                                   #
+                                                                   2
+                                                                                 
+              +4 (α3 − t(α2 + α4 )) ⊗ (α3 + t(α2 + α4 )) ⊗ t (e3 ∧ e4 − e1 ∧ e4 ) .
+
+   We observe that Tk splits into two sums:
+
+            X                                                          k−1
+                                                                       X
+  Tk =               αi ⊗ αj ⊗ (ei ∧ ej ) − αj ⊗ αi ⊗ (ei ∧ ej ) +           αj ⊗ αk ⊗ (ej ∧ ek ) − αk ⊗ αj ⊗ (ej ∧ ek )
+         1=i<j=k−1                                                     j=1
+                                         k−1
+                                         X
+                              = Tk−1 +         αj ⊗ αk ⊗ (ej ∧ ek ) − αk ⊗ αj ⊗ (ej ∧ ek )
+                                         j=1
+
+where the ﬁrst sum involves only the ﬁrst k − 1 basis elements, and the second one has all terms that use
+the k-th basis element.
+   Notice that
+                                          k−1
+                                          X
+                            Tk − Tk−1 =         αj ⊗ αk ⊗ (ej ∧ ek ) − αk ⊗ αj ⊗ (ej ∧ ek )
+                                          j=1
+                          
+                        k−1                                                                 k−1
+                                                                                                         !
+                      1 X                                                                   X
+                = lim  (αk + tαj ) ⊗ (αk − tαj ) ⊗ (ej ∧ ek ) − αk ⊗ αk ⊗                        ei ∧ ek 
+                  t→0 t
+                        j=1                                                                 i=1
+
+which shows R(Tk − Tk−1 ) = k.
+Theorem 5. For k ≥ 4,
+                                                         
+                                                k+1        k
+                                      R(Tk ) ≤        −2=     + k − 2.
+                                                 2         2
+Proof.  We induct on dim V . Proposition 9 gives the result for k = 4, our base case. Assume R(Tk−1 ) ≤
+ k
+   
+ 2   − 2. We have Tk = Tk−1 + (Tk − Tk−1 ), so
+
+                                         R(Tk ) ≤ R(Tk−1 ) + R(Tk − Tk−1 )
+                                                     
+                                                      k
+                                                  ≤       −2+k
+                                                      2
+                                                          
+                                                     k+1
+                                                  =          − 2.
+                                                        2
+
+
+
+                                                            15
+Corollary 2.
+
+                                                    R(T5 ) = 13.
+
+Proof. An explicit border rank thirteen decomposition of T5 is the border rank eight decomposition (1) of
+T4 plus the border rank ﬁve decomposition of T5 − T4 . By Corollary 1, thirteen is the lower bound.
+    For larger k, we have the following bounds:
+
+                                                  18 ≤ R(T6 ) ≤ 19
+                                                  25 ≤ R(T7 ) ≤ 26
+                                                 32 ≤ R(T8 ) ≤ 34
+                                                 41 ≤ R(T9 ) ≤ 43.
+
+
+6     Border apolarity
+6.1    Border apolarity proof of Proposition 5
+Theorem 2. The GL3 -invariant tensor T ∈ (C3 )∗ ⊗ S(2,1) (C3 )∗ ⊗ S(2,2) C3 ∼
+                                                                            = C3 ⊗ C8 ⊗ C6 has maximal
+border rank 10.
+Proof (Border apolarity): We use the (210) border apolarity test given in [7, Proposition 3.5]. We have
+
+                      TC : S(2,2) V ∗ → V ∗ ⊗ S(2,1) V ∗ ∼
+                                                         = S(3,1) V ∗ ⊕ S(2,2) V ∗ ⊕ S(2,1,1) V ∗
+
+where the domain S(2,2) V ∗ maps nontrivially to the submodule S(2,2) V ∗ in the codomain, a six dimensional
+subspace inside a 24-dimensional space. If we wish to prove the border rank is greater than nine, then we
+must show that for any choice of nine-dimensional Borel-ﬁxed subspace E110 ⊂ V ∗ ⊗ S(2,1) V ∗ containing
+S(2,2) V ∗ , the map
+
+                                        ψ : V ∗ ⊗ E110 → Λ2 V ∗ ⊗ S(2,1) V ∗
+
+has a kernel of dimension less than nine.
+   Since E110 must contain S(2,2) V ∗ , we ﬁrst determine the rank of the map
+
+                                     ψ ′ : V ∗ ⊗ S(2,2) V ∗ → Λ2 V ∗ ⊗ S(2,1) V ∗ ,
+
+the ﬁrst Koszul ﬂattening. In Example 4, the transpose of the ﬁrst Koszul ﬂattening has trivial cokernel, so
+ψ ′ has trivial kernel.
+    Next, we consider the three-dimensional complement D of S(2,2) V ∗ in E110 . To produce all possible
+Borel-ﬁxed subspaces, we have four choices of how many basis elements of S(2,1,1) V ∗ to use. If we use all
+three, then D = S(2,1,1) V ∗ , and the kernel of ψ is three-dimensional. If we use the bottom two lowest weight
+vectors, we can only use the lowest weight vector of S(3,1) V ∗ , and ψ has a four-dimensional kernel. If we only
+use the lowest weight vector of S(2,1,1) V ∗ , there are two choices of two-dimensional Borel-ﬁxed subspaces
+of S(3,1) V ∗ , shown in Figure 1 by going either left or right from the lowest weight vector. Either choice
+gives a six-dimensional kernel. Finally, there are three choices of subspaces if D ⊂ S(3,1) V ∗ . Taking the left
+three or right three weight vectors gives a six-dimensional kernel, while taking the bottom triangle gives a
+seven-dimensional kernel.
+    Since the kernel of ψ has dimension less than nine for every choice of E110 , T cannot have border rank
+nine, so R(T ) ≥ 10. Border rank ten ﬁlls the ambient space ([1, Section 6]), so
+
+                                                     R(T ) = 10.
+
+
+
+
+                                                          16
+                         1 1
+                         2                     2 2 2                1 2 3              1 3 3
+                         3                     3                    3                  2
+
+
+
+
+                         1 2
+                         2                                2 2 3                1 3 3
+                         3                                3                    3
+
+
+
+
+                         1 3
+                         2                                          2 3 3
+                         3                                          3
+
+
+Figure 1: The three weight spaces of S(2,1,1) V ∗ (on the left) and bottom three levels of weight spaces of
+S(3,1) V ∗ (on the right).
+
+
+6.2     Border apolarity proof of Corollary 1
+                        l 2m
+                          k        k
+                                              k
+Corollary 1. R(Tk ) ≥      2   =   2       +    2 .
+
+Proof (Corollary 1, border apolarity): We again use the (210)
+                                                            border apolarity test. Consider a Bored-ﬁxed
+subspace E110 ⊂ V ∗ ⊗ V ∗ containing Λ2 V ∗ of dimension k2 + d, and the map
+
+                                                ψ : V ∗ ⊗ E110 → Λ2 V ∗ ⊗ V ∗ .
+
+On just Λ2 V ∗ ⊆ E110 , we have
+
+                                               ψ ′ : V ∗ ⊗ Λ2 V ∗ → Λ2 V ∗ ⊗ V ∗ ,
+
+the ﬁrst Koszul ﬂattening, which we showed to be full rank.
+   Thus, for the full E110 , the kernel of ψ has dimension kd. For the (210) border apolarity test to fail, we
+want the kernel to be of smaller dimension than that of E110 , so solving for d in k2 + d > kd yields
+                                                          
+                                                    k     k
+                                                d< ≤         .
+                                                    2     2
+Thus,
+                                                                  
+                                                                k       k
+                                                      R(Tk ) ≥      +
+                                                                2       2
+                                                                     2
+                                                                      k
+                                                                  =       .
+                                                                      2
+
+
+
+6.3     A Borel-fixed E111 space for T4
+We also apply the border apolarity alogrithm for r = 8 up to multidegree (111) for T4 , corresponding to the
+space of 4 × 4 skew-symmetric matrices. The eight-dimensional E110 ⊂ V ∗ ⊗ V ∗ contains the six-dimensional
+
+                                                               17
+                                                 α4 ⊗ (e1 ∧ e2 )
+
+
+
+
+                                      α3 ⊗ (e1 ∧ e2 )        α4 ⊗ (e1 ∧ e3 )
+
+
+
+
+                           α3 ⊗ (e1 ∧ e3 )        α4 ⊗ (e1 ∧ e4 )
+                                                                       α4 ⊗ (e2 ∧ e3 )
+                          +α2 ⊗ (e1 ∧ e2 )       −α2 ⊗ (e1 ∧ e2 )
+
+
+                      Figure 2: The top three levels of weight spaces of S(1,1,0,−1) V .
+
+
+Λ2 V ∗ , so we add two dimensions from Sym2 V ∗ . By the Borel-ﬁxed condition, the only possible addition is
+hα24 , α3 α4 i.
+     Next, the space E011 ⊂ V ∗ ⊗ Λ2 V must contain V , and also has a Borel-ﬁxed four-dimensional subspace
+of S(1,1,0,−1) V , the complement of V in V ∗ ⊗ Λ2 V . There is a one-dimensional family of subspaces that
+passes both of the (012) and (021) tests:
+
+               E011 = V ⊕ hα4 ⊗ e1 ∧ e2 ,
+                           α3 ⊗ (e1 ∧ e2 ),
+                            α4 ⊗ (e1 ∧ e3 ),
+                            sα4 ⊗ (e1 ∧ e4 ) + sα3 ⊗ (e1 ∧ e3 ) + tα4 ⊗ (e2 ∧ e3 ) | [s : t] ∈ P1 i.
+
+By symmetry, the admissible E101 spaces are the same after exchanging the two copies of V ∗ . Then, we
+obtain the unique admissible E111 space by choosing the point [1 : 0] ∈ P1 for [s : t] parametrizing the
+one-dimensional family of admissible E011 and E101 spaces:
+
+                 E111 = hT4 ,
+                         α4 ⊗ α4 ⊗ (e1 ∧ e2 ),
+                         α3 ⊗ α4 ⊗ (e1 ∧ e2 ),
+                         α4 ⊗ α3 ⊗ (e1 ∧ e2 ),
+                         α4 ⊗ α4 ⊗ (e1 ∧ e3 ),
+                         α2 ⊗ α3 ⊗ (e1 ∧ e2 ) − α3 ⊗ α2 ⊗ (e1 ∧ e2 ),
+                         α2 ⊗ α4 ⊗ (e1 ∧ e2 ) − α4 ⊗ α2 ⊗ (e1 ∧ e2 ),
+                         α3 ⊗ α4 ⊗ (e1 ∧ e3 ) + α4 ⊗ α3 ⊗ (e1 ∧ e3 ) + α4 ⊗ α4 ⊗ (e1 ∧ e4 )i.
+
+
+References
+ [1] Hirotachi Abo, Giorgio Ottaviani, and Chris Peterson. “Induction for secant varieties of Segre vari-
+     eties”. Trans. Amer. Math. Soc. 361.2 (2009), pp. 767–792. issn: 0002-9947,1088-6850. doi: 10.1090/S0002-9947-08-04
+     url: https://doi.org/10.1090/S0002-9947-08-04725-9.
+
+
+
+
+                                                        18
+ [2] Markus Bläser and Vladimir Lysikov. “On degeneration of tensors and algebras”. 41st International
+     Symposium on Mathematical Foundations of Computer Science. Vol. 58. LIPIcs. Leibniz Int. Proc.
+     Inform. Schloss Dagstuhl. Leibniz-Zent. Inform., Wadern, 2016, Art. No. 19, 11. isbn: 978-3-95977-
+     016-3.
+ [3] Cristiano Bocci and Luca Chiantini. An introduction to algebraic statistics with tensors. Vol. 118.
+     Unitext. La Matematica per il 3+2. Springer, Cham, 2019, pp. xix+235. isbn: 978-3-030-24623-5; 978-3-
+     030-24624-2. doi: 10.1007/978-3-030-24624-2. url: https://doi.org/10.1007/978-3-030-24624-2.
+ [4] Weronika Buczyńska and Jaroslaw Buczyński. “Apolarity, border rank, and multigraded Hilbert scheme”.
+     Duke Math. J. 170.16 (2021), pp. 3659–3702. issn: 0012-7094,1547-7398. doi: 10.1215/00127094-2021-0048.
+     url: https://doi.org/10.1215/00127094-2021-0048.
+ [5] Peter Bürgisser, Michael Clausen, and M. Amin Shokrollahi. Algebraic complexity theory. Vol. 315.
+     Grundlehren der mathematischen Wissenschaften [Fundamental Principles of Mathematical Sciences].
+     With the collaboration of Thomas Lickteig. Springer-Verlag, Berlin, 1997, pp. xxiv+618. isbn: 3-540-
+     60582-7. doi: 10.1007/978-3-662-03338-8. url: https://doi.org/10.1007/978-3-662-03338-8.
+ [6] Austin Conner, Fulvio Gesmundo, J. M. Landsberg, and Emanuele Ventura. “Rank and border rank of
+     Kronecker powers of tensors and Strassen’s laser method”. Comput. Complexity 31.1 (2022), Paper No.
+     1, 40. issn: 1016-3328. doi: 10.1007/s00037-021-00217-y. url: https://doi.org/10.1007/s00037-021-00217-y.
+ [7] Austin Conner, Alicia Harper, and J. M. Landsberg. “New lower bounds for matrix multiplication and
+     det3 ”. Forum Math. Pi 11 (2023), Paper No. e17, 30. issn: 2050-5086. doi: 10.1017/fmp.2023.14.
+     url: https://doi.org/10.1017/fmp.2023.14.
+ [8] William Fulton. Young tableaux. Vol. 35. London Mathematical Society Student Texts. With applica-
+     tions to representation theory and geometry. Cambridge University Press, Cambridge, 1997, pp. x+260.
+     isbn: 0-521-56144-2; 0-521-56724-6.
+ [9] Tamara G. Kolda and Brett W. Bader. “Tensor decompositions and applications”. SIAM Rev. 51.3
+     (2009), pp. 455–500. issn: 0036-1445,1095-7200. doi: 10.1137/07070111X. url: https://doi.org/10.1137/07070111X
+[10] J. M. Landsberg. Geometry and complexity theory. Vol. 169. Cambridge Studies in Advanced Math-
+     ematics. Cambridge University Press, Cambridge, 2017, pp. xi+339. isbn: 978-1-107-19923-1. doi:
+     10.1017/9781108183192. url: https://doi.org/10.1017/9781108183192.
+[11] J. M. Landsberg. Tensors: geometry and applications. Vol. 128. Graduate Studies in Mathematics.
+     American Mathematical Society, Providence, RI, 2012, pp. xx+439. isbn: 978-0-8218-6907-9. doi:
+     10.1090/gsm/128. url: https://doi.org/10.1090/gsm/128.
+[12] J. M. Landsberg and L. Manivel. “Equivariant spaces of matrices of constant rank” (2022). arXiv:
+     2212.04228 [math.AG].
+[13] J. M. Landsberg and Mateusz Michal ek. “On the geometry of border rank decompositions for matrix
+     multiplication and other tensors with symmetry”. SIAM J. Appl. Algebra Geom. 1.1 (2017), pp. 2–19.
+     issn: 2470-6566. doi: 10.1137/16M1067457. url: https://doi.org/10.1137/16M1067457.
+[14] J. M. Landsberg and Giorgio Ottaviani. “Equations for secant varieties of Veronese and other varieties”.
+     Ann. Mat. Pura Appl. (4) 192.4 (2013), pp. 569–606. issn: 0373-3114,1618-1891. doi: 10.1007/s10231-011-0238-6.
+     url: https://doi.org/10.1007/s10231-011-0238-6.
+[15] J. M. Landsberg and Giorgio Ottaviani. “New lower bounds for the border rank of matrix multiplica-
+     tion”. Theory Comput. 11 (2015), pp. 285–298. issn: 1557-2862. doi: 10.4086/toc.2015.v011a011.
+     url: https://doi.org/10.4086/toc.2015.v011a011.
+[16] Steven V. Sam and Jerzy Weyman. “Pieri resolutions for classical groups”. Journal of Algebra 329
+     (2009), pp. 222–259. url: https://api.semanticscholar.org/CorpusID:14160506.
+[17] V. Strassen. “Rank and optimal computation of generic tensors”. Linear Algebra Appl. 52/53 (1983),
+     pp. 645–685. issn: 0024-3795,1873-1856. doi: 10.1016/0024-3795(83)80041-X. url: https://doi.org/10.1016/0024
+
+
+
+
+                                                   19
+
