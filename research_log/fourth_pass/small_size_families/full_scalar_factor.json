@@ -1,0 +1,342 @@
+{
+  "scope": "Exact formula and small fixed-matrix checks; no sampled upper-bound inference.",
+  "cap": 18446744073709551616,
+  "p_cutoff": 33,
+  "threshold_within_cap": "9009/4651",
+  "rows": [
+    {
+      "p": 1,
+      "d": 3,
+      "scalar_rank": 2,
+      "padding_rank": 24,
+      "sufficient_c": "2/3",
+      "sufficient_c_float": 0.6666666666666666
+    },
+    {
+      "p": 2,
+      "d": 10,
+      "scalar_rank": 6,
+      "padding_rank": 100,
+      "sufficient_c": "2/5",
+      "sufficient_c_float": 0.4
+    },
+    {
+      "p": 3,
+      "d": 35,
+      "scalar_rank": 20,
+      "padding_rank": 300,
+      "sufficient_c": "2/3",
+      "sufficient_c_float": 0.6666666666666666
+    },
+    {
+      "p": 4,
+      "d": 126,
+      "scalar_rank": 70,
+      "padding_rank": 1020,
+      "sufficient_c": "28/33",
+      "sufficient_c_float": 0.8484848484848485
+    },
+    {
+      "p": 5,
+      "d": 462,
+      "scalar_rank": 252,
+      "padding_rank": 3620,
+      "sufficient_c": "105/106",
+      "sufficient_c_float": 0.9905660377358491
+    },
+    {
+      "p": 6,
+      "d": 1716,
+      "scalar_rank": 924,
+      "padding_rank": 13160,
+      "sufficient_c": "198/179",
+      "sufficient_c_float": 1.106145251396648
+    },
+    {
+      "p": 7,
+      "d": 6435,
+      "scalar_rank": 3432,
+      "padding_rank": 48600,
+      "sufficient_c": "2002/1665",
+      "sufficient_c_float": 1.2024024024024025
+    },
+    {
+      "p": 8,
+      "d": 24310,
+      "scalar_rank": 12870,
+      "padding_rank": 181500,
+      "sufficient_c": "104/81",
+      "sufficient_c_float": 1.2839506172839505
+    },
+    {
+      "p": 9,
+      "d": 92378,
+      "scalar_rank": 48620,
+      "padding_rank": 683540,
+      "sufficient_c": "153/113",
+      "sufficient_c_float": 1.3539823008849559
+    },
+    {
+      "p": 10,
+      "d": 352716,
+      "scalar_rank": 184756,
+      "padding_rank": 2591160,
+      "sufficient_c": "3230/2283",
+      "sufficient_c_float": 1.4148050810337276
+    },
+    {
+      "p": 11,
+      "d": 1352078,
+      "scalar_rank": 705432,
+      "padding_rank": 9874280,
+      "sufficient_c": "2926/1993",
+      "sufficient_c_float": 1.4681384846964376
+    },
+    {
+      "p": 12,
+      "d": 5200300,
+      "scalar_rank": 2704156,
+      "padding_rank": 37791000,
+      "sufficient_c": "644/425",
+      "sufficient_c_float": 1.515294117647059
+    },
+    {
+      "p": 13,
+      "d": 20058300,
+      "scalar_rank": 10400600,
+      "padding_rank": 145156200,
+      "sufficient_c": "299/192",
+      "sufficient_c_float": 1.5572916666666667
+    },
+    {
+      "p": 14,
+      "d": 77558760,
+      "scalar_rank": 40116600,
+      "padding_rank": 559255120,
+      "sufficient_c": "126/79",
+      "sufficient_c_float": 1.5949367088607596
+    },
+    {
+      "p": 15,
+      "d": 300540195,
+      "scalar_rank": 155117520,
+      "padding_rank": 2160353200,
+      "sufficient_c": "7830/4807",
+      "sufficient_c_float": 1.6288745579363428
+    },
+    {
+      "p": 16,
+      "d": 1166803110,
+      "scalar_rank": 601080390,
+      "padding_rank": 8364311100,
+      "sufficient_c": "14384/8667",
+      "sufficient_c_float": 1.6596284758278528
+    },
+    {
+      "p": 17,
+      "d": 4537567650,
+      "scalar_rank": 2333606220,
+      "padding_rank": 32449216500,
+      "sufficient_c": "5797/3435",
+      "sufficient_c_float": 1.687627365356623
+    },
+    {
+      "p": 18,
+      "d": 17672631900,
+      "scalar_rank": 9075135300,
+      "padding_rank": 126109023000,
+      "sufficient_c": "1386/809",
+      "sufficient_c_float": 1.7132262051915945
+    },
+    {
+      "p": 19,
+      "d": 68923264410,
+      "scalar_rank": 35345263800,
+      "padding_rank": 490876115400,
+      "sufficient_c": "9842/5667",
+      "sufficient_c_float": 1.7367213693312158
+    },
+    {
+      "p": 20,
+      "d": 269128937220,
+      "scalar_rank": 137846528820,
+      "padding_rank": 1913420632200,
+      "sufficient_c": "9620/5471",
+      "sufficient_c_float": 1.7583622738073479
+    },
+    {
+      "p": 21,
+      "d": 1052049481860,
+      "scalar_rank": 538257874440,
+      "padding_rank": 7467949308600,
+      "sufficient_c": "3731/2098",
+      "sufficient_c_float": 1.7783603431839847
+    },
+    {
+      "p": 22,
+      "d": 4116715363800,
+      "scalar_rank": 2104098963720,
+      "padding_rank": 29180498958000,
+      "sufficient_c": "38786/21585",
+      "sufficient_c_float": 1.796895992587445
+    },
+    {
+      "p": 23,
+      "d": 16123801841550,
+      "scalar_rank": 8233430727600,
+      "padding_rank": 114140454402000,
+      "sufficient_c": "5934/3271",
+      "sufficient_c_float": 1.8141241210638948
+    },
+    {
+      "p": 24,
+      "d": 63205303218876,
+      "scalar_rank": 32247603683100,
+      "padding_rank": 446892323381400,
+      "sufficient_c": "3384/1849",
+      "sufficient_c_float": 1.830178474851271
+    },
+    {
+      "p": 25,
+      "d": 247959266474052,
+      "scalar_rank": 126410606437752,
+      "padding_rank": 1751250715760520,
+      "sufficient_c": "57575/31203",
+      "sufficient_c_float": 1.845175143415697
+    },
+    {
+      "p": 26,
+      "d": 973469712824056,
+      "scalar_rank": 495918532948104,
+      "padding_rank": 6868243467520560,
+      "sufficient_c": "21658/11649",
+      "sufficient_c_float": 1.8592153832947034
+    },
+    {
+      "p": 27,
+      "d": 3824345300380220,
+      "scalar_rank": 1946939425648112,
+      "padding_rank": 26956791714717200,
+      "sufficient_c": "48654/25985",
+      "sufficient_c_float": 1.8723879161054455
+    },
+    {
+      "p": 28,
+      "d": 15033633249770520,
+      "scalar_rank": 7648690600760440,
+      "padding_rank": 105874670923047600,
+      "sufficient_c": "16324/8661",
+      "sufficient_c_float": 1.884770811684563
+    },
+    {
+      "p": 29,
+      "d": 59132290782430712,
+      "scalar_rank": 30067266499541040,
+      "padding_rank": 416098359515977040,
+      "sufficient_c": "6061/3196",
+      "sufficient_c_float": 1.896433041301627
+    },
+    {
+      "p": 30,
+      "d": 232714176627630544,
+      "scalar_rank": 118264581564861424,
+      "padding_rank": 1636292292659233440,
+      "sufficient_c": "11210/5877",
+      "sufficient_c_float": 1.9074357665475583
+    },
+    {
+      "p": 31,
+      "d": 916312070471295267,
+      "scalar_rank": 465428353255261088,
+      "padding_rank": 6438274678192045920,
+      "sufficient_c": "223138/116349",
+      "sufficient_c_float": 1.9178334149842284
+    },
+    {
+      "p": 32,
+      "d": 3609714217008132870,
+      "scalar_rank": 1832624140942590534,
+      "padding_rank": 25345816573275744700,
+      "sufficient_c": "40992/21265",
+      "sufficient_c_float": 1.927674582647543
+    },
+    {
+      "p": 33,
+      "d": 14226520737620288370,
+      "scalar_rank": 7219428434016265740,
+      "padding_rank": 99829092814693784500,
+      "sufficient_c": "9009/4651",
+      "sufficient_c_float": 1.9370027950978284
+    }
+  ],
+  "small_checks": [
+    {
+      "p": 1,
+      "prime": 2,
+      "matrix_size": 30,
+      "sampled_rank": 22
+    },
+    {
+      "p": 1,
+      "prime": 3,
+      "matrix_size": 30,
+      "sampled_rank": 24
+    },
+    {
+      "p": 1,
+      "prime": 101,
+      "matrix_size": 30,
+      "sampled_rank": 24
+    },
+    {
+      "p": 1,
+      "prime": 65519,
+      "matrix_size": 30,
+      "sampled_rank": 24
+    },
+    {
+      "p": 1,
+      "prime": 65521,
+      "matrix_size": 30,
+      "sampled_rank": 24
+    },
+    {
+      "p": 2,
+      "prime": 2,
+      "matrix_size": 100,
+      "sampled_rank": 76
+    },
+    {
+      "p": 2,
+      "prime": 3,
+      "matrix_size": 100,
+      "sampled_rank": 99
+    },
+    {
+      "p": 2,
+      "prime": 101,
+      "matrix_size": 100,
+      "sampled_rank": 100
+    },
+    {
+      "p": 2,
+      "prime": 65519,
+      "matrix_size": 100,
+      "sampled_rank": 100
+    },
+    {
+      "p": 2,
+      "prime": 65521,
+      "matrix_size": 100,
+      "sampled_rank": 100
+    }
+  ],
+  "monotonicity_positive_coefficients": [
+    4320,
+    11688,
+    11200,
+    4536,
+    656
+  ],
+  "elapsed_seconds": 0.0072709170003690815
+}

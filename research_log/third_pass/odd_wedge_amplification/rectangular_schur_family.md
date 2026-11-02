@@ -1,11 +1,11 @@
 # Rectangular Schur sectors: a smaller coefficient space with the same amplifier bounds
 
-2 November 2026. Checkpoint at the user's pause request.
-The representation, rank, and curve construction were independently
-checked in outline by the parent and quantitative-interface investigation.
-This full write-up awaits a final independent line-by-line review.
-No new parameter optimization or large matrix experiment was run for
-this family.
+2 November 2026. The complete construction has now passed independent
+line-by-line review in the fourth pass, including field scope, stage
+ratios, pure-power rank, and the interpolation curve. See
+`../../fourth_pass/rectangular_sectors/independent_audit.md`.
+Finite diagonal-witness bounds at matrix size at most 2^64 are recorded
+there; they do not improve the supplied padding ratio.
 
 Let $Q$ be odd, $a\ge1$, $n=2a+1$, and $\dim V=n$.
 The coefficient space is $\operatorname{Sym}^Q V$ and the central
@@ -257,11 +257,11 @@ No claim of optimal curve degree is made.
 
 ## Checkpoint scope
 
-This is a proved construction modulo final independent review of this
-complete write-up, rather than a numerical candidate.
-No finite parameter certificate for it was optimized before the pause.
-In particular, it has not been tested against the user's newly stated
-practical linear-algebra-size cap near $2^{64}$.
+This is an independently reviewed construction. The fourth pass tested
+finite diagonal-witness bounds under the practical size cap near $2^{64}$;
+those bounds remain too weak to improve the supplied padding ratio.
+See `../../fourth_pass/rectangular_sectors/diagonal_product_witness.md`.
+No exclusion of the actual generic scalar or padding ranks follows.
 The previous degree-admissible amplifier certificates have enormous
 ambient dimensions; degree feasibility must not be confused with
 practical matrix-size feasibility.

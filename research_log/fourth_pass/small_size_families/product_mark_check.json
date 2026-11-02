@@ -1,0 +1,167 @@
+{
+  "scope": "Checks of the explicit specialized gate; the note proves the generic lower bound and all-parameter inequality.",
+  "seconds": 0.0027087949997621763,
+  "cases": 20,
+  "checks": [
+    {
+      "p": 1,
+      "N": 2,
+      "r": 1,
+      "prime": 2,
+      "rank": 6,
+      "formula": 6
+    },
+    {
+      "p": 1,
+      "N": 2,
+      "r": 1,
+      "prime": 65521,
+      "rank": 6,
+      "formula": 6
+    },
+    {
+      "p": 1,
+      "N": 2,
+      "r": 2,
+      "prime": 2,
+      "rank": 8,
+      "formula": 8
+    },
+    {
+      "p": 1,
+      "N": 2,
+      "r": 2,
+      "prime": 65521,
+      "rank": 8,
+      "formula": 8
+    },
+    {
+      "p": 1,
+      "N": 3,
+      "r": 1,
+      "prime": 2,
+      "rank": 8,
+      "formula": 8
+    },
+    {
+      "p": 1,
+      "N": 3,
+      "r": 1,
+      "prime": 65521,
+      "rank": 8,
+      "formula": 8
+    },
+    {
+      "p": 1,
+      "N": 3,
+      "r": 2,
+      "prime": 2,
+      "rank": 10,
+      "formula": 10
+    },
+    {
+      "p": 1,
+      "N": 3,
+      "r": 2,
+      "prime": 65521,
+      "rank": 10,
+      "formula": 10
+    },
+    {
+      "p": 1,
+      "N": 3,
+      "r": 3,
+      "prime": 2,
+      "rank": 12,
+      "formula": 12
+    },
+    {
+      "p": 1,
+      "N": 3,
+      "r": 3,
+      "prime": 65521,
+      "rank": 12,
+      "formula": 12
+    },
+    {
+      "p": 2,
+      "N": 2,
+      "r": 1,
+      "prime": 2,
+      "rank": 18,
+      "formula": 18
+    },
+    {
+      "p": 2,
+      "N": 2,
+      "r": 1,
+      "prime": 65521,
+      "rank": 18,
+      "formula": 18
+    },
+    {
+      "p": 2,
+      "N": 2,
+      "r": 2,
+      "prime": 2,
+      "rank": 24,
+      "formula": 24
+    },
+    {
+      "p": 2,
+      "N": 2,
+      "r": 2,
+      "prime": 65521,
+      "rank": 24,
+      "formula": 24
+    },
+    {
+      "p": 2,
+      "N": 3,
+      "r": 1,
+      "prime": 2,
+      "rank": 24,
+      "formula": 24
+    },
+    {
+      "p": 2,
+      "N": 3,
+      "r": 1,
+      "prime": 65521,
+      "rank": 24,
+      "formula": 24
+    },
+    {
+      "p": 2,
+      "N": 3,
+      "r": 2,
+      "prime": 2,
+      "rank": 30,
+      "formula": 30
+    },
+    {
+      "p": 2,
+      "N": 3,
+      "r": 2,
+      "prime": 65521,
+      "rank": 30,
+      "formula": 30
+    },
+    {
+      "p": 2,
+      "N": 3,
+      "r": 3,
+      "prime": 2,
+      "rank": 36,
+      "formula": 36
+    },
+    {
+      "p": 2,
+      "N": 3,
+      "r": 3,
+      "prime": 65521,
+      "rank": 36,
+      "formula": 36
+    }
+  ]
+}

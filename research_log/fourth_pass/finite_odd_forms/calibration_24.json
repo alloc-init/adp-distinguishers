@@ -1,0 +1,1707 @@
+{
+  "scope": "Exact upper-response bounds from explicit product witnesses; no claim that actual ranks attain them.",
+  "characteristic": "Characteristic zero or prime greater than n; relevant primes also exceed the curve degree.",
+  "matrix_size_cap": "16777216",
+  "cases": 21,
+  "seconds": 0.0051463679999415035,
+  "best": {
+    "q": 3,
+    "a": 11,
+    "n": 25,
+    "matrix_size": 4457400,
+    "matrix_size_bits": 23,
+    "curve_rank": 705432,
+    "scalar_upper": 3435216,
+    "gate_upper": 4140648,
+    "tau_upper": 44564500,
+    "gate_ratio_upper": "172527/185725",
+    "gate_ratio_float": 0.9289379458877373,
+    "tau_ratio_upper": "23455/2346",
+    "tau_ratio_float": 9.997868712702472,
+    "certified_ratio": "316752/4455025",
+    "certified_ratio_float": 0.07109993771078725,
+    "scalar_previous_witnesses": {
+      "strict_nc_half": 540788,
+      "common_symplectic": 735471,
+      "disjoint_volume_sum": 1022184
+    },
+    "product_witnesses": {
+      "0": {
+        "multilinear_nc": 0,
+        "common_symplectic": 0,
+        "disjoint_volume_sums": 0,
+        "best_block_grouping": null
+      },
+      "1": {
+        "multilinear_nc": 0,
+        "common_symplectic": 190,
+        "disjoint_volume_sums": 144,
+        "best_block_grouping": [
+          1,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      "2": {
+        "multilinear_nc": 0,
+        "common_symplectic": 15504,
+        "disjoint_volume_sums": 1584,
+        "best_block_grouping": [
+          1,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      "3": {
+        "multilinear_nc": 0,
+        "common_symplectic": 190,
+        "disjoint_volume_sums": 144,
+        "best_block_grouping": [
+          1,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      "4": {
+        "multilinear_nc": 0,
+        "common_symplectic": 0,
+        "disjoint_volume_sums": 0,
+        "best_block_grouping": null
+      },
+      "5": {
+        "multilinear_nc": 0,
+        "common_symplectic": 0,
+        "disjoint_volume_sums": 0,
+        "best_block_grouping": null
+      }
+    },
+    "product_ranks_lower": {
+      "0": 0,
+      "1": 190,
+      "2": 15504,
+      "3": 190,
+      "4": 0,
+      "5": 0
+    },
+    "block_groupings_checked": 18,
+    "coefficient_dimension": 2300,
+    "original_curve_degree_bound": 15624
+  },
+  "by_q": [
+    {
+      "q": 3,
+      "a": 11,
+      "matrix_size_bits": 23,
+      "gate_ratio_float": 0.9289379458877373,
+      "tau_ratio_float": 9.997868712702472,
+      "certified_ratio_float": 0.07109993771078725
+    },
+    {
+      "q": 5,
+      "a": 11,
+      "matrix_size_bits": 24,
+      "gate_ratio_float": 1.0342807638809792,
+      "tau_ratio_float": 10.0,
+      "certified_ratio_float": -0.034280763880979254
+    },
+    {
+      "q": 7,
+      "a": 10,
+      "matrix_size_bits": 24,
+      "gate_ratio_float": 1.0215919685027237,
+      "tau_ratio_float": 10.0,
+      "certified_ratio_float": -0.02159196850272365
+    },
+    {
+      "q": 9,
+      "a": 9,
+      "matrix_size_bits": 23,
+      "gate_ratio_float": 1.0103735471241193,
+      "tau_ratio_float": 10.0,
+      "certified_ratio_float": -0.010373547124119207
+    }
+  ],
+  "rows": [
+    {
+      "q": 3,
+      "a": 3,
+      "n": 9,
+      "matrix_size": 84,
+      "matrix_size_bits": 7,
+      "curve_rank": 20,
+      "scalar_upper": 83,
+      "gate_upper": 103,
+      "tau_upper": 840,
+      "gate_ratio_upper": "103/84",
+      "gate_ratio_float": 1.2261904761904763,
+      "tau_ratio_upper": "10",
+      "tau_ratio_float": 10.0,
+      "certified_ratio": "-19/84",
+      "certified_ratio_float": -0.2261904761904762,
+      "scalar_previous_witnesses": {
+        "strict_nc_half": 1,
+        "common_symplectic": 1,
+        "disjoint_volume_sum": 1
+      },
+      "product_witnesses": {
+        "0": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "1": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "2": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "3": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "4": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "5": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        }
+      },
+      "product_ranks_lower": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "block_groupings_checked": 3,
+      "coefficient_dimension": 84,
+      "original_curve_degree_bound": 728
+    },
+    {
+      "q": 3,
+      "a": 4,
+      "n": 11,
+      "matrix_size": 330,
+      "matrix_size_bits": 9,
+      "curve_rank": 70,
+      "scalar_upper": 319,
+      "gate_upper": 389,
+      "tau_upper": 3300,
+      "gate_ratio_upper": "389/330",
+      "gate_ratio_float": 1.1787878787878787,
+      "tau_ratio_upper": "10",
+      "tau_ratio_float": 10.0,
+      "certified_ratio": "-59/330",
+      "certified_ratio_float": -0.1787878787878788,
+      "scalar_previous_witnesses": {
+        "strict_nc_half": 6,
+        "common_symplectic": 10,
+        "disjoint_volume_sum": 11
+      },
+      "product_witnesses": {
+        "0": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "1": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "2": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "3": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "4": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "5": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        }
+      },
+      "product_ranks_lower": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "block_groupings_checked": 3,
+      "coefficient_dimension": 165,
+      "original_curve_degree_bound": 1330
+    },
+    {
+      "q": 3,
+      "a": 5,
+      "n": 13,
+      "matrix_size": 1287,
+      "matrix_size_bits": 11,
+      "curve_rank": 252,
+      "scalar_upper": 1209,
+      "gate_upper": 1461,
+      "tau_upper": 12870,
+      "gate_ratio_upper": "487/429",
+      "gate_ratio_float": 1.1351981351981353,
+      "tau_ratio_upper": "10",
+      "tau_ratio_float": 10.0,
+      "certified_ratio": "-58/429",
+      "certified_ratio_float": -0.1351981351981352,
+      "scalar_previous_witnesses": {
+        "strict_nc_half": 40,
+        "common_symplectic": 66,
+        "disjoint_volume_sum": 78
+      },
+      "product_witnesses": {
+        "0": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "1": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "2": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "3": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "4": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "5": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        }
+      },
+      "product_ranks_lower": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "block_groupings_checked": 5,
+      "coefficient_dimension": 286,
+      "original_curve_degree_bound": 2196
+    },
+    {
+      "q": 3,
+      "a": 6,
+      "n": 15,
+      "matrix_size": 5005,
+      "matrix_size_bits": 13,
+      "curve_rank": 924,
+      "scalar_upper": 4551,
+      "gate_upper": 5475,
+      "tau_upper": 50050,
+      "gate_ratio_upper": "1095/1001",
+      "gate_ratio_float": 1.0939060939060938,
+      "tau_ratio_upper": "10",
+      "tau_ratio_float": 10.0,
+      "certified_ratio": "-94/1001",
+      "certified_ratio_float": -0.0939060939060939,
+      "scalar_previous_witnesses": {
+        "strict_nc_half": 228,
+        "common_symplectic": 364,
+        "disjoint_volume_sum": 454
+      },
+      "product_witnesses": {
+        "0": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "1": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "2": {
+          "multilinear_nc": 0,
+          "common_symplectic": 1,
+          "disjoint_volume_sums": 1,
+          "best_block_grouping": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "3": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "4": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "5": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        }
+      },
+      "product_ranks_lower": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "block_groupings_checked": 7,
+      "coefficient_dimension": 455,
+      "original_curve_degree_bound": 3374
+    },
+    {
+      "q": 3,
+      "a": 7,
+      "n": 17,
+      "matrix_size": 19448,
+      "matrix_size_bits": 15,
+      "curve_rank": 3432,
+      "scalar_upper": 17085,
+      "gate_upper": 20517,
+      "tau_upper": 194480,
+      "gate_ratio_upper": "20517/19448",
+      "gate_ratio_float": 1.0549670917317977,
+      "tau_ratio_upper": "10",
+      "tau_ratio_float": 10.0,
+      "certified_ratio": "-1069/19448",
+      "certified_ratio_float": -0.05496709173179761,
+      "scalar_previous_witnesses": {
+        "strict_nc_half": 1191,
+        "common_symplectic": 1820,
+        "disjoint_volume_sum": 2363
+      },
+      "product_witnesses": {
+        "0": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "1": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "2": {
+          "multilinear_nc": 0,
+          "common_symplectic": 12,
+          "disjoint_volume_sums": 2,
+          "best_block_grouping": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "3": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "4": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "5": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        }
+      },
+      "product_ranks_lower": {
+        "0": 0,
+        "1": 0,
+        "2": 12,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "block_groupings_checked": 7,
+      "coefficient_dimension": 680,
+      "original_curve_degree_bound": 4912
+    },
+    {
+      "q": 3,
+      "a": 8,
+      "n": 19,
+      "matrix_size": 75582,
+      "matrix_size_bits": 17,
+      "curve_rank": 12870,
+      "scalar_upper": 64125,
+      "gate_upper": 76995,
+      "tau_upper": 755820,
+      "gate_ratio_upper": "8555/8398",
+      "gate_ratio_float": 1.018694927363658,
+      "tau_ratio_upper": "10",
+      "tau_ratio_float": 10.0,
+      "certified_ratio": "-157/8398",
+      "certified_ratio_float": -0.018694927363658013,
+      "scalar_previous_witnesses": {
+        "strict_nc_half": 5815,
+        "common_symplectic": 8568,
+        "disjoint_volume_sum": 11457
+      },
+      "product_witnesses": {
+        "0": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "1": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "2": {
+          "multilinear_nc": 0,
+          "common_symplectic": 91,
+          "disjoint_volume_sums": 12,
+          "best_block_grouping": [
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        },
+        "3": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "4": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "5": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        }
+      },
+      "product_ranks_lower": {
+        "0": 0,
+        "1": 0,
+        "2": 91,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "block_groupings_checked": 10,
+      "coefficient_dimension": 969,
+      "original_curve_degree_bound": 6858
+    },
+    {
+      "q": 3,
+      "a": 9,
+      "n": 21,
+      "matrix_size": 293930,
+      "matrix_size_bits": 19,
+      "curve_rank": 48620,
+      "scalar_upper": 240995,
+      "gate_upper": 289615,
+      "tau_upper": 2939250,
+      "gate_ratio_upper": "57923/58786",
+      "gate_ratio_float": 0.9853196339264451,
+      "tau_ratio_upper": "293925/29393",
+      "tau_ratio_float": 9.999829891470759,
+      "certified_ratio": "1726/117567",
+      "certified_ratio_float": 0.014680990413976712,
+      "scalar_previous_witnesses": {
+        "strict_nc_half": 27133,
+        "common_symplectic": 38760,
+        "disjoint_volume_sum": 52935
+      },
+      "product_witnesses": {
+        "0": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "1": {
+          "multilinear_nc": 0,
+          "common_symplectic": 1,
+          "disjoint_volume_sums": 1,
+          "best_block_grouping": [
+            1,
+            1,
+            1,
+            1,
+            3
+          ]
+        },
+        "2": {
+          "multilinear_nc": 0,
+          "common_symplectic": 560,
+          "disjoint_volume_sums": 74,
+          "best_block_grouping": [
+            1,
+            1,
+            1,
+            2,
+            2
+          ]
+        },
+        "3": {
+          "multilinear_nc": 0,
+          "common_symplectic": 1,
+          "disjoint_volume_sums": 1,
+          "best_block_grouping": [
+            1,
+            1,
+            1,
+            1,
+            3
+          ]
+        },
+        "4": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "5": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        }
+      },
+      "product_ranks_lower": {
+        "0": 0,
+        "1": 1,
+        "2": 560,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "block_groupings_checked": 13,
+      "coefficient_dimension": 1330,
+      "original_curve_degree_bound": 9260
+    },
+    {
+      "q": 3,
+      "a": 10,
+      "n": 23,
+      "matrix_size": 1144066,
+      "matrix_size_bits": 21,
+      "curve_rank": 184756,
+      "scalar_upper": 909928,
+      "gate_upper": 1094684,
+      "tau_upper": 11439760,
+      "gate_ratio_upper": "547342/572033",
+      "gate_ratio_float": 0.9568364062912454,
+      "tau_ratio_upper": "5719880/572033",
+      "tau_ratio_float": 9.999213332097973,
+      "certified_ratio": "49382/1143841",
+      "certified_ratio_float": 0.04317208423198679,
+      "scalar_previous_witnesses": {
+        "strict_nc_half": 122579,
+        "common_symplectic": 170544,
+        "disjoint_volume_sum": 234138
+      },
+      "product_witnesses": {
+        "0": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "1": {
+          "multilinear_nc": 0,
+          "common_symplectic": 18,
+          "disjoint_volume_sums": 14,
+          "best_block_grouping": [
+            1,
+            1,
+            1,
+            2,
+            2
+          ]
+        },
+        "2": {
+          "multilinear_nc": 0,
+          "common_symplectic": 3060,
+          "disjoint_volume_sums": 244,
+          "best_block_grouping": [
+            1,
+            1,
+            1,
+            2,
+            2
+          ]
+        },
+        "3": {
+          "multilinear_nc": 0,
+          "common_symplectic": 18,
+          "disjoint_volume_sums": 14,
+          "best_block_grouping": [
+            1,
+            1,
+            1,
+            2,
+            2
+          ]
+        },
+        "4": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "5": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        }
+      },
+      "product_ranks_lower": {
+        "0": 0,
+        "1": 18,
+        "2": 3060,
+        "3": 18,
+        "4": 0,
+        "5": 0
+      },
+      "block_groupings_checked": 13,
+      "coefficient_dimension": 1771,
+      "original_curve_degree_bound": 12166
+    },
+    {
+      "q": 3,
+      "a": 11,
+      "n": 25,
+      "matrix_size": 4457400,
+      "matrix_size_bits": 23,
+      "curve_rank": 705432,
+      "scalar_upper": 3435216,
+      "gate_upper": 4140648,
+      "tau_upper": 44564500,
+      "gate_ratio_upper": "172527/185725",
+      "gate_ratio_float": 0.9289379458877373,
+      "tau_ratio_upper": "23455/2346",
+      "tau_ratio_float": 9.997868712702472,
+      "certified_ratio": "316752/4455025",
+      "certified_ratio_float": 0.07109993771078725,
+      "scalar_previous_witnesses": {
+        "strict_nc_half": 540788,
+        "common_symplectic": 735471,
+        "disjoint_volume_sum": 1022184
+      },
+      "product_witnesses": {
+        "0": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "1": {
+          "multilinear_nc": 0,
+          "common_symplectic": 190,
+          "disjoint_volume_sums": 144,
+          "best_block_grouping": [
+            1,
+            1,
+            2,
+            2,
+            2
+          ]
+        },
+        "2": {
+          "multilinear_nc": 0,
+          "common_symplectic": 15504,
+          "disjoint_volume_sums": 1584,
+          "best_block_grouping": [
+            1,
+            1,
+            2,
+            2,
+            2
+          ]
+        },
+        "3": {
+          "multilinear_nc": 0,
+          "common_symplectic": 190,
+          "disjoint_volume_sums": 144,
+          "best_block_grouping": [
+            1,
+            1,
+            2,
+            2,
+            2
+          ]
+        },
+        "4": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "5": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        }
+      },
+      "product_ranks_lower": {
+        "0": 0,
+        "1": 190,
+        "2": 15504,
+        "3": 190,
+        "4": 0,
+        "5": 0
+      },
+      "block_groupings_checked": 18,
+      "coefficient_dimension": 2300,
+      "original_curve_degree_bound": 15624
+    },
+    {
+      "q": 5,
+      "a": 5,
+      "n": 15,
+      "matrix_size": 3003,
+      "matrix_size_bits": 12,
+      "curve_rank": 252,
+      "scalar_upper": 3002,
+      "gate_upper": 3254,
+      "tau_upper": 30030,
+      "gate_ratio_upper": "3254/3003",
+      "gate_ratio_float": 1.0835830835830835,
+      "tau_ratio_upper": "10",
+      "tau_ratio_float": 10.0,
+      "certified_ratio": "-251/3003",
+      "certified_ratio_float": -0.08358308358308358,
+      "scalar_previous_witnesses": {
+        "strict_nc_half": 1,
+        "common_symplectic": 1,
+        "disjoint_volume_sum": 1
+      },
+      "product_witnesses": {
+        "0": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "1": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "2": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "3": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "4": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "5": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        }
+      },
+      "product_ranks_lower": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "block_groupings_checked": 3,
+      "coefficient_dimension": 3003,
+      "original_curve_degree_bound": 759374
+    },
+    {
+      "q": 5,
+      "a": 6,
+      "n": 17,
+      "matrix_size": 12376,
+      "matrix_size_bits": 14,
+      "curve_rank": 924,
+      "scalar_upper": 12359,
+      "gate_upper": 13283,
+      "tau_upper": 123760,
+      "gate_ratio_upper": "13283/12376",
+      "gate_ratio_float": 1.0732870071105365,
+      "tau_ratio_upper": "10",
+      "tau_ratio_float": 10.0,
+      "certified_ratio": "-907/12376",
+      "certified_ratio_float": -0.07328700711053653,
+      "scalar_previous_witnesses": {
+        "strict_nc_half": 9,
+        "common_symplectic": 16,
+        "disjoint_volume_sum": 17
+      },
+      "product_witnesses": {
+        "0": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "1": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "2": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "3": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "4": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "5": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        }
+      },
+      "product_ranks_lower": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "block_groupings_checked": 3,
+      "coefficient_dimension": 6188,
+      "original_curve_degree_bound": 1419856
+    },
+    {
+      "q": 5,
+      "a": 7,
+      "n": 19,
+      "matrix_size": 50388,
+      "matrix_size_bits": 16,
+      "curve_rank": 3432,
+      "scalar_upper": 50217,
+      "gate_upper": 53649,
+      "tau_upper": 503880,
+      "gate_ratio_upper": "17883/16796",
+      "gate_ratio_float": 1.064717789949988,
+      "tau_ratio_upper": "10",
+      "tau_ratio_float": 10.0,
+      "certified_ratio": "-1087/16796",
+      "certified_ratio_float": -0.06471778994998809,
+      "scalar_previous_witnesses": {
+        "strict_nc_half": 86,
+        "common_symplectic": 153,
+        "disjoint_volume_sum": 171
+      },
+      "product_witnesses": {
+        "0": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "1": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "2": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "3": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "4": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "5": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        }
+      },
+      "product_ranks_lower": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "block_groupings_checked": 3,
+      "coefficient_dimension": 11628,
+      "original_curve_degree_bound": 2476098
+    },
+    {
+      "q": 5,
+      "a": 8,
+      "n": 21,
+      "matrix_size": 203490,
+      "matrix_size_bits": 18,
+      "curve_rank": 12870,
+      "scalar_upper": 202160,
+      "gate_upper": 215030,
+      "tau_upper": 2034900,
+      "gate_ratio_upper": "21503/20349",
+      "gate_ratio_float": 1.0567104034596295,
+      "tau_ratio_upper": "10",
+      "tau_ratio_float": 10.0,
+      "certified_ratio": "-1154/20349",
+      "certified_ratio_float": -0.056710403459629466,
+      "scalar_previous_witnesses": {
+        "strict_nc_half": 666,
+        "common_symplectic": 1140,
+        "disjoint_volume_sum": 1330
+      },
+      "product_witnesses": {
+        "0": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "1": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "2": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "3": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "4": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "5": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        }
+      },
+      "product_ranks_lower": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "block_groupings_checked": 5,
+      "coefficient_dimension": 20349,
+      "original_curve_degree_bound": 4084100
+    },
+    {
+      "q": 5,
+      "a": 9,
+      "n": 23,
+      "matrix_size": 817190,
+      "matrix_size_bits": 20,
+      "curve_rank": 48620,
+      "scalar_upper": 808960,
+      "gate_upper": 857580,
+      "tau_upper": 8171900,
+      "gate_ratio_upper": "85758/81719",
+      "gate_ratio_float": 1.0494254702088865,
+      "tau_ratio_upper": "10",
+      "tau_ratio_float": 10.0,
+      "certified_ratio": "-4039/81719",
+      "certified_ratio_float": -0.04942547020888655,
+      "scalar_previous_witnesses": {
+        "strict_nc_half": 4428,
+        "common_symplectic": 7315,
+        "disjoint_volume_sum": 8230
+      },
+      "product_witnesses": {
+        "0": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "1": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "2": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "3": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "4": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "5": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        }
+      },
+      "product_ranks_lower": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "block_groupings_checked": 5,
+      "coefficient_dimension": 33649,
+      "original_curve_degree_bound": 6436342
+    },
+    {
+      "q": 5,
+      "a": 10,
+      "n": 25,
+      "matrix_size": 3268760,
+      "matrix_size_bits": 22,
+      "curve_rank": 184756,
+      "scalar_upper": 3218756,
+      "gate_upper": 3403512,
+      "tau_upper": 32687600,
+      "gate_ratio_upper": "425439/408595",
+      "gate_ratio_float": 1.0412241951076249,
+      "tau_ratio_upper": "10",
+      "tau_ratio_float": 10.0,
+      "certified_ratio": "-16844/408595",
+      "certified_ratio_float": -0.04122419510762491,
+      "scalar_previous_witnesses": {
+        "strict_nc_half": 26566,
+        "common_symplectic": 42504,
+        "disjoint_volume_sum": 50004
+      },
+      "product_witnesses": {
+        "0": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "1": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "2": {
+          "multilinear_nc": 0,
+          "common_symplectic": 1,
+          "disjoint_volume_sums": 1,
+          "best_block_grouping": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "3": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "4": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "5": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        }
+      },
+      "product_ranks_lower": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "block_groupings_checked": 7,
+      "coefficient_dimension": 53130,
+      "original_curve_degree_bound": 9765624
+    },
+    {
+      "q": 5,
+      "a": 11,
+      "n": 27,
+      "matrix_size": 13037895,
+      "matrix_size_bits": 24,
+      "curve_rank": 705432,
+      "scalar_upper": 12779412,
+      "gate_upper": 13484844,
+      "tau_upper": 130378950,
+      "gate_ratio_upper": "1498316/1448655",
+      "gate_ratio_float": 1.0342807638809792,
+      "tau_ratio_upper": "10",
+      "tau_ratio_float": 10.0,
+      "certified_ratio": "-49661/1448655",
+      "certified_ratio_float": -0.034280763880979254,
+      "scalar_previous_witnesses": {
+        "strict_nc_half": 148006,
+        "common_symplectic": 230230,
+        "disjoint_volume_sum": 258483
+      },
+      "product_witnesses": {
+        "0": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "1": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "2": {
+          "multilinear_nc": 0,
+          "common_symplectic": 22,
+          "disjoint_volume_sums": 2,
+          "best_block_grouping": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "3": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "4": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "5": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        }
+      },
+      "product_ranks_lower": {
+        "0": 0,
+        "1": 0,
+        "2": 22,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "block_groupings_checked": 7,
+      "coefficient_dimension": 80730,
+      "original_curve_degree_bound": 14348906
+    },
+    {
+      "q": 7,
+      "a": 7,
+      "n": 21,
+      "matrix_size": 116280,
+      "matrix_size_bits": 17,
+      "curve_rank": 3432,
+      "scalar_upper": 116279,
+      "gate_upper": 119711,
+      "tau_upper": 1162800,
+      "gate_ratio_upper": "119711/116280",
+      "gate_ratio_float": 1.0295063639490885,
+      "tau_ratio_upper": "10",
+      "tau_ratio_float": 10.0,
+      "certified_ratio": "-3431/116280",
+      "certified_ratio_float": -0.029506363949088406,
+      "scalar_previous_witnesses": {
+        "strict_nc_half": 1,
+        "common_symplectic": 1,
+        "disjoint_volume_sum": 1
+      },
+      "product_witnesses": {
+        "0": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "1": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "2": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "3": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "4": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "5": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        }
+      },
+      "product_ranks_lower": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "block_groupings_checked": 3,
+      "coefficient_dimension": 116280,
+      "original_curve_degree_bound": 1801088540
+    },
+    {
+      "q": 7,
+      "a": 8,
+      "n": 23,
+      "matrix_size": 490314,
+      "matrix_size_bits": 19,
+      "curve_rank": 12870,
+      "scalar_upper": 490291,
+      "gate_upper": 503161,
+      "tau_upper": 4903140,
+      "gate_ratio_upper": "503161/490314",
+      "gate_ratio_float": 1.0262015769486492,
+      "tau_ratio_upper": "10",
+      "tau_ratio_float": 10.0,
+      "certified_ratio": "-12847/490314",
+      "certified_ratio_float": -0.026201576948649233,
+      "scalar_previous_witnesses": {
+        "strict_nc_half": 12,
+        "common_symplectic": 22,
+        "disjoint_volume_sum": 23
+      },
+      "product_witnesses": {
+        "0": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "1": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "2": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "3": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "4": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "5": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        }
+      },
+      "product_ranks_lower": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "block_groupings_checked": 3,
+      "coefficient_dimension": 245157,
+      "original_curve_degree_bound": 3404825446
+    },
+    {
+      "q": 7,
+      "a": 9,
+      "n": 25,
+      "matrix_size": 2042975,
+      "matrix_size_bits": 21,
+      "curve_rank": 48620,
+      "scalar_upper": 2042675,
+      "gate_upper": 2091295,
+      "tau_upper": 20429750,
+      "gate_ratio_upper": "418259/408595",
+      "gate_ratio_float": 1.0236517823272433,
+      "tau_ratio_upper": "10",
+      "tau_ratio_float": 10.0,
+      "certified_ratio": "-9664/408595",
+      "certified_ratio_float": -0.023651782327243357,
+      "scalar_previous_witnesses": {
+        "strict_nc_half": 151,
+        "common_symplectic": 276,
+        "disjoint_volume_sum": 300
+      },
+      "product_witnesses": {
+        "0": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "1": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "2": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "3": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "4": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "5": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        }
+      },
+      "product_ranks_lower": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "block_groupings_checked": 3,
+      "coefficient_dimension": 480700,
+      "original_curve_degree_bound": 6103515624
+    },
+    {
+      "q": 7,
+      "a": 10,
+      "n": 27,
+      "matrix_size": 8436285,
+      "matrix_size_bits": 24,
+      "curve_rank": 184756,
+      "scalar_upper": 8433685,
+      "gate_upper": 8618441,
+      "tau_upper": 84362850,
+      "gate_ratio_upper": "662957/648945",
+      "gate_ratio_float": 1.0215919685027237,
+      "tau_ratio_upper": "10",
+      "tau_ratio_float": 10.0,
+      "certified_ratio": "-14012/648945",
+      "certified_ratio_float": -0.02159196850272365,
+      "scalar_previous_witnesses": {
+        "strict_nc_half": 1463,
+        "common_symplectic": 2600,
+        "disjoint_volume_sum": 2582
+      },
+      "product_witnesses": {
+        "0": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "1": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "2": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "3": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "4": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "5": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        }
+      },
+      "product_ranks_lower": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "block_groupings_checked": 3,
+      "coefficient_dimension": 888030,
+      "original_curve_degree_bound": 10460353202
+    },
+    {
+      "q": 9,
+      "a": 9,
+      "n": 27,
+      "matrix_size": 4686825,
+      "matrix_size_bits": 23,
+      "curve_rank": 48620,
+      "scalar_upper": 4686824,
+      "gate_upper": 4735444,
+      "tau_upper": 46868250,
+      "gate_ratio_upper": "4735444/4686825",
+      "gate_ratio_float": 1.0103735471241193,
+      "tau_ratio_upper": "10",
+      "tau_ratio_float": 10.0,
+      "certified_ratio": "-48619/4686825",
+      "certified_ratio_float": -0.010373547124119207,
+      "scalar_previous_witnesses": {
+        "strict_nc_half": 1,
+        "common_symplectic": 1,
+        "disjoint_volume_sum": 1
+      },
+      "product_witnesses": {
+        "0": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "1": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "2": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "3": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "4": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        },
+        "5": {
+          "multilinear_nc": 0,
+          "common_symplectic": 0,
+          "disjoint_volume_sums": 0,
+          "best_block_grouping": null
+        }
+      },
+      "product_ranks_lower": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "block_groupings_checked": 3,
+      "coefficient_dimension": 4686825,
+      "original_curve_degree_bound": 7625597484986
+    }
+  ]
+}

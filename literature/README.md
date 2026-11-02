@@ -29,5 +29,7 @@ new deductions in `research_log/` are identified separately.
 | `kostant_1961_lie_algebra_cohomology.pdf` | Kostant, *Lie Algebra Cohomology and the Generalized Borel–Weil Theorem*, Annals of Mathematics 74 (1961). [Hosted paper](https://people.tamu.edu/~jml/kostant61.pdf). | Theorem 5.14 computes the actual parabolic cohomology in the odd-form amplification. The positive-characteristic rank upper bound uses integer-matrix reduction, not a modular version of this theorem. |
 | `lundqvist_nicklasson_2018_generic_exterior_ideals.pdf` | Lundqvist and Nicklasson, *On generic principal ideals in the exterior algebra*. [arXiv:1803.03563](https://arxiv.org/abs/1803.03563). | Background on generic odd forms and their Hilbert series; the new free-module bound does not assume a conjectural generic Hilbert series. |
 
+| `doty_2008_schur_weyl_positive_characteristic.pdf` | Doty, *Schur–Weyl duality in positive characteristic*. [arXiv:math/0610591](https://arxiv.org/abs/math/0610591). | Primary background for the rectangular Schur-sector audit; the degree-below-characteristic semisimplicity argument is reproduced in the audit. |
+
 Searchable PDF extractions are stored with the relevant research notes.
 Duplicate copies were removed after content checks.

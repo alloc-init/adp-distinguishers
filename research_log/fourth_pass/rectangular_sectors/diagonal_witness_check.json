@@ -1,0 +1,141 @@
+{
+  "seconds": 0.0032301850001204002,
+  "cases": 15,
+  "checks": [
+    {
+      "n": 3,
+      "q": 1,
+      "s": 1,
+      "prime": 65521,
+      "source_columns": 3,
+      "expected": 2,
+      "observed": 2
+    },
+    {
+      "n": 3,
+      "q": 1,
+      "s": 2,
+      "prime": 65521,
+      "source_columns": 3,
+      "expected": 1,
+      "observed": 1
+    },
+    {
+      "n": 2,
+      "q": 3,
+      "s": 1,
+      "prime": 65521,
+      "source_columns": 4,
+      "expected": 1,
+      "observed": 1
+    },
+    {
+      "n": 3,
+      "q": 3,
+      "s": 1,
+      "prime": 65521,
+      "source_columns": 10,
+      "expected": 8,
+      "observed": 8
+    },
+    {
+      "n": 3,
+      "q": 3,
+      "s": 2,
+      "prime": 65521,
+      "source_columns": 10,
+      "expected": 1,
+      "observed": 1
+    },
+    {
+      "n": 4,
+      "q": 3,
+      "s": 1,
+      "prime": 65521,
+      "source_columns": 20,
+      "expected": 19,
+      "observed": 19
+    },
+    {
+      "n": 4,
+      "q": 3,
+      "s": 2,
+      "prime": 65521,
+      "source_columns": 20,
+      "expected": 14,
+      "observed": 14
+    },
+    {
+      "n": 4,
+      "q": 3,
+      "s": 3,
+      "prime": 65521,
+      "source_columns": 20,
+      "expected": 1,
+      "observed": 1
+    },
+    {
+      "n": 5,
+      "q": 3,
+      "s": 1,
+      "prime": 65521,
+      "source_columns": 35,
+      "expected": 34,
+      "observed": 34
+    },
+    {
+      "n": 5,
+      "q": 3,
+      "s": 2,
+      "prime": 65521,
+      "source_columns": 35,
+      "expected": 33,
+      "observed": 33
+    },
+    {
+      "n": 5,
+      "q": 3,
+      "s": 3,
+      "prime": 65521,
+      "source_columns": 35,
+      "expected": 22,
+      "observed": 22
+    },
+    {
+      "n": 5,
+      "q": 3,
+      "s": 4,
+      "prime": 65521,
+      "source_columns": 35,
+      "expected": 1,
+      "observed": 1
+    },
+    {
+      "n": 2,
+      "q": 5,
+      "s": 1,
+      "prime": 65521,
+      "source_columns": 6,
+      "expected": 1,
+      "observed": 1
+    },
+    {
+      "n": 3,
+      "q": 5,
+      "s": 1,
+      "prime": 65521,
+      "source_columns": 21,
+      "expected": 14,
+      "observed": 14
+    },
+    {
+      "n": 3,
+      "q": 5,
+      "s": 2,
+      "prime": 65521,
+      "source_columns": 21,
+      "expected": 1,
+      "observed": 1
+    }
+  ]
+}

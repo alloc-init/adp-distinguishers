@@ -1,0 +1,482 @@
+{
+  "seconds": 0.011399534000247513,
+  "cases": 51,
+  "checks": [
+    {
+      "type": "symplectic",
+      "n": 9,
+      "q": 3,
+      "s": 1,
+      "k": 2,
+      "prime": 65521,
+      "rank": 28
+    },
+    {
+      "type": "symplectic",
+      "n": 9,
+      "q": 3,
+      "s": 1,
+      "k": 2,
+      "prime": 65519,
+      "rank": 28
+    },
+    {
+      "type": "symplectic",
+      "n": 13,
+      "q": 3,
+      "s": 3,
+      "k": 2,
+      "prime": 65521,
+      "rank": 45
+    },
+    {
+      "type": "symplectic",
+      "n": 13,
+      "q": 3,
+      "s": 3,
+      "k": 2,
+      "prime": 65519,
+      "rank": 45
+    },
+    {
+      "type": "symplectic",
+      "n": 17,
+      "q": 3,
+      "s": 5,
+      "k": 1,
+      "prime": 65521,
+      "rank": 12
+    },
+    {
+      "type": "symplectic",
+      "n": 17,
+      "q": 3,
+      "s": 5,
+      "k": 1,
+      "prime": 65519,
+      "rank": 12
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 6,
+      "q": 3,
+      "blocks": 2,
+      "k": 0,
+      "prime": 65521,
+      "rank": 1
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 6,
+      "q": 3,
+      "blocks": 2,
+      "k": 1,
+      "prime": 65521,
+      "rank": 6
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 6,
+      "q": 3,
+      "blocks": 2,
+      "k": 2,
+      "prime": 65521,
+      "rank": 6
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 6,
+      "q": 3,
+      "blocks": 2,
+      "k": 3,
+      "prime": 65521,
+      "rank": 1
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 6,
+      "q": 3,
+      "blocks": 2,
+      "k": 4,
+      "prime": 65521,
+      "rank": 0
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 6,
+      "q": 3,
+      "blocks": 2,
+      "k": 5,
+      "prime": 65521,
+      "rank": 0
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 6,
+      "q": 3,
+      "blocks": 2,
+      "k": 6,
+      "prime": 65521,
+      "rank": 0
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 9,
+      "q": 3,
+      "blocks": 3,
+      "k": 0,
+      "prime": 65521,
+      "rank": 1
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 9,
+      "q": 3,
+      "blocks": 3,
+      "k": 1,
+      "prime": 65521,
+      "rank": 9
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 9,
+      "q": 3,
+      "blocks": 3,
+      "k": 2,
+      "prime": 65521,
+      "rank": 36
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 9,
+      "q": 3,
+      "blocks": 3,
+      "k": 3,
+      "prime": 65521,
+      "rank": 56
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 9,
+      "q": 3,
+      "blocks": 3,
+      "k": 4,
+      "prime": 65521,
+      "rank": 36
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 9,
+      "q": 3,
+      "blocks": 3,
+      "k": 5,
+      "prime": 65521,
+      "rank": 9
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 9,
+      "q": 3,
+      "blocks": 3,
+      "k": 6,
+      "prime": 65521,
+      "rank": 1
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 9,
+      "q": 3,
+      "blocks": 3,
+      "k": 7,
+      "prime": 65521,
+      "rank": 0
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 9,
+      "q": 3,
+      "blocks": 3,
+      "k": 8,
+      "prime": 65521,
+      "rank": 0
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 9,
+      "q": 3,
+      "blocks": 3,
+      "k": 9,
+      "prime": 65521,
+      "rank": 0
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 10,
+      "q": 5,
+      "blocks": 2,
+      "k": 0,
+      "prime": 65521,
+      "rank": 1
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 10,
+      "q": 5,
+      "blocks": 2,
+      "k": 1,
+      "prime": 65521,
+      "rank": 10
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 10,
+      "q": 5,
+      "blocks": 2,
+      "k": 2,
+      "prime": 65521,
+      "rank": 20
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 10,
+      "q": 5,
+      "blocks": 2,
+      "k": 3,
+      "prime": 65521,
+      "rank": 20
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 10,
+      "q": 5,
+      "blocks": 2,
+      "k": 4,
+      "prime": 65521,
+      "rank": 10
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 10,
+      "q": 5,
+      "blocks": 2,
+      "k": 5,
+      "prime": 65521,
+      "rank": 1
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 10,
+      "q": 5,
+      "blocks": 2,
+      "k": 6,
+      "prime": 65521,
+      "rank": 0
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 10,
+      "q": 5,
+      "blocks": 2,
+      "k": 7,
+      "prime": 65521,
+      "rank": 0
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 10,
+      "q": 5,
+      "blocks": 2,
+      "k": 8,
+      "prime": 65521,
+      "rank": 0
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 10,
+      "q": 5,
+      "blocks": 2,
+      "k": 9,
+      "prime": 65521,
+      "rank": 0
+    },
+    {
+      "type": "disjoint_volumes",
+      "n": 10,
+      "q": 5,
+      "blocks": 2,
+      "k": 10,
+      "prime": 65521,
+      "rank": 0
+    },
+    {
+      "type": "pooled_volumes",
+      "n": 9,
+      "q": 3,
+      "blocks": 3,
+      "s": 2,
+      "k": 0,
+      "prime": 65521,
+      "rank": 1
+    },
+    {
+      "type": "pooled_volumes",
+      "n": 9,
+      "q": 3,
+      "blocks": 3,
+      "s": 2,
+      "k": 1,
+      "prime": 65521,
+      "rank": 9
+    },
+    {
+      "type": "pooled_volumes",
+      "n": 9,
+      "q": 3,
+      "blocks": 3,
+      "s": 2,
+      "k": 2,
+      "prime": 65521,
+      "rank": 9
+    },
+    {
+      "type": "pooled_volumes",
+      "n": 9,
+      "q": 3,
+      "blocks": 3,
+      "s": 2,
+      "k": 3,
+      "prime": 65521,
+      "rank": 1
+    },
+    {
+      "type": "pooled_volumes",
+      "n": 9,
+      "q": 3,
+      "blocks": 3,
+      "s": 3,
+      "k": 0,
+      "prime": 65521,
+      "rank": 1
+    },
+    {
+      "type": "pooled_volumes",
+      "n": 12,
+      "q": 3,
+      "blocks": 4,
+      "s": 2,
+      "k": 0,
+      "prime": 65521,
+      "rank": 1
+    },
+    {
+      "type": "pooled_volumes",
+      "n": 12,
+      "q": 3,
+      "blocks": 4,
+      "s": 2,
+      "k": 1,
+      "prime": 65521,
+      "rank": 12
+    },
+    {
+      "type": "pooled_volumes",
+      "n": 12,
+      "q": 3,
+      "blocks": 4,
+      "s": 2,
+      "k": 2,
+      "prime": 65521,
+      "rank": 66
+    },
+    {
+      "type": "pooled_volumes",
+      "n": 12,
+      "q": 3,
+      "blocks": 4,
+      "s": 2,
+      "k": 3,
+      "prime": 65521,
+      "rank": 110
+    },
+    {
+      "type": "pooled_volumes",
+      "n": 12,
+      "q": 3,
+      "blocks": 4,
+      "s": 2,
+      "k": 4,
+      "prime": 65521,
+      "rank": 66
+    },
+    {
+      "type": "pooled_volumes",
+      "n": 12,
+      "q": 3,
+      "blocks": 4,
+      "s": 2,
+      "k": 5,
+      "prime": 65521,
+      "rank": 12
+    },
+    {
+      "type": "pooled_volumes",
+      "n": 12,
+      "q": 3,
+      "blocks": 4,
+      "s": 2,
+      "k": 6,
+      "prime": 65521,
+      "rank": 1
+    },
+    {
+      "type": "pooled_volumes",
+      "n": 12,
+      "q": 3,
+      "blocks": 4,
+      "s": 3,
+      "k": 0,
+      "prime": 65521,
+      "rank": 1
+    },
+    {
+      "type": "pooled_volumes",
+      "n": 12,
+      "q": 3,
+      "blocks": 4,
+      "s": 3,
+      "k": 1,
+      "prime": 65521,
+      "rank": 12
+    },
+    {
+      "type": "pooled_volumes",
+      "n": 12,
+      "q": 3,
+      "blocks": 4,
+      "s": 3,
+      "k": 2,
+      "prime": 65521,
+      "rank": 12
+    },
+    {
+      "type": "pooled_volumes",
+      "n": 12,
+      "q": 3,
+      "blocks": 4,
+      "s": 3,
+      "k": 3,
+      "prime": 65521,
+      "rank": 1
+    },
+    {
+      "type": "pooled_volumes",
+      "n": 10,
+      "q": 5,
+      "blocks": 2,
+      "s": 2,
+      "k": 0,
+      "prime": 65521,
+      "rank": 1
+    }
+  ]
+}

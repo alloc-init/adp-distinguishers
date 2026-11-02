@@ -1,6 +1,7 @@
 # ADP distinguisher research
 
-**Pass paused at the user's request, 2 November 2026.** The main result is
+**The third pass was paused at the user's request; the active goal has since resumed.**
+The main result is
 theoretical: odd-form amplification forces unbounded necessary padding
 ratios when tester size may grow. Exact finite examples respect the field's
 characteristic, but their matrix dimensions are vastly larger than the
@@ -12,6 +13,37 @@ then the [main proof](third_pass/odd_wedge_amplification/amplification_derivatio
 The original single-form example defeats c=5 with curve degree below 2^234;
 the subsequent tensor-product variant certifies c=5.05 below 2^239.
 Degree admissibility and matrix-size feasibility are separate constraints.
+
+## Resumed fourth pass: practical matrix-size constraint
+
+The active goal resumed after the checkpoint. The current pass enforces
+`N<=2^64` independently of the field-degree condition. Its
+[index](fourth_pass/README.md) records the new finite investigations.
+
+A proved size barrier explains why the core amplification proof cannot
+reach this scale: a nonzero top product for the free-module padding argument
+requires
+`N>=10 binom(25,12)^3=1,406,323,374,040,270,000,000>2^64`
+for p>=2 and odd total auxiliary degree at least three. This limits the
+proof method, not the actual family. See the
+[proof and exact central-pair check](fourth_pass/amplification_size_barrier/README.md).
+The rectangular Schur-sector draft has now passed full independent review;
+new finite witnesses for it still fall below the supplied obstruction.
+
+The [exact-limit theorem](fourth_pass/rectangular_sectors/exact_limit.md)
+now proves that the unamplified odd-form, multigraded, and rectangular
+families have exact asymptotic responses `rho/B→1/2`,
+`gamma/B→1/2+2^(−Q)`, and `tau/B→55/8` in the stated characteristic range.
+Their normalized asymptotic threshold `16/7−2^(5−Q)/7` is therefore exact.
+For the amplified family the scalar and padding limits are also exact
+when evaluated in the same characteristic; its actual gate remains bounded.
+
+A separate [full-scalar-factor exclusion](fourth_pass/small_size_families/full_scalar_factor.md)
+settles K_(p;2p+1) tensor R for every actual curve at explicit sufficient
+ratios. For p<=7 these are below the supplied 1.24437 obstruction.
+With [product marks and at most four factor coefficient directions](fourth_pass/small_size_families/product_mark_full_scalar.md),
+c=8/7 suffices for every p. No practical higher-ratio counterexample was
+found by the finite witness scans.
 
 ## Main result and its precise scope
 
@@ -129,8 +161,7 @@ separates them from exploratory computations. The most reusable results are:
 
 ## End-of-pass checkpoint and unsuccessful candidates
 
-The following extensions are saved for later reading; active investigation
-has stopped at the user's request:
+The following extensions were saved at the third-pass pause checkpoint:
 
 - [Efficient decomposable curve](third_pass/odd_wedge_amplification/efficient_curve.md):
   degree asymptotic to the coefficient-space dimension, improving the old
@@ -148,8 +179,8 @@ has stopped at the user's request:
 - [Exact weighted kernel moment](third_pass/odd_wedge_amplification/exact_weighted_kernel.md):
   a further proved refinement, not reoptimized before the pause.
 - [Rectangular Schur-sector checkpoint](third_pass/odd_wedge_amplification/rectangular_schur_family.md):
-  a related construction with a complete draft derivation, awaiting final
-  independent review. No finite optimization was started.
+  a related construction whose complete derivation has now passed independent
+  review in the fourth pass. The finite diagonal-witness scan is linked above.
 
 These improvements address degree and theoretical parameters. They do not
 make the matrices practical. For example, the original c=5 certificate has
