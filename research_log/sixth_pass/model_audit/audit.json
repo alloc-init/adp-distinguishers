@@ -1,0 +1,44 @@
+{
+  "scope": "Admissibility of explicitly compressed paired families, not a breach certificate.",
+  "slot_cap": 30000,
+  "frontier_count": 1185,
+  "full_space_admissible_count": 20,
+  "hankel_compressed_admissible_count": 1185,
+  "maximum_compressed_slots": {
+    "p": 13,
+    "a": 2,
+    "n": 406,
+    "size": 18258132529792890000,
+    "full_coefficients": 4450572,
+    "compressed_coefficients": 21897,
+    "compressed_degree": 21896
+  },
+  "small_modular_consistency_checks": [
+    {
+      "n": 3,
+      "a": 1,
+      "size": 9,
+      "pure_mark_rank": 4
+    },
+    {
+      "n": 4,
+      "a": 1,
+      "size": 24,
+      "pure_mark_rank": 9
+    },
+    {
+      "n": 5,
+      "a": 2,
+      "size": 100,
+      "pure_mark_rank": 36
+    },
+    {
+      "n": 6,
+      "a": 2,
+      "size": 300,
+      "pure_mark_rank": 100
+    }
+  ],
+  "modular_check_prime": 65521,
+  "characteristic_uniform_proof": "hankel_pieri_compression.md"
+}

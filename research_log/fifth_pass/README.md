@@ -1,5 +1,10 @@
 # New families under the practical matrix-size ceiling
 
+**Subsequent result:** the [sixth pass](../sixth_pass/README.md) excludes all
+1,185 paired-family cases described below, including explicit Hankel
+restrictions with fewer than 30,000 coefficients. The frontier in this note
+records the state at the end of the fifth pass.
+
 2 November 2026. This pass searches for a stronger necessary padding ratio
 within matrix size 2^64 and curve degree much smaller than the approximately
 256-bit characteristic. **No stronger practical-size obstruction is proved.**

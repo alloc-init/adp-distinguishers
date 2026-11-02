@@ -1,30 +1,31 @@
 # ADP distinguisher research
 
-**The fifth pass found new families and narrowed a new practical-size frontier.**
-No stronger necessary ratio within size `2^64` is proved. Start with the
-[fifth-pass index](fifth_pass/README.md).
+**The sixth pass closes the paired-family frontier.** The user's bound of
+about 30,000 original coefficient slots prompted a stronger padding proof:
+all **1,185** cases left by the fifth pass are now excluded below the supplied
+1.24437 ratio, even without that coefficient cap. Start with the
+[sixth-pass index](sixth_pass/README.md) and the
+[Catalan spectator proof](sixth_pass/boolean_padding/README.md).
 
-The most concrete remaining family is a central Koszul tester tensored with
-a complementary pair of noncentral Koszul maps. After stronger actual-gate
-and padding bounds, only **1,185 parameter triples** remain unexcluded, all
-in exterior degrees two and three. The
-[construction and initial screen](fifth_pass/new_graded_families/noncentral_paired_family.md),
-[final padding exclusion](fifth_pass/new_quiver_families/paired_rank5_exclusion.md),
-and [remaining parameter data](fifth_pass/new_graded_families/noncentral_remaining_frontier.json)
-make the unresolved rank problem explicit.
+The cap alone leaves only 20 full paired spaces. An explicit Hankel
+restriction puts all 1,185 cases back under 21,897 coefficient slots while
+preserving full nc rank and the pure-mark rank. The new proof also controls
+these restrictions, for **every actual spanning curve**. The worst sufficient
+ratio on the old frontier is 1.098072537717; on its 20 full-space cases below
+the coefficient cap it is 0.920325805976. These constants describe those
+frontier subsets, not the uniform bound for all parameters removed earlier.
 
-A new [primitive symplectic example](fifth_pass/new_group_families/primitive_gate_deficit.md)
-has nc rank 66,792 and actual gate at most 66,752, with matrix size 67,298
-and curve degree below `2^23`. Its padding certificate is weak. The related
-[primitive vector stacks](fifth_pass/new_group_families/primitive_vector_result.md)
-have exact gate and padding responses in a proved region; their best checked
-exact threshold is about 0.885108, below 1.24437.
+The [coefficient-model audit](sixth_pass/model_audit/README.md) distinguishes
+original degree, dense coefficient slots, coefficient dimension, and proper
+subspace restrictions. The source uses consecutive slots, so 30,000 slots
+means actual degree at most 29,999. Dimension alone does not imply this
+degree bound. Arbitrary coefficient restrictions remain separate problems.
 
-The new [nonfree cubic relations](fifth_pass/nonfree_syzygies/README.md) and
-[row-stack linear/cubic relations](fifth_pass/new_quiver_families/stacked_universal_relations.md)
-also cross one specific method barrier from the fourth pass. Clifford and
-Jordan families are excluded at practical sizes; the fifth-pass index
-records the other constructions, exact computations, and remaining gaps.
+No stronger practical-size necessary ratio is proved. The other fifth-pass
+families, including primitive symplectic stacks, isotypic sectors, and small
+odd derivative-Hankel factors, are being reassessed under the coefficient
+cap in the sixth-pass notes. The [fifth-pass index](fifth_pass/README.md)
+retains their constructions and the nonfree-kernel methods.
 
 The strongest established obstruction is still
 theoretical: odd-form amplification forces unbounded necessary padding
