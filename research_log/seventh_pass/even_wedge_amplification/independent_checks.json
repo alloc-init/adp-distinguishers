@@ -1,0 +1,22 @@
+{
+  "checked": 527,
+  "all_rows_reproduced": true,
+  "all_padding_exceeds_six": true,
+  "worst": {
+    "ratio": "118842829312130/113134090416547",
+    "pair": [
+      17,
+      16
+    ],
+    "decimal": 1.0504599354143749
+  },
+  "known_interpolation_curve_worst": {
+    "ratio": "1247393268275/1230431215388",
+    "pair": [
+      19,
+      13
+    ],
+    "decimal": 1.0137854539732651
+  },
+  "characteristic": "Every prime greater than 2^250; retained profile metadata checked."
+}
