@@ -1,5 +1,46 @@
 # ADP distinguisher research
 
+## New counterexample-family result: necessary ratio at least 16/7
+
+**The renewed family search has produced a stronger obstruction.** Odd-degree
+exterior multiplication
+
+    T_(a,q): Λ^q V -> Hom(Λ^a V, Λ^(a+q)V),   dim V=2a+q, q odd,
+
+has full nc rank `B=binom(2a+q,a)` and an explicit spanning curve of
+decomposable q-forms. For fixed q and a tending to infinity,
+
+    gamma/B <= 1/2+2^(-q)+o(1),
+    tau/B   <= 55/8+o(1).
+
+Thus a uniform padding ratio must satisfy
+
+    c >= 16/7 - 2^(5-q)/7.
+
+The q=3 family already forces at least **12/7**; allowing fixed odd q to
+grow forces at least **16/7 ≈ 2.285714**, improving the supplied
+approximately **1.24437** obstruction. This is a necessary bound, not a
+sufficiency claim. A uniformly negative family for every c has not yet
+been established.
+
+[Full proof](third_pass/odd_exterior_forms/theorem.md) ·
+[product-rank audit](third_pass/odd_exterior_forms/product_rank_audit.md) ·
+[curve and field audit](third_pass/odd_form_curve_and_field_audit.md) ·
+[exact finite certificates](third_pass/odd_exterior_forms/finite_bounds.json).
+
+The proof holds in every characteristic for algebraic generic ranks. It
+retains the actual low-rank curve, rather than replacing its mark by a
+generic q-form. The key is a five-factor product-rank lower bound and
+simultaneously embedded free exterior-algebra modules, which force a large
+actual padding kernel. No large tester matrices were constructed.
+
+Concrete finite bounds certify failure at **c=5/4** for q=3,a=1600 and at
+**c=2** for q=5,a=30000. The curve-degree bounds for these examples are
+well below a 256-bit prime. These are large mathematical testers; the
+certificates evaluate binomial formulas, not their ambient matrices.
+
+The material below records earlier results and the broader research path.
+
 ## 2 November 2026 session
 
 The starting checkpoint is `../adp_curve_rank_progress_2026-10-31/research/README.md`.
@@ -20,8 +61,8 @@ determinant coordinate in the finite construction.
 
 This session obtained new bounds relative to the supplied checkpoint. The
 continued investigation **improves the Young-family quadratic surplus
-coefficient from 16 to values approaching 4π**, but has not increased the known necessary
-padding ratio approximately 1.24437 or resolved arbitrary shared coefficients.
+coefficient from 16 to values approaching 4π**, and the third-pass odd-form family above subsequently raised the necessary
+padding ratio to at least 16/7. Arbitrary shared coefficients remain unresolved.
 No claim of priority over the literature is made.
 
 ## Continued investigation: strongest new conclusions
@@ -283,7 +324,7 @@ groups; the algebra/Lie estimates need closure; neither hypothesis follows
 from the general tester model. Exact zero-interface rigidity alone does not
 bound small, nonzero residuals proportionally to `Delta`.
 
-A further lead is a [stacked symmetric-power family](koszul_families/symmetric_family.md).
+An earlier lead was a [stacked symmetric-power family](koszul_families/symmetric_family.md).
 A proved one-sided response bound recovers the known stacked-Koszul
 limiting necessary ratio, approximately `1.24437`, rather than improving it.
 The exact response in general remains open. Finite canonical graded maps

@@ -1,6 +1,6 @@
 # An explicit characteristic bound for the GL_5 plateau formulas
 
-2 November 2026. Proof prepared for independent audit. The parameter `p`
+2 November 2026. Proved; independent audit found no gap. The parameter `p`
 below is a nonnegative family index; the characteristic prime is `ell`.
 
 For every integer p>=2 and every prime
