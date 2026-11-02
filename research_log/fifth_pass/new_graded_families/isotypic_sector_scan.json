@@ -1,0 +1,4031 @@
+{
+  "scope": "All a,b>=0 in SL_3 self-dual sectors mu=(2b,b,0), size<=2^64. Bounds only; no rank exclusion.",
+  "cases": 145,
+  "positive_cases": 111,
+  "seconds": 0.12292068099941389,
+  "best": {
+    "a": 12,
+    "b": 0,
+    "mu": [
+      0,
+      0,
+      0
+    ],
+    "n": 25,
+    "size": 738012266260200000,
+    "size_bits": 60,
+    "marked_rank": 114801908084920000,
+    "previous_dimension": 479707973069130000,
+    "diagonal_previous_rank": 323931972277234604,
+    "gate_upper": 528882202067885396,
+    "padding_upper": 6190740964988088000,
+    "product_rank_lower": {
+      "3": 19479941617582810,
+      "4": 5209826575618120,
+      "5": 699155371004670
+    },
+    "ratio": "52282516048078651/110166710464180500",
+    "ratio_float": 0.4745763563946818,
+    "cubic_padding_upper": 6158172707742564000,
+    "cubic_ratio": "52282516048078651/108131194386335250",
+    "cubic_ratio_float": 0.48351002081121647
+  },
+  "best_nonrectangular": {
+    "a": 11,
+    "b": 1,
+    "mu": [
+      2,
+      1,
+      0
+    ],
+    "n": 25,
+    "size": 3837663784553040000,
+    "size_bits": 62,
+    "marked_rank": 587785769394790400,
+    "previous_dimension": 2483194213534320000,
+    "diagonal_previous_rank": 1681590016549973200,
+    "gate_upper": 2743859537397857200,
+    "padding_upper": 32297600359760580000,
+    "product_rank_lower": {
+      "3": 99949651543055600,
+      "4": 26188458450159200,
+      "5": 3401657061067200
+    },
+    "ratio": "5469021235775914/11589522065552925",
+    "ratio_float": 0.4718935953391269,
+    "cubic_padding_upper": 32117466252807780000,
+    "cubic_ratio": "5469021235775914/11364354431861925",
+    "cubic_ratio_float": 0.48124345897225546
+  },
+  "best_cubic": {
+    "a": 12,
+    "b": 0,
+    "mu": [
+      0,
+      0,
+      0
+    ],
+    "n": 25,
+    "size": 738012266260200000,
+    "size_bits": 60,
+    "marked_rank": 114801908084920000,
+    "previous_dimension": 479707973069130000,
+    "diagonal_previous_rank": 323931972277234604,
+    "gate_upper": 528882202067885396,
+    "padding_upper": 6190740964988088000,
+    "product_rank_lower": {
+      "3": 19479941617582810,
+      "4": 5209826575618120,
+      "5": 699155371004670
+    },
+    "ratio": "52282516048078651/110166710464180500",
+    "ratio_float": 0.4745763563946818,
+    "cubic_padding_upper": 6158172707742564000,
+    "cubic_ratio": "52282516048078651/108131194386335250",
+    "cubic_ratio_float": 0.48351002081121647
+  },
+  "best_nonrectangular_cubic": {
+    "a": 11,
+    "b": 1,
+    "mu": [
+      2,
+      1,
+      0
+    ],
+    "n": 25,
+    "size": 3837663784553040000,
+    "size_bits": 62,
+    "marked_rank": 587785769394790400,
+    "previous_dimension": 2483194213534320000,
+    "diagonal_previous_rank": 1681590016549973200,
+    "gate_upper": 2743859537397857200,
+    "padding_upper": 32297600359760580000,
+    "product_rank_lower": {
+      "3": 99949651543055600,
+      "4": 26188458450159200,
+      "5": 3401657061067200
+    },
+    "ratio": "5469021235775914/11589522065552925",
+    "ratio_float": 0.4718935953391269,
+    "cubic_padding_upper": 32117466252807780000,
+    "cubic_ratio": "5469021235775914/11364354431861925",
+    "cubic_ratio_float": 0.48124345897225546
+  },
+  "rows": [
+    {
+      "a": 0,
+      "b": 0,
+      "mu": [
+        0,
+        0,
+        0
+      ],
+      "n": 1,
+      "size": 1,
+      "size_bits": 1,
+      "marked_rank": 1,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 2,
+      "padding_upper": 10,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 10,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 1,
+      "mu": [
+        2,
+        1,
+        0
+      ],
+      "n": 3,
+      "size": 8,
+      "size_bits": 4,
+      "marked_rank": 2,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 10,
+      "padding_upper": 80,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 80,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 2,
+      "mu": [
+        4,
+        2,
+        0
+      ],
+      "n": 5,
+      "size": 45,
+      "size_bits": 6,
+      "marked_rank": 6,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 51,
+      "padding_upper": 450,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 450,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 3,
+      "mu": [
+        6,
+        3,
+        0
+      ],
+      "n": 7,
+      "size": 224,
+      "size_bits": 8,
+      "marked_rank": 20,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 244,
+      "padding_upper": 2240,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 2240,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 4,
+      "mu": [
+        8,
+        4,
+        0
+      ],
+      "n": 9,
+      "size": 1050,
+      "size_bits": 11,
+      "marked_rank": 70,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 1120,
+      "padding_upper": 10500,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 10500,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 5,
+      "mu": [
+        10,
+        5,
+        0
+      ],
+      "n": 11,
+      "size": 4752,
+      "size_bits": 13,
+      "marked_rank": 252,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 5004,
+      "padding_upper": 47520,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 47520,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 6,
+      "mu": [
+        12,
+        6,
+        0
+      ],
+      "n": 13,
+      "size": 21021,
+      "size_bits": 15,
+      "marked_rank": 924,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 21945,
+      "padding_upper": 210210,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 210210,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 7,
+      "mu": [
+        14,
+        7,
+        0
+      ],
+      "n": 15,
+      "size": 91520,
+      "size_bits": 17,
+      "marked_rank": 3432,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 94952,
+      "padding_upper": 915200,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 915200,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 8,
+      "mu": [
+        16,
+        8,
+        0
+      ],
+      "n": 17,
+      "size": 393822,
+      "size_bits": 19,
+      "marked_rank": 12870,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 406692,
+      "padding_upper": 3938220,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 3938220,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 9,
+      "mu": [
+        18,
+        9,
+        0
+      ],
+      "n": 19,
+      "size": 1679600,
+      "size_bits": 21,
+      "marked_rank": 48620,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 1728220,
+      "padding_upper": 16796000,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 16796000,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 10,
+      "mu": [
+        20,
+        10,
+        0
+      ],
+      "n": 21,
+      "size": 7113106,
+      "size_bits": 23,
+      "marked_rank": 184756,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 7297862,
+      "padding_upper": 71131060,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 71131060,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 11,
+      "mu": [
+        22,
+        11,
+        0
+      ],
+      "n": 23,
+      "size": 29953728,
+      "size_bits": 25,
+      "marked_rank": 705432,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 30659160,
+      "padding_upper": 299537280,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 299537280,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 12,
+      "mu": [
+        24,
+        12,
+        0
+      ],
+      "n": 25,
+      "size": 125550100,
+      "size_bits": 27,
+      "marked_rank": 2704156,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 128254256,
+      "padding_upper": 1255501000,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 1255501000,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 13,
+      "mu": [
+        26,
+        13,
+        0
+      ],
+      "n": 27,
+      "size": 524190240,
+      "size_bits": 29,
+      "marked_rank": 10400600,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 534590840,
+      "padding_upper": 5241902400,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 5241902400,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 14,
+      "mu": [
+        28,
+        14,
+        0
+      ],
+      "n": 29,
+      "size": 2181340125,
+      "size_bits": 32,
+      "marked_rank": 40116600,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 2221456725,
+      "padding_upper": 21813401250,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 21813401250,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 15,
+      "mu": [
+        30,
+        15,
+        0
+      ],
+      "n": 31,
+      "size": 9051563520,
+      "size_bits": 34,
+      "marked_rank": 155117520,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 9206681040,
+      "padding_upper": 90515635200,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 90515635200,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 16,
+      "mu": [
+        32,
+        16,
+        0
+      ],
+      "n": 33,
+      "size": 37467344310,
+      "size_bits": 36,
+      "marked_rank": 601080390,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 38068424700,
+      "padding_upper": 374673443100,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 374673443100,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 17,
+      "mu": [
+        34,
+        17,
+        0
+      ],
+      "n": 35,
+      "size": 154754938800,
+      "size_bits": 38,
+      "marked_rank": 2333606220,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 157088545020,
+      "padding_upper": 1547549388000,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 1547549388000,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 18,
+      "mu": [
+        36,
+        18,
+        0
+      ],
+      "n": 37,
+      "size": 637982011590,
+      "size_bits": 40,
+      "marked_rank": 9075135300,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 647057146890,
+      "padding_upper": 6379820115900,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 6379820115900,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 19,
+      "mu": [
+        38,
+        19,
+        0
+      ],
+      "n": 39,
+      "size": 2625648168000,
+      "size_bits": 42,
+      "marked_rank": 35345263800,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 2660993431800,
+      "padding_upper": 26256481680000,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 26256481680000,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 20,
+      "mu": [
+        40,
+        20,
+        0
+      ],
+      "n": 41,
+      "size": 10789623755820,
+      "size_bits": 44,
+      "marked_rank": 137846528820,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 10927470284640,
+      "padding_upper": 107896237558200,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 107896237558200,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 21,
+      "mu": [
+        42,
+        21,
+        0
+      ],
+      "n": 43,
+      "size": 44277560801760,
+      "size_bits": 46,
+      "marked_rank": 538257874440,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 44815818676200,
+      "padding_upper": 442775608017600,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 442775608017600,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 22,
+      "mu": [
+        44,
+        22,
+        0
+      ],
+      "n": 45,
+      "size": 181478535620850,
+      "size_bits": 48,
+      "marked_rank": 2104098963720,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 183582634584570,
+      "padding_upper": 1814785356208500,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 1814785356208500,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 23,
+      "mu": [
+        46,
+        23,
+        0
+      ],
+      "n": 47,
+      "size": 742984788858624,
+      "size_bits": 50,
+      "marked_rank": 8233430727600,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 751218219586224,
+      "padding_upper": 7429847888586240,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 7429847888586240,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 24,
+      "mu": [
+        48,
+        24,
+        0
+      ],
+      "n": 49,
+      "size": 3038716500907500,
+      "size_bits": 52,
+      "marked_rank": 32247603683100,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 3070964104590600,
+      "padding_upper": 30387165009075000,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 30387165009075000,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 25,
+      "mu": [
+        50,
+        25,
+        0
+      ],
+      "n": 51,
+      "size": 12416330676774752,
+      "size_bits": 54,
+      "marked_rank": 126410606437752,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 12542741283212504,
+      "padding_upper": 124163306767747520,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 124163306767747520,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 26,
+      "mu": [
+        52,
+        26,
+        0
+      ],
+      "n": 53,
+      "size": 50689958617766916,
+      "size_bits": 56,
+      "marked_rank": 495918532948104,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 51185877150715020,
+      "padding_upper": 506899586177669160,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 506899586177669160,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 27,
+      "mu": [
+        54,
+        27,
+        0
+      ],
+      "n": 55,
+      "size": 206778394172282240,
+      "size_bits": 58,
+      "marked_rank": 1946939425648112,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 208725333597930352,
+      "padding_upper": 2067783941722822400,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 2067783941722822400,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 28,
+      "mu": [
+        56,
+        28,
+        0
+      ],
+      "n": 57,
+      "size": 842885704203800488,
+      "size_bits": 60,
+      "marked_rank": 7648690600760440,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 850534394804560928,
+      "padding_upper": 8428857042038004880,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 8428857042038004880,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 29,
+      "mu": [
+        58,
+        29,
+        0
+      ],
+      "n": 59,
+      "size": 3433487851883073600,
+      "size_bits": 62,
+      "marked_rank": 30067266499541040,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 3463555118382614640,
+      "padding_upper": 34334878518830736000,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 34334878518830736000,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 0,
+      "b": 30,
+      "mu": [
+        60,
+        30,
+        0
+      ],
+      "n": 61,
+      "size": 13977395233697059549,
+      "size_bits": 64,
+      "marked_rank": 118264581564861424,
+      "previous_dimension": 0,
+      "diagonal_previous_rank": 0,
+      "gate_upper": 14095659815261920973,
+      "padding_upper": 139773952336970595490,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 139773952336970595490,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 1,
+      "b": 0,
+      "mu": [
+        0,
+        0,
+        0
+      ],
+      "n": 3,
+      "size": 10,
+      "size_bits": 4,
+      "marked_rank": 4,
+      "previous_dimension": 1,
+      "diagonal_previous_rank": 1,
+      "gate_upper": 13,
+      "padding_upper": 100,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 100,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "mu": [
+        2,
+        1,
+        0
+      ],
+      "n": 5,
+      "size": 280,
+      "size_bits": 9,
+      "marked_rank": 64,
+      "previous_dimension": 40,
+      "diagonal_previous_rank": 40,
+      "gate_upper": 304,
+      "padding_upper": 2800,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 2800,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "mu": [
+        4,
+        2,
+        0
+      ],
+      "n": 7,
+      "size": 3402,
+      "size_bits": 12,
+      "marked_rank": 540,
+      "previous_dimension": 588,
+      "diagonal_previous_rank": 588,
+      "gate_upper": 3354,
+      "padding_upper": 34020,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "8/567",
+      "ratio_float": 0.014109347442680775,
+      "cubic_padding_upper": 34020,
+      "cubic_ratio": "8/567",
+      "cubic_ratio_float": 0.014109347442680775
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "mu": [
+        6,
+        3,
+        0
+      ],
+      "n": 9,
+      "size": 29568,
+      "size_bits": 15,
+      "marked_rank": 3584,
+      "previous_dimension": 5760,
+      "diagonal_previous_rank": 5712,
+      "gate_upper": 27440,
+      "padding_upper": 295680,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "19/264",
+      "ratio_float": 0.07196969696969698,
+      "cubic_padding_upper": 295680,
+      "cubic_ratio": "19/264",
+      "cubic_ratio_float": 0.07196969696969698
+    },
+    {
+      "a": 1,
+      "b": 4,
+      "mu": [
+        8,
+        4,
+        0
+      ],
+      "n": 11,
+      "size": 214500,
+      "size_bits": 18,
+      "marked_rank": 21000,
+      "previous_dimension": 45375,
+      "diagonal_previous_rank": 44550,
+      "gate_upper": 190950,
+      "padding_upper": 2145000,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "157/1430",
+      "ratio_float": 0.10979020979020979,
+      "cubic_padding_upper": 2145000,
+      "cubic_ratio": "157/1430",
+      "cubic_ratio_float": 0.10979020979020979
+    },
+    {
+      "a": 1,
+      "b": 5,
+      "mu": [
+        10,
+        5,
+        0
+      ],
+      "n": 13,
+      "size": 1389960,
+      "size_bits": 21,
+      "marked_rank": 114048,
+      "previous_dimension": 312312,
+      "diagonal_previous_rank": 303732,
+      "gate_upper": 1200276,
+      "padding_upper": 13899600,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "479/3510",
+      "ratio_float": 0.13646723646723646,
+      "cubic_padding_upper": 13899600,
+      "cubic_ratio": "479/3510",
+      "cubic_ratio_float": 0.13646723646723646
+    },
+    {
+      "a": 1,
+      "b": 6,
+      "mu": [
+        12,
+        6,
+        0
+      ],
+      "n": 15,
+      "size": 8338330,
+      "size_bits": 23,
+      "marked_rank": 588588,
+      "previous_dimension": 1961960,
+      "diagonal_previous_rank": 1891890,
+      "gate_upper": 7035028,
+      "padding_upper": 83383300,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "93/595",
+      "ratio_float": 0.15630252100840336,
+      "cubic_padding_upper": 83383300,
+      "cubic_ratio": "93/595",
+      "cubic_ratio_float": 0.15630252100840336
+    },
+    {
+      "a": 1,
+      "b": 7,
+      "mu": [
+        14,
+        7,
+        0
+      ],
+      "n": 17,
+      "size": 47297536,
+      "size_bits": 26,
+      "marked_rank": 2928640,
+      "previous_dimension": 11541504,
+      "diagonal_previous_rank": 11046464,
+      "gate_upper": 39179712,
+      "padding_upper": 472975360,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "887/5168",
+      "ratio_float": 0.17163312693498453,
+      "cubic_padding_upper": 472975360,
+      "cubic_ratio": "887/5168",
+      "cubic_ratio_float": 0.17163312693498453
+    },
+    {
+      "a": 1,
+      "b": 8,
+      "mu": [
+        16,
+        8,
+        0
+      ],
+      "n": 19,
+      "size": 257129964,
+      "size_bits": 28,
+      "marked_rank": 14177592,
+      "previous_dimension": 64622610,
+      "diagonal_previous_rank": 61448166,
+      "gate_upper": 209859390,
+      "padding_upper": 2571299640,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "3961/21546",
+      "ratio_float": 0.1838392276988768,
+      "cubic_padding_upper": 2571299640,
+      "cubic_ratio": "3961/21546",
+      "cubic_ratio_float": 0.1838392276988768
+    },
+    {
+      "a": 1,
+      "b": 9,
+      "mu": [
+        18,
+        9,
+        0
+      ],
+      "n": 21,
+      "size": 1352078000,
+      "size_bits": 31,
+      "marked_rank": 67184000,
+      "previous_dimension": 348194000,
+      "diagonal_previous_rank": 329201600,
+      "gate_upper": 1090060400,
+      "padding_upper": 13520780000,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "156/805",
+      "ratio_float": 0.1937888198757764,
+      "cubic_padding_upper": 13520780000,
+      "cubic_ratio": "156/805",
+      "cubic_ratio_float": 0.1937888198757764
+    },
+    {
+      "a": 1,
+      "b": 10,
+      "mu": [
+        20,
+        10,
+        0
+      ],
+      "n": 23,
+      "size": 6921599300,
+      "size_bits": 33,
+      "marked_rank": 312976664,
+      "previous_dimension": 1819391816,
+      "diagonal_previous_rank": 1711522736,
+      "gate_upper": 5523053228,
+      "padding_upper": 69215993000,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "1278/6325",
+      "ratio_float": 0.20205533596837943,
+      "cubic_padding_upper": 69215993000,
+      "cubic_ratio": "1278/6325",
+      "cubic_ratio_float": 0.20205533596837943
+    },
+    {
+      "a": 1,
+      "b": 11,
+      "mu": [
+        22,
+        11,
+        0
+      ],
+      "n": 25,
+      "size": 34660742400,
+      "size_bits": 36,
+      "marked_rank": 1437778944,
+      "previous_dimension": 9271392000,
+      "diagonal_previous_rank": 8683015200,
+      "gate_upper": 27415506144,
+      "padding_upper": 346607424000,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "10159/48600",
+      "ratio_float": 0.2090329218106996,
+      "cubic_padding_upper": 346607424000,
+      "cubic_ratio": "10159/48600",
+      "cubic_ratio_float": 0.2090329218106996
+    },
+    {
+      "a": 1,
+      "b": 12,
+      "mu": [
+        24,
+        12,
+        0
+      ],
+      "n": 27,
+      "size": 170396595720,
+      "size_bits": 38,
+      "marked_rank": 6528605200,
+      "previous_dimension": 46271489355,
+      "diagonal_previous_rank": 43164124380,
+      "gate_upper": 133761076540,
+      "padding_upper": 1703965957200,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "1459/6786",
+      "ratio_float": 0.21500147362216326,
+      "cubic_padding_upper": 1703965957200,
+      "cubic_ratio": "1459/6786",
+      "cubic_ratio_float": 0.21500147362216326
+    },
+    {
+      "a": 1,
+      "b": 13,
+      "mu": [
+        26,
+        13,
+        0
+      ],
+      "n": 29,
+      "size": 824682295080,
+      "size_bits": 40,
+      "marked_rank": 29354653440,
+      "previous_dimension": 226904995800,
+      "diagonal_previous_rank": 210921047820,
+      "gate_upper": 643115900700,
+      "padding_upper": 8246822950800,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "2771/12586",
+      "ratio_float": 0.2201652629906245,
+      "cubic_padding_upper": 8246822950800,
+      "cubic_ratio": "2771/12586",
+      "cubic_ratio_float": 0.2201652629906245
+    },
+    {
+      "a": 1,
+      "b": 14,
+      "mu": [
+        28,
+        14,
+        0
+      ],
+      "n": 31,
+      "size": 3937960496250,
+      "size_bits": 42,
+      "marked_rank": 130880407500,
+      "previous_dimension": 1096087770000,
+      "diagonal_previous_rank": 1015649070750,
+      "gate_upper": 3053191833000,
+      "padding_upper": 39379604962500,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "10343/46035",
+      "ratio_float": 0.2246768762897795,
+      "cubic_padding_upper": 39379604962500,
+      "cubic_ratio": "10343/46035",
+      "cubic_ratio_float": 0.2246768762897795
+    },
+    {
+      "a": 1,
+      "b": 15,
+      "mu": [
+        30,
+        15,
+        0
+      ],
+      "n": 33,
+      "size": 18585877094400,
+      "size_bits": 45,
+      "marked_rank": 579300065280,
+      "previous_dimension": 5226404536320,
+      "diagonal_previous_rank": 4829009137920,
+      "gate_upper": 14336168021760,
+      "padding_upper": 185858770944000,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "2817/12320",
+      "ratio_float": 0.2286525974025974,
+      "cubic_padding_upper": 185858770944000,
+      "cubic_ratio": "2817/12320",
+      "cubic_ratio_float": 0.2286525974025974
+    },
+    {
+      "a": 1,
+      "b": 16,
+      "mu": [
+        32,
+        16,
+        0
+      ],
+      "n": 35,
+      "size": 86825640524700,
+      "size_bits": 47,
+      "marked_rank": 2547779413080,
+      "previous_dimension": 24639708797550,
+      "diagonal_previous_rank": 22707182617350,
+      "gate_upper": 66666237320430,
+      "padding_upper": 868256405247000,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "10223/44030",
+      "ratio_float": 0.23218260277083808,
+      "cubic_padding_upper": 868256405247000,
+      "cubic_ratio": "10223/44030",
+      "cubic_ratio_float": 0.23218260277083808
+    },
+    {
+      "a": 1,
+      "b": 17,
+      "mu": [
+        34,
+        17,
+        0
+      ],
+      "n": 37,
+      "size": 401960478039120,
+      "size_bits": 49,
+      "marked_rank": 11142355593600,
+      "previous_dimension": 115009448946480,
+      "diagonal_previous_rank": 105738891184080,
+      "gate_upper": 307363942448640,
+      "padding_upper": 4019604780391200,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "9169/38961",
+      "ratio_float": 0.23533790200456867,
+      "cubic_padding_upper": 4019604780391200,
+      "cubic_ratio": "9169/38961",
+      "cubic_ratio_float": 0.23533790200456867
+    },
+    {
+      "a": 1,
+      "b": 18,
+      "mu": [
+        36,
+        18,
+        0
+      ],
+      "n": 39,
+      "size": 1845955380391980,
+      "size_bits": 51,
+      "marked_rank": 48486632880840,
+      "previous_dimension": 532093568627400,
+      "diagonal_previous_rank": 488147379153720,
+      "gate_upper": 1406294634119100,
+      "padding_upper": 18459553803919800,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "2412/10127",
+      "ratio_float": 0.23817517527401993,
+      "cubic_padding_upper": 18459553803919800,
+      "cubic_ratio": "2412/10127",
+      "cubic_ratio_float": 0.23817517527401993
+    },
+    {
+      "a": 1,
+      "b": 19,
+      "mu": [
+        38,
+        19,
+        0
+      ],
+      "n": 41,
+      "size": 8416395854880000,
+      "size_bits": 53,
+      "marked_rank": 210051853440000,
+      "previous_dimension": 2442371699040000,
+      "diagonal_previous_rank": 2236216805628000,
+      "gate_upper": 6390230902692000,
+      "padding_upper": 84163958548800000,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "16977/70520",
+      "ratio_float": 0.2407402155416903,
+      "cubic_padding_upper": 84163958548800000,
+      "cubic_ratio": "16977/70520",
+      "cubic_ratio_float": 0.2407402155416903
+    },
+    {
+      "a": 1,
+      "b": 20,
+      "mu": [
+        40,
+        20,
+        0
+      ],
+      "n": 43,
+      "size": 38124900984151800,
+      "size_bits": 56,
+      "marked_rank": 906328395488880,
+      "previous_dimension": 11131529731792470,
+      "diagonal_previous_rank": 10173364230868020,
+      "gate_upper": 28857865148772660,
+      "padding_upper": 381249009841518000,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "59263/243810",
+      "ratio_float": 0.24307042369057874,
+      "cubic_padding_upper": 381249009841518000,
+      "cubic_ratio": "59263/243810",
+      "cubic_ratio_float": 0.24307042369057874
+    },
+    {
+      "a": 1,
+      "b": 21,
+      "mu": [
+        42,
+        21,
+        0
+      ],
+      "n": 45,
+      "size": 171686242008824400,
+      "size_bits": 58,
+      "marked_rank": 3896425350554880,
+      "previous_dimension": 50410002972803760,
+      "diagonal_previous_rank": 45993316282828200,
+      "gate_upper": 129589351076551080,
+      "padding_upper": 1716862420088244000,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "3803/15510",
+      "ratio_float": 0.2451966473243069,
+      "cubic_padding_upper": 1716862420088244000,
+      "cubic_ratio": "3803/15510",
+      "cubic_ratio_float": 0.2451966473243069
+    },
+    {
+      "a": 1,
+      "b": 22,
+      "mu": [
+        44,
+        22,
+        0
+      ],
+      "n": 47,
+      "size": 769018924264064292,
+      "size_bits": 60,
+      "marked_rank": 16696025277118200,
+      "previous_dimension": 226963198997871408,
+      "diagonal_previous_rank": 206754866062121988,
+      "gate_upper": 578960083479060504,
+      "padding_upper": 7690189242640642920,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "13091/52969",
+      "ratio_float": 0.24714455624988202,
+      "cubic_padding_upper": 7690189242640642920,
+      "cubic_ratio": "13091/52969",
+      "cubic_ratio_float": 0.24714455624988202
+    },
+    {
+      "a": 1,
+      "b": 23,
+      "mu": [
+        46,
+        23,
+        0
+      ],
+      "n": 49,
+      "size": 3427788899737294848,
+      "size_bits": 62,
+      "marked_rank": 71326539730427904,
+      "previous_dimension": 1016470927663564800,
+      "diagonal_previous_rank": 924625518842535552,
+      "gate_upper": 2574489920625187200,
+      "padding_upper": 34277888997372948480,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "89581/359856",
+      "ratio_float": 0.24893568538526523,
+      "cubic_padding_upper": 34277888997372948480,
+      "cubic_ratio": "89581/359856",
+      "cubic_ratio_float": 0.24893568538526523
+    },
+    {
+      "a": 1,
+      "b": 24,
+      "mu": [
+        48,
+        24,
+        0
+      ],
+      "n": 51,
+      "size": 15210464262875875000,
+      "size_bits": 64,
+      "marked_rank": 303871650090750000,
+      "previous_dimension": 4530340434091062500,
+      "diagonal_previous_rank": 4115435047729057500,
+      "gate_upper": 11398900865237567500,
+      "padding_upper": 152104642628758750000,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "213/850",
+      "ratio_float": 0.25058823529411767,
+      "cubic_padding_upper": 152104642628758750000,
+      "cubic_ratio": "213/850",
+      "cubic_ratio_float": 0.25058823529411767
+    },
+    {
+      "a": 2,
+      "b": 0,
+      "mu": [
+        0,
+        0,
+        0
+      ],
+      "n": 5,
+      "size": 175,
+      "size_bits": 8,
+      "marked_rank": 50,
+      "previous_dimension": 35,
+      "diagonal_previous_rank": 34,
+      "gate_upper": 191,
+      "padding_upper": 1750,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": null,
+      "ratio_float": null,
+      "cubic_padding_upper": 1750,
+      "cubic_ratio": null,
+      "cubic_ratio_float": null
+    },
+    {
+      "a": 2,
+      "b": 1,
+      "mu": [
+        2,
+        1,
+        0
+      ],
+      "n": 7,
+      "size": 9408,
+      "size_bits": 14,
+      "marked_rank": 1960,
+      "previous_dimension": 2352,
+      "diagonal_previous_rank": 2240,
+      "gate_upper": 9128,
+      "padding_upper": 94080,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "5/168",
+      "ratio_float": 0.02976190476190476,
+      "cubic_padding_upper": 94080,
+      "cubic_ratio": "5/168",
+      "cubic_ratio_float": 0.02976190476190476
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "mu": [
+        4,
+        2,
+        0
+      ],
+      "n": 9,
+      "size": 187110,
+      "size_bits": 18,
+      "marked_rank": 30618,
+      "previous_dimension": 53460,
+      "diagonal_previous_rank": 49896,
+      "gate_upper": 167832,
+      "padding_upper": 1871100,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "17/165",
+      "ratio_float": 0.10303030303030303,
+      "cubic_padding_upper": 1871100,
+      "cubic_ratio": "17/165",
+      "cubic_ratio_float": 0.10303030303030303
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "mu": [
+        6,
+        3,
+        0
+      ],
+      "n": 11,
+      "size": 2416128,
+      "size_bits": 22,
+      "marked_rank": 325248,
+      "previous_dimension": 755040,
+      "diagonal_previous_rank": 691680,
+      "gate_upper": 2049696,
+      "padding_upper": 24161280,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "347/2288",
+      "ratio_float": 0.15166083916083917,
+      "cubic_padding_upper": 24161280,
+      "cubic_ratio": "347/2288",
+      "cubic_ratio_float": 0.15166083916083917
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "mu": [
+        8,
+        4,
+        0
+      ],
+      "n": 13,
+      "size": 24399375,
+      "size_bits": 25,
+      "marked_rank": 2788500,
+      "previous_dimension": 8133125,
+      "diagonal_previous_rank": 7331610,
+      "gate_upper": 19856265,
+      "padding_upper": 243993750,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "2118/11375",
+      "ratio_float": 0.1861978021978022,
+      "cubic_padding_upper": 243993750,
+      "cubic_ratio": "2118/11375",
+      "cubic_ratio_float": 0.1861978021978022
+    },
+    {
+      "a": 2,
+      "b": 5,
+      "mu": [
+        10,
+        5,
+        0
+      ],
+      "n": 15,
+      "size": 210038400,
+      "size_bits": 28,
+      "marked_rank": 20849400,
+      "previous_dimension": 73513440,
+      "diagonal_previous_rank": 65369304,
+      "gate_upper": 165518496,
+      "padding_upper": 2100384000,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "1081/5100",
+      "ratio_float": 0.2119607843137255,
+      "cubic_padding_upper": 2100384000,
+      "cubic_ratio": "1081/5100",
+      "cubic_ratio_float": 0.2119607843137255
+    },
+    {
+      "a": 2,
+      "b": 6,
+      "mu": [
+        12,
+        6,
+        0
+      ],
+      "n": 17,
+      "size": 1615968354,
+      "size_bits": 31,
+      "marked_rank": 141751610,
+      "previous_dimension": 587624856,
+      "diagonal_previous_rank": 516499984,
+      "gate_upper": 1241219980,
+      "padding_upper": 16159683540,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "1573/6783",
+      "ratio_float": 0.2319032876308418,
+      "cubic_padding_upper": 16159683540,
+      "cubic_ratio": "1573/6783",
+      "cubic_ratio_float": 0.2319032876308418
+    },
+    {
+      "a": 2,
+      "b": 7,
+      "mu": [
+        14,
+        7,
+        0
+      ],
+      "n": 19,
+      "size": 11437404160,
+      "size_bits": 34,
+      "marked_rank": 898653184,
+      "previous_dimension": 4289026560,
+      "diagonal_previous_rank": 3732743040,
+      "gate_upper": 8603314304,
+      "padding_upper": 114374041600,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "5273/21280",
+      "ratio_float": 0.24779135338345865,
+      "cubic_padding_upper": 114374041600,
+      "cubic_ratio": "5273/21280",
+      "cubic_ratio_float": 0.24779135338345865
+    },
+    {
+      "a": 2,
+      "b": 8,
+      "mu": [
+        16,
+        8,
+        0
+      ],
+      "n": 21,
+      "size": 75896194374,
+      "size_bits": 37,
+      "marked_rank": 5399729244,
+      "previous_dimension": 29190843990,
+      "diagonal_previous_rank": 25189213140,
+      "gate_upper": 56106710478,
+      "padding_upper": 758961943740,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "4156/15939",
+      "ratio_float": 0.26074408683104333,
+      "cubic_padding_upper": 758961943740,
+      "cubic_ratio": "4156/15939",
+      "cubic_ratio_float": 0.26074408683104333
+    },
+    {
+      "a": 2,
+      "b": 9,
+      "mu": [
+        18,
+        9,
+        0
+      ],
+      "n": 23,
+      "size": 478427600000,
+      "size_bits": 39,
+      "marked_rank": 31097794000,
+      "previous_dimension": 187953700000,
+      "diagonal_previous_rank": 160992967520,
+      "gate_upper": 348532426480,
+      "padding_upper": 4784276000000,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "31223/115000",
+      "ratio_float": 0.27150434782608696,
+      "cubic_padding_upper": 4784276000000,
+      "cubic_ratio": "31223/115000",
+      "cubic_ratio_float": 0.27150434782608696
+    },
+    {
+      "a": 2,
+      "b": 10,
+      "mu": [
+        20,
+        10,
+        0
+      ],
+      "n": 25,
+      "size": 2892239707500,
+      "size_bits": 42,
+      "marked_rank": 173039982500,
+      "previous_dimension": 1156895883000,
+      "diagonal_previous_rank": 984557049520,
+      "gate_upper": 2080722640480,
+      "padding_upper": 28922397075000,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "45139/160875",
+      "ratio_float": 0.2805843045843046,
+      "cubic_padding_upper": 28922397075000,
+      "cubic_ratio": "45139/160875",
+      "cubic_ratio_float": 0.2805843045843046
+    },
+    {
+      "a": 2,
+      "b": 11,
+      "mu": [
+        22,
+        11,
+        0
+      ],
+      "n": 27,
+      "size": 16886713697280,
+      "size_bits": 44,
+      "marked_rank": 935840044800,
+      "previous_dimension": 6860227439520,
+      "diagonal_previous_rank": 5805096672960,
+      "gate_upper": 12017457069120,
+      "padding_upper": 168867136972800,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "8429/29232",
+      "ratio_float": 0.28834838533114393,
+      "cubic_padding_upper": 168867136972800,
+      "cubic_ratio": "8429/29232",
+      "cubic_ratio_float": 0.28834838533114393
+    },
+    {
+      "a": 2,
+      "b": 12,
+      "mu": [
+        24,
+        12,
+        0
+      ],
+      "n": 29,
+      "size": 95741587220175,
+      "size_bits": 47,
+      "marked_rank": 4941501275880,
+      "previous_dimension": 39423006502425,
+      "diagonal_previous_rank": 33191290731690,
+      "gate_upper": 67491797764365,
+      "padding_upper": 957415872201750,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "17242/58435",
+      "ratio_float": 0.2950628903910328,
+      "cubic_padding_upper": 957415872201750,
+      "cubic_ratio": "17242/58435",
+      "cubic_ratio_float": 0.2950628903910328
+    },
+    {
+      "a": 2,
+      "b": 13,
+      "mu": [
+        26,
+        13,
+        0
+      ],
+      "n": 31,
+      "size": 529349011994880,
+      "size_bits": 49,
+      "marked_rank": 25565151147480,
+      "previous_dimension": 220562088331200,
+      "diagonal_previous_rank": 184860506061000,
+      "gate_upper": 370053657081360,
+      "padding_upper": 5293490119948800,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "11493/38192",
+      "ratio_float": 0.3009268956849602,
+      "cubic_padding_upper": 5293490119948800,
+      "cubic_ratio": "11493/38192",
+      "cubic_ratio_float": 0.3009268956849602
+    },
+    {
+      "a": 2,
+      "b": 14,
+      "mu": [
+        28,
+        14,
+        0
+      ],
+      "n": 33,
+      "size": 2863772383106250,
+      "size_bits": 52,
+      "marked_rank": 129952696376250,
+      "previous_dimension": 1205798898150000,
+      "diagonal_previous_rank": 1006531034810400,
+      "gate_upper": 1987194044672100,
+      "padding_upper": 28637723831062500,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "150253/490875",
+      "ratio_float": 0.3060921823274764,
+      "cubic_padding_upper": 28637723831062500,
+      "cubic_ratio": "150253/490875",
+      "cubic_ratio_float": 0.3060921823274764
+    },
+    {
+      "a": 2,
+      "b": 15,
+      "mu": [
+        30,
+        15,
+        0
+      ],
+      "n": 35,
+      "size": 15201291055104000,
+      "size_bits": 54,
+      "marked_rank": 650505698304000,
+      "previous_dimension": 6460548698419200,
+      "diagonal_previous_rank": 5373189295541760,
+      "gate_upper": 10478607457866240,
+      "padding_upper": 152012910551040000,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "386233/1243200",
+      "ratio_float": 0.3106764800514801,
+      "cubic_padding_upper": 152012910551040000,
+      "cubic_ratio": "386233/1243200",
+      "cubic_ratio_float": 0.3106764800514801
+    },
+    {
+      "a": 2,
+      "b": 16,
+      "mu": [
+        32,
+        16,
+        0
+      ],
+      "n": 37,
+      "size": 79349952875523330,
+      "size_bits": 57,
+      "marked_rank": 3212548699413900,
+      "previous_dimension": 34007122660938570,
+      "diagonal_previous_rank": 28189731783060540,
+      "gate_upper": 54372769791876690,
+      "padding_upper": 793499528755233300,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "48904/155363",
+      "ratio_float": 0.31477250053101447,
+      "cubic_padding_upper": 793499528755233300,
+      "cubic_ratio": "48904/155363",
+      "cubic_ratio_float": 0.31477250053101447
+    },
+    {
+      "a": 2,
+      "b": 17,
+      "mu": [
+        34,
+        17,
+        0
+      ],
+      "n": 39,
+      "size": 408085590085430400,
+      "size_bits": 59,
+      "marked_rank": 15676458643525680,
+      "previous_dimension": 176218777536890400,
+      "diagonal_previous_rank": 145633046001094080,
+      "gate_upper": 278129002727862000,
+      "padding_upper": 4080855900854304000,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "12221/38376",
+      "ratio_float": 0.31845424223473007,
+      "cubic_padding_upper": 4080855900854304000,
+      "cubic_ratio": "12221/38376",
+      "cubic_ratio_float": 0.31845424223473007
+    },
+    {
+      "a": 2,
+      "b": 18,
+      "mu": [
+        36,
+        18,
+        0
+      ],
+      "n": 41,
+      "size": 2070994122674311380,
+      "size_bits": 61,
+      "marked_rank": 75684170596071180,
+      "previous_dimension": 900432227249700600,
+      "diagonal_previous_rank": 742091727562364400,
+      "gate_upper": 1404586565708018160,
+      "padding_upper": 20709941226743113800,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "75451/234479",
+      "ratio_float": 0.3217814814972769,
+      "cubic_padding_upper": 20709941226743113800,
+      "cubic_ratio": "75451/234479",
+      "cubic_ratio_float": 0.3217814814972769
+    },
+    {
+      "a": 2,
+      "b": 19,
+      "mu": [
+        38,
+        19,
+        0
+      ],
+      "n": 43,
+      "size": 10385100624412800000,
+      "size_bits": 64,
+      "marked_rank": 361905021759840000,
+      "previous_dimension": 4543481523180600000,
+      "diagonal_previous_rank": 3735017174571009600,
+      "gate_upper": 7011988471601630400,
+      "padding_upper": 103851006244128000000,
+      "product_rank_lower": {
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "21437/66000",
+      "ratio_float": 0.3248030303030303,
+      "cubic_padding_upper": 103851006244128000000,
+      "cubic_ratio": "21437/66000",
+      "cubic_ratio_float": 0.3248030303030303
+    },
+    {
+      "a": 3,
+      "b": 0,
+      "mu": [
+        0,
+        0,
+        0
+      ],
+      "n": 7,
+      "size": 4116,
+      "size_bits": 13,
+      "marked_rank": 980,
+      "previous_dimension": 1176,
+      "diagonal_previous_rank": 1093,
+      "gate_upper": 4003,
+      "padding_upper": 41110,
+      "product_rank_lower": {
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "226/8207",
+      "ratio_float": 0.027537468015109052,
+      "cubic_padding_upper": 41110,
+      "cubic_ratio": "226/8207",
+      "cubic_ratio_float": 0.027537468015109052
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "mu": [
+        2,
+        1,
+        0
+      ],
+      "n": 9,
+      "size": 332640,
+      "size_bits": 19,
+      "marked_rank": 64512,
+      "previous_dimension": 110880,
+      "diagonal_previous_rank": 99864,
+      "gate_upper": 297288,
+      "padding_upper": 3314400,
+      "product_rank_lower": {
+        "3": 240,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "1473/13735",
+      "ratio_float": 0.10724426647251548,
+      "cubic_padding_upper": 3314400,
+      "cubic_ratio": "1473/13735",
+      "cubic_ratio_float": 0.10724426647251548
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "mu": [
+        4,
+        2,
+        0
+      ],
+      "n": 11,
+      "size": 9343620,
+      "size_bits": 24,
+      "marked_rank": 1524600,
+      "previous_dimension": 3440151,
+      "diagonal_previous_rank": 3016926,
+      "gate_upper": 7851294,
+      "padding_upper": 92782800,
+      "product_rank_lower": {
+        "3": 13068,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "7537/46365",
+      "ratio_float": 0.16255796398145153,
+      "cubic_padding_upper": 92782800,
+      "cubic_ratio": "7537/46365",
+      "cubic_ratio_float": 0.16255796398145153
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "mu": [
+        6,
+        3,
+        0
+      ],
+      "n": 13,
+      "size": 162402240,
+      "size_bits": 28,
+      "marked_rank": 22843392,
+      "previous_dimension": 64128064,
+      "diagonal_previous_rank": 55008096,
+      "gate_upper": 130237536,
+      "padding_upper": 1607892000,
+      "product_rank_lower": {
+        "3": 322608,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "852/4195",
+      "ratio_float": 0.2030989272943981,
+      "cubic_padding_upper": 1606862400,
+      "cubic_ratio": "4686/23035",
+      "cubic_ratio_float": 0.20342956370740178
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "mu": [
+        8,
+        4,
+        0
+      ],
+      "n": 15,
+      "size": 2127125000,
+      "size_bits": 31,
+      "marked_rank": 262762500,
+      "previous_dimension": 884884000,
+      "diagonal_previous_rank": 745244500,
+      "gate_upper": 1644643000,
+      "padding_upper": 21008487500,
+      "product_rank_lower": {
+        "3": 5255250,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "3856/16475",
+      "ratio_float": 0.23405159332321698,
+      "cubic_padding_upper": 20973452500,
+      "cubic_ratio": "3856/16405",
+      "cubic_ratio_float": 0.23505028954587015
+    },
+    {
+      "a": 3,
+      "b": 5,
+      "mu": [
+        10,
+        5,
+        0
+      ],
+      "n": 17,
+      "size": 23066417088,
+      "size_bits": 35,
+      "marked_rank": 2539130880,
+      "previous_dimension": 9991335744,
+      "diagonal_previous_rank": 8286715008,
+      "gate_upper": 17318832960,
+      "padding_upper": 227356066080,
+      "product_rank_lower": {
+        "3": 66162096,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "98512/381177",
+      "ratio_float": 0.25844161636195256,
+      "cubic_padding_upper": 226702613280,
+      "cubic_ratio": "98512/378377",
+      "cubic_ratio_float": 0.260354091289904
+    },
+    {
+      "a": 3,
+      "b": 6,
+      "mu": [
+        12,
+        6,
+        0
+      ],
+      "n": 19,
+      "size": 218371766340,
+      "size_bits": 38,
+      "marked_rank": 21672987336,
+      "previous_dimension": 97692632310,
+      "diagonal_previous_rank": 79984525530,
+      "gate_upper": 160060228146,
+      "padding_upper": 2148798779400,
+      "product_rank_lower": {
+        "3": 698377680,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "330643/1188730",
+      "ratio_float": 0.27814810764429265,
+      "cubic_padding_upper": 2139910336200,
+      "cubic_ratio": "330643/1176130",
+      "cubic_ratio_float": 0.28112793653762763
+    },
+    {
+      "a": 3,
+      "b": 7,
+      "mu": [
+        14,
+        7,
+        0
+      ],
+      "n": 21,
+      "size": 1865651307520,
+      "size_bits": 41,
+      "marked_rank": 168551219200,
+      "previous_dimension": 856969501696,
+      "diagonal_previous_rank": 693938430016,
+      "gate_upper": 1340264096704,
+      "padding_upper": 18332377148800,
+      "product_rank_lower": {
+        "3": 6482718528,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "3910062/13281565",
+      "ratio_float": 0.294397685814887,
+      "cubic_padding_upper": 18233616668800,
+      "cubic_ratio": "3910062/13097815",
+      "cubic_ratio_float": 0.2985278078824598
+    },
+    {
+      "a": 3,
+      "b": 8,
+      "mu": [
+        16,
+        8,
+        0
+      ],
+      "n": 23,
+      "size": 14706625210200,
+      "size_bits": 44,
+      "marked_rank": 1219157915976,
+      "previous_dimension": 6905719663920,
+      "diagonal_previous_rank": 5539098341502,
+      "gate_upper": 10386684784674,
+      "padding_upper": 144338463710100,
+      "product_rank_lower": {
+        "3": 54555767838,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "652634/2118775",
+      "ratio_float": 0.308024212103692,
+      "cubic_padding_upper": 143387058424500,
+      "cubic_ratio": "1957902/6248525",
+      "cubic_ratio_float": 0.31333826783120816
+    },
+    {
+      "a": 3,
+      "b": 9,
+      "mu": [
+        18,
+        9,
+        0
+      ],
+      "n": 25,
+      "size": 108649125000000,
+      "size_bits": 47,
+      "marked_rank": 8320480000000,
+      "previous_dimension": 51977741400000,
+      "diagonal_previous_rank": 41348551070000,
+      "gate_upper": 75621053930000,
+      "padding_upper": 1065244310000000,
+      "product_rank_lower": {
+        "3": 424938800000,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "444583/1391000",
+      "ratio_float": 0.3196139468008627,
+      "cubic_padding_upper": 1057007034800000,
+      "cubic_ratio": "444583/1363280",
+      "cubic_ratio_float": 0.3261127574672848
+    },
+    {
+      "a": 3,
+      "b": 10,
+      "mu": [
+        20,
+        10,
+        0
+      ],
+      "n": 27,
+      "size": 760913560166760,
+      "size_bits": 50,
+      "marked_rank": 54142727324400,
+      "previous_dimension": 369888536192175,
+      "diagonal_previous_rank": 292124624245740,
+      "gate_upper": 522931663245420,
+      "padding_upper": 7453690863933600,
+      "product_rank_lower": {
+        "3": 3108894754680,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "113139/343271",
+      "ratio_float": 0.32959090631017474,
+      "cubic_padding_upper": 7388063315661600,
+      "cubic_ratio": "113139/335471",
+      "cubic_ratio_float": 0.3372541888866698
+    },
+    {
+      "a": 3,
+      "b": 11,
+      "mu": [
+        22,
+        11,
+        0
+      ],
+      "n": 29,
+      "size": 5095526768539200,
+      "size_bits": 53,
+      "marked_rank": 338568185733120,
+      "previous_dimension": 2511588244939200,
+      "diagonal_previous_rank": 1970908162720560,
+      "gate_upper": 3463186791551760,
+      "padding_upper": 49875417069912000,
+      "product_rank_lower": {
+        "3": 21597012309600,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "501107/1481385",
+      "ratio_float": 0.3382692547852179,
+      "cubic_padding_upper": 49386308261724000,
+      "cubic_ratio": "1002214/2887695",
+      "cubic_ratio_float": 0.3470636615016475
+    },
+    {
+      "a": 3,
+      "b": 12,
+      "mu": [
+        24,
+        12,
+        0
+      ],
+      "n": 31,
+      "size": 32846549890611600,
+      "size_bits": 55,
+      "marked_rank": 2046889106086500,
+      "previous_dimension": 16387956074455680,
+      "diagonal_previous_rank": 12787042626410130,
+      "gate_upper": 22106396370287970,
+      "padding_upper": 321283610082279000,
+      "product_rank_lower": {
+        "3": 143637776476740,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "1797381/5196445",
+      "ratio_float": 0.34588665905248683,
+      "cubic_padding_upper": 317832789884454000,
+      "cubic_ratio": "1797381/5052070",
+      "cubic_ratio_float": 0.35577119873635954
+    },
+    {
+      "a": 3,
+      "b": 13,
+      "mu": [
+        26,
+        13,
+        0
+      ],
+      "n": 33,
+      "size": 204895065153609600,
+      "size_bits": 58,
+      "marked_rank": 12021345304657920,
+      "previous_dimension": 103329855823877760,
+      "diagonal_previous_rank": 80215396800813120,
+      "gate_upper": 136701013657454400,
+      "padding_upper": 2002926647370264000,
+      "product_rank_lower": {
+        "3": 920480083316640,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "1878596/5327443",
+      "ratio_float": 0.3526262036027415,
+      "cubic_padding_upper": 1979671068655896000,
+      "cubic_ratio": "1878596/5167283",
+      "cubic_ratio_float": 0.36355585711098076
+    },
+    {
+      "a": 3,
+      "b": 14,
+      "mu": [
+        28,
+        14,
+        0
+      ],
+      "n": 35,
+      "size": 1242109887696562500,
+      "size_bits": 61,
+      "marked_rank": 68846245169625000,
+      "previous_dimension": 632411377107221250,
+      "diagonal_previous_rank": 488696330164556250,
+      "gate_upper": 822259802701631250,
+      "padding_upper": 12135465475637625000,
+      "product_rank_lower": {
+        "3": 5712668026560000,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "175489/489330",
+      "ratio_float": 0.3586311895857601,
+      "cubic_padding_upper": 11984728433582025000,
+      "cubic_ratio": "1930379/5209366",
+      "cubic_ratio_float": 0.37055929646717084
+    },
+    {
+      "a": 3,
+      "b": 15,
+      "mu": [
+        30,
+        15,
+        0
+      ],
+      "n": 37,
+      "size": 7343157373208616960,
+      "size_bits": 63,
+      "marked_rank": 385678470198067200,
+      "previous_dimension": 3770810542999019520,
+      "diagonal_previous_rank": 2901825540582693120,
+      "gate_upper": 4827010302823991040,
+      "padding_upper": 71707744418027097600,
+      "product_rank_lower": {
+        "3": 34476586281181440,
+        "4": 0,
+        "5": 0
+      },
+      "ratio": "51907678/142597489",
+      "ratio_float": 0.364015371967735,
+      "cubic_padding_upper": 70762889170883289600,
+      "cubic_ratio": "51907678/137724439",
+      "cubic_ratio_float": 0.37689518561044927
+    },
+    {
+      "a": 4,
+      "b": 0,
+      "mu": [
+        0,
+        0,
+        0
+      ],
+      "n": 9,
+      "size": 116424,
+      "size_bits": 17,
+      "marked_rank": 24696,
+      "previous_dimension": 41580,
+      "diagonal_previous_rank": 36752,
+      "gate_upper": 104368,
+      "padding_upper": 1156200,
+      "product_rank_lower": {
+        "3": 160,
+        "4": 1,
+        "5": 0
+      },
+      "ratio": "6028/57207",
+      "ratio_float": 0.10537172024402608,
+      "cubic_padding_upper": 1156200,
+      "cubic_ratio": "6028/57207",
+      "cubic_ratio_float": 0.10537172024402608
+    },
+    {
+      "a": 4,
+      "b": 1,
+      "mu": [
+        2,
+        1,
+        0
+      ],
+      "n": 11,
+      "size": 12458160,
+      "size_bits": 24,
+      "marked_rank": 2286900,
+      "previous_dimension": 4983264,
+      "diagonal_previous_rank": 4255504,
+      "gate_upper": 10489556,
+      "padding_upper": 122786400,
+      "product_rank_lower": {
+        "3": 35552,
+        "4": 440,
+        "5": 0
+      },
+      "ratio": "44741/272940",
+      "ratio_float": 0.1639224738037664,
+      "cubic_padding_upper": 122786400,
+      "cubic_ratio": "44741/272940",
+      "cubic_ratio_float": 0.1639224738037664
+    },
+    {
+      "a": 4,
+      "b": 2,
+      "mu": [
+        4,
+        2,
+        0
+      ],
+      "n": 13,
+      "size": 452188737,
+      "size_bits": 29,
+      "marked_rank": 72880236,
+      "previous_dimension": 195390195,
+      "diagonal_previous_rank": 162288984,
+      "gate_upper": 362779989,
+      "padding_upper": 4422942810,
+      "product_rank_lower": {
+        "3": 1947660,
+        "4": 39039,
+        "5": 0
+      },
+      "ratio": "208412/996393",
+      "ratio_float": 0.209166463433605,
+      "cubic_padding_upper": 4419467910,
+      "cubic_ratio": "52103/248592",
+      "cubic_ratio_float": 0.209592424534981
+    },
+    {
+      "a": 4,
+      "b": 3,
+      "mu": [
+        6,
+        3,
+        0
+      ],
+      "n": 15,
+      "size": 9910700800,
+      "size_bits": 34,
+      "marked_rank": 1421019600,
+      "previous_dimension": 4530606080,
+      "diagonal_previous_rank": 3679131456,
+      "gate_upper": 7652588944,
+      "padding_upper": 96296200000,
+      "product_rank_lower": {
+        "3": 54934880,
+        "4": 1601600,
+        "5": 0
+      },
+      "ratio": "140991/574925",
+      "ratio_float": 0.24523372613819194,
+      "cubic_padding_upper": 96073577600,
+      "cubic_ratio": "140991/571450",
+      "cubic_ratio_float": 0.24672499781258203
+    },
+    {
+      "a": 4,
+      "b": 4,
+      "mu": [
+        8,
+        4,
+        0
+      ],
+      "n": 17,
+      "size": 160183452000,
+      "size_bits": 38,
+      "marked_rank": 20663500000,
+      "previous_dimension": 76451193000,
+      "diagonal_previous_rank": 60940308000,
+      "gate_upper": 119906644000,
+      "padding_upper": 1547550290000,
+      "product_rank_lower": {
+        "3": 1052623000,
+        "4": 41327000,
+        "5": 0
+      },
+      "ratio": "33136/120619",
+      "ratio_float": 0.2747162553163266,
+      "cubic_padding_upper": 1541083830000,
+      "cubic_ratio": "33136/119289",
+      "cubic_ratio_float": 0.27777917494488175
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "mu": [
+        10,
+        5,
+        0
+      ],
+      "n": 19,
+      "size": 2104008785424,
+      "size_bits": 41,
+      "marked_rank": 246522332628,
+      "previous_dimension": 1039016684160,
+      "diagonal_previous_rank": 815468105088,
+      "gate_upper": 1535063012964,
+      "padding_upper": 20227575307680,
+      "product_rank_lower": {
+        "3": 15630357600,
+        "4": 774866664,
+        "5": 0
+      },
+      "ratio": "3763765/12574956",
+      "ratio_float": 0.299306415068172,
+      "cubic_padding_upper": 20103391058400,
+      "cubic_ratio": "3763765/12369576",
+      "cubic_ratio_float": 0.30427599135168415
+    },
+    {
+      "a": 4,
+      "b": 6,
+      "mu": [
+        12,
+        6,
+        0
+      ],
+      "n": 21,
+      "size": 23746971818570,
+      "size_bits": 45,
+      "marked_rank": 2547670607300,
+      "previous_dimension": 12056154923274,
+      "diagonal_previous_rank": 9338931722484,
+      "gate_upper": 16955710703386,
+      "padding_upper": 227331461111300,
+      "product_rank_lower": {
+        "3": 193535974632,
+        "4": 11536458570,
+        "5": 0
+      },
+      "ratio": "336808/1052015",
+      "ratio_float": 0.32015513086790587,
+      "cubic_padding_upper": 225497725898900,
+      "cubic_ratio": "2357656/7204955",
+      "cubic_ratio_float": 0.32722702640058127
+    },
+    {
+      "a": 4,
+      "b": 7,
+      "mu": [
+        14,
+        7,
+        0
+      ],
+      "n": 23,
+      "size": 238598350735360,
+      "size_bits": 48,
+      "marked_rank": 23600489040128,
+      "previous_dimension": 123947195187200,
+      "diagonal_previous_rank": 94940553668224,
+      "gate_upper": 167258286107264,
+      "padding_upper": 2275668035069440,
+      "product_rank_lower": {
+        "3": 2090698896000,
+        "4": 144513187104,
+        "5": 0
+      },
+      "ratio": "6820253/20173885",
+      "ratio_float": 0.3380733557269708,
+      "cubic_padding_upper": 2253141833155840,
+      "cubic_ratio": "13640506/39270995",
+      "cubic_ratio_float": 0.3473430199565863
+    },
+    {
+      "a": 4,
+      "b": 8,
+      "mu": [
+        16,
+        8,
+        0
+      ],
+      "n": 25,
+      "size": 2186063854650000,
+      "size_bits": 51,
+      "marked_rank": 200544889230000,
+      "previous_dimension": 1157804189685000,
+      "diagonal_previous_rank": 878288053690080,
+      "gate_upper": 1508320690189920,
+      "padding_upper": 20782077679710000,
+      "product_rank_lower": {
+        "3": 20304000802800,
+        "4": 1584020666250,
+        "5": 0
+      },
+      "ratio": "506829964/1433140125",
+      "ratio_float": 0.35364997124757774,
+      "cubic_padding_upper": 20540766702726000,
+      "cubic_ratio": "506829964/1388025825",
+      "cubic_ratio_float": 0.36514447704890507
+    },
+    {
+      "a": 4,
+      "b": 9,
+      "mu": [
+        18,
+        9,
+        0
+      ],
+      "n": 27,
+      "size": 18579782648700000,
+      "size_bits": 55,
+      "marked_rank": 1588993453125000,
+      "previous_dimension": 10004498349300000,
+      "diagonal_previous_rank": 7525244685972000,
+      "gate_upper": 12643531415853000,
+      "padding_upper": 176121970011000000,
+      "product_rank_lower": {
+        "3": 181023928800000,
+        "4": 15616500900000,
+        "5": 0
+      },
+      "ratio": "20488837/55778700",
+      "ratio_float": 0.3673236737320877,
+      "cubic_padding_upper": 173797469787240000,
+      "cubic_ratio": "20488837/53772960",
+      "cubic_ratio_float": 0.38102490545433987
+    },
+    {
+      "a": 4,
+      "b": 10,
+      "mu": [
+        20,
+        10,
+        0
+      ],
+      "n": 29,
+      "size": 148359446570249145,
+      "size_bits": 58,
+      "marked_rank": 11881957901065560,
+      "previous_dimension": 81036672496354575,
+      "diagonal_previous_rank": 60502306694329500,
+      "gate_upper": 99739097776985205,
+      "padding_upper": 1402720712450199450,
+      "product_rank_lower": {
+        "3": 1504462463704200,
+        "4": 141265751677050,
+        "5": 0
+      },
+      "ratio": "17762948/46815009",
+      "ratio_float": 0.3794284862788342,
+      "cubic_padding_upper": 1382154269338284750,
+      "cubic_ratio": "8881474/22468287",
+      "cubic_ratio_float": 0.3952893249049204
+    },
+    {
+      "a": 4,
+      "b": 11,
+      "mu": [
+        22,
+        11,
+        0
+      ],
+      "n": 31,
+      "size": 1123809495756710400,
+      "size_bits": 60,
+      "marked_rank": 84622140977526000,
+      "previous_dimension": 621563770492600320,
+      "diagonal_previous_rank": 461007954244170720,
+      "gate_upper": 747423682490065680,
+      "padding_upper": 10601012737391976000,
+      "product_rank_lower": {
+        "3": 11789581152173760,
+        "4": 1190079064161000,
+        "5": 0
+      },
+      "ratio": "1330637077/3409935315",
+      "ratio_float": 0.390223553844745,
+      "cubic_padding_upper": 10431296091108792000,
+      "cubic_ratio": "1330637077/3259935465",
+      "cubic_ratio_float": 0.40817896283109395
+    },
+    {
+      "a": 4,
+      "b": 12,
+      "mu": [
+        24,
+        12,
+        0
+      ],
+      "n": 33,
+      "size": 8136902741934046080,
+      "size_bits": 63,
+      "marked_rank": 578099278074764160,
+      "previous_dimension": 4550241664897328400,
+      "diagonal_previous_rank": 3355044534626790720,
+      "gate_upper": 5359957485382019520,
+      "padding_upper": 76596894083460036000,
+      "product_rank_lower": {
+        "3": 87887898894853200,
+        "4": 9443459778444120,
+        "5": 0
+      },
+      "ratio": "31685864/79231847",
+      "ratio_float": 0.39991323185991107,
+      "cubic_padding_upper": 75275582698202172000,
+      "cubic_ratio": "31685864/75462697",
+      "cubic_ratio_float": 0.4198877758106101
+    },
+    {
+      "a": 5,
+      "b": 0,
+      "mu": [
+        0,
+        0,
+        0
+      ],
+      "n": 11,
+      "size": 3737448,
+      "size_bits": 22,
+      "marked_rank": 731808,
+      "previous_dimension": 1557270,
+      "diagonal_previous_rank": 1310860,
+      "gate_upper": 3158396,
+      "padding_upper": 36647480,
+      "product_rank_lower": {
+        "3": 14315,
+        "4": 281,
+        "5": 1
+      },
+      "ratio": "289526/1777849",
+      "ratio_float": 0.16285185074772943,
+      "cubic_padding_upper": 36647480,
+      "cubic_ratio": "289526/1777849",
+      "cubic_ratio_float": 0.16285185074772943
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "mu": [
+        2,
+        1,
+        0
+      ],
+      "n": 13,
+      "size": 491266776,
+      "size_bits": 29,
+      "marked_rank": 86376576,
+      "previous_dimension": 223303080,
+      "diagonal_previous_rank": 181776036,
+      "gate_upper": 395867316,
+      "padding_upper": 4757945920,
+      "product_rank_lower": {
+        "3": 3013920,
+        "4": 100464,
+        "5": 728
+      },
+      "ratio": "1834605/8703583",
+      "ratio_float": 0.21078732747191586,
+      "cubic_padding_upper": 4754342320,
+      "cubic_ratio": "1834605/8686258",
+      "cubic_ratio_float": 0.21120774906755016
+    },
+    {
+      "a": 5,
+      "b": 2,
+      "mu": [
+        4,
+        2,
+        0
+      ],
+      "n": 15,
+      "size": 21741599880,
+      "size_bits": 35,
+      "marked_rank": 3453077628,
+      "previous_dimension": 10512421920,
+      "diagonal_previous_rank": 8332342200,
+      "gate_upper": 16862335308,
+      "padding_upper": 208196106300,
+      "product_rank_lower": {
+        "3": 177419970,
+        "4": 8697780,
+        "5": 98280
+      },
+      "ratio": "5957588/23732145",
+      "ratio_float": 0.25103453564774697,
+      "cubic_padding_upper": 207709620300,
+      "cubic_ratio": "5957588/23583645",
+      "cubic_ratio_float": 0.2526152339894872
+    },
+    {
+      "a": 5,
+      "b": 3,
+      "mu": [
+        6,
+        3,
+        0
+      ],
+      "n": 17,
+      "size": 574097491968,
+      "size_bits": 40,
+      "marked_rank": 82944942080,
+      "previous_dimension": 290776651776,
+      "diagonal_previous_rank": 225546404928,
+      "gate_upper": 431496029120,
+      "padding_upper": 5443275685120,
+      "product_rank_lower": {
+        "3": 5654290304,
+        "4": 373175296,
+        "5": 5770752
+      },
+      "ratio": "10082117/35327537",
+      "ratio_float": 0.28538975134326516,
+      "cubic_padding_upper": 5419642475520,
+      "cubic_ratio": "10082117/34909812",
+      "cubic_ratio_float": 0.28880467760754486
+    },
+    {
+      "a": 5,
+      "b": 4,
+      "mu": [
+        8,
+        4,
+        0
+      ],
+      "n": 19,
+      "size": 11039552269200,
+      "size_bits": 44,
+      "marked_rank": 1460873082240,
+      "previous_dimension": 5798084175000,
+      "diagonal_previous_rank": 4417900168500,
+      "gate_upper": 8082525182940,
+      "padding_upper": 103772272032000,
+      "product_rank_lower": {
+        "3": 124159181250,
+        "4": 10331429550,
+        "5": 203441550
+      },
+      "ratio": "3912343/12415310",
+      "ratio_float": 0.3151224576752413,
+      "cubic_padding_upper": 103103875212000,
+      "cubic_ratio": "11737029/36582680",
+      "cubic_ratio_float": 0.3208356796166929
+    },
+    {
+      "a": 5,
+      "b": 5,
+      "mu": [
+        10,
+        5,
+        0
+      ],
+      "n": 21,
+      "size": 170479718384976,
+      "size_bits": 48,
+      "marked_rank": 20792557408896,
+      "previous_dimension": 92191172174640,
+      "diagonal_previous_rank": 69204194326800,
+      "gate_upper": 122068081467072,
+      "padding_upper": 1590511757945760,
+      "product_rank_lower": {
+        "3": 2115621808560,
+        "4": 211341783744,
+        "5": 5066412624
+      },
+      "ratio": "26688253/78230907",
+      "ratio_float": 0.3411471760131836,
+      "cubic_padding_upper": 1577045766497760,
+      "cubic_ratio": "26688253/76375032",
+      "cubic_ratio_float": 0.3494368814143345
+    },
+    {
+      "a": 5,
+      "b": 6,
+      "mu": [
+        12,
+        6,
+        0
+      ],
+      "n": 23,
+      "size": 2237791562951560,
+      "size_bits": 51,
+      "marked_rank": 252967741898872,
+      "previous_dimension": 1239592994054800,
+      "diagonal_previous_rank": 918783320176106,
+      "gate_upper": 1571975984674326,
+      "padding_upper": 20740548174098060,
+      "product_rank_lower": {
+        "3": 29956092576410,
+        "4": 3464572779668,
+        "5": 97991541032
+      },
+      "ratio": "23754002/65232775",
+      "ratio_float": 0.3641421356059128,
+      "cubic_padding_upper": 20525953426346060,
+      "cubic_ratio": "23754002/63318775",
+      "cubic_ratio_float": 0.37514942447954813
+    },
+    {
+      "a": 5,
+      "b": 7,
+      "mu": [
+        14,
+        7,
+        0
+      ],
+      "n": 25,
+      "size": 25896110423040000,
+      "size_bits": 55,
+      "marked_rank": 2726838294118400,
+      "previous_dimension": 14636931978240000,
+      "diagonal_previous_rank": 10731268213283200,
+      "gate_upper": 17891680503875200,
+      "padding_upper": 238620996704640000,
+      "product_rank_lower": {
+        "3": 368109184643200,
+        "4": 47975459769600,
+        "5": 1562990281600
+      },
+      "ratio": "30609581/79583250",
+      "ratio_float": 0.3846234100768692,
+      "cubic_padding_upper": 235743441901440000,
+      "cubic_ratio": "30609581/76832250",
+      "cubic_ratio_float": 0.3983949578464772
+    },
+    {
+      "a": 5,
+      "b": 8,
+      "mu": [
+        16,
+        8,
+        0
+      ],
+      "n": 27,
+      "size": 270893231018046000,
+      "size_bits": 58,
+      "marked_rank": 26688988277640000,
+      "previous_dimension": 155763607835376450,
+      "diagonal_previous_rank": 113125009668418800,
+      "gate_upper": 184457209627267200,
+      "padding_upper": 2483301598157343600,
+      "product_rank_lower": {
+        "3": 4042936062735570,
+        "4": 581744329876710,
+        "5": 21413569126950
+      },
+      "ratio": "12277036/30464693",
+      "ratio_float": 0.4029922769942241,
+      "cubic_padding_upper": 2449516949347431600,
+      "cubic_ratio": "12277036/29265033",
+      "cubic_ratio_float": 0.4195121187801155
+    },
+    {
+      "a": 5,
+      "b": 9,
+      "mu": [
+        18,
+        9,
+        0
+      ],
+      "n": 29,
+      "size": 2608272764646003000,
+      "size_bits": 62,
+      "marked_rank": 241388536171910400,
+      "previous_dimension": 1522101286558125000,
+      "diagonal_previous_rank": 1096320425312521500,
+      "gate_upper": 1753340875505391900,
+      "padding_upper": 23800258104921480000,
+      "product_rank_lower": {
+        "3": 40527334700580000,
+        "4": 6337711488108000,
+        "5": 259434698523000
+      },
+      "ratio": "145358527/346449335",
+      "ratio_float": 0.4195664771589185,
+      "cubic_padding_upper": 23443383356661450000,
+      "cubic_ratio": "145358527/331280060",
+      "cubic_ratio_float": 0.4387783768211102
+    },
+    {
+      "a": 6,
+      "b": 0,
+      "mu": [
+        0,
+        0,
+        0
+      ],
+      "n": 13,
+      "size": 131589315,
+      "size_bits": 27,
+      "marked_rank": 24293412,
+      "previous_dimension": 61408347,
+      "diagonal_previous_rank": 49438050,
+      "gate_upper": 106444677,
+      "padding_upper": 1266626950,
+      "product_rank_lower": {
+        "3": 953918,
+        "4": 39145,
+        "5": 450
+      },
+      "ratio": "25144638/119272765",
+      "ratio_float": 0.2108162580116257,
+      "cubic_padding_upper": 1265726050,
+      "cubic_ratio": "661701/3132830",
+      "cubic_ratio_float": 0.21121509944682604
+    },
+    {
+      "a": 6,
+      "b": 1,
+      "mu": [
+        2,
+        1,
+        0
+      ],
+      "n": 15,
+      "size": 20246145920,
+      "size_bits": 35,
+      "marked_rank": 3438867432,
+      "previous_dimension": 10123072960,
+      "diagonal_previous_rank": 7900811800,
+      "gate_upper": 15784201552,
+      "padding_upper": 191809615200,
+      "product_rank_lower": {
+        "3": 202876240,
+        "4": 12640320,
+        "5": 241920
+      },
+      "ratio": "79677578/313985445",
+      "ratio_float": 0.253762011165836,
+      "cubic_padding_upper": 191389195200,
+      "cubic_ratio": "39838789/156054285",
+      "cubic_ratio_float": 0.25528801724348676
+    },
+    {
+      "a": 6,
+      "b": 2,
+      "mu": [
+        4,
+        2,
+        0
+      ],
+      "n": 17,
+      "size": 1049521977504,
+      "size_bits": 40,
+      "marked_rank": 164269865760,
+      "previous_dimension": 552021299856,
+      "diagonal_previous_rank": 420328333224,
+      "gate_upper": 793463510040,
+      "padding_upper": 9803924318160,
+      "product_rank_lower": {
+        "3": 12941554572,
+        "4": 1098006948,
+        "5": 29745036
+      },
+      "ratio": "1255188566/4297539771",
+      "ratio_float": 0.2920714252536001,
+      "cubic_padding_upper": 9763900334160,
+      "cubic_ratio": "1255188566/4248490771",
+      "cubic_ratio_float": 0.2954434018235037
+    },
+    {
+      "a": 6,
+      "b": 3,
+      "mu": [
+        6,
+        3,
+        0
+      ],
+      "n": 19,
+      "size": 32298575781888,
+      "size_bits": 45,
+      "marked_rank": 4674793863168,
+      "previous_dimension": 17663283630720,
+      "diagonal_previous_rank": 13181843500416,
+      "gate_upper": 23791526144640,
+      "padding_upper": 298031385162240,
+      "product_rank_lower": {
+        "3": 459254526720,
+        "4": 49357542144,
+        "5": 1734463488
+      },
+      "ratio": "22862513/70035643",
+      "ratio_float": 0.3264411094219553,
+      "cubic_padding_upper": 296231896657920,
+      "cubic_ratio": "68587539/206479864",
+      "cubic_ratio_float": 0.3321754367292687
+    },
+    {
+      "a": 6,
+      "b": 4,
+      "mu": [
+        8,
+        4,
+        0
+      ],
+      "n": 21,
+      "size": 718788495174750,
+      "size_bits": 50,
+      "marked_rank": 96596082355500,
+      "previous_dimension": 405470433175500,
+      "diagonal_previous_rank": 297597917650600,
+      "gate_upper": 517786659879650,
+      "padding_upper": 6562118608447500,
+      "product_rank_lower": {
+        "3": 11330649914500,
+        "4": 1465021167750,
+        "5": 63300086500
+      },
+      "ratio": "1777990582/4974320295",
+      "ratio_float": 0.35743387569698104,
+      "cubic_padding_upper": 6510458941297500,
+      "cubic_ratio": "1777990582/4860079545",
+      "cubic_ratio_float": 0.3658356958023822
+    },
+    {
+      "a": 6,
+      "b": 5,
+      "mu": [
+        10,
+        5,
+        0
+      ],
+      "n": 23,
+      "size": 12750099367420800,
+      "size_bits": 54,
+      "marked_rank": 1597458101903664,
+      "previous_dimension": 7376843205436320,
+      "diagonal_previous_rank": 5338893756575808,
+      "gate_upper": 9008663712748656,
+      "padding_upper": 115321271483721600,
+      "product_rank_lower": {
+        "3": 217224666527616,
+        "4": 32545415477520,
+        "5": 1667224500480
+      },
+      "ratio": "953836637/2474222850",
+      "ratio_float": 0.3855095902133472,
+      "cubic_padding_upper": 114223901681577600,
+      "cubic_ratio": "953836637/2404282350",
+      "cubic_ratio_float": 0.3967240523975897
+    },
+    {
+      "a": 6,
+      "b": 6,
+      "mu": [
+        12,
+        6,
+        0
+      ],
+      "n": 25,
+      "size": 190832079347910000,
+      "size_bits": 58,
+      "marked_rank": 22377915629515600,
+      "previous_dimension": 112764410523765000,
+      "diagonal_previous_rank": 80641219320846800,
+      "gate_upper": 132568775656578800,
+      "padding_upper": 1711964076620490000,
+      "product_rank_lower": {
+        "3": 3453691682348600,
+        "4": 583182809821150,
+        "5": 34482034833400
+      },
+      "ratio": "20786336/50568975",
+      "ratio_float": 0.4110491857902993,
+      "cubic_padding_upper": 1693208899293450000,
+      "cubic_ratio": "20786336/48896175",
+      "cubic_ratio_float": 0.4251116984099472
+    },
+    {
+      "a": 6,
+      "b": 7,
+      "mu": [
+        14,
+        7,
+        0
+      ],
+      "n": 27,
+      "size": 2500520233955328000,
+      "size_bits": 62,
+      "marked_rank": 275440447226880000,
+      "previous_dimension": 1504219203238752000,
+      "diagonal_previous_rank": 1064663038842374400,
+      "gate_upper": 1711297642339833600,
+      "padding_upper": 22270842564868684800,
+      "product_rank_lower": {
+        "3": 47488355012017920,
+        "4": 8850666800426880,
+        "5": 591535206662400
+      },
+      "ratio": "425622491/979858413",
+      "ratio_float": 0.434371420761583,
+      "cubic_padding_upper": 21999061906919884800,
+      "cubic_ratio": "425622491/943216038",
+      "cubic_ratio_float": 0.4512460283250612
+    },
+    {
+      "a": 7,
+      "b": 0,
+      "mu": [
+        0,
+        0,
+        0
+      ],
+      "n": 15,
+      "size": 4971151900,
+      "size_bits": 33,
+      "marked_rank": 877262100,
+      "previous_dimension": 2530768240,
+      "diagonal_previous_rank": 1958293855,
+      "gate_upper": 3890120145,
+      "padding_upper": 46795068750,
+      "product_rank_lower": {
+        "3": 55218030,
+        "4": 3865765,
+        "5": 91815
+      },
+      "ratio": "432412702/1696815735",
+      "ratio_float": 0.2548377487788914,
+      "cubic_padding_upper": 46698372150,
+      "cubic_ratio": "432412702/1687146075",
+      "cubic_ratio_float": 0.25629831844880413
+    },
+    {
+      "a": 7,
+      "b": 1,
+      "mu": [
+        2,
+        1,
+        0
+      ],
+      "n": 17,
+      "size": 866272108416,
+      "size_bits": 40,
+      "marked_rank": 143037706240,
+      "previous_dimension": 466454212224,
+      "diagonal_previous_rank": 350943285968,
+      "gate_upper": 658366528688,
+      "padding_upper": 8008073276640,
+      "product_rank_lower": {
+        "3": 12137088528,
+        "4": 1184417472,
+        "5": 41668224
+      },
+      "ratio": "1528717498/5166251151",
+      "ratio_float": 0.29590460341907604,
+      "cubic_padding_upper": 7977851084640,
+      "cubic_ratio": "1528717498/5110695651",
+      "cubic_ratio_float": 0.2991212160522372
+    },
+    {
+      "a": 7,
+      "b": 2,
+      "mu": [
+        4,
+        2,
+        0
+      ],
+      "n": 19,
+      "size": 51097356217440,
+      "size_bits": 46,
+      "marked_rank": 7888714644096,
+      "previous_dimension": 28702835899920,
+      "diagonal_previous_rank": 21114943650756,
+      "gate_upper": 37871127210780,
+      "padding_upper": 464980532605200,
+      "product_rank_lower": {
+        "3": 835356246750,
+        "4": 104409643410,
+        "5": 4883149530
+      },
+      "ratio": "75829773/227033017",
+      "ratio_float": 0.33400328287933556,
+      "cubic_padding_upper": 462427463343600,
+      "cubic_ratio": "75829773/223373647",
+      "cubic_ratio_float": 0.33947501873396907
+    },
+    {
+      "a": 7,
+      "b": 3,
+      "mu": [
+        6,
+        3,
+        0
+      ],
+      "n": 21,
+      "size": 1787524303428864,
+      "size_bits": 51,
+      "marked_rank": 258388606255104,
+      "previous_dimension": 1038004308929280,
+      "diagonal_previous_rank": 749675445159200,
+      "gate_upper": 1296237464524768,
+      "padding_upper": 16046733662144640,
+      "product_rank_lower": {
+        "3": 32571626669120,
+        "4": 4926375906816,
+        "5": 287300241536
+      },
+      "ratio": "47531621411/128714876199",
+      "ratio_float": 0.3692783834676079,
+      "cubic_padding_upper": 15933777774008640,
+      "cubic_ratio": "95063242822/251965555023",
+      "cubic_ratio_float": 0.3772866605251754
+    },
+    {
+      "a": 7,
+      "b": 4,
+      "mu": [
+        8,
+        4,
+        0
+      ],
+      "n": 23,
+      "size": 45061735115512500,
+      "size_bits": 56,
+      "marked_rank": 6112722328713000,
+      "previous_dimension": 26878929718025000,
+      "diagonal_previous_rank": 19117202445511060,
+      "gate_upper": 32057254998714440,
+      "padding_upper": 399796097080270000,
+      "product_rank_lower": {
+        "3": 889173766498600,
+        "4": 156339707878200,
+        "5": 10897743479700
+      },
+      "ratio": "15913655474/39594735125",
+      "ratio_float": 0.40191342166479516,
+      "cubic_padding_upper": 396453651057970000,
+      "cubic_ratio": "15913655474/38572192625",
+      "cubic_ratio_float": 0.4125680805525636
+    },
+    {
+      "a": 7,
+      "b": 5,
+      "mu": [
+        10,
+        5,
+        0
+      ],
+      "n": 25,
+      "size": 901306030739400000,
+      "size_bits": 60,
+      "marked_rank": 115038490533120000,
+      "previous_dimension": 549685406401560000,
+      "diagonal_previous_rank": 385911201314757360,
+      "gate_upper": 630433319957762640,
+      "padding_upper": 7915282980768900000,
+      "product_rank_lower": {
+        "3": 18894287057738400,
+        "4": 3750784424640000,
+        "5": 303159675258000
+      },
+      "ratio": "27622371662/63924515625",
+      "ratio_float": 0.43210920555176285,
+      "cubic_padding_upper": 7840438027455924000,
+      "cubic_ratio": "27622371662/62016428325",
+      "cubic_ratio_float": 0.44540410352630544
+    },
+    {
+      "a": 7,
+      "b": 6,
+      "mu": [
+        12,
+        6,
+        0
+      ],
+      "n": 27,
+      "size": 15136205732589942000,
+      "size_bits": 64,
+      "marked_rank": 1822641084384120000,
+      "previous_dimension": 9405287257750634250,
+      "diagonal_previous_rank": 6529945009769606880,
+      "gate_upper": 10428901807204455120,
+      "padding_upper": 131744207960114677200,
+      "product_rank_lower": {
+        "3": 332658326286279630,
+        "4": 72952853497548570,
+        "5": 6681891156881850
+      },
+      "ratio": "38683697944/84082455065",
+      "ratio_float": 0.46006860663256727,
+      "cubic_padding_upper": 130380606334528477200,
+      "cubic_ratio": "38683697944/81281002565",
+      "cubic_ratio_float": 0.4759254527288199
+    },
+    {
+      "a": 8,
+      "b": 0,
+      "mu": [
+        0,
+        0,
+        0
+      ],
+      "n": 17,
+      "size": 198520691512,
+      "size_bits": 38,
+      "marked_rank": 33803832920,
+      "previous_dimension": 108284013552,
+      "diagonal_previous_rank": 80921507304,
+      "gate_upper": 151403017128,
+      "padding_upper": 1823989870880,
+      "product_rank_lower": {
+        "3": 2972170020,
+        "4": 312096559,
+        "5": 12468088
+      },
+      "ratio": "11779418596/39554107613",
+      "ratio_float": 0.29780519159351565,
+      "cubic_padding_upper": 1817496183680,
+      "cubic_ratio": "11779418596/39148252163",
+      "cubic_ratio_float": 0.30089258000470903
+    },
+    {
+      "a": 8,
+      "b": 1,
+      "mu": [
+        2,
+        1,
+        0
+      ],
+      "n": 19,
+      "size": 38270447866560,
+      "size_bits": 46,
+      "marked_rank": 6172188772464,
+      "previous_dimension": 21868827352320,
+      "diagonal_previous_rank": 15936767622624,
+      "gate_upper": 28505869016400,
+      "padding_upper": 344960544796800,
+      "product_rank_lower": {
+        "3": 679421039520,
+        "4": 93045632640,
+        "5": 5105658720
+      },
+      "ratio": "2141355011/6323347456",
+      "ratio_float": 0.33864262969894915,
+      "cubic_padding_upper": 343223912299200,
+      "cubic_ratio": "2141355011/6228137341",
+      "cubic_ratio_float": 0.3438194910865887
+    },
+    {
+      "a": 8,
+      "b": 2,
+      "mu": [
+        4,
+        2,
+        0
+      ],
+      "n": 21,
+      "size": 2513706051696840,
+      "size_bits": 52,
+      "marked_rank": 383230171630800,
+      "previous_dimension": 1488887430620436,
+      "diagonal_previous_rank": 1063227818305800,
+      "gate_upper": 1833708405021840,
+      "padding_upper": 22290527422963800,
+      "product_rank_lower": {
+        "3": 50105739457620,
+        "4": 8385032311425,
+        "5": 584482866660
+      },
+      "ratio": "14728127500/39031249257",
+      "ratio_float": 0.37734194473313215,
+      "cubic_padding_upper": 22150262551435200,
+      "cubic_ratio": "22092191250/57407620543",
+      "cubic_ratio_float": 0.38483028979492884
+    },
+    {
+      "a": 8,
+      "b": 3,
+      "mu": [
+        6,
+        3,
+        0
+      ],
+      "n": 23,
+      "size": 98054335611355200,
+      "size_bits": 57,
+      "marked_rank": 14132614023984456,
+      "previous_dimension": 59766452182159360,
+      "diagonal_previous_rank": 41972052225713984,
+      "gate_upper": 70214897409625672,
+      "padding_upper": 857448492034534400,
+      "product_rank_lower": {
+        "3": 2122668384653696,
+        "4": 415289401636560,
+        "5": 34986878087040
+      },
+      "ratio": "723929639113/1749548044300",
+      "ratio_float": 0.4137809427249234,
+      "cubic_padding_upper": 851191688436320000,
+      "cubic_ratio": "723929639113/1708872963700",
+      "cubic_ratio_float": 0.4236298744791242
+    },
+    {
+      "a": 8,
+      "b": 4,
+      "mu": [
+        8,
+        4,
+        0
+      ],
+      "n": 25,
+      "size": 2752831562507812500,
+      "size_bits": 62,
+      "marked_rank": 375514459295937500,
+      "previous_dimension": 1717766895004875000,
+      "diagonal_previous_rank": 1189527623064220000,
+      "gate_upper": 1938818398739530000,
+      "padding_upper": 23785725759434375000,
+      "product_rank_lower": {
+        "3": 63344003712275000,
+        "4": 14039526544656250,
+        "5": 1380861824375000
+      },
+      "ratio": "67735649159/151211491250",
+      "ratio_float": 0.4479530530322708,
+      "cubic_padding_upper": 23593864804371675000,
+      "cubic_ratio": "67735649159/147220208640",
+      "cubic_ratio_float": 0.4600974946628088
+    },
+    {
+      "a": 9,
+      "b": 0,
+      "mu": [
+        0,
+        0,
+        0
+      ],
+      "n": 19,
+      "size": 8291930371088,
+      "size_bits": 43,
+      "marked_rank": 1371597504992,
+      "previous_dimension": 4783805983320,
+      "diagonal_previous_rank": 3467588171496,
+      "gate_upper": 6195939704584,
+      "padding_upper": 74330975868080,
+      "product_rank_lower": {
+        "3": 153792930555,
+        "4": 22136890051,
+        "5": 1320571301
+      },
+      "ratio": "523997666626/1536212102597",
+      "ratio_float": 0.34109721290450096,
+      "cubic_padding_upper": 73978062347120,
+      "cubic_ratio": "523997666626/1514155007537",
+      "cubic_ratio_float": 0.3460660659032266
+    },
+    {
+      "a": 9,
+      "b": 1,
+      "mu": [
+        2,
+        1,
+        0
+      ],
+      "n": 21,
+      "size": 1737870850555840,
+      "size_bits": 51,
+      "marked_rank": 274762189811200,
+      "previous_dimension": 1042722510333504,
+      "diagonal_previous_rank": 739059308878800,
+      "gate_upper": 1273573731488240,
+      "padding_upper": 15283784284568800,
+      "product_rank_lower": {
+        "3": 36576394534680,
+        "4": 6525930210800,
+        "5": 506728582360
+      },
+      "ratio": "127554153590/333554888821",
+      "ratio_float": 0.3824082868065864,
+      "cubic_padding_upper": 15196006745920000,
+      "cubic_ratio": "63777076795/163763105858",
+      "cubic_ratio_float": 0.3894471618674691
+    },
+    {
+      "a": 9,
+      "b": 2,
+      "mu": [
+        4,
+        2,
+        0
+      ],
+      "n": 23,
+      "size": 125019277904477880,
+      "size_bits": 57,
+      "marked_rank": 18843485365312608,
+      "previous_dimension": 77361050498569200,
+      "diagonal_previous_rank": 53840483561198268,
+      "gate_upper": 90022279708592220,
+      "padding_upper": 1081934732560069080,
+      "product_rank_lower": {
+        "3": 2870640428826060,
+        "4": 603778232073258,
+        "5": 57489576047640
+      },
+      "ratio": "4610935203674/10929481723755",
+      "ratio_float": 0.42188049902240365,
+      "cubic_padding_upper": 1074940637229847080,
+      "cubic_ratio": "4610935203674/10699109677305",
+      "cubic_ratio_float": 0.4309643832752492
+    },
+    {
+      "a": 9,
+      "b": 3,
+      "mu": [
+        6,
+        3,
+        0
+      ],
+      "n": 25,
+      "size": 5355909088015200000,
+      "size_bits": 63,
+      "marked_rank": 769053612638080000,
+      "previous_dimension": 3398055239573280000,
+      "diagonal_previous_rank": 2329363928273455040,
+      "gate_upper": 3795598772379824960,
+      "padding_upper": 45724301744297440000,
+      "product_rank_lower": {
+        "3": 130911270625220800,
+        "4": 31351453505680000,
+        "5": 3516746436632000
+      },
+      "ratio": "19272607653599/41961608251625",
+      "ratio_float": 0.45929144417034234,
+      "cubic_padding_upper": 45406480740344064000,
+      "cubic_ratio": "19272607653599/40980194578350",
+      "cubic_ratio_float": 0.47029077953135917
+    },
+    {
+      "a": 10,
+      "b": 0,
+      "mu": [
+        0,
+        0,
+        0
+      ],
+      "n": 21,
+      "size": 359423289546776,
+      "size_bits": 49,
+      "marked_rank": 58043512597616,
+      "previous_dimension": 217233856319480,
+      "diagonal_previous_rank": 153312907312760,
+      "gate_upper": 264153894831632,
+      "padding_upper": 3145958232280760,
+      "product_rank_lower": {
+        "3": 7789480703290,
+        "4": 1440366006443,
+        "5": 118598776478
+      },
+      "ratio": "3664207489044/9513639375001",
+      "ratio_float": 0.3851530780820263,
+      "cubic_padding_upper": 3128922666733760,
+      "cubic_ratio": "1832103744522/4674917930063",
+      "cubic_ratio_float": 0.39190072893906613
+    },
+    {
+      "a": 10,
+      "b": 1,
+      "mu": [
+        2,
+        1,
+        0
+      ],
+      "n": 23,
+      "size": 80820543291783680,
+      "size_bits": 57,
+      "marked_rank": 12562323576875072,
+      "previous_dimension": 50512839557364800,
+      "diagonal_previous_rank": 34943691826085152,
+      "gate_upper": 58439175042573600,
+      "padding_upper": 694579905040774720,
+      "product_rank_lower": {
+        "3": 1924359918213920,
+        "4": 424276510253904,
+        "5": 43647155620992
+      },
+      "ratio": "1105798826542/2589632476409",
+      "ratio_float": 0.42700994701587647,
+      "cubic_padding_upper": 690491308783429120,
+      "cubic_ratio": "552899413271/1269565520212",
+      "cubic_ratio_float": 0.4355028586304655
+    },
+    {
+      "a": 10,
+      "b": 2,
+      "mu": [
+        4,
+        2,
+        0
+      ],
+      "n": 25,
+      "size": 6285585353008747500,
+      "size_bits": 63,
+      "marked_rank": 937644584283584100,
+      "previous_dimension": 4035190596993270000,
+      "diagonal_previous_rank": 2746039488422574300,
+      "gate_upper": 4477190448869757300,
+      "padding_upper": 53202867857355645000,
+      "product_rank_lower": {
+        "3": 159760468375171950,
+        "4": 40386180373839300,
+        "5": 4951503901966050
+      },
+      "ratio": "11913009908689/25509479149050",
+      "ratio_float": 0.46700325941906395,
+      "cubic_padding_upper": 52876736627977845000,
+      "cubic_ratio": "11913009908689/24972372381300",
+      "cubic_ratio_float": 0.4770475838975471
+    },
+    {
+      "a": 11,
+      "b": 0,
+      "mu": [
+        0,
+        0,
+        0
+      ],
+      "n": 23,
+      "size": 16072267131888800,
+      "size_bits": 54,
+      "marked_rank": 2543610972177184,
+      "previous_dimension": 10102567911472960,
+      "diagonal_previous_rank": 6964547867047496,
+      "gate_upper": 11651330237018488,
+      "padding_upper": 137576311217104400,
+      "product_rank_lower": {
+        "3": 390321122154678,
+        "4": 88384492288665,
+        "5": 9492430250310
+      },
+      "ratio": "1105234223717578/2571419276610725",
+      "ratio_float": 0.42981486285439174,
+      "cubic_padding_upper": 136812717865383200,
+      "cubic_ratio": "552617111858789/1261847346064075",
+      "cubic_ratio_float": 0.43794292041941485
+    },
+    {
+      "a": 11,
+      "b": 1,
+      "mu": [
+        2,
+        1,
+        0
+      ],
+      "n": 25,
+      "size": 3837663784553040000,
+      "size_bits": 62,
+      "marked_rank": 587785769394790400,
+      "previous_dimension": 2483194213534320000,
+      "diagonal_previous_rank": 1681590016549973200,
+      "gate_upper": 2743859537397857200,
+      "padding_upper": 32297600359760580000,
+      "product_rank_lower": {
+        "3": 99949651543055600,
+        "4": 26188458450159200,
+        "5": 3401657061067200
+      },
+      "ratio": "5469021235775914/11589522065552925",
+      "ratio_float": 0.4718935953391269,
+      "cubic_padding_upper": 32117466252807780000,
+      "cubic_ratio": "5469021235775914/11364354431861925",
+      "cubic_ratio_float": 0.48124345897225546
+    },
+    {
+      "a": 12,
+      "b": 0,
+      "mu": [
+        0,
+        0,
+        0
+      ],
+      "n": 25,
+      "size": 738012266260200000,
+      "size_bits": 60,
+      "marked_rank": 114801908084920000,
+      "previous_dimension": 479707973069130000,
+      "diagonal_previous_rank": 323931972277234604,
+      "gate_upper": 528882202067885396,
+      "padding_upper": 6190740964988088000,
+      "product_rank_lower": {
+        "3": 19479941617582810,
+        "4": 5209826575618120,
+        "5": 699155371004670
+      },
+      "ratio": "52282516048078651/110166710464180500",
+      "ratio_float": 0.4745763563946818,
+      "cubic_padding_upper": 6158172707742564000,
+      "cubic_ratio": "52282516048078651/108131194386335250",
+      "cubic_ratio_float": 0.48351002081121647
+    }
+  ]
+}

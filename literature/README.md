@@ -31,5 +31,13 @@ new deductions in `research_log/` are identified separately.
 
 | `doty_2008_schur_weyl_positive_characteristic.pdf` | Doty, *Schur–Weyl duality in positive characteristic*. [arXiv:math/0610591](https://arxiv.org/abs/math/0610591). | Primary background for the rectangular Schur-sector audit; the degree-below-characteristic semisimplicity argument is reproduced in the audit. |
 
+| `nazarov_postnova_scrimshaw_skew_howe_limit_shapes.pdf` | Nazarov, Postnova, and Scrimshaw, *Skew Howe duality and limit shapes of Young diagrams*. [Author-hosted PDF](https://www.omu.ac.jp/orp/ocami/assets/21_10.pdf). | Section 2.2 reviews exterior Cauchy/skew Howe decomposition; background for the nonrectangular isotypic-sector family. |
+| `ottaviani_aronhold_waring_invariant.pdf` | Ottaviani, *An invariant regarding Waring's problem for cubic polynomials*, Nagoya Math. J. 193 (2009), 95–110. [Author PDF](https://people.dimai.unifi.it/ottaviani/pubblic/inv15.pdf). | Sections 2–3 identify the 8 by 8 ternary and 45 by 45 five-variable cubic examples of the new isotypic-sector parameterization; both have full generic scalar rank. |
+
+| `woit_spinor_representation_2012.pdf` | Woit, *The Spinor Representation* (2012 lecture notes). [Author PDF](https://www.math.columbia.edu/~woit/LieGroups-2012/spinors.pdf). | Fock and half-spin representations used to construct the higher-Clifford-form candidate and its low-rank isotropic orbit. |
+| `eisenbud_floystad_weyman_pure_resolutions_0709.1529.pdf` | Eisenbud, Fløystad, and Weyman, *The Existence of Equivariant Pure Free Resolutions*. [arXiv:0709.1529](https://arxiv.org/abs/0709.1529). | Background for potential exterior-module alternatives; no new rank theorem here is inferred from pure-resolution existence. |
+
+| `eisenbud_weyman_fitting_supermodules_math0202227.pdf` | Eisenbud and Weyman, *A Fitting Lemma for Z/2-graded modules*. [arXiv:math/0202227](https://arxiv.org/abs/math/0202227). | Generic exterior-matrix annihilators and exterior minors; consulted for possible control of nonfree syzygy images, without assuming generic exactness after substitution. |
+
 Searchable PDF extractions are stored with the relevant research notes.
 Duplicate copies were removed after content checks.

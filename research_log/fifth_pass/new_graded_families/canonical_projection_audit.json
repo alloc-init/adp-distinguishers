@@ -1,0 +1,45 @@
+{
+  "field": "Q and all characteristics outside recorded pivot primes; all input matrices are integral or obtained from recorded pivots",
+  "excluded_pivot_primes": [
+    2
+  ],
+  "cubic_kernel_dimension": 50,
+  "rows": [
+    {
+      "active_variables": 3,
+      "exterior_degree": 3,
+      "generated_image_rank": 10,
+      "canonical_kernel": 10
+    },
+    {
+      "active_variables": 4,
+      "exterior_degree": 3,
+      "generated_image_rank": 30,
+      "canonical_kernel": 30
+    },
+    {
+      "active_variables": 4,
+      "exterior_degree": 4,
+      "generated_image_rank": 10,
+      "canonical_kernel": 10
+    },
+    {
+      "active_variables": 5,
+      "exterior_degree": 3,
+      "generated_image_rank": 50,
+      "canonical_kernel": 50
+    },
+    {
+      "active_variables": 5,
+      "exterior_degree": 4,
+      "generated_image_rank": 40,
+      "canonical_kernel": 40
+    },
+    {
+      "active_variables": 5,
+      "exterior_degree": 5,
+      "generated_image_rank": 10,
+      "canonical_kernel": 10
+    }
+  ]
+}

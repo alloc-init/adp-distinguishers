@@ -1,6 +1,14 @@
 # ADP distinguisher research
 
-**The resumed fourth pass reached the documented mathematical frontier.**
+**A fifth pass is investigating new families under the practical size cap.**
+The first new result is a [cubic-syzygy method](fifth_pass/nonfree_syzygies/README.md)
+that detects padding kernels in nonfree exterior modules, including modules
+whose five-generator product vanishes. Thus one specific obstacle recorded
+at the fourth-pass checkpoint has now been crossed. Its current finite
+certificates, and those of new nonrectangular representation sectors, still
+fall below the supplied approximately 1.24437 ratio. Further row-stack,
+primitive symplectic, and noncentral tensor-product candidates are in progress.
+
 The main result is
 theoretical: odd-form amplification forces unbounded necessary padding
 ratios when tester size may grow. Exact finite examples respect the field's
