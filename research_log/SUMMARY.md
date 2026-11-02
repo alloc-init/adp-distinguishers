@@ -21,6 +21,11 @@ subspace restrictions. The source uses consecutive slots, so 30,000 slots
 means actual degree at most 29,999. Dimension alone does not imply this
 degree bound. Arbitrary coefficient restrictions remain separate problems.
 
+The [derivative-Hankel family](sixth_pass/derivative_hankel/README.md) is
+also fully excluded under the matrix-size cap, for every spanning curve,
+at sufficient ratio 1.204340856767. A certified alternating-core padding
+profile closes all odd sizes left by the fifth pass.
+
 No stronger practical-size necessary ratio is proved. The other fifth-pass
 families are audited in the [coefficient-bounded scan](sixth_pass/small_coefficient_families/README.md).
 For primitive vector stacks it excludes 975,652 of 992,064 admissible

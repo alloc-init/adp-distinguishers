@@ -1,5 +1,10 @@
 # Derivative-Hankel factors and cyclic block constructions
 
+**Later result:** the [sixth-pass padding proof](../../sixth_pass/derivative_hankel/README.md)
+closes every small odd derivative-Hankel case discussed below. The entire
+family under size 2^64 is controlled at 1.204340856767, for every spanning
+curve. This note retains the earlier proof and historical open range.
+
 2 November 2026. New family search; no new adverse tester found here.
 
 The main result is an all-size exclusion for a new rank-two-curve factor.

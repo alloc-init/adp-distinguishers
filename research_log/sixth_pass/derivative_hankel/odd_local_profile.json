@@ -1,0 +1,154 @@
+{
+  "rows": [
+    {
+      "j": 0,
+      "colors": 5,
+      "padding_degree": 2,
+      "modular_rank": 30,
+      "safe_rank": 30,
+      "certified_rank": 30,
+      "max_safe_squared_hadamard_bound": "6",
+      "largest_weight_block": [
+        6,
+        1
+      ],
+      "weight_orbits": 1,
+      "rational_pivot_stats": {},
+      "seconds": 0.0002972209986182861
+    },
+    {
+      "j": 1,
+      "colors": 5,
+      "padding_degree": 2,
+      "modular_rank": 445,
+      "safe_rank": 445,
+      "certified_rank": 445,
+      "max_safe_squared_hadamard_bound": "362797056",
+      "largest_weight_block": [
+        36,
+        12
+      ],
+      "weight_orbits": 4,
+      "rational_pivot_stats": {},
+      "seconds": 0.003672906999781844
+    },
+    {
+      "j": 2,
+      "colors": 5,
+      "padding_degree": 2,
+      "modular_rank": 3075,
+      "safe_rank": 3075,
+      "certified_rank": 3075,
+      "max_safe_squared_hadamard_bound": "103945637534048876111514866313854976",
+      "largest_weight_block": [
+        120,
+        50
+      ],
+      "weight_orbits": 11,
+      "rational_pivot_stats": {},
+      "seconds": 0.02336024299984274
+    },
+    {
+      "j": 3,
+      "colors": 5,
+      "padding_degree": 2,
+      "modular_rank": 13125,
+      "safe_rank": 13125,
+      "certified_rank": 13125,
+      "max_safe_squared_hadamard_bound": "54453891807144966733387776000000000000000000000000000000000000",
+      "largest_weight_block": [
+        192,
+        92
+      ],
+      "weight_orbits": 19,
+      "rational_pivot_stats": {},
+      "seconds": 0.11032444699958432
+    },
+    {
+      "j": 4,
+      "colors": 5,
+      "padding_degree": 2,
+      "modular_rank": 38675,
+      "safe_rank": 38675,
+      "certified_rank": 38675,
+      "max_safe_squared_hadamard_bound": "221823642742309798013268161773681640625000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "largest_weight_block": [
+        351,
+        204
+      ],
+      "weight_orbits": 34,
+      "rational_pivot_stats": {},
+      "seconds": 0.3366236649999337
+    },
+    {
+      "j": 5,
+      "colors": 5,
+      "padding_degree": 2,
+      "modular_rank": 83265,
+      "safe_rank": 82215,
+      "certified_rank": 82215,
+      "max_safe_squared_hadamard_bound": "2985984000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "largest_weight_block": [
+        438,
+        302
+      ],
+      "weight_orbits": 44,
+      "rational_pivot_stats": {},
+      "seconds": 0.7628921190007532
+    },
+    {
+      "j": 6,
+      "colors": 5,
+      "padding_degree": 2,
+      "modular_rank": 132510,
+      "safe_rank": 129585,
+      "certified_rank": 132510,
+      "max_safe_squared_hadamard_bound": "2225658069293836523470271859823034533700188689080377839111052485087221751470249478073233165247573305286360606450990920770990899200000000000000000000000",
+      "largest_weight_block": [
+        604,
+        506
+      ],
+      "weight_orbits": 53,
+      "rational_pivot_stats": {
+        "max_numerator": 27,
+        "max_denominator": 16
+      },
+      "seconds": 26.783906095999555
+    },
+    {
+      "j": 7,
+      "colors": 5,
+      "padding_degree": 2,
+      "modular_rank": 154900,
+      "safe_rank": 151219,
+      "certified_rank": 151219,
+      "max_safe_squared_hadamard_bound": "1281124631284539822748223078557022096619385967079049721165903593920354784600128659942527773999734400856832067658185196656362827137127504883338407051264",
+      "largest_weight_block": [
+        930,
+        930
+      ],
+      "weight_orbits": 64,
+      "rational_pivot_stats": {},
+      "seconds": 2.2645290330001444
+    }
+  ],
+  "lower_profile": [
+    30,
+    445,
+    3075,
+    13125,
+    38675,
+    82215,
+    132510,
+    151219,
+    132510,
+    82215,
+    38675,
+    13125,
+    3075,
+    445,
+    30,
+    0
+  ],
+  "field_sufficient": "prime characteristic greater than2^250"
+}

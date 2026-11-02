@@ -1,9 +1,10 @@
 # The 30,000-coefficient cap and the remaining families
 
 2 November 2026. The coefficient constraint leads to a new exclusion:
-**the full paired Koszul family and its explicit Hankel restrictions cannot
-breach the supplied ratio near 1.24437 under matrix size 2^64.** The main
-new bound actually closes the old paired frontier without a coefficient cap.
+**the full paired Koszul family, its explicit Hankel restrictions, and
+the derivative-Hankel family cannot breach the supplied ratio near 1.24437
+under matrix size 2^64.** Both new family exclusions hold without a
+coefficient cap.
 No stronger practical-size necessary ratio is established.
 
 ## What the cap changes
@@ -48,6 +49,23 @@ attainment over the actual field; it does not treat small-prime samples
 as generic upper bounds. Read the [exact screen and data](coefficient_cap_screen/README.md)
 and the [independent local-proof audit](model_audit/primitive_padding_audit.md).
 
+## The derivative-Hankel gap is also closed
+
+A [second local padding certificate](derivative_hankel/README.md) settles
+the entire derivative-Hankel family, including all small odd factor sizes
+left by the fifth pass. The uniform sufficient ratio is
+
+    492890248/409261419 = 1.2043408567666625... .
+
+The proof certifies the three-dimensional alternating core, then uses the
+existing convex block degeneration and six-direction scalar bound.
+It applies to every actual spanning curve and needs no coefficient cap.
+New local matrices were certified using bounded integer minors and one
+rational elimination whose largest pivot numerator was only 27. The
+[exact endpoint scan](derivative_hankel/closure_scan.json) checks all outer
+parameters and 1,198 pairs in the old small-odd-size range; a monotonicity
+argument handles larger sizes.
+
 ## Other families
 
 The [other-family audit](small_coefficient_families/README.md) exhausts
@@ -82,7 +100,10 @@ restriction would require its own rank and curve analysis.
     python3 research_log/sixth_pass/coefficient_cap_screen/screen.py
     python3 research_log/sixth_pass/model_audit/audit.py
     python3 research_log/sixth_pass/small_coefficient_families/coefficient_cap_scan.py
+    python3 research_log/sixth_pass/derivative_hankel/closure_scan.py
 
 These use standard-library Python. The paired/model checks finish in under
-a second and the exhaustive primitive scan in about four seconds. They construct no large tester matrices. The underlying three-site
+a second and the exhaustive primitive scan in about four seconds. They construct no large tester matrices. The underlying paired three-site
 certificate is retained in the fifth pass with its full regeneration code.
+The derivative-Hankel directory includes its new certificate regeneration
+commands; the complete new local calculation takes about half a minute.
