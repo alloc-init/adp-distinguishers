@@ -1,0 +1,669 @@
+{
+  "best": {
+    "0": [
+      0
+    ],
+    "1": [
+      0,
+      4
+    ],
+    "2": [
+      0,
+      5,
+      8
+    ],
+    "3": [
+      0,
+      5,
+      15,
+      20
+    ],
+    "4": [
+      0,
+      5,
+      20,
+      70,
+      20
+    ],
+    "5": [
+      0,
+      5,
+      25,
+      150,
+      90,
+      20
+    ],
+    "6": [
+      0,
+      5,
+      30,
+      224,
+      240,
+      110,
+      20
+    ],
+    "7": [
+      0,
+      5,
+      35,
+      289,
+      485,
+      350,
+      130,
+      20
+    ],
+    "8": [
+      0,
+      5,
+      40,
+      350,
+      820,
+      840,
+      480,
+      150,
+      20
+    ],
+    "9": [
+      0,
+      5,
+      45,
+      410,
+      1210,
+      1680,
+      1320,
+      630,
+      170,
+      20
+    ],
+    "10": [
+      0,
+      5,
+      50,
+      475,
+      1680,
+      2940,
+      3000,
+      1950,
+      800,
+      190,
+      20
+    ]
+  },
+  "patterns": [
+    {
+      "both": 0,
+      "left": 0,
+      "right": 0,
+      "k": 0,
+      "ranks": [
+        0
+      ],
+      "max_hadamard_log2": 0.0,
+      "max_weight_block_rank": 0
+    },
+    {
+      "both": 0,
+      "left": 0,
+      "right": 1,
+      "k": 1,
+      "ranks": [
+        0,
+        4
+      ],
+      "max_hadamard_log2": 0.0,
+      "max_weight_block_rank": 1
+    },
+    {
+      "both": 0,
+      "left": 0,
+      "right": 2,
+      "k": 2,
+      "ranks": [
+        0,
+        5,
+        7
+      ],
+      "max_hadamard_log2": 0.5,
+      "max_weight_block_rank": 1
+    },
+    {
+      "both": 0,
+      "left": 0,
+      "right": 3,
+      "k": 3,
+      "ranks": [
+        0,
+        5,
+        15,
+        20
+      ],
+      "max_hadamard_log2": 1.5,
+      "max_weight_block_rank": 3
+    },
+    {
+      "both": 0,
+      "left": 0,
+      "right": 4,
+      "k": 4,
+      "ranks": [
+        0,
+        5,
+        20,
+        70,
+        20
+      ],
+      "max_hadamard_log2": 3.169925001442312,
+      "max_weight_block_rank": 4
+    },
+    {
+      "both": 0,
+      "left": 0,
+      "right": 5,
+      "k": 5,
+      "ranks": [
+        0,
+        5,
+        25,
+        150,
+        90,
+        20
+      ],
+      "max_hadamard_log2": 7.047368752524046,
+      "max_weight_block_rank": 6
+    },
+    {
+      "both": 0,
+      "left": 1,
+      "right": 1,
+      "k": 2,
+      "ranks": [
+        0,
+        5,
+        8
+      ],
+      "max_hadamard_log2": 0.5,
+      "max_weight_block_rank": 1
+    },
+    {
+      "both": 0,
+      "left": 1,
+      "right": 2,
+      "k": 3,
+      "ranks": [
+        0,
+        5,
+        15,
+        20
+      ],
+      "max_hadamard_log2": 1.0,
+      "max_weight_block_rank": 2
+    },
+    {
+      "both": 0,
+      "left": 1,
+      "right": 3,
+      "k": 4,
+      "ranks": [
+        0,
+        5,
+        20,
+        70,
+        20
+      ],
+      "max_hadamard_log2": 2.377443751081734,
+      "max_weight_block_rank": 3
+    },
+    {
+      "both": 0,
+      "left": 1,
+      "right": 4,
+      "k": 5,
+      "ranks": [
+        0,
+        5,
+        25,
+        150,
+        90,
+        20
+      ],
+      "max_hadamard_log2": 5.169925001442312,
+      "max_weight_block_rank": 6
+    },
+    {
+      "both": 0,
+      "left": 2,
+      "right": 2,
+      "k": 4,
+      "ranks": [
+        0,
+        5,
+        20,
+        70,
+        20
+      ],
+      "max_hadamard_log2": 1.584962500721156,
+      "max_weight_block_rank": 2
+    },
+    {
+      "both": 0,
+      "left": 2,
+      "right": 3,
+      "k": 5,
+      "ranks": [
+        0,
+        5,
+        25,
+        150,
+        90,
+        20
+      ],
+      "max_hadamard_log2": 3.084962500721156,
+      "max_weight_block_rank": 3
+    },
+    {
+      "both": 1,
+      "left": 0,
+      "right": 0,
+      "k": 2,
+      "ranks": [
+        0,
+        4,
+        8
+      ],
+      "max_hadamard_log2": 0.5,
+      "max_weight_block_rank": 1
+    },
+    {
+      "both": 1,
+      "left": 0,
+      "right": 1,
+      "k": 3,
+      "ranks": [
+        0,
+        5,
+        14,
+        11
+      ],
+      "max_hadamard_log2": 0.792481250360578,
+      "max_weight_block_rank": 2
+    },
+    {
+      "both": 1,
+      "left": 0,
+      "right": 2,
+      "k": 4,
+      "ranks": [
+        0,
+        5,
+        20,
+        54,
+        20
+      ],
+      "max_hadamard_log2": 2.084962500721156,
+      "max_weight_block_rank": 3
+    },
+    {
+      "both": 1,
+      "left": 0,
+      "right": 3,
+      "k": 5,
+      "ranks": [
+        0,
+        5,
+        25,
+        127,
+        90,
+        20
+      ],
+      "max_hadamard_log2": 4.377443751081734,
+      "max_weight_block_rank": 6
+    },
+    {
+      "both": 1,
+      "left": 0,
+      "right": 4,
+      "k": 6,
+      "ranks": [
+        0,
+        5,
+        30,
+        215,
+        240,
+        110,
+        20
+      ],
+      "max_hadamard_log2": 7.669925001442312,
+      "max_weight_block_rank": 7
+    },
+    {
+      "both": 1,
+      "left": 1,
+      "right": 1,
+      "k": 4,
+      "ranks": [
+        0,
+        5,
+        20,
+        54,
+        20
+      ],
+      "max_hadamard_log2": 1.5,
+      "max_weight_block_rank": 3
+    },
+    {
+      "both": 1,
+      "left": 1,
+      "right": 2,
+      "k": 5,
+      "ranks": [
+        0,
+        5,
+        25,
+        129,
+        90,
+        20
+      ],
+      "max_hadamard_log2": 3.96240625180289,
+      "max_weight_block_rank": 5
+    },
+    {
+      "both": 1,
+      "left": 1,
+      "right": 3,
+      "k": 6,
+      "ranks": [
+        0,
+        5,
+        30,
+        223,
+        240,
+        110,
+        20
+      ],
+      "max_hadamard_log2": 7.292481250360578,
+      "max_weight_block_rank": 7
+    },
+    {
+      "both": 1,
+      "left": 2,
+      "right": 2,
+      "k": 6,
+      "ranks": [
+        0,
+        5,
+        30,
+        224,
+        240,
+        110,
+        20
+      ],
+      "max_hadamard_log2": 6.292481250360578,
+      "max_weight_block_rank": 6
+    },
+    {
+      "both": 2,
+      "left": 0,
+      "right": 0,
+      "k": 4,
+      "ranks": [
+        0,
+        5,
+        20,
+        26,
+        14
+      ],
+      "max_hadamard_log2": 1.0,
+      "max_weight_block_rank": 2
+    },
+    {
+      "both": 2,
+      "left": 0,
+      "right": 1,
+      "k": 5,
+      "ranks": [
+        0,
+        5,
+        25,
+        90,
+        85,
+        20
+      ],
+      "max_hadamard_log2": 2.584962500721156,
+      "max_weight_block_rank": 5
+    },
+    {
+      "both": 2,
+      "left": 0,
+      "right": 2,
+      "k": 6,
+      "ranks": [
+        0,
+        5,
+        30,
+        184,
+        234,
+        110,
+        20
+      ],
+      "max_hadamard_log2": 6.584962500721156,
+      "max_weight_block_rank": 8
+    },
+    {
+      "both": 2,
+      "left": 0,
+      "right": 3,
+      "k": 7,
+      "ranks": [
+        0,
+        5,
+        35,
+        279,
+        480,
+        350,
+        130,
+        20
+      ],
+      "max_hadamard_log2": 12.084962500721154,
+      "max_weight_block_rank": 12
+    },
+    {
+      "both": 2,
+      "left": 1,
+      "right": 1,
+      "k": 6,
+      "ranks": [
+        0,
+        5,
+        30,
+        185,
+        236,
+        110,
+        20
+      ],
+      "max_hadamard_log2": 6.988639961749958,
+      "max_weight_block_rank": 7
+    },
+    {
+      "both": 2,
+      "left": 1,
+      "right": 2,
+      "k": 7,
+      "ranks": [
+        0,
+        5,
+        35,
+        289,
+        485,
+        350,
+        130,
+        20
+      ],
+      "max_hadamard_log2": 10.877443751081731,
+      "max_weight_block_rank": 10
+    },
+    {
+      "both": 3,
+      "left": 0,
+      "right": 0,
+      "k": 6,
+      "ranks": [
+        0,
+        5,
+        30,
+        125,
+        200,
+        110,
+        20
+      ],
+      "max_hadamard_log2": 5.169925001442312,
+      "max_weight_block_rank": 6
+    },
+    {
+      "both": 3,
+      "left": 0,
+      "right": 1,
+      "k": 7,
+      "ranks": [
+        0,
+        5,
+        35,
+        235,
+        460,
+        350,
+        130,
+        20
+      ],
+      "max_hadamard_log2": 10.366083712831692,
+      "max_weight_block_rank": 11
+    },
+    {
+      "both": 3,
+      "left": 0,
+      "right": 2,
+      "k": 8,
+      "ranks": [
+        0,
+        5,
+        40,
+        344,
+        805,
+        840,
+        480,
+        150,
+        20
+      ],
+      "max_hadamard_log2": 17.68414005573069,
+      "max_weight_block_rank": 18
+    },
+    {
+      "both": 3,
+      "left": 1,
+      "right": 1,
+      "k": 8,
+      "ranks": [
+        0,
+        5,
+        40,
+        350,
+        820,
+        840,
+        480,
+        150,
+        20
+      ],
+      "max_hadamard_log2": 18.462406251802886,
+      "max_weight_block_rank": 17
+    },
+    {
+      "both": 4,
+      "left": 0,
+      "right": 0,
+      "k": 8,
+      "ranks": [
+        0,
+        5,
+        40,
+        290,
+        740,
+        840,
+        480,
+        150,
+        20
+      ],
+      "max_hadamard_log2": 16.471532104081,
+      "max_weight_block_rank": 17
+    },
+    {
+      "both": 4,
+      "left": 0,
+      "right": 1,
+      "k": 9,
+      "ranks": [
+        0,
+        5,
+        45,
+        410,
+        1210,
+        1680,
+        1320,
+        630,
+        170,
+        20
+      ],
+      "max_hadamard_log2": 27.98708422551854,
+      "max_weight_block_rank": 26
+    },
+    {
+      "both": 5,
+      "left": 0,
+      "right": 0,
+      "k": 10,
+      "ranks": [
+        0,
+        5,
+        50,
+        475,
+        1680,
+        2940,
+        3000,
+        1950,
+        800,
+        190,
+        20
+      ],
+      "max_hadamard_log2": 41.22009499920193,
+      "max_weight_block_rank": 40
+    }
+  ],
+  "max_hadamard_log2": 41.22009499920193,
+  "canonical_kernel_profile": [
+    0,
+    5,
+    50,
+    475,
+    1680,
+    2940,
+    3000,
+    1950,
+    800,
+    190,
+    20
+  ],
+  "differential_hadamard_log2": 22.642106257572124,
+  "seconds": 4.87801663800019,
+  "generator_counts": [
+    5,
+    475
+  ],
+  "largest_kernel_block_shapes": [
+    [
+      12,
+      8
+    ],
+    [
+      36,
+      44
+    ]
+  ],
+  "largest_generator_coefficient": 6
+}

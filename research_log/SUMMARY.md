@@ -1,15 +1,32 @@
 # ADP distinguisher research
 
-**A fifth pass is investigating new families under the practical size cap.**
-The first new result is a [cubic-syzygy method](fifth_pass/nonfree_syzygies/README.md)
-that detects padding kernels in nonfree exterior modules, including modules
-whose five-generator product vanishes. Thus one specific obstacle recorded
-at the fourth-pass checkpoint has now been crossed. Its current finite
-certificates, and those of new nonrectangular representation sectors, still
-fall below the supplied approximately 1.24437 ratio. Further row-stack,
-primitive symplectic, and noncentral tensor-product candidates are in progress.
+**The fifth pass found new families and narrowed a new practical-size frontier.**
+No stronger necessary ratio within size `2^64` is proved. Start with the
+[fifth-pass index](fifth_pass/README.md).
 
-The main result is
+The most concrete remaining family is a central Koszul tester tensored with
+a complementary pair of noncentral Koszul maps. After stronger actual-gate
+and padding bounds, only **1,185 parameter triples** remain unexcluded, all
+in exterior degrees two and three. The
+[construction and initial screen](fifth_pass/new_graded_families/noncentral_paired_family.md),
+[final padding exclusion](fifth_pass/new_quiver_families/paired_rank5_exclusion.md),
+and [remaining parameter data](fifth_pass/new_graded_families/noncentral_remaining_frontier.json)
+make the unresolved rank problem explicit.
+
+A new [primitive symplectic example](fifth_pass/new_group_families/primitive_gate_deficit.md)
+has nc rank 66,792 and actual gate at most 66,752, with matrix size 67,298
+and curve degree below `2^23`. Its padding certificate is weak. The related
+[primitive vector stacks](fifth_pass/new_group_families/primitive_vector_result.md)
+have exact gate and padding responses in a proved region; their best checked
+exact threshold is about 0.885108, below 1.24437.
+
+The new [nonfree cubic relations](fifth_pass/nonfree_syzygies/README.md) and
+[row-stack linear/cubic relations](fifth_pass/new_quiver_families/stacked_universal_relations.md)
+also cross one specific method barrier from the fourth pass. Clifford and
+Jordan families are excluded at practical sizes; the fifth-pass index
+records the other constructions, exact computations, and remaining gaps.
+
+The strongest established obstruction is still
 theoretical: odd-form amplification forces unbounded necessary padding
 ratios when tester size may grow. Exact finite examples respect the field's
 characteristic, but their matrix dimensions are vastly larger than the

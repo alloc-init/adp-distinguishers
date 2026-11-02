@@ -1,0 +1,15 @@
+[
+  {
+    "p": 1,
+    "n": 3,
+    "b": 12,
+    "curve_rank": 4,
+    "prime": 1009,
+    "seed": 20261106,
+    "rho_lower": 12,
+    "gamma_lower": 16,
+    "tau_lower": 120,
+    "sample_sufficient_c": 0,
+    "elapsed_seconds": 0.0564
+  }
+]

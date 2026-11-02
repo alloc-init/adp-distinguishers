@@ -5,10 +5,12 @@ actual-gate deficits, polynomial growth in its large parameter, and
 structurally evades the five/six-direction exclusion. No member has yet
 been proved to exceed the supplied ratio near 1.24437.
 
-The completed finite screen leaves exactly the parameter windows in the
-table below. All survivors have a=1,2,3 and p=13,...,28. Their padding rank
-is the main unresolved quantity; the available universal cubic-kernel
-certificate vanishes identically for a=1,2.
+The initial finite screen leaves the parameter windows in the table below.
+A subsequent [rank-five-site padding certificate](../new_quiver_families/paired_rank5_exclusion.md)
+excludes every a=1 entry. The **final** frontier is 1,185 triples in 20
+windows, with a=2,3; see `noncentral_remaining_frontier.json`. Their padding
+rank is the main unresolved quantity. The available universal cubic-kernel
+certificate vanishes identically for a=2.
 
 ## 1. Construction and field scope
 
@@ -262,7 +264,7 @@ best sufficient adverse ratio furnished by (10) and (12) in the surviving
 a=3 windows is about 0.382725, far below 1.24437. No sampled lower rank
 has been substituted for a needed padding upper bound.
 
-## 6. Complete practical-size screen and exact frontier
+## 6. Initial complete practical-size screen
 
 The old full-scalar product-mark bound gives a sufficient exclusion ratio
 
@@ -336,10 +338,11 @@ The exact JSON stores each surviving interval, endpoint responses, and
 the strongest bounds within it, rather than a large unstructured grid.
 The screen takes about eight seconds and constructs no ambient tester.
 
-## Concrete next mathematical task
+## Final frontier and next mathematical task
 
-The practical survivors have total particle number only 3,5,7. The first
-two levels have no cubic universal padding syzygy source, so further
+The later padding certificate removes all total-particle-three cases.
+The final practical survivors have total particle number five or seven.
+The first remaining level has no cubic universal padding syzygy source, so further
 progress requires additional padding relations specific to the paired
 replacement representation, or an exact generic-rank formula in these
 fixed-particle representations. This is a materially smaller unresolved

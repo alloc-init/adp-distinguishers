@@ -1,0 +1,32 @@
+[
+  {
+    "k": 3,
+    "j": 2,
+    "padding_active_degree": 2,
+    "colors": 5,
+    "rank": 3150,
+    "max_hadamard_log2": 64.62406251802895,
+    "largest_weight_block": [
+      120,
+      50
+    ],
+    "weight_blocks": 792,
+    "weight_orbits": 11,
+    "seconds": 0.0749728580003648
+  },
+  {
+    "k": 3,
+    "j": 5,
+    "padding_active_degree": 2,
+    "colors": 5,
+    "rank": 90045,
+    "max_hadamard_log2": 342.4209099907317,
+    "largest_weight_block": [
+      438,
+      302
+    ],
+    "weight_blocks": 5205,
+    "weight_orbits": 44,
+    "seconds": 10.82910971399997
+  }
+]

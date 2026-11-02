@@ -1,0 +1,145 @@
+{
+  "rows": [
+    {
+      "k": 3,
+      "j": 0,
+      "padding_active_degree": 2,
+      "colors": 5,
+      "rank": 30,
+      "max_hadamard_log2": 1.292481250360578,
+      "largest_weight_block": [
+        6,
+        1
+      ],
+      "weight_blocks": 30,
+      "weight_orbits": 1,
+      "rational_pivot_stats": {
+        "max_numerator": 1,
+        "max_denominator": 1
+      },
+      "seconds": 0.00031496700012212386,
+      "pivot_numerator_bits": 1
+    },
+    {
+      "k": 3,
+      "j": 1,
+      "padding_active_degree": 2,
+      "colors": 5,
+      "rank": 450,
+      "max_hadamard_log2": 15.509775004326933,
+      "largest_weight_block": [
+        36,
+        12
+      ],
+      "weight_blocks": 245,
+      "weight_orbits": 4,
+      "rational_pivot_stats": {
+        "max_numerator": 2,
+        "max_denominator": 1
+      },
+      "seconds": 0.004808132000107435,
+      "pivot_numerator_bits": 2
+    },
+    {
+      "k": 3,
+      "j": 2,
+      "padding_active_degree": 2,
+      "colors": 5,
+      "rank": 3150,
+      "max_hadamard_log2": 64.62406251802895,
+      "largest_weight_block": [
+        120,
+        50
+      ],
+      "weight_blocks": 792,
+      "weight_orbits": 11,
+      "rational_pivot_stats": {
+        "max_numerator": 2,
+        "max_denominator": 1
+      },
+      "seconds": 0.06749410599968542,
+      "pivot_numerator_bits": 2
+    },
+    {
+      "k": 3,
+      "j": 3,
+      "padding_active_degree": 2,
+      "colors": 5,
+      "rank": 13650,
+      "max_hadamard_log2": 114.17365572816506,
+      "largest_weight_block": [
+        192,
+        92
+      ],
+      "weight_blocks": 1860,
+      "weight_orbits": 19,
+      "rational_pivot_stats": {
+        "max_numerator": 4,
+        "max_denominator": 2
+      },
+      "seconds": 0.3474555619995954,
+      "pivot_numerator_bits": 3
+    },
+    {
+      "k": 3,
+      "j": 4,
+      "padding_active_degree": 2,
+      "colors": 5,
+      "rank": 40950,
+      "max_hadamard_log2": 244.19765465204205,
+      "largest_weight_block": [
+        351,
+        204
+      ],
+      "weight_blocks": 3415,
+      "weight_orbits": 34,
+      "rational_pivot_stats": {
+        "max_numerator": 8,
+        "max_denominator": 3
+      },
+      "seconds": 3.121465465000256,
+      "pivot_numerator_bits": 4
+    },
+    {
+      "k": 3,
+      "j": 5,
+      "padding_active_degree": 2,
+      "colors": 5,
+      "rank": 90045,
+      "max_hadamard_log2": 342.4209099907317,
+      "largest_weight_block": [
+        438,
+        302
+      ],
+      "weight_blocks": 5205,
+      "weight_orbits": 44,
+      "rational_pivot_stats": {
+        "max_numerator": 36,
+        "max_denominator": 11
+      },
+      "seconds": 10.137804742000299,
+      "pivot_numerator_bits": 6
+    },
+    {
+      "k": 3,
+      "j": 6,
+      "padding_active_degree": 2,
+      "colors": 5,
+      "rank": 147585,
+      "max_hadamard_log2": 550.7652089088331,
+      "largest_weight_block": [
+        604,
+        506
+      ],
+      "weight_blocks": 6810,
+      "weight_orbits": 53,
+      "rational_pivot_stats": {
+        "max_numerator": 142895915,
+        "max_denominator": 32000575
+      },
+      "seconds": 48.82540298399999,
+      "pivot_numerator_bits": 28
+    }
+  ],
+  "scope": "Exact rational rank of the fixed rank-five-site mask; nonzero pivot numerator bound certifies intended characteristic."
+}

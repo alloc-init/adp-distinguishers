@@ -1,0 +1,19 @@
+{
+  "k": 3,
+  "j": 7,
+  "padding_active_degree": 2,
+  "colors": 5,
+  "rank": 176546,
+  "max_hadamard_log2": 956.094508995742,
+  "largest_weight_block": [
+    930,
+    930
+  ],
+  "weight_blocks": 7647,
+  "weight_orbits": 64,
+  "rational_pivot_stats": {},
+  "rank_lower_from_250_bit_minors": 169079,
+  "safe_squared_hadamard_bound": "2602289836985925745924188593357874677055245254783383799217287305032074070909182537293274907742595521036211551259852800000000000000000000000000000000000",
+  "safe_squared_hadamard_bits": 500,
+  "seconds": 3.80426394099959
+}

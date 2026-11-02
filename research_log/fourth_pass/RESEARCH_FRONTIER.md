@@ -1,5 +1,10 @@
 # End-of-pass mathematical frontier
 
+Historical checkpoint: the [fifth pass](../fifth_pass/README.md) subsequently
+proved nonfree cubic-syzygy contributions and investigated new families.
+Its remaining frontier is more specific than the missing-existence step
+recorded below. The fourth-pass results and scope statements remain intact.
+
 This pass resumed the active research goal with the user's matrix-size
 ceiling N<=2^64. It reaches a concrete limitation of the investigated
 methods, while leaving the unrestricted practical-size problem open.

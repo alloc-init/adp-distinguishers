@@ -1,0 +1,166 @@
+{
+  "scope": "Exact endpoint comparison; ratio is affine in1/n, so endpoints control each survivor interval.",
+  "max_ratio": 0.9112409661938329,
+  "rows": [
+    {
+      "p": 13,
+      "n_for_max": 12252,
+      "ratio_to_existing": "850514737/934061850",
+      "ratio_float": 0.9105550526445331,
+      "active_convolutions": {
+        "1": 114822624,
+        "3": 396526632
+      }
+    },
+    {
+      "p": 14,
+      "n_for_max": 7806,
+      "ratio_to_existing": "384670697/422363145",
+      "ratio_float": 0.9107581983745291,
+      "active_convolutions": {
+        "1": 442768400,
+        "3": 1528089744
+      }
+    },
+    {
+      "p": 15,
+      "n_for_max": 4970,
+      "ratio_to_existing": "41141934/45164875",
+      "ratio_float": 0.9109276622596653,
+      "active_convolutions": {
+        "1": 1711641600,
+        "3": 5904085992
+      }
+    },
+    {
+      "p": 16,
+      "n_for_max": 3162,
+      "ratio_to_existing": "81086939/89002395",
+      "ratio_float": 0.9110646853941402,
+      "active_convolutions": {
+        "1": 6631273980,
+        "3": 22863163524
+      }
+    },
+    {
+      "p": 17,
+      "n_for_max": 2011,
+      "ratio_to_existing": "6803040398/7466289975",
+      "ratio_float": 0.9111674500694704,
+      "active_convolutions": {
+        "1": 25740383760,
+        "3": 88711437000
+      }
+    },
+    {
+      "p": 18,
+      "n_for_max": 1278,
+      "ratio_to_existing": "16095079/17663025",
+      "ratio_float": 0.9112300412868124,
+      "active_convolutions": {
+        "1": 100085777880,
+        "3": 344812717440
+      }
+    },
+    {
+      "p": 19,
+      "n_for_max": 812,
+      "ratio_to_existing": "302526085/331993508",
+      "ratio_float": 0.9112409661938329,
+      "active_convolutions": {
+        "1": 389753179200,
+        "3": 1342345597380
+      }
+    },
+    {
+      "p": 20,
+      "n_for_max": 515,
+      "ratio_to_existing": "361870226/397144825",
+      "ratio_float": 0.911179507374923,
+      "active_convolutions": {
+        "1": 1519846343400,
+        "3": 5233024484640
+      }
+    },
+    {
+      "p": 21,
+      "n_for_max": 327,
+      "ratio_to_existing": "81510299/89472105",
+      "ratio_float": 0.9110135388007246,
+      "active_convolutions": {
+        "1": 5933964859680,
+        "3": 20426259945960
+      }
+    },
+    {
+      "p": 22,
+      "n_for_max": 208,
+      "ratio_to_existing": "69615929/76442925",
+      "ratio_float": 0.910691591144635,
+      "active_convolutions": {
+        "1": 23194021134960,
+        "3": 79821763736400
+      }
+    },
+    {
+      "p": 23,
+      "n_for_max": 132,
+      "ratio_to_existing": "132129161/145176900",
+      "ratio_float": 0.9101252403102698,
+      "active_convolutions": {
+        "1": 90750703130880,
+        "3": 312252390338040
+      }
+    },
+    {
+      "p": 24,
+      "n_for_max": 83,
+      "ratio_to_existing": "649880367/714817165",
+      "ratio_float": 0.9091560734974796,
+      "active_convolutions": {
+        "1": 355409759741400,
+        "3": 1222653877431480
+      }
+    },
+    {
+      "p": 25,
+      "n_for_max": 53,
+      "ratio_to_existing": "13199116/14542299",
+      "ratio_float": 0.9076361309858916,
+      "active_convolutions": {
+        "1": 1393096479109920,
+        "3": 4791601383285600
+      }
+    },
+    {
+      "p": 26,
+      "n_for_max": 33,
+      "ratio_to_existing": "72873916/80520165",
+      "ratio_float": 0.9050393277261665,
+      "active_convolutions": {
+        "1": 5464827755232048,
+        "3": 18793485421566048
+      }
+    },
+    {
+      "p": 27,
+      "n_for_max": 21,
+      "ratio_to_existing": "362429227/402218950",
+      "ratio_float": 0.9010744695146761,
+      "active_convolutions": {
+        "1": 21453068388273536,
+        "3": 73766127773800680
+      }
+    },
+    {
+      "p": 28,
+      "n_for_max": 13,
+      "ratio_to_existing": "27912548/31210725",
+      "ratio_float": 0.8943255243189641,
+      "active_convolutions": {
+        "1": 84274663710196848,
+        "3": 289738401869778144
+      }
+    }
+  ]
+}

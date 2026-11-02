@@ -23,18 +23,24 @@ applying. Pure marks minimize the generic triangular gate over every
 nonzero coefficient, so they are the appropriate marks to investigate.
 
 An exact diagonal-complex calculation gives both scalar bounds and a stronger
-actual-gate lower bound. Combining them with the old padding lower bound
-leaves only a=1,2,3 and p=13,...,28, in 37 contiguous parameter windows
-(34,485 integer triples). These are candidates, not certified breaches.
-The smallest retained tester has size 4,750,474,050,000 at p=14,a=1,n=50.
-The current lower-response bounds permit a threshold as high as about
-1.468113 at p=24,a=1,n=83; this is an upper limit on what is still possible
-from those bounds, **not a necessary-ratio certificate**.
+actual-gate lower bound. The initial screen left 34,485 triples in degrees
+a=1,2,3. A subsequent [padding specialization](new_quiver_families/paired_rank5_exclusion.md)
+excludes all 33,300 surviving a=1 cases. The final frontier is **1,185 triples
+in 20 contiguous windows**: a=2 with p=13,...,24, and a=3 with p=13,...,20.
+The screen uses the conservative rounded-down target 1.24437.
+
+These are candidates, not certified breaches. The smallest remaining tester
+has size 12,829,700,276,316,000 at p=15,a=2,n=56. The current lower-response
+bounds permit a threshold as high as about 1.362636 at p=19,a=2,n=80;
+this is an upper limit on what is still possible from those bounds,
+**not a necessary-ratio certificate**. The
+[final parameter data](new_graded_families/noncentral_remaining_frontier.json)
+retain every window and its endpoint bounds.
 
 The exact windows, upper and lower responses, curve bounds, and small signed
 matrix checks are retained in that directory. The missing quantity is the
 generic padding rank in these low exterior degrees. The known cubic kernel
-map vanishes at a=1,2 and is weak at a=3.
+map vanishes at a=2 and is weak at a=3.
 
 ## Other new families and outcomes
 
