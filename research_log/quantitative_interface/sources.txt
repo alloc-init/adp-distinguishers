@@ -1,0 +1,37 @@
+SOURCES CONSULTED AND SAVED, 2 November 2026
+
+1. Matjaz Omladic, Heydar Radjavi, Klemen Sivic,
+   On approximate commutativity of spaces of matrices.
+   Linear Algebra and its Applications 676 (2023), 251-266.
+   https://arxiv.org/abs/2209.08074
+   https://arxiv.org/pdf/2209.08074
+   Local: literature/omladic_radjavi_sivic_approximate_commutativity.pdf
+   Relevant: Theorem 6 (commutator rank one implies triangularizability),
+   Theorem 12 (dimension bound), Theorem 13 (associative equality case).
+   A duplicate copy with identifier in its filename was removed after checking
+   identical SHA-256 hashes. The original archived copy is retained.
+
+2. Zhi-Lin Zhang,
+   Equality cases for matrix spaces with bounded-rank commutators.
+   arXiv:2609.27928v1 (2026), 24 pages.
+   https://arxiv.org/abs/2609.27928
+   https://arxiv.org/html/2609.27928v1
+   https://arxiv.org/pdf/2609.27928
+   Local: literature/zhang_equality_cases_commutators_2609.27928.pdf
+   Relevant: Theorem 1.3 states the full classification of maximum-dimension
+   bounded-commutator spaces over C. Used only for the labeled literature-based
+   corollary; the new associative/Lie proofs do not rely on this preprint.
+
+3. Jan Draisma,
+   Small maximal spaces of non-invertible matrices.
+   arXiv:math/0407240v1; Bulletin London Mathematical Society 38 (2006), 764-776.
+   https://arxiv.org/abs/math/0407240
+   https://arxiv.org/pdf/math/0407240
+   Local: literature/draisma_small_maximal_noninvertible_spaces_math0407240.pdf
+   Relevant: examples and the conjugation-invariant viewpoint for Lie images.
+   It does not state the curve-rank/commutator bounds proved in the local note.
+
+Additional search results were inspected but not used as theorem inputs.
+No software was installed. pdftotext was already available; its extracted text
+is in this directory as a search aid. No numerical experiment is needed for
+the algebraic subclass proofs.

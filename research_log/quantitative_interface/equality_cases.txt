@@ -1,0 +1,2019 @@
+EQUALITY CASES FOR MATRIX SPACES WITH
+BOUNDED-RANK COMMUTATORS
+
+arXiv:2609.27928v1 [math.RA] 22 Aug 2026
+
+ZHI-LIN ZHANG
+
+Abstract. Let 0 ≤ k < n, and let V ⊆ Mn (C) be a complex linear subspace
+satisfying rank[S, T ] ≤ k for all S, T ∈ V. Omladič,
+Radjavi, and Šivic proved
+
+the sharp bound dim V ≤ nk+ (n − k)2 /4 +1 and conjectured a classification
+of the equality cases. We prove their conjecture. If equality holds, then,
+after a similarity and possibly transposition, V consists of all block uppertriangular matrices with arbitrary upper-left and upper-right blocks and with
+lower-right block in a maximal-dimensional commuting subspace of Mn−k (C).
+For n − k ≥ 4, these commuting subspaces are the classical equality cases
+in Schur’s theorem; in dimensions 2 and 3, the additional equality cases also
+occur.
+At the equality dimension, the rank condition defines a projective algebraic
+subset of a Grassmannian. For 2 ≤ k ≤ n−2, we determine all of its irreducible
+components. If n − k ≥ 4, there are exactly two components when n − k
+is even and exactly four when n − k is odd; if n − k ∈ {2, 3}, there are
+exactly two. When n − k ≥ 4, the Zariski tangent space at each such space
+equals the tangent space to its conjugacy orbit. When n − k ∈ {2, 3}, the two
+components are obtained by varying the invariant k-dimensional subspace and
+the maximal-dimensional commuting subspace on the quotient, together with
+their transposes.
+
+1. Introduction
+The case k = 0 is the classical problem of determining the largest possible
+dimension of a commuting subspace of Mn (C). Schur proved the sharp dimension
+bound and classified the equality cases [5]. We record the precise result used here
+in Theorem 1.1 below.
+Omladič, Radjavi, and Šivic [4] introduced the corresponding bounded-rank commutator problem and conjectured a complete classification of the equality cases [4,
+Conjecture 5]. Their results needed below are recorded in Theorem 1.2.
+Put
+ 2
+m
+m = n − k,
+sm =
++ 1,
+dn,k = nk + sm .
+4
+For m ≥ 2, let
+nj m k l m m l m m j m ko
+(1.1)
+(a, b) ∈
+,
+,
+,
+.
+2
+2
+2
+2
+Define
+
+
+
+λIa D
+Ca,b =
+: D ∈ Ma×b (C), λ ∈ C .
+0
+λIb
+2020 Mathematics Subject Classification. Primary 15A27; Secondary 15A30, 14M15, 14L30.
+Key words and phrases. matrix spaces, bounded-rank commutators, equality cases, commuting
+subspaces, Grassmannians, irreducible components, Zariski tangent spaces.
+1
+
+2
+
+ZHI-LIN ZHANG
+
+Thus dim Ca,b = ab + 1 = sm . For a subspace V ⊆ Mn (C), write
+V T = {S T : S ∈ V}.
+We use the following form of Schur’s theorem.
+Theorem 1.1 (Commuting subspaces of maximum dimension). Let m ≥ 1, and
+let C ⊆ Mm (C) be a commuting linear subspace. Then
+dim C ≤ sm .
+If dim C = sm , then, up to similarity, C is one of the following:
+(1) If m ≥ 4, then C = Ca,b for one of the choices in (1.1).
+(2) If m = 3, then C is one of C1,2 , C2,1 , or
+
+
+
+ α x 0
+
+ 0 α 0  : α, β, x ∈ C ,
+{diag(α, β, γ) : α, β, γ ∈ C} ,
+
+
+0 0 β
+
+C[E12 + E23 ].
+
+(3) If m = 2, then C is either C1,1 or the diagonal algebra in M2 (C).
+(4) If m = 1, then C = CI1 .
+The bounded-rank results of Omladič, Radjavi, and Šivic needed here are the
+following consequence of [4, Theorems 2, 4, 12, and 13].
+Theorem 1.2 (Omladič–Radjavi–Šivic). Let n ≥ 1, let 0 ≤ k < n, and let V ⊆
+Mn (C) be a complex linear subspace satisfying
+rank[S, T ] ≤ k
+
+(S, T ∈ V).
+
+Then
+dim V ≤ dn,k .
+If dim V = dn,k and either k = 1, k = n − 1, or V is an algebra, then there exists
+P ∈ GLn (C) such that either P −1 VP or P −1 V T P equals
+
+
+
+A B
+: A ∈ Mk (C), B ∈ Mk×m (C), C ∈ C ,
+(1.2)
+0 C
+where C is one of the spaces in Theorem 1.1. When k = 0, the zero-sized blocks in
+(1.2) are omitted.
+Omladič, Radjavi, and Šivic conjectured that the conclusion of Theorem 1.2
+remains true for every equality case, without the additional assumptions k = 1,
+k = n − 1, or V being an algebra [4, Conjecture 5]. Our main theorem proves this
+conjecture.
+Theorem 1.3 (Equality classification). Let n ≥ 1, let 0 ≤ k < n, and let V ⊆
+Mn (C) be a complex linear subspace such that
+rank[S, T ] ≤ k
+
+(S, T ∈ V),
+
+dim V = dn,k .
+
+Then there exists P ∈ GLn (C) such that either P −1 VP or P −1 V T P equals (1.2),
+where C is one of the possibilities in Theorem 1.1.
+A preliminary version of this work treated the special case (n, k) = (6, 2) in [6].
+The present paper gives a uniform argument for arbitrary (n, k) and replaces the
+case-specific tangent-space computation used there by a reduction to the deformation problem for maximal-dimensional commuting subspaces on the quotient. We
+
+EQUALITY CASES FOR BOUNDED-RANK COMMUTATORS
+
+3
+
+also determine the irreducible components of the equality locus in the Grassmannian and the Zariski tangent spaces at the points Ak,a,b defined below.
+The case k = 0 is covered by Theorem 1.1, and the cases k = 1 and k = n − 1
+are covered by Theorem 1.2. Accordingly, the proof below concerns the remaining
+range
+(1.3)
+
+2 ≤ k ≤ n − 2,
+
+m ≥ 2.
+
+The boundary cases are restored in the final proof of Theorem 1.3.
+For the geometric formulation, define
+Xn,k = {V ∈ Gr(dn,k , Mn (C)) : rank[S, T ] ≤ k for all S, T ∈ V} .
+For either choice (a, b) in (1.1), define
+
+
+
+A B
+(1.4)
+Ak,a,b =
+: A ∈ Mk (C), B ∈ Mk×m (C), C ∈ Ca,b .
+0 C
+The lower-right block in (1.4) is taken relative to Cm = Ca ⊕ Cb . Thus Ak,a,b is
+the space in (1.2) obtained by taking C = Ca,b . Since the lower-right block of every
+commutator in Ak,a,b is zero, Ak,a,b ∈ Xn,k .
+For m ≥ 2, let
+Cm = {C ∈ Gr(sm , Mm (C)) : [C, D] = 0 for all C, D ∈ C} .
+If E ⊆ Cn is a k-plane, put QE = Cn /E. For an sm -dimensional commuting
+subspace C ⊆ End(QE ), set
+
+(1.5)
+VE (C) = T ∈ End(Cn ) : T (E) ⊆ E, T ∈ C ,
+where T denotes the endomorphism induced on QE . Let Y+
+n,k be the set of all
+spaces (1.5), and let
+n
+o
++
+T
+(1.6)
+Y−
+=
+V
+:
+V
+∈
+Y
+n,k
+n,k .
+The following geometric theorem is the main result in the range (1.3).
+For integers 0 ≤ r < s ≤ n, let Fl(r, s; n) denote the partial flag variety of pairs
+U ⊂ H ⊂ Cn with dim U = r and dim H = s.
+Theorem 1.4 (Geometric classification). Assume 2 ≤ k ≤ n − 2.
+(1) If m ≥ 4, then, for each choice (a, b) in (1.1), the two conjugacy orbits
+GLn (C) · Ak,a,b ,
+
+GLn (C) · AT
+k,a,b
+
+are irreducible components of Xn,k , and all these components are pairwise
+disjoint. Consequently, Xn,k has exactly two irreducible components when
+m is even and exactly four when m is odd. For each choice (a, b), both
+displayed orbits are isomorphic to Fl(k, k + a; n) and have dimension k(n −
+k) + ab. Moreover,
+
+TAk,a,b Xn,k = TAk,a,b GLn (C) · Ak,a,b .
+(2) If m ∈ {2, 3}, then Xn,k has exactly two irreducible components, namely
+−
+Y+
+n,k and Yn,k . These two components are disjoint. Their dimension is
+k(n − k) + 2 for m = 2 and k(n − k) + 6 for m = 3.
+
+4
+
+ZHI-LIN ZHANG
+
+The proof is organized as follows. Section 2 shows that Xn,k is closed in the
+Grassmannian. We then apply the Borel fixed-point theorem together with [4,
+Proposition 11] to show that, up to transposition, every irreducible component of
+Xn,k contains some Ak,a,b . Thus it is enough to determine the irreducible component containing each Ak,a,b .
+Section 3 describes the conjugacy orbit of Ak,a,b and computes its tangent space.
+This gives the tangent directions obtained by conjugating Ak,a,b , which we compare
+with all tangent directions in Xn,k . Section 4 studies the tangent space of Xn,k at
+Ak,a,b and reduces the remaining calculation to a linear equation involving the
+commuting subspace Ca,b .
+Section 5 solves this equation when n − k ≥ 4. In this case, all tangent directions
+come from conjugation, so the component containing Ak,a,b is its conjugacy orbit.
+Section 6 treats n − k = 2 and n − k = 3. In these cases, the commuting subspace
+on the quotient can also vary, so the component containing Ak,a,b is larger than its
+conjugacy orbit.
+Section 7 uses these results to determine the irreducible components of Xn,k ,
+proves that the listed components are distinct, and gives their exact number. This
+proves Theorem 1.4. Finally, Section 8 proves Theorem 1.3.
+Throughout, all algebraic sets and varieties are understood in the classical reduced sense over C, and Zariski tangent spaces are defined from their vanishing
+ideals in affine charts.
+2. The set Xn,k
+In this section, assume 2 ≤ k ≤ n − 2.
+2.1. Closedness of Xn,k .
+Proposition 2.1. Assume 2 ≤ k ≤ n − 2. Then the subset Xn,k is closed in
+Gr(dn,k , Mn (C)). In particular, it is projective.
+Proof. This is [4, Lemma 7] with the fixed dimension equal to dn,k .
+
+□
+
+2.2. Borel-fixed points. We use the following precise consequence of the uppertriangular fixed-point analysis in [4, Proposition 11].
+Theorem 2.2 (Omladič–Radjavi–Šivic). Assume 2 ≤ k ≤ n − 2. Suppose that
+V ∈ Xn,k is invariant under conjugation by every invertible upper-triangular matrix.
+Then, after a similarity and possibly transposition, V equals Ak,a,b for some choice
+(a, b) in (1.1). In particular, the additional maximal-dimensional commuting spaces
+in dimensions 2 and 3 do not occur as such Borel-fixed representatives.
+Proposition 2.3. Assume 2 ≤ k ≤ n − 2. Let Z be an irreducible component of
+Xn,k , and set
+Z T = {V T : V ∈ Z}.
+Then Z is stable under conjugation by GLn (C). Moreover, either Z or Z T contains
+a point in the conjugacy orbit of Ak,a,b for some choice (a, b) in (1.1).
+Proof. Transposition is an automorphism of Xn,k : it is induced by a linear automorphism of Mn (C), and [S T , T T ] = −[S, T ]T . Hence Z T is again an irreducible
+component.
+By Proposition 2.1, Z is projective. Since GLn (C) is irreducible and acts on
+Xn,k by conjugation, the closure of GLn (C) · Z is irreducible and contains Z. By
+
+EQUALITY CASES FOR BOUNDED-RANK COMMUTATORS
+
+5
+
+maximality of Z, it equals Z. Thus Z is GLn (C)-stable, hence B-stable for the
+upper-triangular Borel subgroup B ⊆ GLn (C).
+The Borel fixed-point theorem [1, Theorem 10.4] therefore gives a B-fixed point
+V0 ∈ Z. Theorem 2.2 shows that either V0 or V0T lies in the conjugacy orbit of some
+Ak,a,b . Hence either Z or Z T contains such a point.
+□
+Proposition 2.3 reduces the classification of Xn,k to identifying the irreducible
+component through each Ak,a,b . We now study these spaces and their conjugacy
+orbits.
+3. The spaces Ak,a,b
+In this section, assume 2 ≤ k ≤ n − 2 and fix one of the choices (a, b) in (1.1).
+For all block computations, choose a decomposition
+Cn = E ⊕ F ⊕ G,
+
+dim E = k,
+
+Relative to this decomposition,
+
+
+
+
+
+
+ A B
+Ak,a,b =  0 λIa
+
+
+0
+0
+
+
+
+
+dim F = a,
+
+dim G = b.
+
+
+A ∈ Mk (C),
+
+
+
+B ∈ Mk×a (C), 
+C
+
+D  : C ∈ Mk×b (C),
+.
+
+D ∈ Ma×b (C), 
+λIb
+
+
+
+λ∈C
+
+
+We first recover the intrinsic flag determined by Ak,a,b and then compute its conjugacy orbit and orbit tangent space.
+3.1. The conjugacy orbit of Ak,a,b . Let
+Ok,a,b = GLn (C) · Ak,a,b ⊆ Xn,k ,
+
+T
+Ok,a,b
+= GLn (C) · AT
+k,a,b .
+
+Proposition 3.1. Assume 2 ≤ k ≤ n − 2 and let (a, b) be one of the choices in
+(1.1). Then
+Ok,a,b ∼
+= Fl(k, k + a; n),
+
+dim Ok,a,b = k(n − k) + ab.
+
+In particular, Ok,a,b is a closed, smooth, and irreducible subvariety of Xn,k .
+Proof. The space Ak,a,b is a subalgebra of Mn (C). Let
+
+
+ 0 B C 
+J = 0 0 D .
+
+
+0 0 0
+The subspace J is a nilpotent two-sided ideal, and
+Ak,a,b /J ∼
+= Mk (C) ⊕ C
+is semisimple. Hence
+J = rad(Ak,a,b ).
+A direct multiplication, using a ≥ 1, gives
+
+
+
+ 0 0 C
+
+J 2 = 0 0 0  : C ∈ Mk×b (C) .
+
+
+0 0 0
+
+6
+
+ZHI-LIN ZHANG
+
+Thus the characteristic ideal J 2 recovers the flag:
+X
+\
+(3.1)
+im R = E,
+ker R = E ⊕ F.
+R∈J 2
+
+R∈J 2
+
+Let P ⊆ GLn be the parabolic subgroup stabilizing E ⊂ E ⊕ F. If g ∈ GLn (C)
+normalizes Ak,a,b , then conjugation by g is an algebra automorphism of Ak,a,b . The
+Jacobson radical is characteristic under algebra automorphisms, so g preserves J 2
+and hence the flag in (3.1). Thus g ∈ P (C).
+Conversely, the defining conditions in (1.4) can be written intrinsically as
+
+
+(E, E ⊕ F) ∈ Fl(k, k + a; n),
+
+
+
+
+
+
+
+
+S(E) ⊆ E,
+
+
+n
+Ak,a,b = S ∈ End(C ) : S(E ⊕ F ) ⊆ E ⊕ F ,
+.
+
+
+
+
+S|
+=
+λI
+,
+
+
+(E⊕F )/E
+(E⊕F )/E
+
+
+
+
+S|Cn /(E⊕F ) = λICn /(E⊕F ) for some λ ∈ C
+These conditions depend only on the flag, so every element of P (C) normalizes
+Ak,a,b . Hence P (C) is exactly the stabilizer of Ak,a,b under conjugation.
+By the orbit–stabilizer theorem for algebraic group actions, the orbit map induces
+an isomorphism
+Ok,a,b ∼
+= GLn /P ∼
+= Fl(k, k + a; n).
+The partial flag variety is projective, smooth, and irreducible. The induced morphism to the Grassmannian is therefore proper, so its image Ok,a,b is closed; smoothness and irreducibility follow from the isomorphism above. Finally, P consists of
+the block upper-triangular matrices of block sizes k, a, b, and hence
+
+dim Ok,a,b = n2 − dim P = n2 − k 2 + a2 + b2 + ka + kb + ab = k(n − k) + ab.
+□
+3.2. The tangent space to the conjugacy orbit. Define
+
+
+P ∈ Ma×k (C), 
+
+
+
+
+
+
+
+ Q ∈ Mb×k (C), 
+
+
+
+
+
+ 0 0 0
+R
+∈
+M
+(C),
+b×a
+
+
+P U 0 :
+.
+Wk,a,b =
+U ∈ Ma (C),
+
+
+
+
+Q
+R
+V
+
+
+
+
+V ∈ Mb (C),
+
+
+
+
+
+
+tr U + tr V = 0
+Then
+Mn (C) = Ak,a,b ⊕ Wk,a,b .
+
+(3.2)
+
+Let πW : Mn (C) → Wk,a,b denote the projection associated with (3.2). Let
+UW = {V ∈ Gr(dn,k , Mn (C)) : Mn (C) = V ⊕ Wk,a,b } .
+The standard graph map
+(3.3) Θ : Hom(Ak,a,b , Wk,a,b ) −→ UW ,
+
+ψ 7−→ Γψ = {S + ψ(S) : S ∈ Ak,a,b },
+
+is an affine-chart isomorphism with Θ(0) = Ak,a,b . In particular, it gives the
+identification
+(3.4)
+TA
+Gr(dn,k , Mn (C)) ∼
+= Hom(Ak,a,b , Wk,a,b ).
+k,a,b
+
+For
+L ∈ Ma×k (C),
+
+M ∈ Mb×k (C),
+
+N ∈ Mb×a (C),
+
+EQUALITY CASES FOR BOUNDED-RANK COMMUTATORS
+
+set
+
+
+
+0
+XL,M,N =  L
+M
+
+0
+0
+N
+
+7
+
+
+0
+0 ,
+0
+
+and define the linear map
+δL,M,N : Ak,a,b −→ Wk,a,b ,
+
+S 7−→ πW ([XL,M,N , S]).
+
+Proposition 3.2. Assume 2 ≤ k ≤ n − 2 and let (a, b) be one of the choices in
+(1.1). Under (3.4),
+(3.5)
+
+TAk,a,b Ok,a,b = {δL,M,N : L ∈ Ma×k (C), M ∈ Mb×k (C), N ∈ Mb×a (C)} .
+
+Proof. Consider the orbit map
+ρ : GLn (C) −→ Gr(dn,k , Mn (C)),
+For
+
+
+X11
+X = X21
+X31
+
+X12
+X22
+X32
+
+g 7−→ gAk,a,b g −1 .
+
+
+X13
+X23  ∈ Mn (C),
+X33
+
+write
+X = Y + XL,M,N ,
+where
+
+X11
+Y = 0
+0
+
+X12
+X22
+0
+
+
+X13
+X23  ,
+X33
+
+L = X21 ,
+
+M = X31 ,
+
+N = X32 .
+
+By Proposition 3.1, Y lies in the Lie algebra of NGLn (Ak,a,b ). Since ρ is constant
+on this normalizer,
+(dρ)In (Y ) = 0.
+Since ρ(In ) = Ak,a,b ∈ UW , the map Θ−1 ◦ ρ is defined on a neighborhood of In .
+For S ∈ Ak,a,b , the expansion
+(In + tX)S(In + tX)−1 = S + t[X, S] + O(t2 )
+shows that, in the graph coordinates (3.3),
+d(Θ−1 ◦ ρ)In (X)(S) = πW ([X, S]).
+
+(3.6)
+
+Thus, under the tangent-space identification (3.4), the differential (dρ)In (X) is
+represented by the map on the right-hand side of (3.6). Since X = Y + XL,M,N
+and (dρ)In (Y ) = 0, linearity gives
+(dρ)In (X)(S) = πW ([XL,M,N , S]) = δL,M,N (S).
+Therefore
+Im(dρ)In = {δL,M,N : L ∈ Ma×k (C), M ∈ Mb×k (C), N ∈ Mb×a (C)} .
+The parametrization (L, M, N ) 7→ δL,M,N is injective by a direct block computation.
+Hence, by Proposition 3.1,
+dim Im(dρ)In = ak + bk + ab = k(n − k) + ab = dim TAk,a,b Ok,a,b .
+Since
+Im(dρ)In ⊆ TAk,a,b Ok,a,b ,
+equality holds, proving (3.5).
+
+□
+
+8
+
+ZHI-LIN ZHANG
+
+4. Tangent vectors at Ak,a,b
+In this section, assume 2 ≤ k ≤ n − 2 and fix one of the choices (a, b) in (1.1).
+We shall use the matrices
+(4.1)
+k−1
+k−1
+X
+X
+A∗ =
+Ei,i+1 , B∗ =
+iEi+1,i , H∗ = [A∗ , B∗ ] = diag(1, . . . , 1, −(k − 1)).
+i=1
+
+i=1
+
+Thus H∗ is invertible and B∗ is nilpotent. We also recall the standard tangent-space
+formula for matrices of bounded rank.
+Lemma 4.1. Assume 2 ≤ k ≤ n − 2. Let
+Dk = {C ∈ Mn (C) : rank C ≤ k}.
+If C0 ∈ Dk has rank exactly k, then
+TC0 Dk = {C1 ∈ Mn (C) : C1 (ker C0 ) ⊆ im C0 }.
+Proof. This is the standard tangent-space formula for determinantal varieties; see
+[2, Example 14.16].
+□
+4.1. An equation for tangent vectors. Put Q = F ⊕ G and write Ak,a,b in
+two-block form as
+(4.2)
+
+
+
+
+A X
+Ak,a,b = S(A, X, C) =
+: A ∈ End(E), X ∈ Hom(Q, E), C ∈ Ca,b .
+0 C
+Define
+Za,b =
+
+
+U
+R
+
+0
+V
+
+
+
+
+: U ∈ Ma (C), R ∈ Mb×a (C), V ∈ Mb (C), tr U + tr V = 0 .
+
+Then
+End(Q) = Ca,b ⊕ Za,b .
+
+(4.3)
+
+Lemma 4.2. Assume 2 ≤ k ≤ n − 2 and let (a, b) be one of the choices in (1.1).
+Let
+
+
+0
+0
+ϕ ∈ TAk,a,b Xn,k ,
+ϕ(S) =
+ϕ21 (S) ϕ22 (S)
+in the decomposition Cn = E ⊕ Q. For
+S = S(A, X, C),
+
+T = S(A′ , X ′ , C ′ ),
+
+set
+K11 = [A, A′ ],
+
+K12 = AX ′ + XC ′ − A′ X − X ′ C.
+
+If K11 is invertible, then
+(4.4)
+
+−1
+Γ22 = Γ21 K11
+K12 ,
+
+where
+Γ21 = ϕ21 (S)A′ − C ′ ϕ21 (S) + Cϕ21 (T ) − ϕ21 (T )A,
+Γ22 = ϕ21 (S)X ′ − ϕ21 (T )X + [ϕ22 (S), C ′ ] + [C, ϕ22 (T )].
+
+EQUALITY CASES FOR BOUNDED-RANK COMMUTATORS
+
+9
+
+Proof. Fix S, T ∈ Ak,a,b and consider the regular map
+CS,T : Hom(Ak,a,b , Wk,a,b ) −→ Mn (C),
+
+ψ 7−→ [S + ψ(S), T + ψ(T )].
+
+If
+ψ ∈ Θ−1 (Xn,k ∩ UW ) ,
+then Γψ = Θ(ψ) belongs to Xn,k , while S + ψ(S) and T + ψ(T ) belong to Γψ . Hence
+the defining rank condition of Xn,k gives
+rank[S + ψ(S), T + ψ(T )] ≤ k.
+Therefore
+
+CS,T Θ−1 (Xn,k ∩ UW ) ⊆ Dk .
+
+(4.5)
+Since
+
+ϕ ∈ T0 Θ−1 (Xn,k ∩ UW ) ,
+differentiating (4.5) at 0 gives
+(dCS,T )0 (ϕ) ∈ TCS,T (0) Dk = T[S,T ] Dk .
+Moreover,
+(dCS,T )0 (ϕ) =
+
+d
+[S + tϕ(S), T + tϕ(T )] = [ϕ(S), T ] + [S, ϕ(T )].
+dt t=0
+
+Thus
+[ϕ(S), T ] + [S, ϕ(T )] ∈ T[S,T ] Dk .
+
+(4.6)
+Now set
+
+K11
+C0 = [S, T ] =
+0
+
+
+K12
+,
+0
+
+
+C1 = [ϕ(S), T ] + [S, ϕ(T )] =
+
+∗
+Γ21
+
+
+∗
+,
+Γ22
+
+where direct block multiplication gives
+Γ21 = ϕ21 (S)A′ − C ′ ϕ21 (S) + Cϕ21 (T ) − ϕ21 (T )A,
+Γ22 = ϕ21 (S)X ′ − ϕ21 (T )X + [ϕ22 (S), C ′ ] + [C, ϕ22 (T )].
+If K11 is invertible, then rank C0 = k, and
+
+
+
+−1
+−K11
+K12 v
+ker C0 =
+:v∈Q ,
+v
+
+im C0 = E ⊕ 0.
+
+By (4.6), C1 ∈ TC0 Dk . Lemma 4.1 therefore gives C1 (ker C0 ) ⊆ im C0 . Hence, for
+every v ∈ Q, the lower component of
+
+
+−1
+−K11
+K12 v
+C1
+v
+must vanish. Thus
+−1
+−Γ21 K11
+K12 v + Γ22 v = 0
+−1
+Since this holds for every v ∈ Q, Γ22 = Γ21 K11
+K12 .
+
+(v ∈ Q).
+□
+
+10
+
+ZHI-LIN ZHANG
+
+4.2. The lower-left block.
+Lemma 4.3. Assume 2 ≤ k ≤ n − 2 and let (a, b) be one of the choices in (1.1).
+Let
+ϕ ∈ TAk,a,b Xn,k .
+Under (3.4), write
+
+ϕ(S) =
+
+0
+ϕ21 (S)
+
+
+0
+ϕ22 (S)
+
+in the decomposition Cn = E ⊕ Q. Then
+ϕ21 (S(0, X, 0)) = 0
+
+(X ∈ Hom(Q, E)).
+
+Proof. Define
+β(X) = ϕ21 (S(0, X, 0)).
+Fix X ∈ Hom(Q, E). For
+g ∈ GL(E),
+
+λ, t ∈ C,
+
+apply Lemma 4.2 to
+S = S(gA∗ g −1 , tX, 0),
+
+T = S(gB∗ g −1 , 0, λIQ ).
+
+Here
+K11 = gH∗ g −1 ,
+
+K12 = t(λIE − gB∗ g −1 )X.
+
+By linearity of ϕ21 , the tλ-coefficient of Γ21 is −β(X), while Γ22 has no t2 λ2 -term.
+Thus comparison of the t2 λ2 -coefficients in (4.4) gives
+(4.7)
+
+β(X)gH∗−1 g −1 X = 0
+
+(g ∈ GL(E)).
+
+Since
+sl(E) ⊆ spanC {gH∗−1 g −1 : g ∈ GL(E)},
+(4.7) implies
+β(X)Y X = 0
+
+(Y ∈ sl(E)).
+
+If X = 0, then β(X) = 0. If X ̸= 0, choose v ∈ Q such that Xv ̸= 0. Then
+β(X)Y (Xv) = 0
+
+(Y ∈ sl(E)).
+
+Since k ≥ 2 and Xv ̸= 0, sl(E) · (Xv) = E. Therefore β(X) = 0.
+
+□
+
+Proposition 4.4. Assume 2 ≤ k ≤ n − 2 and let (a, b) be one of the choices in
+(1.1). Let
+ϕ ∈ TAk,a,b Xn,k .
+In the two-block decomposition Cn = E ⊕ Q, write
+
+
+0
+0
+ϕ(S) =
+.
+ϕ21 (S) ϕ22 (S)
+Then there is a unique Lϕ ∈ Hom(E, Q) such that
+(4.8)
+for all A, X, and C.
+
+ϕ21 (S(A, X, C)) = Lϕ A − CLϕ
+
+EQUALITY CASES FOR BOUNDED-RANK COMMUTATORS
+
+11
+
+Proof. Via the graph chart (3.3), regard
+ϕ ∈ T0 Θ−1 (Xn,k ∩ UW ) ⊆ Hom(Ak,a,b , Wk,a,b ).
+Thus ϕ(S) ∈ Wk,a,b for every S ∈ Ak,a,b . In the two-block decomposition Cn =
+E ⊕ Q, write
+
+
+0
+0
+ϕ(S) =
+,
+ϕ21 (S) ∈ Hom(E, Q), ϕ22 (S) ∈ Za,b .
+ϕ21 (S) ϕ22 (S)
+Using the direct-sum decomposition in (4.2), define
+α(A) = ϕ21 (S(A, 0, 0)),
+
+β(X) = ϕ21 (S(0, X, 0)),
+
+γ(C) = ϕ21 (S(0, 0, C)).
+
+By linearity,
+ϕ21 (S(A, X, C)) = α(A) + β(X) + γ(C).
+
+(4.9)
+
+By Lemma 4.3, β = 0.
+Put
+Lϕ = α(IE ),
+Ξ∗ = IE − B∗ ,
+T∗ = S(B∗ , 0, IQ ).
+Since B∗ is nilpotent, Ξ∗ is invertible. Fix A ∈ End(E) such that
+K11 = [A, B∗ ]
+is invertible, and apply Lemma 4.2 to
+S = S(A + sIE , tX, C),
+
+T = T∗ .
+
+By Lemma 4.3,
+K12 = tΞ∗ X,
+Γ22 = [C, ϕ22 (T∗ )] − t ϕ21 (T∗ )X,
+
+Γ21 = − α(A) + sLϕ + γ(C) Ξ∗ + Cϕ21 (T∗ ) − ϕ21 (T∗ )(A + sIE ).
+Comparing the coefficient of st in (4.4) gives
+ −1
+0 = − Lϕ Ξ∗ + ϕ21 (T∗ ) K11
+Ξ∗ X
+
+(X ∈ Hom(Q, E)).
+
+Since K11 and Ξ∗ are invertible and X is arbitrary,
+ϕ21 (T∗ ) = −Lϕ Ξ∗ .
+
+(4.10)
+
+Now set s = 0 and compare the coefficients of t in (4.4). Using (4.10), we obtain
+ −1
+Lϕ Ξ∗ X = −(α(A) + γ(C) + CLϕ )Ξ∗ + Lϕ Ξ∗ A K11
+Ξ∗ X
+for every X. Hence
+ −1
+Lϕ Ξ∗ = −(α(A) + γ(C) + CLϕ )Ξ∗ + Lϕ Ξ∗ A K11
+Ξ∗ .
+Multiplying on the right by Ξ−1
+∗ K11 gives
+(α(A) + γ(C) + CLϕ )Ξ∗ = Lϕ (Ξ∗ A − K11 ).
+Since
+Ξ∗ A − [A, B∗ ] = AΞ∗ ,
+we obtain
+(4.11)
+
+α(A) + γ(C) + CLϕ = Lϕ A
+
+whenever [A, B∗ ] is invertible. The set
+{A ∈ End(E) : [A, B∗ ] is invertible}
+
+12
+
+ZHI-LIN ZHANG
+
+is a nonempty Zariski-open subset of End(E), since it contains A∗ . Taking C = 0
+in (4.11) gives
+α(A) = Lϕ A
+on this open set. Since both sides are linear in A, density gives
+(A ∈ End(E)).
+
+α(A) = Lϕ A
+Substitution into (4.11) then gives
+γ(C) = −CLϕ
+
+(C ∈ Ca,b ).
+
+Together with Lemma 4.3 and (4.9), this proves (4.8).
+The value of the lower-left block at S(IE , 0, 0) is Lϕ , so Lϕ is unique.
+
+□
+
+4.3. The lower-right block.
+Lemma 4.5. The centralizer of Ca,b in End(Q) is Ca,b .
+Proof. Let
+
+Y11
+Y =
+Y21
+
+Y12
+Y22
+
+
+∈ End(Q)
+
+centralize Ca,b . Since
+
+0
+0
+
+D
+0
+
+
+
+
+
+
+
+∈ Ca,b
+
+(D ∈ Ma×b (C)),
+
+we have
+
+0
+0
+
+Y11 D
+Y21 D
+
+=
+
+DY21
+0
+
+DY22
+0
+
+
+(D ∈ Ma×b (C)).
+
+Hence
+DY21 = 0,
+
+Y21 D = 0,
+
+Y11 D = DY22
+
+(D ∈ Ma×b (C)).
+
+Using matrix units gives
+Y21 = 0,
+
+Y11 = λIa ,
+
+Y22 = λIb
+
+for some λ ∈ C, while Y12 is arbitrary. Thus Y ∈ Ca,b . The reverse inclusion holds
+because Ca,b is commutative.
+□
+The complement Za,b in (4.3) gives the standard graph-chart identification
+TCa,b Gr(sm , Mm (C)) ∼
+= Hom(Ca,b , Za,b ).
+
+(4.12)
+
+Define
+(4.13)
+Ta,b = {η ∈ Hom(Ca,b , Za,b ) : [η(C), C ′ ] + [C, η(C ′ )] = 0 for all C, C ′ ∈ Ca,b } .
+Every η ∈ Ta,b satisfies
+η(Im ) = 0.
+′
+
+Indeed, taking C = Im in (4.13) gives
+[C, η(Im )] = 0
+
+(C ∈ Ca,b ).
+
+Thus η(Im ) centralizes Ca,b , so Lemma 4.5 gives η(Im ) ∈ Ca,b . Since also η(Im ) ∈
+Za,b , (4.3) gives η(Im ) = 0.
+
+EQUALITY CASES FOR BOUNDED-RANK COMMUTATORS
+
+13
+
+Proposition 4.6. Let η ∈ Ta,b . Then there are unique linear maps
+R : Ma×b (C) → Mb×a (C),
+
+U : Ma×b (C) → Ma (C),
+
+V : Ma×b (C) → Mb (C)
+
+such that
+
+(4.14)
+
+η
+
+λIa
+0
+
+D
+λIb
+
+
+
+
+=
+
+
+U (D)
+0
+,
+R(D) V (D)
+
+tr U (D) + tr V (D) = 0.
+
+Moreover, for all Y, Z ∈ Ma×b (C),
+(4.15)
+
+ZR(Y ) = Y R(Z),
+
+(4.16)
+
+R(Y )Z = R(Z)Y,
+
+(4.17)
+
+U (Y )Z − ZV (Y ) + Y V (Z) − U (Z)Y = 0.
+
+Proof. Every element of Ca,b has the form
+
+
+
+λIa D
+0
+= λIm +
+0
+λIb
+0
+
+
+D
+.
+0
+
+By the observation following (4.13) and linearity, η therefore depends only on D.
+Since its values lie in Za,b , there are unique linear maps U , R, and V satisfying
+(4.14).
+For
+
+
+
+
+0 Y
+0 Z
+CY =
+,
+CZ =
+,
+0 0
+0 0
+expanding [η(CY ), CZ ] + [CY , η(CZ )] = 0 gives (4.15)–(4.17).
+
+□
+
+Proposition 4.7. Assume 2 ≤ k ≤ n − 2 and let (a, b) be one of the choices in
+(1.1). Let
+ϕ ∈ TAk,a,b Xn,k .
+Then there exist unique
+Lϕ ∈ Hom(E, Q),
+
+ηϕ ∈ Ta,b ,
+
+such that, for every
+
+S(A, X, C) =
+
+A
+0
+
+X
+C
+
+
+∈ Ak,a,b ,
+
+one has
+
+ϕ(S(A, X, C)) = πW
+
+0
+Lϕ
+
+
+ 
+0
+0
+, S(A, X, C) +
+0
+0
+
+
+0
+.
+ηϕ (C)
+
+Proof. Let Lϕ be the map given by Proposition 4.4. Set
+
+
+0 0
+b
+b ϕ , S]).
+Lϕ =
+,
+δLϕ (S) = πW ([L
+Lϕ 0
+After splitting Lϕ : E → F ⊕ G into its two block rows, Proposition 3.2 gives
+δLϕ ∈ TAk,a,b Ok,a,b ⊆ TAk,a,b Xn,k .
+For S = S(A, X, C), the lower-left block of δLϕ (S) is
+b ϕ , S]21 = Lϕ A − CLϕ .
+[L
+By Proposition 4.4, this is exactly the lower-left block of ϕ(S). Hence, with
+ϕres := ϕ − δLϕ ,
+
+14
+
+ZHI-LIN ZHANG
+
+there is a linear map
+ψ : Ak,a,b −→ Za,b
+such that
+
+ϕres (S) =
+
+
+0
+ψ(S)
+
+0
+0
+
+(S ∈ Ak,a,b ).
+
+For
+S = S(A, X, C),
+
+T = S(A′ , X ′ , C ′ ),
+
+suppose that [A, A′ ] is invertible. Applying Lemma 4.2 to ϕres , the corresponding
+Γ21 vanishes, so (4.4) gives
+[ψ(S), C ′ ] + [C, ψ(T )] = 0.
+The condition
+[A, A′ ] ∈ GL(E)
+defines a nonempty Zariski-open subset of End(E)2 , since [A∗ , B∗ ] = H∗ is invertible
+by (4.1). The displayed identity is polynomial in the entries of S and T and holds
+on a Zariski-dense open subset of the (A, A′ )-variables. Hence it holds for all S, T ∈
+Ak,a,b , so
+[ψ(S), C ′ ] + [C, ψ(T )] = 0.
+
+(4.18)
+
+Now let S = S(A, X, 0). Taking C = 0 in (4.18) gives
+[ψ(S), C ′ ] = 0
+
+(C ′ ∈ Ca,b ).
+
+Hence ψ(S) centralizes Ca,b , so Lemma 4.5 gives
+ψ(S) ∈ Ca,b .
+Since also ψ(S) ∈ Za,b and Ca,b ∩ Za,b = 0 by (4.3), we obtain
+ψ(S(A, X, 0)) = 0.
+Therefore ψ(S(A, X, C)) depends only on C. Define
+ηϕ : Ca,b −→ Za,b ,
+
+ηϕ (C) = ψ(S(0, 0, C)).
+
+Then ηϕ is linear and
+
+ϕres (S(A, X, C)) =
+
+0
+0
+
+
+0
+.
+ηϕ (C)
+
+Taking
+S = S(0, 0, C),
+
+T = S(0, 0, C ′ )
+
+in (4.18) shows that ηϕ satisfies (4.13), hence ηϕ ∈ Ta,b .
+Uniqueness follows from
+Lϕ = ϕ21 (S(IE , 0, 0)),
+
+
+ηϕ (C) = (ϕ − δLϕ )(S(0, 0, C)) 22 .
+□
+
+Proposition 4.8. Assume 2 ≤ k ≤ n − 2 and let (a, b) be one of the choices in
+(1.1). Under (4.12),
+TCa,b Cm ⊆ Ta,b .
+
+EQUALITY CASES FOR BOUNDED-RANK COMMUTATORS
+
+15
+
+Proof. In the graph chart determined by Mm (C) = Ca,b ⊕ Za,b , a first-order deformation represented by η ∈ Hom(Ca,b , Za,b ) has elements C + tη(C) modulo t2 . For
+C, C ′ ∈ Ca,b ,
+
+[C + tη(C), C ′ + tη(C ′ )] = t [η(C), C ′ ] + [C, η(C ′ )] (mod t2 ),
+because [C, C ′ ] = 0. The differentials of the defining commuting equations therefore
+vanish on every tangent vector to Cm , which is exactly the asserted inclusion. □
+Corollary 4.9. Assume 2 ≤ k ≤ n − 2 and let (a, b) be one of the choices in (1.1).
+The assignment in Proposition 4.7 is a linear injection
+TAk,a,b Xn,k ,→ Hom(E, Q) ⊕ Ta,b ,
+
+ϕ 7−→ (Lϕ , ηϕ ).
+
+Consequently,
+dim TAk,a,b Xn,k ≤ k(n − k) + dim Ta,b .
+Proof. Linearity follows from the construction of Lϕ and ηϕ , and injectivity is
+the uniqueness assertion in Proposition 4.7. The dimension estimate follows from
+dim Hom(E, Q) = k(n − k).
+□
+Remark 4.10. It remains to determine Ta,b . When m ≥ 4, Section 5 proves that
+every element of Ta,b is induced by conjugation on the quotient. When m ∈ {2, 3},
+Section 6 shows that Ta,b is the full tangent space to the smooth commuting locus
+Cm at Ca,b .
+5. The case n − k ≥ 4
+In this section, assume 2 ≤ k ≤ n − 2 and m ≥ 4, and fix one of the choices (a, b)
+in (1.1). By Corollary 4.9, it remains to determine the space Ta,b .
+5.1. Solving the equations for R, U , and V .
+Lemma 5.1. Assume 2 ≤ k ≤ n − 2 and m ≥ 4, and let (a, b) be one of the choices
+in (1.1). Suppose that
+R : Ma×b (C) → Mb×a (C)
+
+U : Ma×b (C) → Ma (C),
+
+V : Ma×b (C) → Mb (C)
+
+are linear maps satisfying (4.15) and (4.17) for all Y, Z ∈ Ma×b (C). Then R = 0,
+and there exist N ∈ Mb×a (C) and a linear functional τ : Ma×b (C) → C such that
+(5.1)
+
+U (Y ) = −Y N + τ (Y )Ia ,
+
+V (Y ) = N Y + τ (Y )Ib .
+
+If, in addition,
+(5.2)
+
+tr U (Y ) + tr V (Y ) = 0
+
+(Y ∈ Ma×b (C)),
+
+then τ = 0.
+Proof. Write Eiα for the standard matrix units of Ma×b (C). Set Y = Eiα and
+Z = Ejβ with j ̸= i. In (4.15), the left-hand side is supported only in row j, while
+the right-hand side is supported only in row i. Hence both sides vanish. Since β is
+arbitrary, every row of R(Eiα ) vanishes. Thus R(Eiα ) = 0 for all i, α, and therefore
+R = 0. Write
+iα
+U (Eiα ) = (uiα
+V (Eiα ) = (vβγ
+).
+pq ),
+Substituting Y = Eiα and Z = Ejβ into (4.17) and taking the (p, γ)-entry gives
+(5.3)
+
+jβ
+iα
+jβ
+uiα
+pj δγβ − δpj vβγ + δpi vαγ − upi δγα = 0.
+
+16
+
+ZHI-LIN ZHANG
+
+Fix j ̸= i and put p = j. Then
+jβ
+iα
+vβγ
+= uiα
+jj δγβ − uji δγα .
+
+(5.4)
+
+Choose β0 ̸= α and put β = γ = β0 in (5.4). It follows that
+iα
+uiα
+jj = vβ0 β0 ,
+
+so this scalar is independent of j ̸= i. Define
+τiα = uiα
+jj
+
+(j ̸= i).
+
+For fixed β and i, choose α0 ̸= β, use Y = Eiα0 in (5.4), and put γ = α0 . Then
+iα0
+−ujβ
+ji = vβα0 ,
+
+which is independent of j ̸= i. Define
+nβi = −ujβ
+ji
+
+(j ̸= i).
+
+Equation (5.4) becomes
+iα
+vβγ
+= τiα δβγ + nβi δαγ .
+
+(5.5)
+
+Choose α ̸= β and put γ = α in (5.3). Using (5.5) gives
+ujβ
+pi = −δpj nβi + δpi τjβ
+
+(j ̸= i).
+
+uiα
+pq = −δpi nαq + δpq τiα
+
+(q ̸= i).
+
+After relabelling,
+(5.6)
+
+It remains to determine the column q = i. Put j = i in (5.3). If p ̸= i, choose
+γ = β ̸= α; then uiα
+pi = 0. If p = i, choose again β ̸= α and substitute (5.5). The
+coefficients of δγβ and δγα give
+uiα
+ii = τiα − nαi .
+Together with (5.6), this yields
+uiα
+pq = −δpi nαq + δpq τiα
+
+(5.7)
+for all p, q. Let
+
+N = (nαq ) ∈ Mb×a (C),
+τ (Eiα ) = τiα ,
+and extend τ linearly. Equations (5.5) and (5.7) give (5.1). Finally, for every matrix
+unit,
+
+
+tr U (Eiα ) + tr V (Eiα ) = −nαi + aτiα + nαi + bτiα = (a + b)τiα .
+Thus (5.2) forces every τiα to vanish.
+5.2. The space Ta,b . For N ∈ Mb×a (C), define
+
+ 
+λIa D
+−DN
+ηN
+=
+0
+λIb
+0
+
+□
+
+0
+.
+ND
+
+The identity tr(DN ) = tr(N D) shows that ηN takes values in Za,b . It is the
+infinitesimal conjugation direction induced by ( N0 00 ) on Ca ⊕ Cb .
+Proposition 5.2. Assume 2 ≤ k ≤ n − 2 and m ≥ 4, and let (a, b) be one of the
+choices in (1.1). Then
+Ta,b = {ηN : N ∈ Mb×a (C)}.
+In particular, dim Ta,b = ab.
+
+EQUALITY CASES FOR BOUNDED-RANK COMMUTATORS
+
+17
+
+Proof. Let η ∈ Ta,b . Proposition 4.6 produces maps R, U, V satisfying the hypotheses of Lemma 5.1, including the trace condition (5.2). The lemma gives a unique
+N ∈ Mb×a (C) such that
+R = 0,
+
+U (D) = −DN,
+
+V (D) = N D.
+
+Thus η = ηN . Conversely, each ηN is obtained by differentiating conjugation and
+therefore satisfies (4.13). The assignment N 7→ ηN is injective, so dim Ta,b = ab. □
+5.3. The tangent space at Ak,a,b .
+Theorem 5.3. Assume 2 ≤ k ≤ n − 2 and m ≥ 4, and let (a, b) be one of the
+choices in (1.1). Then
+TAk,a,b Xn,k = TAk,a,b Ok,a,b .
+Proof. Let ϕ ∈ TAk,a,b Xn,k . By Proposition 4.7, write
+ 
+L
+Lϕ =
+: E −→ F ⊕ G
+M
+and let ηϕ ∈ Ta,b be the residual quotient deformation. Proposition 5.2 gives a
+unique N ∈ Mb×a (C) such that ηϕ = ηN . Hence ϕ = δL,M,N . Conversely, conjugation preserves Xn,k , so every δL,M,N is tangent. The equality with the orbit
+tangent space follows from Proposition 3.2.
+□
+6. The cases n − k = 2 and n − k = 3
+In this section, assume 2 ≤ k ≤ n − 2 and m ∈ {2, 3}, and fix one of the
+choices (a, b) in (1.1). In these dimensions, not every tangent vector comes from
+conjugation. We first give an example, then compute the tangent space of Cm , and
+finally define the families that contain these additional tangent directions.
+6.1. A tangent vector not induced by conjugation.
+Remark 6.1 (A tangent vector not induced by conjugation). Already for m = 2,
+varying the commuting subspace on the quotient produces tangent directions that
+are not induced by conjugation. Let
+C0 = span(I2 , E12 ) ⊆ M2 (C)
+and
+Ct = span(I2 , E12 + tE21 ).
+Each Ct is commuting, so the derivative at t = 0 is a tangent
+in TC0 C2
+ direction
+
+represented by E21 modulo C0 . On the other hand, for X =
+
+
+−γ α − δ
+[X, E12 ] =
+,
+0
+γ
+
+αβ
+γ δ
+
+,
+
+which has zero (2, 1)-entry even modulo C0 . Thus this tangent direction is not
+induced by conjugation. This already shows, for m = 2, that a single conjugacy
+orbit cannot account for all tangent directions. In the remainder of this section we
+therefore allow the commuting subspace induced on the quotient to vary.
+
+18
+
+ZHI-LIN ZHANG
+
+6.2. Commuting subspaces of M2 (C) and M3 (C).
+Proposition 6.2. Assume 2 ≤ k ≤ n − 2 and m ∈ {2, 3}. If m = 2, then
+Cm ∼
+= P2 .
+= Gr(1, sl2 ) = P(sl2 ) ∼
+If m = 3, then
+Cm ∼
+= {a ∈ Gr(2, sl3 ) : [a, a] = 0} .
+Consequently, Cm is smooth and irreducible, of dimension 2 when m = 2 and of
+dimension 6 when m = 3.
+Proof. By Theorem 1.1, every commuting subspace of Mm (C) has dimension at
+most sm . If Im ∈
+/ C ∈ Cm , then C ∩ CIm = 0, and hence
+dim(C + CIm ) = dim C + 1 = sm + 1.
+Since Im commutes with every matrix, C+CIm would still be a commuting subspace,
+contradicting the maximal dimension bound. Thus every point of Cm contains the
+fixed line CIm . Use the fixed splitting
+Mm (C) = CIm ⊕ slm .
+If C ∈ Cm , then CIm ⊆ C, and the splitting gives
+C = CIm ⊕ (C ∩ slm ).
+In particular,
+dim(C ∩ slm ) = sm − 1.
+The Schubert subvariety of sm -planes containing CIm is canonically isomorphic to
+Gr(sm − 1, Mm /CIm ), and the displayed splitting identifies the quotient with slm .
+Under this identification, the mutually inverse maps are
+C 7−→ C ∩ slm ,
+
+a 7−→ CIm ⊕ a.
+
+It remains to translate the commuting condition under these maps. If A, B ∈ a and
+λ, µ ∈ C, then
+[λIm + A, µIm + B] = [A, B],
+since scalar matrices commute with everything. Hence CIm ⊕ a is commuting if and
+only if a is abelian. Therefore the preceding maps give an algebraic isomorphism
+Cm ∼
+= {a ∈ Gr(sm − 1, slm ) : [a, a] = 0} .
+For m = 2, one has s2 − 1 = 1, and every line in sl2 is abelian. Thus
+C2 ∼
+= Gr(1, sl2 ) = P(sl2 ) ∼
+= P2 ,
+since dim sl2 = 3. In particular, C2 is smooth and irreducible of dimension 2.
+For m = 3, one has s3 − 1 = 2, so the preceding identification gives
+C3 ∼
+= {a ∈ Gr(2, sl3 ) : [a, a] = 0} .
+Iliev and Manivel prove that this locus is smooth, irreducible, and six-dimensional
+[3, Section 1.3, Theorem 3.11, and Proposition 4.1].
+□
+
+EQUALITY CASES FOR BOUNDED-RANK COMMUTATORS
+
+19
+
+6.3. Tangent spaces at Ca,b .
+Proposition 6.3. Assume 2 ≤ k ≤ n − 2 and m ∈ {2, 3}, and let (a, b) be one of
+the choices in (1.1). Then
+(
+2, m = 2,
+dim Ta,b =
+6, m = 3.
+Proof. By the observation following (4.13), every η ∈ Ta,b satisfies η(Im ) = 0.
+If m = 2, then (1.1) gives (a, b) = (1, 1). The space M1×1 (C) has dimension one,
+so the alternating bilinear equation (4.13) imposes no further condition. Since
+dim Z1,1 = 4 − 2 = 2,
+one gets dim Ta,b = 2.
+Now suppose m = 3. It suffices first to treat the choice (a, b) = (1, 2). Identify
+M1×2 (C) with the row space W = (C2 )∗ . Write
+
+
+ν(y)
+0
+η(y) =
+,
+ν(y) + tr V (y) = 0.
+R(y) V (y)
+By (4.16), for a basis e1 , e2 of W ,
+R(e1 )e2 = R(e2 )e1 .
+The two sides have disjoint column supports and therefore force R(e1 ) = R(e2 ) = 0.
+Hence R = 0.
+Set
+Ω(y) = V (y) − ν(y)I2 .
+Equation (4.17) becomes
+yΩ(z) = zΩ(y).
+Thus the bilinear map B(y, z) = yΩ(z) is symmetric. Conversely, every symmetric
+bilinear map B : W × W → W determines a unique linear map Ω : W → M2 (C) by
+this formula. Therefore the solution space has dimension
+dim Hom(Sym2 W, W ) = 3 · 2 = 6.
+The trace condition uniquely recovers
+1
+ν(y) = − tr Ω(y),
+3
+
+V (y) = Ω(y) + ν(y)I2 .
+
+Hence dim T1,2 = 6. Transposition followed by the block swap identifies the (2, 1)
+and (1, 2) systems, so dim Ta,b = 6 for either choice in (1.1) when m = 3.
+□
+Corollary 6.4. Assume 2 ≤ k ≤ n − 2 and m ∈ {2, 3}, and let (a, b) be one of the
+choices in (1.1). Then
+TCa,b Cm = Ta,b
+under the graph-chart identification (4.12).
+Proof. Proposition 4.8 gives the inclusion from left to right. Proposition 6.2 shows
+that Cm is smooth at Ca,b and has dimension 2 for m = 2 and 6 for m = 3. Proposition 6.3 gives the same dimensions for Ta,b . Hence the inclusion is an equality. □
+
+20
+
+ZHI-LIN ZHANG
+
+−
+±
+6.4. The families Y+
+n,k and Yn,k . Recall the spaces VE (C) and the families Yn,k
+defined in (1.5) and (1.6).
+
+Proposition 6.5. Assume 2 ≤ k ≤ n − 2 and m ∈ {2, 3}. Then the sets Y+
+n,k and
+Y−
+are
+closed
+irreducible
+subvarieties
+of
+X
+,
+and
+n,k
+n,k
+−
+dim Y+
+n,k = dim Yn,k = k(n − k) + dim Cm .
+
+Proof. Put B = Gr(k, n), and let Qtaut be the tautological quotient bundle on B.
+Consider
+
+
++
+Pn,k
+= (E, C) ∈ GrB sm , End(Qtaut ) : [C, D] = 0 for all C, D ∈ C .
+On every open set U ⊆ B over which Qtaut is trivial, one has
++
+Pn,k
+|U ∼
+= U × Cm .
+
++
+Thus Pn,k is closed in GrB sm , End(Qtaut ) and is therefore projective. Since B
+and Cm are irreducible, the local product description also gives
++
+Pn,k
+irreducible,
+
++
+dim Pn,k
+= k(n − k) + dim Cm .
+
+Define
++
+ι : Pn,k
+−→ Gr(dn,k , Mn (C)),
+(E, C) 7−→ VE (C).
+We verify directly that this assignment is algebraic. Fix a decomposition
+
+Cn = E0 ⊕ F0 ,
+
+dim E0 = k,
+
+dim F0 = m,
+
+and consider the standard affine chart consisting of the graphs
+EZ = {x + Zx : x ∈ E0 },
+
+Z ∈ Hom(E0 , F0 ).
+
+Set
+
+
+
+
+
+Ik 0
+Ik
+0
+−1
+gZ =
+,
+gZ =
+.
+Z Im
+−Z Im
+Then gZ E0 = EZ , and gZ gives the corresponding identification Cn /E0 ∼
+= Cn /EZ .
+Let
+
+
+
+A X
+K=
+: A ∈ Mk (C), X ∈ Mk×m (C) .
+0 0
++
+Under the local identification Pn,k
+|U ∼
+= U × Cm , one has
+
+
+
+
+0 0
+−1
+ι(EZ , C) = gZ K ⊕
+:C∈C
+gZ
+.
+0 C
+The map
+
+0
+C 7−→ K ⊕
+0
+
+0
+C
+
+
+
+
+:C∈C
+
+−1
+is a morphism between Grassmannians, and both gZ and gZ
+depend polynomially
+on Z. Hence the displayed formula is regular on the chart. These local formulas
+agree on overlaps because they all describe the intrinsic space VE (C). Thus ι is a
+morphism.
++
++
+Its image is Y+
+n,k , which is closed because Pn,k is projective. Moreover, Yn,k ⊆
+Xn,k : if S, T ∈ VE (C), then
+[S, T ] = 0
+n
+on C /E, and therefore
+
+im[S, T ] ⊆ E,
+
+rank[S, T ] ≤ k.
+
+EQUALITY CASES FOR BOUNDED-RANK COMMUTATORS
+
+21
+
+It remains to determine the fibers of ι. For a subspace V = VE (C), put
+X
+E(V) =
+im[S, T ].
+S,T ∈V
+
+Every commutator image is contained in E, so
+E(V) ⊆ E.
+Conversely, since k ≥ 2, choose a basis of E, and let A∗ , B∗ ∈ End(E) be represented
+in this basis by the matrices in (4.1). Then [A∗ , B∗ ] is invertible. Relative to any
+complement of E, the operators
+
+
+
+
+A∗ 0
+B∗ 0
+S=
+,
+T =
+0 0
+0 0
+belong to VE (C), and im[S, T ] = E. Hence
+E(V) = E.
+Thus V determines E, and then it determines C by
+C = {T : T ∈ V} ⊆ End(Cn /E).
+Therefore ι is injective. Its fibers are zero-dimensional, so the fiber-dimension
+theorem gives
++
+dim Y+
+n,k = dim Pn,k = k(n − k) + dim Cm .
++
+The image is irreducible because Pn,k
+is irreducible.
+Finally, transposition is an algebraic automorphism of the ambient Grassmannian, so the same conclusions hold for Y−
+□
+n,k .
+
+7. Irreducible components
+7.1. A dimension lemma.
+Lemma 7.1. Let X be an algebraic set over C, let p ∈ X, and let Y ⊆ X be a
+closed irreducible subvariety containing p. If
+dimC Tp X ≤ dim Y,
+then p is a nonsingular point of X, lies on a unique irreducible component of X,
+and that component is Y .
+Proof. The standard local-dimension inequalities give
+dim Y ≤ dimp X ≤ dimC Tp X ≤ dim Y.
+Hence equality holds throughout. Thus the local ring OX,p has Krull dimension
+equal to its embedding dimension, so it is regular. Therefore p is nonsingular. Since
+a regular local ring is a domain, p lies on a unique irreducible component Z of X.
+Since Y is irreducible and contains p, it is contained in Z. Moreover,
+dim Z = dimp X = dim Y.
+A proper closed irreducible subvariety of Z has strictly smaller dimension, so Y =
+Z.
+□
+
+22
+
+ZHI-LIN ZHANG
+
+7.2. Components containing Ak,a,b .
+Proposition 7.2. Assume 2 ≤ k ≤ n − 2 and m ≥ 4, and let (a, b) be one of the
+choices in (1.1). Then the unique irreducible component of Xn,k through Ak,a,b is
+Ok,a,b .
+Proof. By Proposition 3.1, the orbit Ok,a,b is a closed irreducible subvariety of Xn,k
+through Ak,a,b and has dimension k(n − k) + ab. Theorem 5.3 and Proposition 3.1
+give
+dim TAk,a,b Xn,k = dim Ok,a,b .
+Lemma 7.1, applied with Y = Ok,a,b , gives the result.
+□
+Proposition 7.3. Assume 2 ≤ k ≤ n − 2 and m ∈ {2, 3}, and let (a, b) be one of
+the choices in (1.1). Then the unique irreducible component of Xn,k through Ak,a,b
+is Y+
+n,k .
+Proof. Put
+D = k(n − k) + dim Cm .
++
+By Proposition 6.5, Yn,k is a closed irreducible subvariety of Xn,k through Ak,a,b
+and has dimension D. Corollary 4.9 gives
+dim TAk,a,b Xn,k ≤ k(n − k) + dim Ta,b .
+By Propositions 6.2 and 6.3, dim Ta,b = dim Cm . Hence
+dim TAk,a,b Xn,k ≤ D = dim Y+
+n,k .
+Lemma 7.1, applied with Y = Y+
+n,k , gives the result.
+
+□
+
+7.3. Distinctness of the components.
+Proposition 7.4. Assume 2 ≤ k ≤ n − 2.
+T
+(1) If m ≥ 4, then the orbits Ok,a,b and Ok,a,b
+, as (a, b) ranges over the choices
+in (1.1), are pairwise distinct.
+−
+(2) If m ∈ {2, 3}, then Y+
+n,k ∩ Yn,k = ∅.
+Proof. We first distinguish the orbits Ok,a,b for different ordered pairs (a, b). Suppose that
+Ok,a,b = Ok,a′ ,b′ .
+Then Ak,a,b and Ak,a′ ,b′ are conjugate. Let J and J ′ be their Jacobson radicals.
+Conjugation carries J 2 onto (J ′ )2 , so it preserves the dimension of the common
+kernel of the matrices in the radical square. By (3.1),
+\
+\
+dim
+ker R = k + a,
+dim
+ker R = k + a′ .
+R∈(J ′ )2
+
+R∈J 2
+′
+
+′
+
+Hence a = a , and then b = b because a + b = a′ + b′ = m. Thus the orbits Ok,a,b
+belonging to the two choices in (1.1) are distinct whenever the choices are distinct.
+Their transpose orbits are also distinct.
+It remains to distinguish the spaces above from their transpose families. For a
+linear subspace V ⊆ Mn (C), the integer
+
+
+X
+im[S, T ]
+(7.1)
+dimC 
+S,T ∈V
+
+EQUALITY CASES FOR BOUNDED-RANK COMMUTATORS
+
+23
+
+is unchanged by similarity. Let V = VE (C) be a space in Y+
+n,k . Every commutator
+in V induces zero on Cn /E, so every commutator image is contained in E. On the
+other hand, the matrices acting as A∗ and B∗ on E and as zero on a complement
+belong to V, and their commutator has image E. Therefore (7.1) equals k for every
+V ∈ Y+
+n,k .
+Now consider V T . Choose g ∈ GLn (C) such that g −1 E is the first k-dimensional
+coordinate subspace, and put V0 = g −1 Vg. Then V0 has the corresponding upper
+block form, and
+V0T = g T V T g −T .
+Thus V T is similar to V0T , and it is enough to compute in this block form. The
+space V0T contains
+
+
+
+
+
+I 0
+0 0
+Y ∈ Mm×k (C) .
+S0 = k
+,
+TY =
+0 0
+Y 0
+Since [S0 , TY ] = −TY , the images of these commutators span the last m coordinate
+directions. The space V0T also contains
+
+
+
+
+A∗ 0
+B∗ 0
+,
+,
+0 0
+0 0
+whose commutator has image equal to the first k coordinate directions. Thus (7.1)
+equals n for every space in Y−
+n,k .
+−
+Since k < n, the sets Y+
+n,k and Yn,k are disjoint. Since Ak,a,b = VE (Ca,b ) for the
+standard k-plane E, the same calculation shows that no Ok,a,b equals any transpose
+T
+□
+orbit Ok,a
+′ ,b′ . This completes both parts.
+Proof of Theorem 1.4. Let Z be an irreducible component of Xn,k . By Proposition 2.3, after possibly replacing Z by its transpose image, Z contains a point in
+the conjugacy orbit of some Ak,a,b . Since Z is stable under conjugation, we may
+assume that Ak,a,b ∈ Z.
+If m ≥ 4, Proposition 7.2 gives Z = Ok,a,b . Undoing the optional transposition
+T
+. Conversely, Proposhows that every component is one of the orbits Ok,a,b or Ok,a,b
+sition 7.2 and transposition show that every such orbit is an irreducible component.
+Proposition 7.4 shows that they are pairwise distinct. Since distinct conjugacy orbits are disjoint, these components are pairwise disjoint. When m is even, the two
+choices in (1.1) coincide, so there are exactly two components. When m is odd, the
+two choices are distinct, so there are exactly four. Proposition 3.1 and transposition give the flag-variety description and the dimension, while Theorem 5.3 gives
+the stated tangent-space equality.
+If m ∈ {2, 3}, Proposition 7.3 gives Z = Y+
+n,k . Undoing the optional transposi+
+tion shows that every component is either Yn,k or Y−
+n,k . Proposition 7.3 and transposition show that both are irreducible components, and Proposition 7.4 shows that
+they are disjoint. Thus there are exactly two components. Proposition 6.5 gives
+their dimension as
+k(n − k) + dim Cm ,
+and Proposition 6.2 gives dim C2 = 2 and dim C3 = 6.
+
+□
+
+24
+
+ZHI-LIN ZHANG
+
+8. Proof of the main theorem
+Proof of Theorem 1.3. Let n ≥ 1, let 0 ≤ k < n, and let V ⊆ Mn (C) satisfy the
+hypotheses of Theorem 1.3.
+If k = 0, the assertion follows from Theorem 1.1. If k = 1 or k = n − 1, the
+assertion follows from Theorem 1.2.
+It remains to consider 2 ≤ k ≤ n − 2. Then V ∈ Xn,k . If m ≥ 4, the first part of
+Theorem 1.4 shows that, after a similarity and possibly transposition, V = Ak,a,b
+for one of the choices in (1.1). This is exactly (1.2) with C = Ca,b .
+Now suppose m ∈ {2, 3}. The second part of Theorem 1.4 shows that, after
+possibly transposing,
+V = VE (C)
+for a k-plane E and an sm -dimensional commuting subspace C ⊆ End(Cn /E). By
+Theorem 1.1, C is, up to similarity, one of the possibilities in 2 or 3, according as
+m = 3 or m = 2. A similarity of the quotient lifts to a similarity of Cn preserving
+E. After choosing a complement of E, the space VE (C) has exactly the form (1.2).
+The possibilities in 2 and 3 are stable under transposition up to similarity, and both
+orders of (a, b) are allowed. This proves the remaining cases.
+□
+Declaration of AI use
+OpenAI’s ChatGPT was used during the development of this work for assistance
+with literature searches, exploration and verification of mathematical arguments,
+and manuscript preparation. All mathematical claims, proofs, citations, and the
+final text were independently checked and approved by the author, who takes full
+responsibility for the work.
+References
+[1] A. Borel, Linear Algebraic Groups, second enlarged edition, Graduate Texts in Mathematics,
+vol. 126, Springer-Verlag, New York, 1991. doi:10.1007/978-1-4612-0941-6.
+[2] J. Harris, Algebraic Geometry: A First Course, Graduate Texts in Mathematics, vol. 133,
+Springer-Verlag, New York, 1992. doi:10.1007/978-1-4757-2189-8.
+[3] A. Iliev and L. Manivel, Severi varieties and their varieties of reductions, J. Reine Angew.
+Math. 585 (2005), 93–139. doi:10.1515/crll.2005.2005.585.93. arXiv:math/0306328.
+[4] M. Omladič, H. Radjavi, and K. Šivic, On approximate commutativity of spaces of matrices,
+Linear Algebra Appl. 676 (2023), 251–266. doi:10.1016/j.laa.2023.06.026.
+[5] I. Schur, Zur Theorie der vertauschbaren Matrizen, J. Reine Angew. Math. 130 (1905), 66–76.
+doi:10.1515/crll.1905.130.66.
+[6] Z.-L. Zhang, The 6 × 6 equality case of matrix spaces with rank-two commutators, 2026,
+arXiv:2608.19012.
+Independent Researcher, Taipei, Taiwan
+Email address: hsa00000@gmail.com
+
+

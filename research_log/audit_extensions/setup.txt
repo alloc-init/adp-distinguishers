@@ -1,0 +1,19 @@
+2 November 2026
+
+NumPy was absent from both the current Python and /usr/bin/python3.
+Created an isolated environment (ignored by git) and installed NumPy 2.5.4:
+
+    python -m venv research_log/audit_extensions/.venv
+    research_log/audit_extensions/.venv/bin/python -m pip install numpy
+
+No global Python packages were modified. Reproduce the small audit with:
+
+    research_log/audit_extensions/.venv/bin/python research_log/audit_extensions/verify_chain.py --calibrate
+    research_log/audit_extensions/.venv/bin/python research_log/audit_extensions/verify_chain.py
+
+The initial 60-by-60 calibration took 0.0134 seconds. Larger retained cases
+have at most 300-by-300 matrices. The JSON report records each runtime.
+
+The audit uses exact integer arithmetic modulo 2, 101, and 65521, and runs
+two independent seeds per case. Observed ranks are lower certificates only;
+no claim of an upper bound or exact generic rank is made from these samples.
