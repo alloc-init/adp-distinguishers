@@ -8,11 +8,22 @@ several independent quadratic relations, while the multigraded pieces
 retain enough symmetry to prove full nc rank.
 
 The complete finite screen of individually balanced factors produces
-**24 new odd products** under both caps. Ten have a proved actual-curve
-gate deficit. No breach of the supplied ratio near 1.24437 is proved,
-and the actual generic ranks are not excluded. A separate method bound
-shows that improving only the old universal cubic-kernel map cannot
-certify a breach for any of these 24 products.
+**24 new odd products** under both caps. A later
+[pair-rank consequence](even_pair_consequences.md) excludes `(2,2,2)`
+and `(2,2,3)`, leaving **22 unresolved**, including all **ten** products
+with a proved actual-curve gate deficit. No barrier breach is proved.
+The original `balanced_products.json` is preserved as the baseline
+calculation before those two improvements. A separate method bound shows
+that improving only its universal cubic-kernel map cannot certify a
+breach for any of the 24 constructed products.
+
+The [primitive-pair obstruction](even_pair_obstruction.md) also shows
+that same-parity even pairs cannot be treated as scalar-invertible
+amplifiers. The smallest pair has generic scalar rank exactly 169 out of
+196. Larger identical pairs have explicit representation-theoretic upper
+bounds, without a claim that they are attained. The
+[supplemental independent audit](even_pair_independent_audit.md) checks
+that obstruction, the branching computation, and the two exclusions.
 
 The strongest retained necessary-ratio certificate is only 0.13866278.
 Its tester has size 34,926,020,493,949,376 and an actual coefficient-spanning
@@ -290,8 +301,10 @@ Thus its necessary-ratio certificate is
     60819093347/438611524312 = 0.13866278010455835... .
 
 These are lower certificates on the ratio the displayed pure curve may
-require, not upper bounds on its true threshold. The scalar/padding lower
-witnesses are insufficient to exclude any of the 24 products at 1.24437.
+require, not upper bounds on its true threshold. The baseline scalar/padding lower
+witnesses are insufficient to exclude any of the 24 products at
+1.24437. The later bounds in [even_pair_consequences.md](even_pair_consequences.md)
+exclude two of them; this baseline JSON is intentionally unchanged.
 No stronger actual obstruction has been established.
 
 ## 7. A concrete ceiling on the current cubic-only method

@@ -4,6 +4,15 @@
 certificates independently of the construction branch. The complete exact
 screen was rerun successfully. No new matrix sampling was needed.
 
+This audits the original baseline calculation, whose JSON is retained
+unchanged. The later [pair-rank consequence](even_pair_consequences.md)
+excludes `(2,2,2)` and `(2,2,3)` for every full spanning curve. Thus the
+current scope is 24 constructed families, two excluded and 22 unresolved;
+all ten proved gate-deficit cases remain unresolved. The separate
+[pair audit](even_pair_independent_audit.md) checks the exact rank-169
+witness, generic symmetry obstruction, complete identical-factor
+branching bounds, and the additional gate/padding inequalities.
+
 The adjacent-dimension equation gives precisely
 `N=d^2+2d-2` and `a=(d^2+d-2)/2`. The even-dimensional factor has
 irreducible source and target. In odd dimension, the two source summands

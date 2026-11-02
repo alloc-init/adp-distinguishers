@@ -1,0 +1,90 @@
+{
+  "scope": "Identical balanced primitive-factor pairs; structural generic scalar upper bounds.",
+  "equality_claim": "Only d=2: independent weighted-diagonal lower certificate has rank169.",
+  "rows": [
+    {
+      "d": 2,
+      "ambient": 6,
+      "degree": 2,
+      "factor_size": 14,
+      "pair_size": 196,
+      "source_dimension": 196,
+      "target_dimension": 196,
+      "scalar_rank_upper": 169,
+      "cokernel_lower": 27,
+      "scalar_rank_upper_ratio": 0.8622448979591837,
+      "simple_missing_component": 27,
+      "pair_fits_size_cap": true
+    },
+    {
+      "d": 3,
+      "ambient": 13,
+      "degree": 5,
+      "factor_size": 1001,
+      "pair_size": 1002001,
+      "source_dimension": 1002001,
+      "target_dimension": 1002001,
+      "scalar_rank_upper": 918787,
+      "cokernel_lower": 83214,
+      "scalar_rank_upper_ratio": 0.9169521786904404,
+      "simple_missing_component": 729,
+      "pair_fits_size_cap": true
+    },
+    {
+      "d": 4,
+      "ambient": 22,
+      "degree": 9,
+      "factor_size": 326876,
+      "pair_size": 106847919376,
+      "source_dimension": 106847919376,
+      "target_dimension": 106847919376,
+      "scalar_rank_upper": 101099264002,
+      "cokernel_lower": 5748655374,
+      "scalar_rank_upper_ratio": 0.9461977789780786,
+      "simple_missing_component": 649539,
+      "pair_fits_size_cap": true
+    },
+    {
+      "d": 5,
+      "ambient": 33,
+      "degree": 14,
+      "factor_size": 463991880,
+      "pair_size": 215288464705934400,
+      "source_dimension": 215288464705934400,
+      "target_dimension": 215288464705934400,
+      "scalar_rank_upper": 207620139988969488,
+      "cokernel_lower": 7668324716964912,
+      "scalar_rank_upper_ratio": 0.9643811630714205,
+      "simple_missing_component": 229582512,
+      "pair_fits_size_cap": true
+    },
+    {
+      "d": 6,
+      "ambient": 46,
+      "degree": 20,
+      "factor_size": 2789279908316,
+      "pair_size": 7780082406935313365955856,
+      "source_dimension": 7780082406935313365955856,
+      "target_dimension": 7780082406935313365955856,
+      "scalar_rank_upper": 7576247765430345057275296,
+      "cokernel_lower": 203834641504968308680560,
+      "scalar_rank_upper_ratio": 0.9738004521233263,
+      "simple_missing_component": 2646469360359,
+      "pair_fits_size_cap": false
+    },
+    {
+      "d": 7,
+      "ambient": 61,
+      "degree": 27,
+      "factor_size": 69923143311577493,
+      "pair_size": 4889245970571404294321532144165049,
+      "source_dimension": 4889245970571404294321532144165049,
+      "target_dimension": 4889245970571404294321532144165049,
+      "scalar_rank_upper": 4792868860355393821976459475687274,
+      "cokernel_lower": 96377110216010472345072668477775,
+      "scalar_rank_upper_ratio": 0.9802879399408193,
+      "simple_missing_component": 9951404717908035,
+      "pair_fits_size_cap": false
+    }
+  ]
+}

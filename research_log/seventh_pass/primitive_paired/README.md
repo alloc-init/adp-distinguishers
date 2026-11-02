@@ -80,8 +80,11 @@ constant and equals
 
 All calculations hold in the stipulated prime characteristic greater than
 2^250. In particular the degree is below characteristic. Exterior
-Lefschetz only needs small-characteristic exclusions depending on N0,n;
-the finite local certificates below need no primes above six. All scalar,
+Lefschetz only needs small-characteristic exclusions depending on N0,n.
+The exact active-five/six matrices transfer above characteristic six;
+the seven-direction witness uses nonzero integer minors of absolute value
+less than 2^101.
+Both are covered by the uniform assumption above 2^250. All scalar,
 gate, and kernel-map rank minors used here have degree far below the field
 size, so their nonempty rank-open conditions have field-rational points.
 

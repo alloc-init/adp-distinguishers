@@ -1,5 +1,21 @@
 # ADP distinguisher research
 
+**Seventh-pass update:** the [new-family search](seventh_pass/README.md)
+constructs 24 balanced products of quotient exterior maps, ten with proved
+actual-curve gate deficits; 22 remain unresolved after two exclusions.
+It also constructs short cubic restrictions with certified
+nc rank. An ambient-23 cubic construction fits a Koszul amplification
+just below 2^64 with degree at most 9,634. None currently certifies a
+ratio above 1.24437. Four further full amplified families are excluded
+for every spanning curve: irreducible sl2 at 0.428851, adjoint sl_n at
+0.722331, two-form wedge maps at 1.050460, and the degree-minimal rank-two
+skew family at 1.220951. A mixed primitive–Koszul source supplies 1,278
+additional explicit gate deficits, but all its 1,337 parameters are
+excluded at 1.209475; its 231 full-matrix endpoints are excluded at
+1.147679. Together the five new finite exclusion screens cover 28,214
+parameter pairs. These are sufficient bounds, not optimal thresholds.
+The prior exclusions below remain in force.
+
 **The sixth pass closes the paired-family frontier.** The user's bound of
 about 30,000 original coefficient slots prompted a stronger padding proof:
 all **1,185** cases left by the fifth pass are now excluded below the supplied

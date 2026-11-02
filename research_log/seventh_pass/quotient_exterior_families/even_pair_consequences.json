@@ -1,0 +1,135 @@
+{
+  "scope": "Later product-gate and padding lower bounds for the six triples with two d2 factors; all full coefficient-spanning curves are covered.",
+  "historical_new_constructions": 24,
+  "additional_excluded": 2,
+  "remaining_unresolved": 22,
+  "remaining_proved_gate_deficits": 10,
+  "rows": [
+    {
+      "parameters": [
+        2,
+        2,
+        2
+      ],
+      "size": 2744,
+      "curve_degree": 215,
+      "mark": 729,
+      "pair_scalar_rank": 169,
+      "pair_mark": 81,
+      "outer_exact_padding": 126,
+      "product_gate_lower": 2250,
+      "gate_lower": 2250,
+      "product_padding_lower": 21294,
+      "padding_lower": 21294,
+      "sufficient_ratio": "988/2415",
+      "sufficient_decimal": 0.40910973084886126,
+      "excluded": true,
+      "baseline_gate_deficit": false
+    },
+    {
+      "parameters": [
+        2,
+        2,
+        3
+      ],
+      "size": 196196,
+      "curve_degree": 467,
+      "mark": 46332,
+      "pair_scalar_rank": 169,
+      "pair_mark": 81,
+      "outer_exact_padding": 8330,
+      "product_gate_lower": 143000,
+      "gate_lower": 143000,
+      "product_padding_lower": 1407770,
+      "padding_lower": 1407770,
+      "sufficient_ratio": "8184/8869",
+      "sufficient_decimal": 0.9227646859848911,
+      "excluded": true,
+      "baseline_gate_deficit": false
+    },
+    {
+      "parameters": [
+        2,
+        2,
+        4
+      ],
+      "size": 64067696,
+      "curve_degree": 791,
+      "mark": 14389650,
+      "pair_scalar_rank": 169,
+      "pair_mark": 81,
+      "outer_exact_padding": 2526200,
+      "product_gate_lower": 44412500,
+      "gate_lower": 44412500,
+      "product_padding_lower": 426927800,
+      "padding_lower": 426927800,
+      "sufficient_ratio": "578094/312659",
+      "sufficient_decimal": 1.8489600491270042,
+      "excluded": false,
+      "baseline_gate_deficit": false
+    },
+    {
+      "parameters": [
+        2,
+        2,
+        5
+      ],
+      "size": 90942408480,
+      "curve_degree": 1187,
+      "mark": 19897063560,
+      "pair_scalar_rank": 169,
+      "pair_mark": 81,
+      "outer_exact_padding": 3453726000,
+      "product_gate_lower": 61410690000,
+      "gate_lower": 61410690000,
+      "product_padding_lower": 583679694000,
+      "padding_lower": 583679694000,
+      "sufficient_ratio": "737924/237539",
+      "sufficient_decimal": 3.106538294764228,
+      "excluded": false,
+      "baseline_gate_deficit": false
+    },
+    {
+      "parameters": [
+        2,
+        2,
+        6
+      ],
+      "size": 546698862029936,
+      "curve_degree": 1655,
+      "mark": 117772893150066,
+      "pair_scalar_rank": 169,
+      "pair_mark": 81,
+      "outer_exact_padding": 20313575060660,
+      "product_gate_lower": 363496583796500,
+      "gate_lower": 363496583796500,
+      "product_padding_lower": 3432994185251540,
+      "padding_lower": 3432994185251540,
+      "sufficient_ratio": "2741508/571643",
+      "sufficient_decimal": 4.79583936127968,
+      "excluded": false,
+      "baseline_gate_deficit": false
+    },
+    {
+      "parameters": [
+        2,
+        2,
+        7
+      ],
+      "size": 13704936089069188628,
+      "curve_degree": 2195,
+      "mark": 2923238507477562288,
+      "pair_scalar_rank": 169,
+      "pair_mark": 81,
+      "outer_exact_padding": 502218094157088680,
+      "product_gate_lower": 9022341072461612000,
+      "gate_lower": 9022341072461612000,
+      "product_padding_lower": 84874857912547986920,
+      "padding_lower": 84874857912547986920,
+      "sufficient_ratio": "54168549/7650079",
+      "sufficient_decimal": 7.080782956620448,
+      "excluded": false,
+      "baseline_gate_deficit": false
+    }
+  ]
+}
