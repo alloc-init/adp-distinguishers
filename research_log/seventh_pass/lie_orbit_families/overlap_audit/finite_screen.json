@@ -1,0 +1,16 @@
+{
+  "checked": 25159,
+  "remaining": 0,
+  "worst": {
+    "p": 31,
+    "n": 6,
+    "N": 13,
+    "size": 11912056916126838471,
+    "coefficient_slots": 819,
+    "rho_lower": 8024137434331325776,
+    "padding_lower": 84209691098677010340,
+    "sufficient_c": "2536269292270/2077290232701",
+    "sufficient_c_float": 1.2209508581630462
+  },
+  "remaining_rows": []
+}

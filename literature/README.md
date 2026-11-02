@@ -44,5 +44,10 @@ new deductions in `research_log/` are identified separately.
 | `huszar_quiver_ncrank_semistability_2111.00039.pdf` | Huszár, *Non-commutative Rank and Semi-stability of Quiver Representations*. [arXiv:2111.00039](https://arxiv.org/abs/2111.00039). | Background consulted during the cyclic/block-graph family search; no new theorem here depends on it. |
 | `tseng_yau_primitive_cohomologies_2012.pdf` | Tseng and Yau, *Cohomology and Hodge Theory on Symplectic Manifolds: II*. [arXiv:1011.1250](https://arxiv.org/abs/1011.1250). | Primitive symplectic and Lefschetz background; the finite algebraic tester ranks are proved separately in the research notes. |
 
+| `merino_muetze_namrata_kneser_hamiltonian_2212.03918.pdf` | Merino, Mütze, and Namrata, *Kneser graphs are Hamiltonian*. [arXiv:2212.03918](https://arxiv.org/abs/2212.03918). | Background for the cyclic cubic support-matching family; full Kneser Hamiltonicity is not used to infer matching in its restricted local-support subgraph. |
+
 Searchable PDF extractions are stored with the relevant research notes.
 Duplicate copies were removed after content checks.
+
+| `ivanyos_mittal_qiao_matrix_lie_ncrank_2109.06403.pdf` | Ivanyos, Mittal, and Qiao, *Symbolic determinant identity testing and non-commutative ranks of matrix Lie algebras*. [arXiv:2109.06403](https://arxiv.org/abs/2109.06403). | Theorem 1.2 gives full nc rank for nontrivial irreducible matrix Lie algebras over C; Theorem 1.5 singles out adjoint representations among faithful irreducible semisimple representations admitting linear kernel vectors. The present large-characteristic examples receive separate proofs. |
+| `heaton_sriwongsa_willenbring_principal_embedding_2021.pdf` | Heaton, Sriwongsa, and Willenbring, *Branching from the General Linear Group to the Symmetric Group and the Principal Embedding*, Algebraic Combinatorics 4 (2021). [Publisher PDF](https://www.numdam.org/item/10.5802/alco.138.pdf). | Primary background on principal sl2 embeddings and their relation to adjoint branching. The elementary sl_n branching and padding calculation used here are reproduced in the seventh-pass notes. |

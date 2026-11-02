@@ -1,0 +1,66 @@
+{
+  "rows": [
+    {
+      "kind": "scalar",
+      "n": 3,
+      "N": 7,
+      "j": 0,
+      "rank": 7,
+      "pivot_stats": {
+        "max_numerator": 1,
+        "max_denominator": 1
+      },
+      "max_weight_block": 6,
+      "seconds": 0.00021257899970805738
+    },
+    {
+      "kind": "scalar",
+      "n": 3,
+      "N": 7,
+      "j": 1,
+      "rank": 49,
+      "pivot_stats": {
+        "max_numerator": 1,
+        "max_denominator": 1
+      },
+      "max_weight_block": 17,
+      "seconds": 0.0017542140012665186
+    },
+    {
+      "kind": "scalar",
+      "n": 3,
+      "N": 7,
+      "j": 2,
+      "rank": 147,
+      "pivot_stats": {
+        "max_numerator": 1,
+        "max_denominator": 1
+      },
+      "max_weight_block": 27,
+      "seconds": 0.007550637999884202
+    },
+    {
+      "kind": "scalar",
+      "n": 3,
+      "N": 7,
+      "j": 3,
+      "rank": 239,
+      "pivot_stats": {
+        "max_numerator": 2,
+        "max_denominator": 2
+      },
+      "max_weight_block": 27,
+      "seconds": 0.015462143999684486
+    }
+  ],
+  "profile": [
+    7,
+    49,
+    147,
+    239,
+    147,
+    49,
+    7,
+    0
+  ]
+}

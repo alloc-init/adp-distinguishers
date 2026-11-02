@@ -1,0 +1,345 @@
+{
+  "rows": [
+    {
+      "ell": 1,
+      "profile": [
+        3,
+        11,
+        11,
+        3,
+        0
+      ],
+      "min_gate_ratio": "187/210",
+      "at_p": 32,
+      "pivot_stats": {
+        "max_numerator": 1,
+        "max_denominator": 1
+      },
+      "max_weight_block": 8
+    },
+    {
+      "ell": 2,
+      "profile": [
+        5,
+        17,
+        17,
+        5,
+        0
+      ],
+      "min_gate_ratio": "3817/4095",
+      "at_p": 32,
+      "pivot_stats": {
+        "max_numerator": 4,
+        "max_denominator": 1
+      },
+      "max_weight_block": 10
+    },
+    {
+      "ell": 3,
+      "profile": [
+        7,
+        23,
+        23,
+        7,
+        0
+      ],
+      "min_gate_ratio": "5203/5460",
+      "at_p": 32,
+      "pivot_stats": {
+        "max_numerator": 15,
+        "max_denominator": 4
+      },
+      "max_weight_block": 12
+    },
+    {
+      "ell": 4,
+      "profile": [
+        9,
+        29,
+        29,
+        9,
+        0
+      ],
+      "min_gate_ratio": "6589/6825",
+      "at_p": 32,
+      "pivot_stats": {
+        "max_numerator": 12,
+        "max_denominator": 1
+      },
+      "max_weight_block": 12
+    },
+    {
+      "ell": 5,
+      "profile": [
+        11,
+        35,
+        35,
+        11,
+        0
+      ],
+      "min_gate_ratio": "1595/1638",
+      "at_p": 32,
+      "pivot_stats": {
+        "max_numerator": 35,
+        "max_denominator": 9
+      },
+      "max_weight_block": 12
+    },
+    {
+      "ell": 6,
+      "profile": [
+        13,
+        41,
+        41,
+        13,
+        0
+      ],
+      "min_gate_ratio": "9361/9555",
+      "at_p": 32,
+      "pivot_stats": {
+        "max_numerator": 30,
+        "max_denominator": 5
+      },
+      "max_weight_block": 12
+    },
+    {
+      "ell": 7,
+      "profile": [
+        15,
+        47,
+        47,
+        15,
+        0
+      ],
+      "min_gate_ratio": "10747/10920",
+      "at_p": 32,
+      "pivot_stats": {
+        "max_numerator": 63,
+        "max_denominator": 16
+      },
+      "max_weight_block": 12
+    },
+    {
+      "ell": 8,
+      "profile": [
+        17,
+        53,
+        53,
+        17,
+        0
+      ],
+      "min_gate_ratio": "12133/12285",
+      "at_p": 32,
+      "pivot_stats": {
+        "max_numerator": 56,
+        "max_denominator": 9
+      },
+      "max_weight_block": 12
+    },
+    {
+      "ell": 9,
+      "profile": [
+        19,
+        59,
+        59,
+        19,
+        0
+      ],
+      "min_gate_ratio": "13519/13650",
+      "at_p": 32,
+      "pivot_stats": {
+        "max_numerator": 99,
+        "max_denominator": 25
+      },
+      "max_weight_block": 12
+    },
+    {
+      "ell": 10,
+      "profile": [
+        21,
+        65,
+        65,
+        21,
+        0
+      ],
+      "min_gate_ratio": "271/273",
+      "at_p": 32,
+      "pivot_stats": {
+        "max_numerator": 90,
+        "max_denominator": 7
+      },
+      "max_weight_block": 12
+    },
+    {
+      "ell": 11,
+      "profile": [
+        23,
+        71,
+        71,
+        23,
+        0
+      ],
+      "min_gate_ratio": "16291/16380",
+      "at_p": 32,
+      "pivot_stats": {
+        "max_numerator": 143,
+        "max_denominator": 36
+      },
+      "max_weight_block": 12
+    },
+    {
+      "ell": 12,
+      "profile": [
+        25,
+        77,
+        77,
+        25,
+        0
+      ],
+      "min_gate_ratio": "17677/17745",
+      "at_p": 32,
+      "pivot_stats": {
+        "max_numerator": 132,
+        "max_denominator": 11
+      },
+      "max_weight_block": 12
+    },
+    {
+      "ell": 13,
+      "profile": [
+        27,
+        83,
+        83,
+        27,
+        0
+      ],
+      "min_gate_ratio": "19063/19110",
+      "at_p": 32,
+      "pivot_stats": {
+        "max_numerator": 195,
+        "max_denominator": 49
+      },
+      "max_weight_block": 12
+    },
+    {
+      "ell": 14,
+      "profile": [
+        29,
+        89,
+        89,
+        29,
+        0
+      ],
+      "min_gate_ratio": "1573/1575",
+      "at_p": 32,
+      "pivot_stats": {
+        "max_numerator": 182,
+        "max_denominator": 27
+      },
+      "max_weight_block": 12
+    },
+    {
+      "ell": 15,
+      "profile": [
+        31,
+        95,
+        95,
+        31,
+        0
+      ],
+      "min_gate_ratio": "4367/4368",
+      "at_p": 32,
+      "pivot_stats": {
+        "max_numerator": 255,
+        "max_denominator": 64
+      },
+      "max_weight_block": 12
+    },
+    {
+      "ell": 16,
+      "profile": [
+        33,
+        101,
+        101,
+        33,
+        0
+      ],
+      "min_gate_ratio": "23221/23205",
+      "at_p": 32,
+      "pivot_stats": {
+        "max_numerator": 240,
+        "max_denominator": 35
+      },
+      "max_weight_block": 12
+    },
+    {
+      "ell": 17,
+      "profile": [
+        35,
+        107,
+        107,
+        35,
+        0
+      ],
+      "min_gate_ratio": "24607/24570",
+      "at_p": 32,
+      "pivot_stats": {
+        "max_numerator": 323,
+        "max_denominator": 81
+      },
+      "max_weight_block": 12
+    },
+    {
+      "ell": 18,
+      "profile": [
+        37,
+        113,
+        113,
+        37,
+        0
+      ],
+      "min_gate_ratio": "25993/25935",
+      "at_p": 32,
+      "pivot_stats": {
+        "max_numerator": 306,
+        "max_denominator": 17
+      },
+      "max_weight_block": 12
+    },
+    {
+      "ell": 19,
+      "profile": [
+        39,
+        119,
+        119,
+        39,
+        0
+      ],
+      "min_gate_ratio": "27379/27300",
+      "at_p": 32,
+      "pivot_stats": {
+        "max_numerator": 399,
+        "max_denominator": 100
+      },
+      "max_weight_block": 12
+    },
+    {
+      "ell": 20,
+      "profile": [
+        41,
+        125,
+        125,
+        41,
+        0
+      ],
+      "min_gate_ratio": "5753/5733",
+      "at_p": 32,
+      "pivot_stats": {
+        "max_numerator": 380,
+        "max_denominator": 49
+      },
+      "max_weight_block": 12
+    }
+  ],
+  "seconds": 0.17908208100016054
+}

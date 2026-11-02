@@ -1,0 +1,63 @@
+{
+  "scalar_lower": 40,
+  "scalar_minor_certificate": {
+    "safe_rank": 40,
+    "safe_hadamard_log2": 63.39850002884619,
+    "safe_squared_hadamard_bound": 147808829414345923316083210206383297601
+  },
+  "p": 2,
+  "factor_dimension": 4,
+  "mark_rank": 12,
+  "gate_lower": 44,
+  "weights": [
+    [
+      -1,
+      1,
+      -1,
+      -1,
+      1,
+      -1
+    ],
+    [
+      -1,
+      1,
+      1,
+      -1,
+      -1,
+      1
+    ],
+    [
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    [
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      -1
+    ],
+    [
+      1,
+      -1,
+      -1,
+      -1,
+      1,
+      1
+    ]
+  ],
+  "pivot_stats": {
+    "max_numerator": 20,
+    "max_denominator": 9
+  },
+  "minor_certificate": {
+    "safe_rank": 44,
+    "safe_hadamard_log2": 51.63081858374732,
+    "safe_squared_hadamard_bound": 12157665459056928801000000000000
+  }
+}

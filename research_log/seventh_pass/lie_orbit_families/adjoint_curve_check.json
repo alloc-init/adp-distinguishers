@@ -1,0 +1,54 @@
+{
+  "scope": "Small consistency checks; characteristic-uniform proofs in adjoint_sl_n.md",
+  "rows": [
+    {
+      "n": 2,
+      "degree": 2,
+      "coefficient_dimension": 3,
+      "mark_rank": 2,
+      "regular_scalar_rank": 2
+    },
+    {
+      "n": 3,
+      "degree": 7,
+      "coefficient_dimension": 8,
+      "mark_rank": 4,
+      "regular_scalar_rank": 6
+    },
+    {
+      "n": 4,
+      "degree": 14,
+      "coefficient_dimension": 15,
+      "mark_rank": 6,
+      "regular_scalar_rank": 12
+    },
+    {
+      "n": 5,
+      "degree": 23,
+      "coefficient_dimension": 24,
+      "mark_rank": 8,
+      "regular_scalar_rank": 20
+    },
+    {
+      "n": 6,
+      "degree": 34,
+      "coefficient_dimension": 35,
+      "mark_rank": 10,
+      "regular_scalar_rank": 30
+    },
+    {
+      "n": 7,
+      "degree": 47,
+      "coefficient_dimension": 48,
+      "mark_rank": 12,
+      "regular_scalar_rank": 42
+    },
+    {
+      "n": 8,
+      "degree": 62,
+      "coefficient_dimension": 63,
+      "mark_rank": 14,
+      "regular_scalar_rank": 56
+    }
+  ]
+}

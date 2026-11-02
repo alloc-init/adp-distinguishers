@@ -1,0 +1,86 @@
+{
+  "scope": "Generic pure rank-two gate for m>=7; exact over every sufficiently large prime.",
+  "profile": [
+    6,
+    40,
+    110,
+    152,
+    110,
+    40,
+    6,
+    0
+  ],
+  "rows": [
+    {
+      "j": 0,
+      "rank": 6,
+      "pivot_stats": {
+        "max_numerator": 1,
+        "max_denominator": 1
+      },
+      "largest_weight_block": 5,
+      "weight_blocks": 4
+    },
+    {
+      "j": 1,
+      "rank": 40,
+      "pivot_stats": {
+        "max_numerator": 1,
+        "max_denominator": 1
+      },
+      "largest_weight_block": 11,
+      "weight_blocks": 16
+    },
+    {
+      "j": 2,
+      "rank": 110,
+      "pivot_stats": {
+        "max_numerator": 3,
+        "max_denominator": 2
+      },
+      "largest_weight_block": 18,
+      "weight_blocks": 30
+    },
+    {
+      "j": 3,
+      "rank": 152,
+      "pivot_stats": {
+        "max_numerator": 3,
+        "max_denominator": 2
+      },
+      "largest_weight_block": 26,
+      "weight_blocks": 38
+    },
+    {
+      "j": 4,
+      "rank": 110,
+      "pivot_stats": {
+        "max_numerator": 3,
+        "max_denominator": 2
+      },
+      "largest_weight_block": 26,
+      "weight_blocks": 38
+    },
+    {
+      "j": 5,
+      "rank": 40,
+      "pivot_stats": {
+        "max_numerator": 2,
+        "max_denominator": 1
+      },
+      "largest_weight_block": 18,
+      "weight_blocks": 30
+    },
+    {
+      "j": 6,
+      "rank": 6,
+      "pivot_stats": {
+        "max_numerator": 1,
+        "max_denominator": 1
+      },
+      "largest_weight_block": 8,
+      "weight_blocks": 16
+    }
+  ],
+  "seconds": 0.05182459299976472
+}

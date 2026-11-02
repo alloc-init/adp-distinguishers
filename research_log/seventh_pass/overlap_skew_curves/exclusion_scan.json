@@ -1,0 +1,501 @@
+{
+  "scope": "All p>=1,n>=1 with (2p+1)(2n+1)<=30000 and (2n+1)*binom(2p+1,p)<=2^64; every actual spanning curve.",
+  "target": "124437/100000",
+  "characteristic": "prime greater than2^250",
+  "checked": 25159,
+  "remaining": 0,
+  "worst": {
+    "p": 31,
+    "n": 6,
+    "N": 13,
+    "size": 11912056916126838471,
+    "coefficient_slots": 819,
+    "rho_lower": 8024137434331325776,
+    "padding_lower": 84209691098677010340,
+    "sufficient_c": "2536269292270/2077290232701",
+    "sufficient_c_float": 1.2209508581630462
+  },
+  "by_outer_parameter": [
+    {
+      "p": 1,
+      "count": 4999,
+      "worst": {
+        "p": 1,
+        "n": 2,
+        "N": 5,
+        "size": 15,
+        "coefficient_slots": 15,
+        "rho_lower": 13,
+        "padding_lower": 102,
+        "sufficient_c": "2/3",
+        "sufficient_c_float": 0.6666666666666666
+      }
+    },
+    {
+      "p": 2,
+      "count": 2999,
+      "worst": {
+        "p": 2,
+        "n": 1,
+        "N": 3,
+        "size": 30,
+        "coefficient_slots": 15,
+        "rho_lower": 24,
+        "padding_lower": 270,
+        "sufficient_c": "4/15",
+        "sufficient_c_float": 0.26666666666666666
+      }
+    },
+    {
+      "p": 3,
+      "count": 2142,
+      "worst": {
+        "p": 3,
+        "n": 1,
+        "N": 3,
+        "size": 105,
+        "coefficient_slots": 21,
+        "rho_lower": 78,
+        "padding_lower": 937,
+        "sufficient_c": "108/307",
+        "sufficient_c_float": 0.3517915309446254
+      }
+    },
+    {
+      "p": 4,
+      "count": 1666,
+      "worst": {
+        "p": 4,
+        "n": 1,
+        "N": 3,
+        "size": 378,
+        "coefficient_slots": 27,
+        "rho_lower": 270,
+        "padding_lower": 3064,
+        "sufficient_c": "108/199",
+        "sufficient_c_float": 0.542713567839196
+      }
+    },
+    {
+      "p": 5,
+      "count": 1363,
+      "worst": {
+        "p": 5,
+        "n": 1,
+        "N": 3,
+        "size": 1386,
+        "coefficient_slots": 33,
+        "rho_lower": 966,
+        "padding_lower": 10792,
+        "sufficient_c": "420/619",
+        "sufficient_c_float": 0.678513731825525
+      }
+    },
+    {
+      "p": 6,
+      "count": 1153,
+      "worst": {
+        "p": 6,
+        "n": 1,
+        "N": 3,
+        "size": 5148,
+        "coefficient_slots": 39,
+        "rho_lower": 3528,
+        "padding_lower": 39110,
+        "sufficient_c": "3240/4111",
+        "sufficient_c_float": 0.7881294089029434
+      }
+    },
+    {
+      "p": 7,
+      "count": 999,
+      "worst": {
+        "p": 7,
+        "n": 1,
+        "N": 3,
+        "size": 19305,
+        "coefficient_slots": 45,
+        "rho_lower": 13068,
+        "padding_lower": 151219,
+        "sufficient_c": "24948/35389",
+        "sufficient_c_float": 0.7049648195767046
+      }
+    },
+    {
+      "p": 8,
+      "count": 881,
+      "worst": {
+        "p": 8,
+        "n": 1,
+        "N": 3,
+        "size": 72930,
+        "coefficient_slots": 51,
+        "rho_lower": 48906,
+        "padding_lower": 567458,
+        "sufficient_c": "6864/9277",
+        "sufficient_c_float": 0.7398943624016384
+      }
+    },
+    {
+      "p": 9,
+      "count": 788,
+      "worst": {
+        "p": 9,
+        "n": 1,
+        "N": 3,
+        "size": 277134,
+        "coefficient_slots": 57,
+        "rho_lower": 184470,
+        "padding_lower": 2131824,
+        "sufficient_c": "30888/39085",
+        "sufficient_c_float": 0.790277600102341
+      }
+    },
+    {
+      "p": 10,
+      "count": 713,
+      "worst": {
+        "p": 10,
+        "n": 1,
+        "N": 3,
+        "size": 1058148,
+        "coefficient_slots": 63,
+        "rho_lower": 700128,
+        "padding_lower": 8063610,
+        "sufficient_c": "14040/16811",
+        "sufficient_c_float": 0.8351674498840045
+      }
+    },
+    {
+      "p": 11,
+      "count": 651,
+      "worst": {
+        "p": 11,
+        "n": 1,
+        "N": 3,
+        "size": 4056234,
+        "coefficient_slots": 69,
+        "rho_lower": 2670564,
+        "padding_lower": 30675540,
+        "sufficient_c": "230945/264089",
+        "sufficient_c_float": 0.8744968552268364
+      }
+    },
+    {
+      "p": 12,
+      "count": 599,
+      "worst": {
+        "p": 12,
+        "n": 1,
+        "N": 3,
+        "size": 15600900,
+        "coefficient_slots": 75,
+        "rho_lower": 10228764,
+        "padding_lower": 117242388,
+        "sufficient_c": "10472/11519",
+        "sufficient_c_float": 0.909106693289348
+      }
+    },
+    {
+      "p": 13,
+      "count": 555,
+      "worst": {
+        "p": 13,
+        "n": 1,
+        "N": 3,
+        "size": 60174900,
+        "coefficient_slots": 81,
+        "rho_lower": 39314268,
+        "padding_lower": 449839236,
+        "sufficient_c": "6953544/7399153",
+        "sufficient_c_float": 0.9397756743238044
+      }
+    },
+    {
+      "p": 14,
+      "count": 516,
+      "worst": {
+        "p": 14,
+        "n": 1,
+        "N": 3,
+        "size": 232676280,
+        "coefficient_slots": 87,
+        "rho_lower": 151551600,
+        "padding_lower": 1731582048,
+        "sufficient_c": "293930/303917",
+        "sufficient_c_float": 0.9671390544128825
+      }
+    },
+    {
+      "p": 15,
+      "count": 483,
+      "worst": {
+        "p": 15,
+        "n": 6,
+        "N": 13,
+        "size": 3907022535,
+        "coefficient_slots": 403,
+        "rho_lower": 2704556520,
+        "padding_lower": 28287496330,
+        "sufficient_c": "240493203/242268056",
+        "sufficient_c_float": 0.9926740114676943
+      }
+    },
+    {
+      "p": 16,
+      "count": 454,
+      "worst": {
+        "p": 16,
+        "n": 6,
+        "N": 13,
+        "size": 15168440430,
+        "coefficient_slots": 429,
+        "rho_lower": 10465083720,
+        "padding_lower": 109505334080,
+        "sufficient_c": "940671342/924734575",
+        "sufficient_c_float": 1.0172338824900107
+      }
+    },
+    {
+      "p": 17,
+      "count": 428,
+      "worst": {
+        "p": 17,
+        "n": 6,
+        "N": 13,
+        "size": 58988379450,
+        "coefficient_slots": 455,
+        "rho_lower": 40578342940,
+        "padding_lower": 424770140914,
+        "sufficient_c": "1937898580/1864206953",
+        "sufficient_c_float": 1.0395297458157264
+      }
+    },
+    {
+      "p": 18,
+      "count": 404,
+      "worst": {
+        "p": 18,
+        "n": 6,
+        "N": 13,
+        "size": 229744214700,
+        "coefficient_slots": 481,
+        "rho_lower": 157631493600,
+        "padding_lower": 1650623580738,
+        "sufficient_c": "48075147400/45359715423",
+        "sufficient_c_float": 1.0598643962308265
+      }
+    },
+    {
+      "p": 19,
+      "count": 384,
+      "worst": {
+        "p": 19,
+        "n": 6,
+        "N": 13,
+        "size": 896002437330,
+        "coefficient_slots": 507,
+        "rho_lower": 613337115300,
+        "padding_lower": 6424390755554,
+        "sufficient_c": "24579593220/22790785469",
+        "sufficient_c_float": 1.078488201007075
+      }
+    },
+    {
+      "p": 20,
+      "count": 365,
+      "worst": {
+        "p": 20,
+        "n": 6,
+        "N": 13,
+        "size": 3498676183860,
+        "coefficient_slots": 533,
+        "rho_lower": 2389945255440,
+        "padding_lower": 25039960183000,
+        "sufficient_c": "2410284627/2199947326",
+        "sufficient_c_float": 1.095610153258733
+      }
+    },
+    {
+      "p": 21,
+      "count": 348,
+      "worst": {
+        "p": 21,
+        "n": 6,
+        "N": 13,
+        "size": 13676643264180,
+        "coefficient_slots": 559,
+        "rho_lower": 9324926693280,
+        "padding_lower": 97721879790600,
+        "sufficient_c": "3153417805/2837322501",
+        "sufficient_c_float": 1.1114061950619267
+      }
+    },
+    {
+      "p": 22,
+      "count": 332,
+      "worst": {
+        "p": 22,
+        "n": 6,
+        "N": 13,
+        "size": 53517299729400,
+        "coefficient_slots": 585,
+        "rho_lower": 36426479017440,
+        "padding_lower": 381815814260880,
+        "sufficient_c": "4911155377/4361495394",
+        "sufficient_c_float": 1.1260255791525433
+      }
+    },
+    {
+      "p": 23,
+      "count": 318,
+      "worst": {
+        "p": 23,
+        "n": 6,
+        "N": 13,
+        "size": 209609423940150,
+        "coefficient_slots": 611,
+        "rho_lower": 142447979230200,
+        "padding_lower": 1493394319861410,
+        "sufficient_c": "9960911340/8740740683",
+        "sufficient_c_float": 1.1395957964263976
+      }
+    },
+    {
+      "p": 24,
+      "count": 305,
+      "worst": {
+        "p": 24,
+        "n": 6,
+        "N": 13,
+        "size": 821668941845388,
+        "coefficient_slots": 637,
+        "rho_lower": 557598938504400,
+        "padding_lower": 5846743191783180,
+        "sufficient_c": "97912496604/84976783529",
+        "sufficient_c_float": 1.15222643806688
+      }
+    },
+    {
+      "p": 25,
+      "count": 293,
+      "worst": {
+        "p": 25,
+        "n": 6,
+        "N": 13,
+        "size": 3223470464162676,
+        "coefficient_slots": 663,
+        "rho_lower": 2184632979243624,
+        "padding_lower": 22910673464541960,
+        "sufficient_c": "1632129681/1402158503",
+        "sufficient_c_float": 1.1640122550396144
+      }
+    },
+    {
+      "p": 26,
+      "count": 282,
+      "worst": {
+        "p": 26,
+        "n": 6,
+        "N": 13,
+        "size": 12655106266712728,
+        "coefficient_slots": 689,
+        "rho_lower": 8566325924717568,
+        "padding_lower": 89849468055761220,
+        "sufficient_c": "2998116520/2551511211",
+        "sufficient_c_float": 1.1750356052031472
+      }
+    },
+    {
+      "p": 27,
+      "count": 272,
+      "worst": {
+        "p": 27,
+        "n": 6,
+        "N": 13,
+        "size": 49716488904942860,
+        "coefficient_slots": 715,
+        "rho_lower": 33615731052032424,
+        "padding_lower": 352630590912262880,
+        "sufficient_c": "242022034286/204174523805",
+        "sufficient_c_float": 1.1853684278316077
+      }
+    },
+    {
+      "p": 28,
+      "count": 262,
+      "worst": {
+        "p": 28,
+        "n": 6,
+        "N": 13,
+        "size": 195437232247016760,
+        "coefficient_slots": 741,
+        "rho_lower": 132007246962090080,
+        "padding_lower": 1384928215661948600,
+        "sufficient_c": "134879931284/112863260563",
+        "sufficient_c_float": 1.1950738496404714
+      }
+    },
+    {
+      "p": 29,
+      "count": 155,
+      "worst": {
+        "p": 29,
+        "n": 6,
+        "N": 13,
+        "size": 768719780171599256,
+        "coefficient_slots": 767,
+        "rho_lower": 518726304063749600,
+        "padding_lower": 5442718677545232600,
+        "sufficient_c": "20604481716/17110408051",
+        "sufficient_c_float": 1.2042075007554125
+      }
+    },
+    {
+      "p": 30,
+      "count": 39,
+      "worst": {
+        "p": 30,
+        "n": 6,
+        "N": 13,
+        "size": 3025284296159197072,
+        "coefficient_slots": 793,
+        "rho_lower": 2039597021684096448,
+        "padding_lower": 21402603394007406720,
+        "sufficient_c": "1888839804838/1557396798039",
+        "sufficient_c_float": 1.2128186003825983
+      }
+    },
+    {
+      "p": 31,
+      "count": 9,
+      "worst": {
+        "p": 31,
+        "n": 6,
+        "N": 13,
+        "size": 11912056916126838471,
+        "coefficient_slots": 819,
+        "rho_lower": 8024137434331325776,
+        "padding_lower": 84209691098677010340,
+        "sufficient_c": "2536269292270/2077290232701",
+        "sufficient_c_float": 1.2209508581630462
+      }
+    },
+    {
+      "p": 32,
+      "count": 2,
+      "worst": {
+        "p": 32,
+        "n": 1,
+        "N": 3,
+        "size": 10829142651024398610,
+        "coefficient_slots": 195,
+        "rho_lower": 6894157482593554866,
+        "padding_lower": 78044196355145992188,
+        "sufficient_c": "492890248/409261419",
+        "sufficient_c_float": 1.2043408567666625
+      }
+    }
+  ],
+  "remaining_rows": []
+}

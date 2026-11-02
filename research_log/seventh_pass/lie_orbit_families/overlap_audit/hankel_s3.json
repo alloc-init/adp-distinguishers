@@ -1,0 +1,45 @@
+{
+  "rows": [
+    {
+      "s": 3,
+      "j": 0,
+      "rank": 3,
+      "pivot_stats": {
+        "max_numerator": 1,
+        "max_denominator": 1
+      },
+      "max_weight_block": 3,
+      "seconds": 0.00019481399976939429
+    },
+    {
+      "s": 3,
+      "j": 1,
+      "rank": 15,
+      "pivot_stats": {
+        "max_numerator": 1,
+        "max_denominator": 1
+      },
+      "max_weight_block": 5,
+      "seconds": 0.0004163569992670091
+    },
+    {
+      "s": 3,
+      "j": 2,
+      "rank": 30,
+      "pivot_stats": {
+        "max_numerator": 1,
+        "max_denominator": 1
+      },
+      "max_weight_block": 6,
+      "seconds": 0.0014948339994589332
+    }
+  ],
+  "profile": [
+    3,
+    15,
+    30,
+    15,
+    3,
+    0
+  ]
+}

@@ -4,8 +4,11 @@
 investigation. It has full nc rank, a rank-two spanning curve, and the
 smallest possible degree and coefficient dimension for those two ranks
 in odd size. Its central Koszul amplifications fit both caps. Small
-modular observations are favorable, but they are not uniform exclusions;
-certified local-profile results are recorded separately below as available.
+modular observations motivated a complete certified exclusion: the
+[Hankel-block proof](exclusion.md) controls all 25,159 admissible parameter
+pairs at sufficient ratio **1.220950858164**, for every spanning curve.
+The initial observations below are retained as part of the construction's
+evaluation history.
 
 ## Construction and exact curve data
 

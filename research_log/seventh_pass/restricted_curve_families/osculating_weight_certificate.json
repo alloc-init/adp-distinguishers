@@ -1,0 +1,178 @@
+[
+  {
+    "scalar": {
+      "modular_rank": 2,
+      "safe_rank": 2,
+      "certified_rank": 2,
+      "largest_block_dimension": 1,
+      "max_squared_hadamard_bound": "1",
+      "pivots": {
+        "max_numerator": 1,
+        "max_denominator": 1
+      }
+    },
+    "residual": {
+      "modular_rank": 2,
+      "safe_rank": 2,
+      "certified_rank": 2,
+      "largest_block_dimension": 1,
+      "max_squared_hadamard_bound": "1",
+      "pivots": {
+        "max_numerator": 1,
+        "max_denominator": 1
+      }
+    },
+    "n": 5,
+    "a": 1,
+    "size": 5,
+    "coefficient_index_sums": [
+      9
+    ],
+    "weight_modulus": 0,
+    "mark_rank": 2,
+    "gamma_lower": 6,
+    "sufficient_at_target": true,
+    "seconds": 0.00011014699884981383
+  },
+  {
+    "scalar": {
+      "modular_rank": 21,
+      "safe_rank": 21,
+      "certified_rank": 21,
+      "largest_block_dimension": 3,
+      "max_squared_hadamard_bound": "37627850",
+      "pivots": {
+        "max_numerator": 27,
+        "max_denominator": 8
+      }
+    },
+    "residual": {
+      "modular_rank": 9,
+      "safe_rank": 9,
+      "certified_rank": 9,
+      "largest_block_dimension": 3,
+      "max_squared_hadamard_bound": "37627850",
+      "pivots": {
+        "max_numerator": 27,
+        "max_denominator": 8
+      }
+    },
+    "n": 7,
+    "a": 2,
+    "size": 21,
+    "coefficient_index_sums": [
+      9
+    ],
+    "weight_modulus": 0,
+    "mark_rank": 6,
+    "gamma_lower": 21,
+    "sufficient_at_target": true,
+    "seconds": 0.0002926580000348622
+  },
+  {
+    "scalar": {
+      "modular_rank": 80,
+      "safe_rank": 80,
+      "certified_rank": 80,
+      "largest_block_dimension": 16,
+      "max_squared_hadamard_bound": "8186767948019266834250451533381015371776000000",
+      "pivots": {
+        "max_numerator": 945,
+        "max_denominator": 27
+      }
+    },
+    "residual": {
+      "modular_rank": 54,
+      "safe_rank": 54,
+      "certified_rank": 54,
+      "largest_block_dimension": 12,
+      "max_squared_hadamard_bound": "4107676588708672444362300000",
+      "pivots": {
+        "max_numerator": 1161,
+        "max_denominator": 64
+      }
+    },
+    "n": 9,
+    "a": 3,
+    "size": 84,
+    "coefficient_index_sums": [
+      12,
+      18
+    ],
+    "weight_modulus": 6,
+    "mark_rank": 20,
+    "gamma_lower": 94,
+    "sufficient_at_target": true,
+    "seconds": 0.0048429290000058245
+  },
+  {
+    "scalar": {
+      "modular_rank": 319,
+      "safe_rank": 319,
+      "certified_rank": 319,
+      "largest_block_dimension": 24,
+      "max_squared_hadamard_bound": "134752682997963827079191656043370230258829980335313740897055777682319526847184320000000000",
+      "pivots": {
+        "max_numerator": 7506865164672,
+        "max_denominator": 61691069069
+      }
+    },
+    "residual": {
+      "modular_rank": 196,
+      "safe_rank": 196,
+      "certified_rank": 196,
+      "largest_block_dimension": 22,
+      "max_squared_hadamard_bound": "1380720764018816340951249751477960985595604802151259346094323223779400000000000",
+      "pivots": {
+        "max_numerator": 3380766470784,
+        "max_denominator": 6136749611
+      }
+    },
+    "n": 11,
+    "a": 4,
+    "size": 330,
+    "coefficient_index_sums": [
+      15
+    ],
+    "weight_modulus": 0,
+    "mark_rank": 70,
+    "gamma_lower": 336,
+    "sufficient_at_target": true,
+    "seconds": 0.06376156500118668
+  },
+  {
+    "scalar": {
+      "modular_rank": 1200,
+      "safe_rank": 893,
+      "certified_rank": 1200,
+      "largest_block_dimension": 73,
+      "max_squared_hadamard_bound": "1211824732085516991494521805239484595879114747573680777638153893201348442233574892812101817837178849283212242063838493528883200000000000000000000000000",
+      "pivots": {
+        "max_numerator": 390245583531047560692766965930014,
+        "max_denominator": 275915220222305629845499681705995
+      }
+    },
+    "residual": {
+      "modular_rank": 800,
+      "safe_rank": 667,
+      "certified_rank": 800,
+      "largest_block_dimension": 67,
+      "max_squared_hadamard_bound": "1048841276849398755266271163375806360183571143878730587971556828658238600442184824908593017022102925628314555104181185810530304000000000000000000000000",
+      "pivots": {
+        "max_numerator": 26247320512280616988138838463,
+        "max_denominator": 1692952091552182523958266128
+      }
+    },
+    "n": 13,
+    "a": 5,
+    "size": 1287,
+    "coefficient_index_sums": [
+      18
+    ],
+    "weight_modulus": 0,
+    "mark_rank": 252,
+    "gamma_lower": 1304,
+    "sufficient_at_target": true,
+    "seconds": 1.8322050299993862
+  }
+]

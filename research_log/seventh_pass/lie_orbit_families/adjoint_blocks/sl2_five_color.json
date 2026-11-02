@@ -1,0 +1,149 @@
+{
+  "rows": [
+    {
+      "ell": 1,
+      "j": 0,
+      "padding_degree": 2,
+      "modular_rank": 20,
+      "safe_rank": 20,
+      "certified_rank": 20,
+      "max_squared_hadamard_bound": "6",
+      "pivot_stats": {
+        "max_numerator": 1,
+        "max_denominator": 1
+      },
+      "orbits": 1,
+      "max_weight_block": 6,
+      "seconds": 0.00022115299907454755
+    },
+    {
+      "ell": 1,
+      "j": 1,
+      "padding_degree": 2,
+      "modular_rank": 300,
+      "safe_rank": 300,
+      "certified_rank": 300,
+      "max_squared_hadamard_bound": "1679616",
+      "pivot_stats": {
+        "max_numerator": 1,
+        "max_denominator": 1
+      },
+      "orbits": 4,
+      "max_weight_block": 30,
+      "seconds": 0.002266024999698857
+    },
+    {
+      "ell": 1,
+      "j": 2,
+      "padding_degree": 2,
+      "modular_rank": 2100,
+      "safe_rank": 2100,
+      "certified_rank": 2100,
+      "max_squared_hadamard_bound": "808281277464764060643139600456536293376",
+      "pivot_stats": {
+        "max_numerator": 2,
+        "max_denominator": 2
+      },
+      "orbits": 11,
+      "max_weight_block": 130,
+      "seconds": 0.06690410299961513
+    },
+    {
+      "ell": 1,
+      "j": 3,
+      "padding_degree": 2,
+      "modular_rank": 9100,
+      "safe_rank": 9100,
+      "certified_rank": 9100,
+      "max_squared_hadamard_bound": "2871591950767410355080996000000000000000000000000000000000000000000000000",
+      "pivot_stats": {
+        "max_numerator": 4,
+        "max_denominator": 2
+      },
+      "orbits": 19,
+      "max_weight_block": 218,
+      "seconds": 0.7113553899998806
+    },
+    {
+      "ell": 1,
+      "j": 4,
+      "padding_degree": 2,
+      "modular_rank": 27300,
+      "safe_rank": 27300,
+      "certified_rank": 27300,
+      "max_squared_hadamard_bound": "252101350959004475617536000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "pivot_stats": {
+        "max_numerator": 44,
+        "max_denominator": 33
+      },
+      "orbits": 29,
+      "max_weight_block": 345,
+      "seconds": 3.925851240999691
+    },
+    {
+      "ell": 1,
+      "j": 5,
+      "padding_degree": 2,
+      "modular_rank": 60060,
+      "safe_rank": 57440,
+      "certified_rank": 60060,
+      "max_squared_hadamard_bound": "2359231995870996097424994081220106523906241656461564313600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "pivot_stats": {
+        "max_numerator": 3427,
+        "max_denominator": 6854
+      },
+      "orbits": 40,
+      "max_weight_block": 511,
+      "seconds": 14.549973961999058
+    },
+    {
+      "ell": 1,
+      "j": 6,
+      "padding_degree": 2,
+      "modular_rank": 98700,
+      "safe_rank": 91890,
+      "certified_rank": 98700,
+      "max_squared_hadamard_bound": "2805457030208928919466177590671348207185193464487951133627624180548065178534068553335935650891316396844615220337999633338209955975518858831542779641856",
+      "pivot_stats": {
+        "max_numerator": 3922803665644574,
+        "max_denominator": 4175597722930257
+      },
+      "orbits": 46,
+      "max_weight_block": 716,
+      "seconds": 83.86106362099963
+    },
+    {
+      "ell": 1,
+      "j": 7,
+      "padding_degree": 2,
+      "modular_rank": 119040,
+      "safe_rank": 108440,
+      "certified_rank": 108440,
+      "max_squared_hadamard_bound": "2225934112278580782569438110681500793688167008701519438965467403379887242341691770776915759883540702642831736440804346248211256618138435374676313112576",
+      "pivot_stats": {},
+      "orbits": 52,
+      "max_weight_block": 960,
+      "seconds": 1.932747303000724
+    }
+  ],
+  "lower_profile": [
+    20,
+    300,
+    2100,
+    9100,
+    27300,
+    60060,
+    98700,
+    108440,
+    98700,
+    60060,
+    27300,
+    9100,
+    2100,
+    300,
+    20,
+    0
+  ],
+  "scope": "Five-color K_(2;5) padding of the standard two-dimensional sl2 module; active outer dimension 15.",
+  "field_certificate": "Exact rational pivots below 2^250 on grades 0..6; independent-column integer minor bound below 2^250 on grade 7; duality for grades 8..14."
+}

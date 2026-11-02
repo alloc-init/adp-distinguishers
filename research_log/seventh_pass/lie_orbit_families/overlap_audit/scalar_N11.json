@@ -1,0 +1,96 @@
+{
+  "rows": [
+    {
+      "kind": "scalar",
+      "n": 5,
+      "N": 11,
+      "j": 0,
+      "rank": 11,
+      "pivot_stats": {
+        "max_numerator": 1,
+        "max_denominator": 1
+      },
+      "max_weight_block": 10,
+      "seconds": 0.0007218020000436809
+    },
+    {
+      "kind": "scalar",
+      "n": 5,
+      "N": 11,
+      "j": 1,
+      "rank": 121,
+      "pivot_stats": {
+        "max_numerator": 1,
+        "max_denominator": 1
+      },
+      "max_weight_block": 43,
+      "seconds": 0.018206434000603622
+    },
+    {
+      "kind": "scalar",
+      "n": 5,
+      "N": 11,
+      "j": 2,
+      "rank": 605,
+      "pivot_stats": {
+        "max_numerator": 1,
+        "max_denominator": 1
+      },
+      "max_weight_block": 115,
+      "seconds": 0.182934099000704
+    },
+    {
+      "kind": "scalar",
+      "n": 5,
+      "N": 11,
+      "j": 3,
+      "rank": 1815,
+      "pivot_stats": {
+        "max_numerator": 2,
+        "max_denominator": 2
+      },
+      "max_weight_block": 226,
+      "seconds": 1.124752197001726
+    },
+    {
+      "kind": "scalar",
+      "n": 5,
+      "N": 11,
+      "j": 4,
+      "rank": 3630,
+      "pivot_stats": {
+        "max_numerator": 3,
+        "max_denominator": 2
+      },
+      "max_weight_block": 310,
+      "seconds": 5.5727448770012415
+    },
+    {
+      "kind": "scalar",
+      "n": 5,
+      "N": 11,
+      "j": 5,
+      "rank": 4971,
+      "pivot_stats": {
+        "max_numerator": 5,
+        "max_denominator": 5
+      },
+      "max_weight_block": 310,
+      "seconds": 11.090886576999765
+    }
+  ],
+  "profile": [
+    11,
+    121,
+    605,
+    1815,
+    3630,
+    4971,
+    3630,
+    1815,
+    605,
+    121,
+    11,
+    0
+  ]
+}

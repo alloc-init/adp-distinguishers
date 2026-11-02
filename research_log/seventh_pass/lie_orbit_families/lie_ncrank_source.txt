@@ -1,0 +1,1094 @@
+Symbolic determinant identity testing and
+non-commutative ranks of matrix Lie algebras
+
+arXiv:2109.06403v3 [cs.CC] 4 Dec 2021
+
+Gábor Ivanyos*
+
+Tushant Mittal†
+
+Youming Qiao‡
+
+December 7, 2021
+
+Abstract
+One approach to make progress on the symbolic determinant identity testing (SDIT)
+problem is to study the structure of singular matrix spaces. After settling the noncommutative rank problem (Garg–Gurvits–Oliveira–Wigderson, Found. Comput. Math.
+2020; Ivanyos–Qiao–Subrahmanyam, Comput. Complex. 2018), a natural next step is to
+understand singular matrix spaces whose non-commutative rank is full. At present,
+examples of such matrix spaces are mostly sporadic, so it is desirable to discover them
+in a more systematic way.
+In this paper, we make a step towards this direction, by studying the family of matrix spaces that are closed under the commutator operation, that is, matrix Lie algebras.
+On the one hand, we demonstrate that matrix Lie algebras over the complex number
+field give rise to singular matrix spaces with full non-commutative ranks. On the other
+hand, we show that SDIT of such spaces can be decided in deterministic polynomial
+time. Moreover, we give a characterization for the matrix Lie algebras to yield a matrix space possessing singularity certificates as studied by Lovász (B. Braz. Math. Soc.,
+1989) and Raz and Wigderson (Building Bridges II, 2019).
+
+1 Introduction
+1.1 Background and motivations
+Matrix spaces. Let F be a field. We use M(ℓ × n, F ) to denote the linear space of ℓ × n
+matrices over F, and let M(n, F ) := M(n × n, F ). The general linear group of degree n over
+F is denoted by GL(n, F ). A subspace B of M(ℓ × n, F ) is called a matrix space, denoted by
+B ≤ M(ℓ × n, F). Given B1 , . . . , Bm ∈ M(n, F), h B1 , . . . , Bm i is the linear span of the Bi ’s. In
+algorithms, B ≤ M(n, F ) is naturally represented by a linear basis B1 , . . . , Bm ∈ M(n, F ).
+Two major algorithmic problems about matrix spaces are as follows.
+The symbolic determinant identity testing problem. For B ≤ M(n, F ), let mrk(B) be the
+maximum rank over all matrices in B . We say that B is singular, if mrk(B) < n. To decide
+* Institute for Computer Science and Control, Eötvös Loránd Research Network (ELKH), Budapest, Hungary (Gabor.Ivanyos@sztaki.hu).
+† Department of Computer Science, the University of Chicago, Chicago, USA. (tushant@uchicago.edu)
+‡ Centre for Quantum Software and Information, University of Technology Sydney, Australia
+(Youming.Qiao@uts.edu.au)
+
+1
+
+whether B is singular is known as the symbolic determinant identity testing (SDIT) problem.
+The maximum rank problem for B then asks to compute mrk(B). The complexity of SDIT
+depends on the underlying field F. When |F | = O(1), SDIT is coNP-complete [BFS99].
+When |F | = Ω(n), by the polynomial identity testing lemma [Sch80,Zip79], SDIT admits a
+randomized efficient algorithm. To present a deterministic polynomial-time algorithm for
+SDIT is a major open problem in computational complexity, as that would imply strong
+circuit lower bounds by the seminal work of Kabanets and Impagliazzo [KI04].
+The shrunk subspace problem. For B ≤ M(n, F ) and U ≤ F n , the image of U under B is B(U ) := { Bu : B ∈ B , u ∈ U }. We say that U is a shrunk subspace of B , if
+dim(U ) > dim(B(U )). The problem of deciding whether B admits a shrunk subspace is
+the shrunk subspace problem. The non-commutative rank problem1 [GGdOW20, IQS18] asks to
+compute ncrk(B) := max{dim(U ) − dim(B(U )) : U ≤ F n }. That is, B admits a shrunk
+subspace if and only if its non-commutative rank is not full, i.e. < n. This problem is
+known for its connections to invariant theory, linear algebra, graph theory, and quantum
+information. Major progress in the past few years lead to deterministic efficient algorithms
+for the shrunk subspace problem, one by Garg, Gurvits, Oliveira, and Wigderson over
+fields of characteristic 0 [GGdOW20], and the other by Ivanyos, Qiao, and Subrahmanyam
+over any field [IQS17, IQS18].
+Motivations of our investigation. Note that if a matrix space admits a shrunk subspace,
+then it has to be singular. However, there exist singular matrix spaces without shrunk
+subspaces. After settling the shrunk subspace problem [GGdOW20, IQS18], such matrix
+spaces form a bottleneck for further progress on SDIT. Moreover, ideas from these works
+are not expected to directly generalize as it was recently shown that the space of singular
+matrices cannot be seen as the null-cone of any reductive group action [MW21]
+Two classical examples of such subspaces are as follows [Lov89].
+Example 1.1.
+1. Let Λ(n, F ) be the linear space of alternating matrices, namely matrices satisfying ∀v ∈ F n , vt Av = 0.2 When n is odd, Λ(n, F ) is singular, as every
+alternating matrix is of even rank. Furthermore, it is easy to verify that Λ(n, F ) does
+not admit shrunk subspaces.
+2. Let C1 , . . . , Cn ∈ Λ(n, F ), and let C ≤ M(n, F ) consist of all the matrices of the form
+[C1 v, C2 v, . . . , Cn v], over v ∈ Fn . As Ci ’s are alternating, we have
+vt [C1 v, C2 v, . . . , Cn v] = [vt C1 v, vt C2 v, . . . , vt Cn v] = 0,
+so C is singular. In [EH88], it is shown that when n = 4, certain choices of Ci ensure
+that C does not have shrunk subspaces.
+While there are further examples in [AW83, DM17], the above two examples (and their
+certain subspaces) have been studied most in theoretical computer science and combinatorics, such as by Lovász [Lov89] and Raz and Wigderson [RW19], due to their connections
+to matroids and graph rigidity.
+As far as we see from the above, examples of singular matrix spaces without shrunk
+subspaces in the literature are sporadic. Therefore, it is desirable to discover more singular
+1 The name “non-commutative” rank comes from a natural connection between matrix spaces and symbolic
+
+matrices over skew fields; see [GGdOW20, IQS18] for details.
+2 When F is of characteristic not 2, a matrix is alternating if and only if it is skew-symmetric.
+
+2
+
+matrix spaces without shrunk subspaces, hopefully in a more systematic way. This is the
+main motivation of this present article.
+Overview of our main results. Noting that the linear space of skew-symmetric matrices is
+closed under the commutator bracket, we set out to study matrix Lie algebras. Our main
+results can be summarized as follows.
+• First, we show that matrix Lie algebras over C gives rise to a family of singular matrix
+spaces without shrunk subspaces. This result, partly inspired by [Dra06b], vastly
+generalizes the linear spaces of skew-symmetric matrices.
+• Second, we present a deterministic polynomial-time algorithm to solve SDIT for matrix Lie algebras over C. This algorithm heavily relies on the structural theory of, and
+algorithms for, Lie algebras.
+• Third, we examine when matrix Lie algebras are of the form in Theorem 1.1 (2) as
+above, giving representation-theoretic criteria for such matrix Lie algebras.
+In the rest of this introduction, we detail our results.
+
+1.2 Our results
+Recall that B ≤ M(n, F ) is a matrix Lie algebra, if B is closed under the commutator bracket,
+i.e. for any A, B ∈ B , [ A, B] := AB − BA ∈ B .
+We have striven to make this introduction as self-contained as possible. In an effort to
+make this article accessible to wider audience, we summarize notions and results on Lie
+algebras and representations relevant to this paper in Appendices A, B, and C.
+Two results and a message. We first study shrunk subspaces of matrix Lie algebras over
+C. To state our results, we need the following notions.
+Given a matrix space B ≤ M(n, F ), U ≤ F n is an invariant subspace of B , if for any
+B ∈ B , B(U ) ⊆ U. We say that B is irreducible, if the only invariant subspaces of B are
+0 and F n . The above notions naturally apply to matrix Lie algebras. The matrix space
+B = 0 ≤ M(1, F) is called the trivial irreducible matrix Lie algebra.
+In general, let B ≤ M(n, F ) be a matrix Lie algebra. Then there exists A ∈ GL(n, F ),
+such that A−1 B A is of block upper-triangular form, and each block on the diagonal defines
+an irreducible matrix Lie algebra, called a composition factor of B . Such an A defines a
+chain of subspaces, called a composition series of the matrix Lie algebra B . By the JordanHölder theorem, the isomorphic types of the composition factors are the same for different
+composition series.
+We then have the following criteria for the existence of shrunk subspaces of matrix Lie
+algebras over C.
+Theorem 1.2. Let B ≤ M(n, C ) be a non-trivial irreducible matrix Lie algebra. Then B does not
+have a shrunk subspace.
+Let B ≤ M(n, C ) be a matrix Lie algebra. Then B has a shrunk subspace, if and only if one of
+its composition factors is the trivial matrix Lie algebra.
+
+3
+
+The proof of Theorem 1.2 for the irreducible case makes use of the connection of Lie
+algebras and Lie groups as summarized in Appendix B. Going from the irreducible to the
+general case, we prove some basic properties of shrunk subspaces which may be of independent interest in Section 2.
+After we proved Theorem 1.2, we learnt that Derksen and Makam independently proved
+it using a different approach via representation theory of Lie algebras [DM20].
+We then present a deterministic polynomial-time algorithm to solve SDIT for matrix
+Lie algebras over C. Our model of computation over C will be explained in Section 4.
+Theorem 1.3. Let B ≤ M(n, C ) be a matrix Lie algebra. Then there is a deterministic polynomialtime algorithm to solve the symbolic determinant identity testing problem for B .
+We believe that the strategy for the algorithm in Theorem 1.3 is interesting. It rests
+on the key observation that the maximum rank of B is equal to the maximum rank of a
+Cartan subalgebra of B . (We collect the notions and results on Cartan algebras relevant to
+this paper in Appendix C.) We then resort to the algorithm computing a Cartan subalgebra
+by de Graaf, Ivanyos and Rónyai [DGIR96] to get one. As Cartan subalgebras are uppertriangularisable, an SDIT algorithm can be devised easily.
+Theorems 1.2 and 1.3 together bring out the main message in this paper: we identify nontrivial irreducible matrix Lie algebras over C as an interesting families of matrix spaces,
+as (1) they do not admit shrunk subspaces, and (2) SDIT for such spaces can be solved in
+deterministic polynomial time.
+To see that matrix Lie algebras do form an interesting family for the maximum rank
+problem, we list some examples.
+Example 1.4.
+1. Note that Λ(n, F ) is closed under the commutator bracket. Indeed,
+Λ(n, F ) together with the commutator bracket is well-known as the orthogonal Lie
+algebra, and it is easy to see that it is irreducible.
+2. Representations of abstract Lie algebras give rise to matrix Lie algebras. For example,
+let sl(n, C ) be the special linear Lie algebra, i.e, the Lie algebra of all n × n complex
+matrices with trace 0. Let Ei,j be the elementary matrix with the only non-zero entry
+being 1 in the (i, j)th entry. A linear basis of sl(n, C ) consists of Ei,j , i 6= j. Consider for
+any fixed d, the vector space V spanned by all degree dn monomials in the variables
+
+{ x1 , · · · , xn }. Then, the representation is defined as ρ( Eij )( x1e1 · · · xnen ) = xi
+
+e
+
+∂( x11 ··· xnen )
+.
+∂x j
+
+This gives rise to an irreducible matrix Lie algebra in M((dnn+−n1−1), C ).
+One may wonder whether irreducible matrix Lie algebras encompass singular and
+non-singular matrix spaces. To see this, note that Λ(n, F ) (as defined in Theorem 1.4) can
+be singular (for odd n) or non-singular (for even n). In fact, there is a representationtheoretic explanation for the maximum rank of certain irreducible matrix Lie algebras via
+weight spaces (Theorem E.2) as already observed by Draisma [Dra06a], from which it is
+evident that irreducible matrix Lie algebras can be singular or non-singular.
+Other singularity witnesses and matrix Lie algebras.
+After Theorem 1.2 and 1.3, we study further properties of matrix Lie algebras related
+to singularity as follows. Let B = h B1 , . . . , Bm i ≤ M(n, F ) be a matrix space. Let x1 , . . . , xm
+4
+
+be a set of commutative variables. Then B = x1 B1 + · · · + xm Bm is a matrix of linear
+forms in xi ’s. When F is large enough, the singularity of B is equivalent to that of B over
+the function field. Viewing B as a matrix over the rational function field F ( x1 , . . . , xn ),
+its kernel is spanned by vectors whose entries are polynomials. Let v ∈ F [ x1 , . . . , xm ]n
+be in ker( B). By splitting v according to degrees if necessary, we can assume that v is
+homogeneous, i.e. each component of v is homogeneous of degree d.
+We are interested in those vectors in the kernel whose entries are linear forms. This
+is also partly motivated by understanding witnesses for singularity of matrix spaces, as
+by [KI04], putting SDIT in NP ∩ coNP already implies strong circuit lower bounds. Suppose B admits v ∈ ker( B) whose components are homogeneous degree-d polynomials.
+Then, ignoring bit complexities, v is a singularity witness of B of size O(md × n), and
+the existence of a certificate of degree d can be checked and found in time O(md × n), by
+writing a linear system in O(md × n) variables.
+Let v1 , . . . , vm ∈ F n , and v = x1 v1 + · · · + xm vm be a vector of linear forms. We say that
+v is a (left homogeneous) linear kernel vector of B, if each entry of vt B is the zero polynomial.
+Similarly, v is a right homogeneous linear kernel vector, if each entry of Bv is the zero
+polynomial.
+Clearly, whether such a nonzero v exists does not depend on the choice of bases.
+Indeed, we can give a basis-free definition of a linear kernel vector for a matrix space
+B ≤ M(n, F) as a non-zero linear map ψ : B → Fn such that for each A, ψ( A)t A = 0.
+Matrix spaces with linear kernel vectors have appeared in papers by Lovász [Lov89]
+and Raz and Wigderson [RW19]. To see this, note that matrix spaces with linear kernel
+vectors can be constructed from alternating matrices as exhibited in Theorem 1.1 (2).
+One approach for Lie algebras to yield matrix spaces with linear kernel vectors is
+through adjoint representations.
+Recall that, given a Lie algebra [−, −] : g × g → g, the adjoint representation of g is
+ad : g → gl(g) defined as adx (y) = [ x, y] for x, y ∈ g. The image of ad is a matrix space
+A ≤ M(d, F) where d = dim(g). As the Lie bracket [, ] is alternating, A admits a linear
+kernel vector by the construction in Theorem 1.1 (2).
+Our next theorem characterizes Lie algebra representations with linear kernel vectors.
+(We collect some basic notions of Lie algebra representations relevant to this paper in
+Appendix A.) Since we are concerned with matrix spaces which are images of Lie algebra representations, i.e. B = ρ(g) where ρ is a representation of the Lie algebra g, we can
+assume without generality that ρ is faithful.
+Theorem 1.5. Let B be the image of a faithful irreducible representation φ of a semisimple Lie
+algebra g over algebraically closed fields of characteristic not 2 or 3. Then B admits a linear kernel
+vector if and only if B is trivial, or g is simple and φ is isomorphic to the adjoint representation.
+
+1.3 Open questions.
+Several questions can be asked after this work. First, can we identify more families of
+singular matrix spaces without shrunk subspaces? Second, our algorithm for SDIT of matrix Lie algebras heavily relies on the structure theory of Lie algebras and works over C.
+It will be interesting to devise an alternative algorithm that is of a different nature, and
+works for matrix Lie algebras over fields of positive characteristics. Third, characterize
+5
+
+those representations of non-semisimple Lie algebras with linear kernel vectors.
+The structure of the paper. In Section 2 we prove some results on shrunk subspaces that
+will be useful to prove Theorem 1.2. In Section 3 we prove Theorem 1.2. In Section 4 we
+prove Theorem 1.3. In Section 5 we prove Theorem 1.5.
+
+2 On shrunk subspaces of matrix spaces
+In this section we present some basic results and properties regarding shrunk subspaces
+and non-commutative ranks of matrix spaces.
+
+2.1 Canonical shrunk subspaces
+Let B ≤ M(n, F ). For a subspace U of F n define sdB (U ) as the difference dim(U ) −
+dim(B(U )). Thus sdB (U ) is positive for a shrunk subspace U and negative if B expands
+U. We then have the following.
+Lemma 2.1. The function sdB is supermodular. More specifically, if U1 and U2 are two subspaces
+of F n , then,
+sdB (U1 ∩ U2 ) + sdB (hU1 ∪ U2 i) ≥ sdB (U1 ) + sdB (U2 ).
+(1)
+Proof. By modularity of the dimension, we have
+dim(U1 ∩ U2 ) + dim(hU1 ∪ U2 i) = dim(U1 ) + dim(U2 )
+and
+dim(B(U1 ) ∩ B(U2 )) + dim(hB(U1 ) ∪ B(U2 )i) = dim(B(U1 )) + dim(B(U2 )).
+The second equality, using also that B(hU1 ∪ U2 i) = hB(U1 ) ∪ B(U2 )i and B(U1 ∩ U2 ) ≤
+B(U1 ) ∩ B(U2 ), gives,
+dim(B(U1 ∩ U2 )) + dim(B(hU1 ∪ U2 i)) ≤ dim(B(U1 )) + dim(B(U2 )).
+Subtracting the last inequality from the first equality gives (1).
+Proposition 2.2. Let B ≤ M(n, F ). Suppose ncrk(B) = n − c for c > 0. Then there exists
+a unique subspace U ≤ F n of the smallest dimension satisfying dim(U ) − dim(B(U )) = c,
+and there exists a unique subspace U ′ ≤ F n of the largest dimension such that dim(U ′ ) −
+dim(B(U ′ )) = c.
+Proof. We use the supermodular function sdB defined in Theorem 2.1. Let U1 and U2 be
+subspaces with sdB (Ui ) = c. Then Theorem 2.1 gives sdB (U1 ∩ U2 ) + sdB (hU1 ∪ U2 i) ≥ 2c.
+On the other hand, by the definition of the noncommutative rank, sdB (U1 ∩ U2 ) ≤ c and
+sdB (hU1 ∪ U2 i) ≤ c. It follows that all the three inequalities are in fact equalities. Thus
+the intersection as well as the span of all the subspaces U with sdB (U ) = c also have this
+property.
+
+6
+
+By Theorem 2.2, in the case ncrk(B) = n − c for c > 0, we shall refer to the subspace
+U of the smallest dimension satisfying dim(U ) − dim(B(U )) = c as the (lower) canonical
+shrunk subspace. The algorithm from [IQS17,IQS18] actually computes the canonical shrunk
+subspace.
+A natural group action on matrix spaces is as follows. Let G = GL(n, F ) × GL(n, F ).
+Then ( A, C ) ∈ G sends B ≤ M(n, F ) to AB C −1 = { ABC −1 : B ∈ B}. The stabilizer group
+of this action on B is denoted as Stab(B) = {( A, C ) ∈ G : AB C −1 = B}. We then have the
+following proposition.
+Proposition 2.3. Let B ≤ M(n, F ). Suppose ncrk(B) = n − c3 for c > 0. Then for ∀( A, C ) ∈
+Stab(B), the canonical shrunk subspace U is invariant under C, i.e., C (U ) = U.
+Proof. From the definition of Stab(B), we have AB C −1 = B and thus, AB = B C. Consider
+the subspace A(U ). Then, B(C (U )) = (B C )(U ) = ( AB)(U ) = A(B(U )). Since A, C ∈
+GL(n, F ), dim(C (U )) = dim(U ) and dim( A(B(U ))) = dim(B(U )). It follows that C (U )
+is also a c-shrunk subspace of the same dimension as U. We then conclude that C (U ) = U
+by Theorem 2.2.
+
+2.2 Shrunk subspaces of block upper-triangular matrix spaces
+Consider the following situation. Suppose B ≤ M(n, F ) satisfies that any B ∈ B is in the
+block upper-triangular form, i.e.
+
+
+C1 D1,2 . . . D1,d
+0
+C2 . . . D2,d 
+
+
+B= .
+..
+..  ,
+..
+ ..
+.
+.
+. 
+0
+
+0
+
+...
+
+Cd
+
+where Ci is of size ni × ni . Let
+
+Ci = hCi ∈ M(ni , F) : Ci appears as the ith diagonal block of some B ∈ Bi.
+Lemma 2.4. Let B ≤ M(n, F ), and let V ≤ F n such that B(V ) ≤ V. If there exists a shrunk
+subspace for B , then there also exist one which is either included in V or contains V.
+Proof. Assume that V itself is not a shrunk subspace. Then B(V ) = V. Let U be a
+shrunk subspace of B . By Theorem 2.1, we have sdB (V ∩ U ) + sdB (hV ∪ U i) ≥ sdB (V ) +
+sdB (U ) = 0 + sdB (U ) > 0. Thus either sdB (V ∩ U ) or sdB (hV ∪ U i) must be positive.
+The following proposition characterizes the existence of shrunk subspaces in block
+upper-triangular matrix spaces.
+Proposition 2.5. Let B ≤ M(n, F ) and Ci ≤ M(ni , F ), i ∈ [d], as above. Then B has a shrunk
+subspace if and only if there exists i ∈ [d] such that Ci has a shrunk subspace.
+Proof. The if direction can be verified easily. For the only if direction, we induct on d. When
+d = 1, this is clear. Suppose this holds for d < k. Consider d = k, and suppose B admits
+a shrunk subspace. Let V ≤ F n be the subspace spanned by those standard basis vectors
+en1 +1 , en1 +2 , . . . , en . We then have two cases.
+3 Recall that ncrk(B) : = max{dim(U ) − dim(B(U )) : U ≤ F n }.
+
+7
+
+1. There exists a shrunk subspace W ≤ V. In this case, by the induction hypothesis,
+there exists i ∈ {2, . . . , n} such that Ci has a shrunk subspace.
+2. There are no shrunk subspaces W ≤ V. Then by Theorem 2.4, there exists a shrunk
+subspace W such that W > V. Then by considering W/V, we obtain a shrunk subspace for C1 .
+This concludes the proof of Theorem 2.5.
+
+3 Shrunk subspaces of matrix Lie algebras over C
+In this section, we will give a characterization of those matrix Lie algebras over C with
+shrunk subspaces, proving Theorem 1.2. The main reason for working over C is to make
+use of the connections between Lie algebras and Lie groups as described in Appendix B.
+We will first give such a characterization for irreducible matrix Lie algebras. The general case then follows by combining this with the results in Section 2.2.
+The key to understanding the irreducible case lies in the following lemma; for notions
+such as matrix exponentiation and derivation, cf. Appendix B.
+Lemma 3.1 ( [Hal15, Proposition 4.5 (1)]). Let B ≤ M(n, C ) be an irreducible matrix Lie algebra. Let W ≤ C n and M ∈ B . If etM (W ) ≤ W for all t ∈ R, then M (W ) ≤ W .
+tM
+
+tM
+
+Proof. Take any w ∈ W. Note that d(edt ) (w) = ( MetM )(w) = M (etM (w)), and d(edt ) =
+hM
+
+tM
+
+e
+e
+limh→t e h−
+− t . So at t = 0, we have M ( w ) = limh→0
+
+t ∈ R,
+
+hM ( w )− w
+
+h
+
+. Since etM (w) ∈ W for all
+
+e hM ( w )− w
+lies in W for any h, and so does the limit which is M (w).
+h
+
+We will also need the following result.
+Lemma 3.2. Given a matrix Lie algebra B ≤ M(n, C ), we have that ∀t ∈ R and M ∈ B ,
+etM B e−tM = B .
+Proof. By the connection between Lie groups and Lie algebras (cf. Theorem B.1), there
+exists some Lie group G whose associated Lie algebra is B . This implies that for any M ∈
+B , etM ∈ G. Then by the fact that the conjugation of g ∈ G stabilizes B (cf. Theorem B.2),
+we have etM B e−tM = B .
+We are now ready to prove Theorem 1.2.
+Theorem 1.2. Let B ≤ M(n, C ) be a non-trivial irreducible matrix Lie algebra. Then B does not
+have a shrunk subspace.
+Let B ≤ M(n, C ) be a matrix Lie algebra. Then B has a shrunk subspace, if and only if one of
+its composition factors is the trivial matrix Lie algebra.
+Proof. We first handle the irreducible case.
+For the sake of contradiction, suppose B has a shrunk subspace. Then let V = C n , and
+let U ≤ V be the canonical shrunk subspace of B . By Theorem 3.2, for any M ∈ B , we have
+
+8
+
+that (etM , etM ) ∈ Stab(B). By Theorem 2.3, U is invariant under etM . By Theorem 3.1, U is
+an invariant subspace of B .
+Since B is irreducible as a matrix Lie algebra, the only invariant subspaces are 0 and
+V. Since U is a shrunk subspace, it cannot be 0. If U = V, then B(V ) is a proper subspace
+of V. If B(V ) is non-zero, then B(B(V )) ≤ B(V ). This implies that B(V ) is a proper and
+non-zero invariant subspace of B , which is impossible as B is irreducible. It follows that
+U = V and B(V ) = 0. In this case, V must be of dimension 1, as any non-zero proper
+subspace of V is an invariant subspace. It follows that B has to be the trivial matrix Lie
+algebra. We then arrive at the desired contradiction.
+The general case follows from the irreducible case as shown above, and Theorem 2.5.
+
+4 SDIT for matrix Lie algebras over C
+In this section, we present a deterministic polynomial-time algorithm that solves SDIT for
+matrix Lie algebras over C, proving Theorem 1.3.
+The basic idea is to realize that B is singular if and only if every Cartan subalgebra of
+B is singular. Furthermore, a Cartan subalgebra is nilpotent, so in particular it is solvable.
+It follows, by Lie’s theorem (Theorem C.2), that a Cartan subalgebra of a matrix Lie algebra is upper-triangularisable by the conjugation action. A key task here is to compute a
+Cartan subalgebra of B . This problem has been solved by de Graaf, Ivanyos, and Rónyai
+in [DGIR96].
+Computation model over C. We adopt the following computation model over C, in consistent with that in [DGIR96]. That is, we assume the input matrices are over a number
+field E. Therefore E is a finite-dimensional algebra over Q. If dimQ (E ) = d, then E is the
+extension of F by a single generating element α, so E can be represented by the minimal
+polynomial of α over F, together with an isolating rectangle for α in the case of C.
+
+4.1 Cartan subalgebras.
+We collect notions and results on Cartan subalgebras useful to us in Appendix C. Here, we
+recall the following. Let g be a Lie algebra. A subalgebra h ⊆ g is a Cartan subalgebra, if it
+is nilpotent and self-normalizing.
+In [DGIR96], de Graaf, Ivanyos, and Rónyai studied the problem of computing Cartan
+subalgebras. We state the following version of their main result in our context as follows.
+For a more precise statement, see Theorem C.4.
+Theorem 4.1 ( [DGIR96, Theorem 5.8]). Let B ≤ M(n, C ) be a matrix Lie algebra. Then there
+exists a deterministic polynomial-time algorithm that computes a linear basis of a Cartan subalgebra
+A of B .
+4.1.1
+
+Maximum ranks of Cartan subalgebras.
+
+The key lemma that supports our algorithm is the following.
+
+9
+
+Lemma 4.2. Let B ≤ M(n, C ) be a matrix Lie algebra. Let A ≤ B be a Cartan subalgebra. Then,
+mrk(B) = mrk(A).
+Proof. We shall utilise two results about Cartan subalgebras; for details see Appendix C.
+First, let g be a Lie algebra over a large enough field. Then there exists a set of generic4
+elements R ⊆ g, such that for any x ∈ R, the Fitting null component of adx , F0 (adx ) = {y ∈
+g : ∃m > 0, adm
+x ( y) = 0}, is a Cartan subalgebra. For a precise statement, see Theorem C.3.
+Second, let B be a matrix Lie algebra over C. Then for any two Cartan subalgebras A,
+A′ of B , they are conjugate, namely there exists T ∈ GL(n, C ) such that T A T −1 = A′ . For
+a precise statement, see Theorem C.1.
+By the first result, in particular by the fact that elements in R are generic, there exists a
+matrix C ∈ B of rank mrk(B), such that C := F0 (adC ) is a Cartan subalgebra. Noting that
+C ∈ C , mrk(C) = mrk(B). By the second result, for any Cartan subalgebra A of B , A and
+C are conjugate, which implies that mrk(A) = mrk(C) = mrk(B).
+
+4.2 Upper-triangularisable matrix spaces.
+Let B ≤ M(n, F ). We say that B is upper-triangularisable, if there exists S, T ∈ GL(n, F ),
+such that for any B ∈ B , SB T is upper-triangular. Upper-triangularisable matrix spaces
+are of interest to us, because solvable matrix Lie algebras can be made simultaneously
+upper-triangular via conjugation by Lie’s theorem (Theorem C.2).
+If a matrix space is upper-triangularisable, then we can decide if B is singular in a
+black-box fashion, as its singularity is completely determined by the diagonals of the resulting upper-triangular matrix space. The following lemma is well-known and we include a proof for completeness.
+Lemma 4.3. Let n, k ∈ N. Let F be a field such that |F | > (k − 1)n. There exists a deterministic
+algorithm that outputs in time poly(n, k) a set H ⊆ F k , such that any non-zero k-variate degree-n
+polynomial, which is a product of linear forms, evaluates to a non-zero value on at least one point
+in H.
+Proof. Let ℓ1 , . . . , ℓn be n non-zero linear forms in k variables. We can also identify them
+as vectors in F k by taking their coefficients. Fix a subset S ⊆ F of size (k − 1)n + 1. Let
+H = {(1, α, · · · , αk−1 ) | α ∈ S}. This is clearly a set of size (k − 1)n + 1.
+We claim that any non-zero linear form ℓi vanishes on at most k − 1 points in H. This
+is because if it vanishes on k points, we have Aℓi = 0 where A is the Vandermonde matrix
+corresponding to those k points. This is impossible because the Vandermonde matrix is
+invertible and ℓi is non-zero.
+It follows that there is at least one point in H such that every ℓi has a non-zero evaluation at this point. This concludes the proof.
+4 This means that after identifying g with Fdim(g) , these elements form a Zariski open set.
+
+10
+
+4.3 The algorithm.
+Given the above preparation, we present the following algorithm for computing the commutative rank of a matrix Lie algebra.
+• Input: B = h B1 , . . . , Bm i ≤ M(n, C ), such that B is a matrix Lie algebra.
+• Output: “Singular” if B is singular, and “Non-singular” otherwise.
+• Algorithm: 1. Use Theorem 4.1 to obtain C = hC1 , . . . , Ck i ≤ B , such that C is a Cartan
+subalgebra of B .
+2. Use Theorem 4.3 to obtain H ⊆ C k , | H | = (k − 1)n + 1.
+3. For any (α1 , . . . , αk ) ∈ H, if ∑i∈[k] αi Ci is non-singular, return “Non-singular”.
+4. Return “Singular”.
+The above algorithm clearly runs in polynomial time. The correctness of the above
+algorithm follows from Lemmas Theorems 4.2 and 4.3, as well as Lie’s theorem on solvable
+Lie algebras (Theorem C.2). This concludes the proof of Theorem 1.3.
+Remark 4.4. We do not solve the maximum rank problem for matrix Lie algebras in general. While the maximum rank problem for matrix Lie algebras reduces to the maximum
+rank problem for upper-triangularisable matrix spaces through Cartan subalgebras, to
+compute the maximum rank for the latter deterministically seems difficult. This is because the maximum rank problem for upper-triangularisable matrix spaces is as difficult
+as the general SDIT problem, an observation already in [IKQS15].
+There is one case where we do solve the maximum rank problem, that is, when the
+matrix Lie algebra over C is semisimple. In this case, Cartan subalgebras are diagonalizable [Hum12, Theorem in Chapter 6.4]. Therefore, in the above algorithm we can output
+the maximum rank over ∑i∈[k] αi Ci where (α1 , . . . , αk ) ∈ H as the maximum rank of B .
+
+5 Linear kernel vectors of matrix Lie algebras
+The goal of this section is to study existence of linear kernel vectors for matrix spaces
+arising from representations of Lie algebras.
+Let g be a Lie algebra and (ρ, V ) be a representation of g, where V ∼
+= Fn . Let B =
+ρ(g) ≤ M(n, F ).
+First, note that B admits a common kernel vector5 if and only if (ρ, V ) has a trivial
+subrepresentation. We view this as a degenerate case, so in the following we shall mainly
+consider representations without trivial subrepresentations.
+By the basis-free definition of linear kernel vectors in Section 1.2, B = ρ(g) has a linear
+kernel vector if we have a linear map β : ρ(g) → V such that ρ( x) β(ρ( x)) = 0. For our
+purposes, it will be more convenient to work with a map from g itself to V. This leads us
+to define that for a representation (ρ, V ), the linear map ψ : g → V is a linear kernel vector if
+ρ( x ) ψ( x ) = 0
+for every x ∈ g. We further assume that ψ is not identically zero.
+5 That is v ∈ F n such that for any B ∈ B , Bv = 0.
+
+11
+
+(2)
+
+Remark 5.1. The definition of linear kernel vectors above is a generalization that allows
+for possibly more linear kernel vectors. This is because a linear kernel vector β yields a
+generalized one by taking ψ = β ◦ ρ. However, when ρ is not injective, we can have many
+more generalized maps. For example, for a trivial representation (0, V ), β has to be 0 but
+any linear map from g to V is a generalized linear kernel vector.
+Applying Eq. (2) to x, y and x + y one obtains for every x, y ∈ g,
+ρ( x ) ψ( y) + ρ( y) ψ( x ) = 0
+
+(3)
+
+Since [ x, x] = 0 for the adjoint representation, the identity map of g and its scalar
+multiples are generalized linear kernel vectors.
+Assume that ψ : g → V is a linear kernel vector for (ρ, V ). Let (ρ′ , V ′ ) be another
+representation of g. Then, if φ : V → V ′ is a non-zero linear map such that φ ◦ ρ = ρ′ ◦ φ
+(that is, φ is a homomorphism between the two representations) then φ ◦ ψ is a linear kernel
+vector for (ρ′ , V ′ ). Indeed, ρ′ ( x)φ(ψ( x)) = φ(ρ( x)(ψ( x)) = φ(0) = 0.
+Our aim is to show that for many of Lie algebras g, unless the representation (ρ, V )
+includes a trivial subrepresentation, every linear kernel vector ψ : g → V can be obtained
+as the composition of the adjoint representation and a homomorphism.
+Theorem 5.2. Let g be a semisimple Lie algebra g over an algebraically closed field F of characteristic not 2 or 3. Assume that that the trivial representation is not a subrepresentation of the representation (ρ, V ) of g. Then any linear kernel vector ψ defines a homomorphism ψ : ( ad, g) → (ρ, V )
+i.e., for every x, y ∈ g,
+ψ([ x, y]) − ρ( x)ψ(y) = 0.
+(4)
+We defer the proof of Theorem 5.2 in Section 5.1. We now derive a corollary of Theorem 5.2
+and use it to prove Theorem 1.5.
+Corollary 5.3. Let g, (ρ, V ) satisfy the condition in Theorem 5.2. Then, (ρ, V ) ∼
+= ⊕i (ad, gi ) ⊕
+(ρ′ , V ′ ) where gi are not necessarily disjoint or distinct quotient algebras of g, and (ρ′ , V ′ ) has no
+linear kernel vectors.
+Proof. Let ψ be a linear kernel vector (ρ, V ). Let V1 = im(ψ) ∼
+= g/ ker ψ =: g1 . Then V1
+is invariant under ρ as for any x ∈ g, ψ(y) ∈ V1 , ρ( x)ψ(y) = ψ([ x, y]) ∈ V1 . Therefore,
+(ρ, V ) ∼
+= (ad, g1 ) ⊕ (ρ′ , V ′ ) by the semisimplicity of g. We can then repeat till we no longer
+have linear kernel vectors.
+Theorem 1.5. Let B be the image of a faithful irreducible representation φ of a semisimple Lie
+algebra g over algebraically closed fields of characteristic not 2 or 3. Then B admits a linear kernel
+vector if and only if B is trivial, or g is simple and φ is isomorphic to the adjoint representation.
+Proof. When B is trivial it clearly has a linear vector kernel. So assume it is not. Applying
+Theorem 5.3 in the case of ρ being irreducible, we get (ρ, V ) ∼
+= (ad, g′ ) for some quotient
+′
+algebra g of g. Since ρ is faithful, we must have g = gi . By definition, subrepresentations of the adjoint representation are the same as ideals. Thus irreducibility of the adjoint
+representation implies that g is simple.
+
+12
+
+Remark 5.4.
+1. Theorem 5.2 and Theorem 1.5 also hold over sufficiently large perfect
+fields as a semisimple Lie algebra over a perfect field remains semisimple over the
+algebraic closure of such fields. However, passing over to the closure need not preserve semisimplicity in general and thus, the current proof of Theorem 5.8 does not
+work for any sufficiently large field.
+2. Initially we proved a fact equivalent to (Eq. (4)) for irreducible representations of
+classical Lie algebras using Chevalley bases. In an attempt to simplify the proof by
+reducing to certain subalgebras and taking trivial subrepresentations into account,
+we discovered relevance of equalities (5) and (6) below. We include the previous
+proof in Appendix E, as some ideas and techniques there may be useful for future
+references.
+
+5.1 Proof of Theorem 5.2
+To prove Theorem 5.2, we need the following preparations.
+Proposition 5.5. Let ψ : g → V be a linear kernel vector for the representation (ρ, V ) of a Lie
+algebra g. Then,
+
+ρ( x) ψ([ x, y]) − ρ( x)ψ(y) = 0
+(5)
+and
+
+ρ(y) ψ([ x, y]) − ρ( x)ψ(y) = 0
+
+(6)
+
+Consequently, the difference ψ([ x, y]) − ρ( x)ψ(y) is annihilated by ρ(z) for every element z of the
+Lie subalgebra of g generated by x and y.
+Proof.
+Applying (3) to [ x, y], x
+
+ρ( x)ψ([ x, y]) = −ρ([ x, y])ψ( x)
+
+= − ρ( x ) ρ( y) ψ( x ) + ρ( y) ρ( x ) ψ( x )
+= − ρ( x ) ρ( y) ψ( x )
+= ρ( x ) ρ( x ) ψ( y)
+
+(ρ, V ) is a representation
+Applying (2) to x
+Applying (3) to x, y
+
+Similarly (Eq. (6)) follows because
+ρ(y)ψ([ x, y]) = −ρ([ x, y])ψ(y) = −ρ( x)ρ(y)ψ(y) + ρ(y)ρ( x)ψ(y) = ρ(y)ρ( x)ψ(y).
+The following statement follows from standard density arguments but we provide a
+proof in Appendix D.
+Proposition 5.6 (Theorem D.1). Let g be an m-dimensional Lie algebra over a large enough field
+F, such that there exist two elements x0 , y0 ∈ F that generate g. Then there are elements xi , yi ∈ g,
+(i = 1, . . . , m2 ) such that xi and yi generate g for every i and that xi ⊗ yi span g ⊗ g.
+The following lemma is a major step to prove Theorem 5.2.
+Lemma 5.7. Let ψ : g → V be a linear kernel vector for the representation (ρ, V ) of a Lie algebra g over a large enough field F. Suppose g can be generated by two elements, and the trivial
+representation is not a subrepresentation of the representation (ρ, V ) of g. Then for every x, y ∈ g,
+ψ([ x, y]) − ρ( x)ψ(y) = 0.
+13
+
+Proof. By standard arguments, it is sufficient to prove the theorem for the special case when
+F is algebraically closed. We assume that. By Theorem 5.6, we have {( xi , yi )} that each
+generate g as a Lie algebra and
+ collectively linearly span g ⊗ g. For each i, by Theorem 5.5,
+ρ(z) ψ([ xi , yi ]) − ρ( xi )ψ(yi ) = 0 for every z ∈ g. This equality is trilinear and therefore it
+holds for every z ⊗ x ⊗ y for (z, x, y) ∈ g × (spani{( xi ⊗ yi )}). By Theorem 5.6, spani {( xi ⊗
+yi )} = g ⊗ g and thus, ρ(z) ψ([ x, y]) − ρ( x)ψ(y) is identically zero on g⊗3 . Now for every
+fixed ( x, y) the vector ψ([ x, y]) − ρ( x)ψ(y) is annihilated by all of ρ(g). It follows that the
+vector must be zero, as otherwise it would span a trivial subrepresentation.
+To deduce Theorem 5.2 from Theorem 5.7, we need a result for the number of generators of certain Lie algebras. We recall some classical results on this topic. First, Kuranishi
+gave a simple proof that over characteristic 0, there exists two elements that generate any
+semisimple Lie algebra [Kur51, Thm. 6]. The proof of the statement works directly in positive characteristic (> 3) for sum of classical simple lie algebras, i.e. those obtained from a
+Chevalley basis. This was extended in [Boi09] to other kinds of simple Lie algebras over
+positive characteristic (> 3). This can be extended to the semisimple case based on a density argument which is standard. However, we couldn’t find a reference for this, so we
+include a proof in Appendix D (see Theorem D.2).
+Theorem 5.8 ( [Kur51, Boi09]+ Theorem D.2). Let g be a semisimple Lie algebra g over an algebraically closed field F of characteristic not 2 or 3. Then g can be generated by two elements.
+Theorem 5.2 follows from Theorem 5.7 and Theorem 5.8.
+Acknowledgement. T. M. would like to thank Pallav Goyal for helping him understand
+Lie algebras. The authors would like to thank Visu Makam for communicating [DM20] to
+them, and the anonymous reviewers for their detailed and helpful feedback.
+
+A
+
+Basic notions for Lie algebras and its representations
+
+A Lie algebra is vector space g with an alternating bilinear map, called a Lie bracket, [−, −] :
+g × g → g that satisfies the Jacobi identity ∀ x, y, z ∈ g, [ x, [y, z]] + [z, [ x, y]] + [y, [z, x]] = 0.
+A subalgebra of a Lie algebra g is a vector subspace which is closed under the Lie bracket.
+Given two Lie algebras g and h, a Lie algebra homomorphism is a linear map respecting
+the Lie bracket, i.e., a linear map φ : g → h such that φ([ a, b]) = [φ( a), φ(b)].
+Given a vector space V, we use gl(V ) to denote the Lie algebra, which consists of linear
+endomorphisms of V with the Lie bracket [ A, B] = AB − BA for A, B ∈ gl(V ).
+A representation of a Lie algebra g is a Lie algebra homomorphism φ : g → gl(V ) for some
+vector space V. A subspace U ≤ V is invariant under φ, if for any a ∈ g, φ( a)(U ) = U.
+We say that φ is irreducible, if the only invariant subspaces under φ are the zero space
+and the full space. We say that φ is completely reducible, if there exists a proper direct sum
+decomposition of V = V1 ⊕ · · · ⊕ Vc , such that each Vi is invariant under φ.
+A representation φ : g → gl(V ) is trivial, if φ( x) = 0 ∈ gl(V ) for any x ∈ g. In
+this case, when V is of dimension 1, φ is the trivial irreducible representation. The adjoint
+representation of g, ad : g → gl(g) is defined as adx (y) = [ x, y] for x, y ∈ g.
+Suppose V is of dimension n over a field F. After fixing a basis of V, gl(V ) can be
+14
+
+identified as M(n, F ). Then the image of a Lie algebra representation φ is a matrix subspace
+B ≤ M(n, F) that is closed under the natural Lie bracket [ A, B] = AB − BA for A, B ∈ B .
+
+B Correspondences between Lie algebras and Lie groups
+Lie algebras are closely related to Lie groups. In the case of finite dimensional complex
+and real Lie algebras, there is a tight correspondence. Since matrix Lie algebras are the
+main object of study in this article, we only need results for matrix Lie algebras and matrix
+Lie groups, and not the most general definitions. In the following, we present some basic
+facts about the correspondence between Lie algebras and Lie groups in the matrix setting.
+We follow [Hal15] for the definitions and some basic results about matrix Lie groups
+and Lie algebras over C that we will use later.
+A matrix Lie group is a subgroup G of GL(n, C ) with the property that if ( Am )m∈N is
+any sequence of matrices in G, and Am converges to some matrix A, then either A is in G
+or A is non-invertible.
+For X ∈ M(n, C ), define the exponential by the usual power series, that is, eX =
+Xi
+∑∞
+i=0 i! . By [Hal15, Proposition 2.1], this power series converges absolutely for any X ∈
+M(n, C ), and eX is a continuous function of X. A straightforward consequence of the absolute convergence is that we can differentiate term by term, which implies that dtd etX =
+XetX = etX X.
+Given a matrix Lie group G, the associated Lie algebra Lie( G ) is defined as Lie( G ) =
+{X ∈ M(n, C ) | ∀t ∈ R, etX ∈ G }. Let g denote Lie( G ); this notation is consistent with
+our previous notation. Clearly, for any M ∈ g, the one-parameter group {etM | t ∈ R } is a
+subgroup of G.
+We need the following two classical results relating matrix Lie groups and matrix Lie
+algebras in Section 3.
+Theorem B.1 ( [Hal15, Theorem 5.20]). Let G be a matrix Lie group with Lie algebra g and let h
+be a Lie subalgebra of g. Then there exists a unique connected Lie subgroup H of G with Lie algebra
+h. In particular, every matrix Lie algebra g is the Lie algebra of a Lie group.
+Theorem B.2 ( [Hal15, Theorem 3.20 (1)]). Let G be a matrix Lie group, and let g = Lie( G ).
+Then for any X ∈ g and g ∈ G, we have gXg−1 ∈ g.
+
+C
+
+Some results about Cartan subalgebras
+
+Cartan subalgebras. Let g be a Lie algebra. A subalgebra h ⊆ g is a vector subspace
+that is closed under the Lie bracket (inherited from g). In other words, [h, h] ⊆ h. An
+ideal i ⊆ g is a subalgebra such that [g, i] ⊆ i. Let g1 and g2 be ideals of g. Define
+[g1 , g2 ] = span ([ x, y] | x ∈ g1 , y ∈ g2 ). Let g1 = g and inductively define gi = [gi−1 , g].
+An algebra g is called nilpotent if there is an n such that gn = 0. Similarly, define g(1) = g
+and g(i) = [g(i−1) , g(i−1) ]. An algebra g is called solvable if there is an n such that g(n) = 0.
+The normalizer of a subspace a of g is defined as ng (a) = { x ∈ g | [ x, a] ⊆ a}. A subalgebra
+h of g is a Cartan subalgebra if it is nilpotent and ng (h) = h.
+
+15
+
+We shall need the following classical result on Cartan subalgebras. For x ∈ g, recall
+that adx : g → g is the linear map defined by adx (y) = [ x, y] for y ∈ g. In particular, the
+exponentiation ead x is a linear map from g to g, and it is a Lie algebra automorphism if adx
+is nilpotent, called an inner automorphism. The group generated by inner automorphisms
+is denoted by Int(g).
+Theorem C.1 (See e.g. [dG00, Chapter 3.5]). Let g be a Lie algebra over an algebraically closed
+field F of characteristic zero. For any two Cartan subalgebras h1 and h2 , there exists g ∈ Int(g)
+such that h1 = g(h2 ).
+To recover the statement in Theorem 4.2, note that for a matrix Lie algebra B ≤ M(n, C ),
+an inner automorphism takes the form as a conjugation by an invertible matrix. This is because Ad(ex ) = ead x , where Ad is the conjugation by matrices. This can be seen, e.g., by
+taking the derivative of Ad(ex )Y = etx Ye−tx at t = 0.
+Theorem C.2 (Lie’s theorem on solvable Lie algebras). Let F be an algebraically closed field
+of characteristic zero. Let B ≤ M(n, F ) be a solvable matrix Lie algebra over F. Then there exists
+T ∈ GL(n, F ), such that for any B ∈ B , TBT −1 is upper triangular.
+Regular elements of Lie algebras. Let λ be a formal variable, and let ∑i ci,x λi be the characteristic polynomial of adx . The smallest r such that cr,x is not identically zero over all
+x ∈ g is called the rank of g. The open set of points { x ∈ g | cr ( x) 6= 0} is the set of regular
+points. A simple observation is that the set of regular elements is Zariski open and thus it
+is dense. For x ∈ g, the Fitting null component of adx is
+F0 (adx ) = {y ∈ g : ∃m > 0, adm
+x ( y ) = 0}.
+Regular elements and Cartan subalgebras are closely related as the following theorem
+shows.
+Theorem C.3 ( [dG00, Corollary 3.2.8]). Let g be a Lie algebra over a field of order larger than
+dim(g). For a regular x ∈ g, F0 (adx ) is a Cartan subalgebra.
+Computing Cartan subalgebras. We shall need the following result of de Graaf, Ivanyos,
+and Rónyai [DGIR96] regarding computing Cartan subalgebras. In algorithms, Lie algebras are often given by structure constants. That is, let g be a Lie algebra of dimension n over a field F, and let a1 , . . . , an be a linear basis of g. The structure constants αijk
+(i, j, k ∈ {1, . . . , n}) are field elements such that [ ai , a j ] = ∑nk=1 αijk ak .
+Theorem C.4 ( [DGIR96, Theorem 5.8]). Let g be a Lie algebra of dimension n over a field F
+with |F | > n. Suppose g is given by its structure constants with respect to a basis a1 , . . . , an , and
+fix Ω ⊆ F such that |Ω| = n + 1. Then there is a deterministic polynomial-time algorithm which
+computes a regular element x = ∑ αi ai , αi ∈ Ω, such that F0 (adx ) is a Cartan subalgebra of g.
+Note that to obtain Theorem 4.1, we start with a matrix Lie algebra B = h B1 , . . . , Bm i ≤
+M(n, F ), compute structure constants by expanding [ Bi , Bj ] = ∑k∈[m] αi,j,k Bk , apply Theorem C.4,
+and use its output to obtain a subspace of B which is a Cartan subalgebra.
+
+16
+
+D Density arguments and the generation of Lie algebras
+In this part we prove some facts based on standard density arguments.
+Let U be an m-dimensional vector space over an infinite field F. By choosing a basis
+we identify U with F m . We say that a nonempty subset D of U is huge if there exists a
+nonzero polynomial f (t1 , . . . , tm ) ∈ F [t1 , . . . , tm ] such that if u = (u1 , . . . , um ) T 6∈ D then
+f (u1 , . . . , um ) = 0. (Thus, huge subsets are those that contain Zariski open subsets.) It is
+easy to see that hugeness is independent of the choice of the basis and that the intersection
+of finitely many huge subsets is huge as well. As a hyperplane of U consists of the zeros
+of a linear function on U, we have that any huge subset of U spans U.
+Let g be an m-dimensional Lie algebra over F. Let u1 , . . . , um be a basis for g. Recall that the structure constants αijk (i, j, k ∈ {1, . . . , m}) are field elements such that such
+that [ui , u j ] = ∑m
+k=1 α ijk u k . A Lie expression or Lie polynomial E ( z1 , . . . , zℓ ) in ℓ variables
+z1 , . . . , zℓ is an expression that can be recursively built using linear combinations and the
+bracket symbol. Let xi = ∑m
+j=1 xij u j (i = 1, . . . , ℓ). Then the structure constants can be used
+to expand E( x1 , . . . , xℓ ) as a vector whose coordinates are polynomials in xij . If we assign
+m − 1 elements of g to the variables z2 , . . . , zℓ then E expands to an a vector whose coordinates are polynomials in x11 , . . . , x1ℓ that may include nonzero constant terms. Therefore it
+will be convenient to also consider Lie expressions over g: these are expressions which may
+include constant elements from g. From the definition of density it follows that if E is an
+expression in a single variable z that is not identically zero on g then the elements x of g on
+which E evaluates to a nonzero element of g is huge. Furthermore, if there are m expressions E1 (z), . . . , Em (z) such that there exists an element x ∈ g such that E1 ( x), . . . , Em ( x) are
+linearly independent then such elements are a huge subset of g. To see this, just consider
+the determinant expressing that E1 ( x) . . . , Em ( x) are linearly dependent.
+Proposition D.1. Let g be an m-dimensional Lie algebra over a large enough field F such that there
+exist two elements x0 , y0 ∈ F that generate g. Then there are elements xi , yi ∈ g, (i = 1, . . . , m2 )
+such that xi and yi generate g for every i and that xi ⊗ yi span g ⊗ g.
+Proof. Pick expressions Ei (z, w) (i = 1, . . . , m) such that Ei ( x0 , y0 ) are linearly independent.
+Then the set of elements x such that Ei ( x, y0 ) are linearly independent is huge and hence
+contains a basis x1 , . . . , xm of g. For each j, the subset consisting of those y for which
+Ei ( x j , y) are linearly independent is a huge set D j ⊂ g whence there exist elements y jk ∈ D j
+(k = 1, . . . , m) that are a basis for g. Each of the m2 pairs x j , y jk generate g. To see that
+they span g ⊗ g, write an element z ∈ g ⊗ g in the form z = ∑ x j ⊗ y′j and express y′j as
+y′j = ∑k α jk y jk . Then z = ∑ j,k α jk x j ⊗ y jk .
+Lemma D.2. Let g1 , . . . , gm be finite dimensional simple Lie algebras over a large enough field F,
+each generated by 2 elements. Then g1 ⊕ . . . ⊕ gm is also generated by two elements.
+Proof. Assume that xi and yi generate gi (i = 1, . . . , m). We claim that we may further
+assume that ad( x)di yi 6= 0 where di = dimF (gi ). Indeed, if ad( x)di yi = 0 then, by Engel’s
+theorem, there exists a pair (wi , zi ) ∈ g × g such that ad(wi )di zi 6= 0. If we fix zi from
+such a pair then the elements wi such that ad(wi )di zi 6= 0 is a huge set. There exist di
+Lie expressions E1 , . . . , Edi in in two variables such that E1 ( xi , yi ), . . . , Edi ( xi , yi ) are linearly
+independent elements of gi . The elements wi such that E1 (wi , yi ), . . . , Edi ( xi , yi ) are linearly
+independent form a huge set. The intersection of these two huge sets is still huge and
+17
+
+hence non-empty. We replace xi with an element from the intersection. Now the set of wi
+such that ad( xi )di wi 6= 0 is huge as well as these set of those for which Ej ( xi , wi ) are linearly
+independent. We can replace yi with an element from the intersection.
+Let f i = f i (t) be the monic polynomial of smallest degree such that f i (ad( xi ))yi = 0.
+Note that f i has degree at most di and the assumption on xi and yi implies that f i is not a
+divisor of tdi . Therefore each f i has a nonzero root (in the algebraic closure F of F). Let Ri
+be the set of nonzero roots of f i in F. There exist field elements α1 , . . . , αm ∈ F such that the
+sets αi Ri are pairwise disjoint. Replacing xi with αi xi we arrange that the sets Ri become
+pairwise disjoint. Then for each i, put hi = ∏ j6=i f j . We have that hi (ad( x j ))y j = 0 for every
+j 6= i, while hi (ad( x j ))yi 6= 0 as hi is not divisible by f i .
+m
+Put x = ∑m
+i=1 xi and y = ∑ i=1 yi . Then hi ( x ) y is a nonzero element of gi . Let M
+be the subalgebra of g generated by x and y. We see that M has a nonzero element, say
+zi contained in gi . The projection of M on the ith component is clearly gi and xi and yi
+generate gi . As gi is simple we have that the ideal of M generated by zi is gi . This holds for
+all i = 1, . . . , m, showing that M = g.
+
+E
+
+Linear kernel vectors of matrix Lie algebras
+
+In this section, we will give an alternative proof of Theorem 5.7, which doesn’t use density
+arguments, but instead uses weight decomposition of representations of semi-simple Lie
+algebras over C.
+
+E.1 Weight decomposition of Lie algebra representations
+Fix a Cartan subalgebra h of a semisimple Lie algebra g over C. By definition h is nilpotent.
+If g is semisimple, h is abelian [Ser01, Thm3, Ch.3]. Similar to the notion of eigenvalues and
+eigenspaces is the concept of a weight and its weight space. Intuitively, it can be thought
+of as a linear function that captures the eigenvalues of a set of matrices simultaneously.
+Formally, a weight is an element of h∗ . If w ∈ h∗ , then the w-weight space of V is defined as
+Vw = {v ∈ V | ∀ h ∈ h, ρ(h) · v = w(h)v }.
+Theorem E.1. If g is a complex semi-simple Lie algebra, then every representation (ρ, V ) can be
+decomposed into weight spaces V = ⊕w Vw .
+Using this decomposition we have a basis such that for any h ∈ h, ρ(h) is a diagonal
+matrix with w(h) as diagonal elements where w runs over all weights of V.
+Fact E.2. The matrix space defined by the image ρ(g) of the representation (ρ, V ) is singular iff 0
+is a weight of the representation, i.e. V0 occurs with multiplicity at least one.
+Proof. This follows easily from the observation about ρ(hi ) which implies that ρ(h) is singular if 0 is a weight. From Section 4, we know that the entire algebra is singular if any of
+its Cartan subalgebra is. If 0 is not a weight, then it is easy to construct a element h ∈ h
+such that w(h) 6= 0 for every weight. Thus, ρ(h) has full rank.
+If we decompose the adjoint representation, the weights we obtain are called roots
+usually denoted by Φ. It is also a fact that if α ∈ Φ, then −α ∈ Φ. We thus can write
+18
+
+g = h ⊕α∈Φ gα . Moreover, each of the spaces gα is one-dimensional. We denote an element
+of gα by gα which is unique upto a scalar. Such a decomposition of the Lie algebra is very
+useful as we can understand the action under any representation of these subspaces gα as
+follows .
+Proposition E.3. [Ser01, Prop.1, Chapter 7] For any representation (ρ, V ) of g, ρ( gα )Vw ⊂ Vw+α
+for every weight w and every root α.
+
+E.2
+
+Notation
+
+Fix a complex semi-simple Lie algebra g and a Cartan subalgebra h. Let Φ be its set of roots.
+We choose a Cartan-Weyl basis6 for g (cf. e.g. [Ser01, pp. 48]). This means that we have
+a set of simple roots7 S = {α1 , · · · αn } and a basis of h, {h1 , · · · hn } such that the following
+hold,
+
+[ h i , gα j ] = α j ( h i ) gα j
+
+∀i, j ∈ [n]
+
+[ gα , gβ ] = cαβ gα+ β (cαβ 6= 0)
+
+α+β ∈ Φ
+
+[ gα , g β ] = 0
+
+if α + β 6∈ Φ
+
+[ gα i , g− α i ] = h i
+
+∀i ∈ [n ]
+
+Choose a basis of V ∼
+= F N , such that ρ(h) is diagonal. Let W be the set of weights of V
+and thus V = ⊕w∈W Vw such that Vw is the w weight space of h. Note that we are assuming
+that 0 ∈ W as non-singular spaces anyway cannot have a linear kernel.
+
+E.3 Main proof
+We recall that given a Lie algebra g and a representation (ρ, V ) a linear kernel vector φ :
+g → V is a linear map such that ρ( x)ψ( x) = 0 for every x ∈ g. We state the main lemma
+we need and will prove it later.
+Lemma E.4. Assume that trivial representation is not a subrepresentation of the representation
+(ρ, V ) of g. Let ψ : g → V be a linear kernel vector. Then for any α, β ∈ Φ such that α + β 6= 0
+and h ∈ h we have
+ψ(h) ∈ V0 , ψ( gα ) ∈ Vα and
+ψ([ gα , gβ ]) = ρ( gα )ψ( gβ )
+ψ([h, gα ]) = ρ(h)ψ( gα )
+Theorem E.5. Assume that trivial representation is not a subrepresentation of the representation
+(ρ, V ) of g. Then for every x, y ∈ g,
+ψ([ x, y]) − ρ( x)ψ(y) = 0
+6 Cartan-Weyl basis and the Chevally basis differ only by a normalization. We do not need properties of the
+coefficients cα,β and thus either basis works well.
+7 Simple roots are just a basis of h∗ while the set of all roots can be linearly dependent.
+
+19
+
+Proof. By linearity, it suffices to show this for the basis vectors hi , gα . Theorem E.4 shows
+it in every except when we have ( x, y) = ( gα , g−α ). Fix any root α. By Theorem E.4 and
+Theorem E.3, the vector ψ([ gα , g−α ]) − ρ( gα )ψ( g−α ) ∈ V0 and thus is annihilated by ρ(h).
+We now wish to show that it is annihilated by ρ( gβ ) for any root β. The assumption that
+there are no trivial subrepresentations then implies that this vector must be zero.
+Theorem 5.5 already shows it if β ∈ {α, −α} and so we assume that’s not the case.
+ρ( gβ )ρ( gα )ψ( g−α ) = ρ([ gβ , gα ])ψ( g−α ) + ρ( gα )ρ( gβ )ψ( g−α )
+
+ρ is a representation
+
+= ρ([ gβ , gα ])ψ( g−α ) + ρ( gα )ψ([ gβ , g−α ])
+
+Theorem E.4 for ( β, −α)
+
+= ψ([[ gβ , gα ], g−α ]) + ψ([ gα , [ gβ , g−α ]])
+
+= ψ [ gβ , gα ], g−α ] + [ gα , [ gβ , g−α ]]
+
+= ψ [ gβ , [ gα , g−α ]]
+
+E.4 for (α + β, −α), (α, β − α)
+
+= ρ( gβ )ψ ([ gα , g−α ])
+
+By linearity
+By Jacobi identity
+E.4 for ( β, h), h = [ gα , g−α ] ∈ h
+
+Here, we have used Theorem E.4 formally even if one of them is not a root to prevent
+dividing into cases. For example, if β − α is not a root then that term is anyway 0 and we
+can represent 0 as ψ(0) = ψ([ gβ , g−α ]).
+
+E.4 Proof of Theorem E.4
+For ease of notation, we label Hi = ρ(hi ) for 1 ≤ i ≤ n and Xα = ρ( gα ), α ∈ Φ. Similarly,
+we will have vi := ψ(hi ), vα := ψ( gα ). We restate Eq. (3) in more verbose terms,
+Hi v i = 0
+
+∀i ∈ [n ]
+∀α ∈ Φ
+∀i, j ∈ [n], i 6= j
+
+Xα vα = 0
+Hi v j + H j v i = 0
+Hi v α + X α v i = 0
+
+∀ i ∈ [ n ], α ∈ Φ
+∀α, β ∈ Φ
+
+X β vα + Xα v β = 0
+
+(7)
+(8)
+(9)
+(10)
+(11)
+
+Lemma E.6 (Structure). For every i ∈ [n], vi ∈ V0 , and for every root α, vα ∈ Vα if α is a weight
+and is 0 otherwise.
+Proof. i) Let v j = ∑w∈W uw where uw ∈ Vw . Since 0 = Hj v j = ∑w∈W w(h j )uw , we have that
+w(h j )uw = 0. For any w 6= 0 such that uw 6= 0 we have w(h j ) = 0. Pick k ∈ [n] such that
+w(hk ) 6= 0. Then, Hk v j + Hj vk = 0. Looking at the Vw component w(hk )uw + w(h j )vk = 0.
+Since, w(h j ) = 0, we get that w(hk )uw = 0. But k is chosen such that w(hk ) 6= 0 and thus,
+uw = 0.
+ii) Fix an α. We just proved that ∀i, vi ∈ V0 and using Theorem E.3 we get Xα vi ∈ Vα .
+Suppose vα = ∑w∈W uw , where uw ∈ Vw . For any non-zero w 6= α, pick i such that w(hi ) 6=
+0. Then, Hi vα + Xα vi = 0. But we already know that Xα vi ∈ Vα and thus Hi vα ∈ Vα .
+Suppose Hi vα = ∑w∈W w(hi )uw ∈ Vα .
+Then, the Vw component should be zero but w(hi ) 6= 0 =⇒ uw = 0. It follows that
+vα ∈ Vα ⊕ V0 for every root α. Fix α and now for every β 6= α, we have Xα v β + X β vα = 0.
+Comparing the Vβ component we get that X β u0 = 0. This is true for every β and since
+u0 ∈ V0 , it is also true for ρ(h) for every h ∈ h. Thus, for every x ∈ g, ρ( x)uw and since
+there are no trivial submodules, u0 = 0. Thus, vα ∈ Vα
+20
+
+Lemma E.7. For all pairs of roots α, β such that 0 6= β + α ∈ Φ, X β vα = cαβ vα+ β .
+Proof. We have that Hi vα+ β + Xα+ β vi = 0. Similarly, Xα vi = − Hi vα = −α(hi )vα and
+X β vi = − Hi v β = − β(hi )v β . Moreover, X β vα + Xα v β = 0.
+Now, Xα+ β = ρ( gα+ β ) = cρ([ gα , gβ ]) = c( Xα X β − X β Xα ) where c = c1αβ . Thus,
+
+−(α + β)(hi )vα+ β = Xα+ β vi
+= c ( Xα X β − X β Xα ) vi
+= c( Xα ( X β vi ) − X β ( Xα vi ))
+= c( Xα (− β(hi )v β ) − X β (−α(hi )vα )
+
+= − c β( hi ) Xα v β − α ( hi ) X β vα
+
+= − c − β( hi ) X β vα − α( hi ) X β vα
+
+= c · (α + β)(hi ) · X β vα .
+
+Thus, picking hi such that (α + β)(hi ) 6= 0, we get that X β vα = 1c vα+ β .
+Lemma E.8. Let α, β be roots such that β 6= −α, α + β 6∈ Φ Then. we have that Xα v β = 0.
+Proof. Since, α + β 6∈ Φ, [ gα , gβ ] = 0 which implies that ρ([ gα , gβ ]) = 0 and thus, Xα X β =
+X β Xα . Moreover, ∃hi such that α(hi ) 6= − β(hi ) because the hi form a basis for h. We fix our i
+to be one such. Now, from Eq. (11), we get that Xα v β + X β vα = 0. From Eq. (10), we get that
+Hi vα + Xα vi = 0 and multiplying it by X β we obtain, α(hi ) X β vα + X β Xα vi = 0. Repeating it
+with β and α switched, we get, β(hi ) Xα v β + Xα X β vi = 0. Subtracting these 2 equations, we
+get α(hi ) X β vα − β(hi ) Xα v β = 0. We already have another equation i.e. Xα v β + X β vα = 0.
+Since β(hi ) 6= −α(hi ), these two homogeneous equations are independent and thus, the
+only solution is that Xα v β = X β vα = 0.
+The structure lemma establishes Theorem E.4 when y ∈ h i.e. for any x ∈ g, h ∈ h we
+have ρ(h)ψ( x) = ψ([h, x]). To see this notice that ρ(h)ψ( gα ) = α(h)ψ( gα ) = ψ(α(h) gα )) =
+ψ([h, gα ]) where the first equality uses that ψ( gα ) ∈ Vα and the last by the property of the
+basis. And the other two lemmas extend it to α, β as cαβ vα+ β = cαβ ψ( gα+ β ) = ψ([ gα , gβ ]).
+
+References
+[AW83]
+
+M. D. Atkinson and R. Westwick. Spaces of linear transformations of equal
+rank. Linear and Multilinear Algebra, 13(3):231–239, 1983.
+
+[BFS99]
+
+Jonathan F. Buss, Gudmund S. Frandsen, and Jeffrey O. Shallit. The computational complexity of some problems of linear algebra. Journal of Computer
+and System Sciences, 58(3):572–596, 1999.
+
+[Boi09]
+
+Jean-Marie Bois. Generators of simple Lie algebras in arbitrary characteristics. Mathematische Zeitschrift, 262(4):715–741, 2009.
+
+[dG00]
+
+W.A. de Graaf. Lie Algebras: Theory and Algorithms, volume 56 of NorthHolland Mathematical Library. Elsevier Science, 2000.
+21
+
+[DGIR96]
+
+Willem De Graaf, Gábor Ivanyos, and Lajos Rónyai. Computing cartan subalgebras of lie algebras. Applicable Algebra in Engineering, Communication and
+Computing, 7(5):339–349, Sep 1996.
+
+[DM17]
+
+H. Derksen and V. Makam. Polynomial degree bounds for matrix semiinvariants. Advances in Mathematics, 310:44–63, 2017.
+
+[DM20]
+
+Harm Derksen and Visu Makam. Private communication, 2020.
+
+[Dra06a]
+
+Jan Draisma. Counting components of the null-cone on tuples. Transformation Groups, 11:609–624, 2006.
+
+[Dra06b]
+
+Jan Draisma. Small maximal spaces of non-invertible matrices. Bulletin of the
+London Mathematical Society, 38(5):764–776, 2006.
+
+[EH88]
+
+David Eisenbud and Joe Harris. Vector spaces of matrices of low rank. Advances in Mathematics, 70(2):135 – 155, 1988.
+
+[GGdOW20] Ankit Garg, Leonid Gurvits, Rafael Mendes de Oliveira, and Avi Wigderson.
+Operator scaling: Theory and applications. Found. Comput. Math., 20(2):223–
+290, 2020.
+[Hal15]
+
+Brian C. Hall. Lie Groups, Lie Algebras, and Representations. Springer International Publishing, 2015.
+
+[Hum12]
+
+James E Humphreys. Introduction to Lie algebras and representation theory, volume 9 of Graduate Texts in Mathematics. Springer Science & Business Media,
+2012.
+
+[IKQS15]
+
+Gábor Ivanyos, Marek Karpinski, Youming Qiao, and Miklos Santha. Generalized Wong sequences and their applications to Edmonds’ problems. Journal of Computer and System Science, 81(7):1373–1386, 2015.
+
+[IQS17]
+
+Gábor Ivanyos, Youming Qiao, and K. V. Subrahmanyam. Non-commutative
+edmonds’ problem and matrix semi-invariants. Computational Complexity,
+26(3):717–763, Sep 2017.
+
+[IQS18]
+
+Gábor Ivanyos, Youming Qiao, and K. V. Subrahmanyam. Constructive noncommutative rank computation is in deterministic polynomial time. Computational Complexity, 27(4):561–593, Dec 2018.
+
+[KI04]
+
+V. Kabanets and R. Impagliazzo. Derandomizing polynomial identity tests
+means proving circuit lower bounds. Computational Complexity, 13(1/2):1–46,
+2004.
+
+[Kur51]
+
+Masatake Kuranishi. On everywhere dense imbedding of free groups in Lie
+groups. Nagoya Math. J., 2:63–71, 1951.
+
+[Lov89]
+
+László Lovász. Singular spaces of matrices and their application in combinatorics. Boletim da Sociedade Brasileira de Matemática-Bulletin/Brazilian Mathematical Society, 20(1):87–99, 1989.
+
+22
+
+[MW21]
+
+Visu Makam and Avi Wigderson. Singular tuples of matrices is not a null
+cone (and the symmetries of algebraic varieties). Journal für die reine und
+angewandte Mathematik (Crelles Journal), 2021(780):79–131, 2021.
+
+[RW19]
+
+Orit E. Raz and Avi Wigderson. Subspace Arrangements, Graph Rigidity and
+Derandomization Through Submodular Optimization, pages 377–415. Springer
+Berlin Heidelberg, Berlin, Heidelberg, 2019.
+
+[Sch80]
+
+Jacob T. Schwartz. Fast probabilistic algorithms for verification of polynomial identities. Journal of the ACM, 27(4):701–717, 1980.
+
+[Ser01]
+
+Jean-Pierre Serre. Complex Semisimple Lie Algebras. Springer Berlin Heidelberg, 2001.
+
+[Zip79]
+
+Richard Zippel. Probabilistic algorithms for sparse polynomials. In Symbolic
+and Algebraic Computation, volume 72 of Lecture Notes in Computer Science,
+pages 216–226. Springer-Verlag, 1979.
+
+23
+
+

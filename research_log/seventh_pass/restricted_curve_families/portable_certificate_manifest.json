@@ -1,0 +1,21 @@
+{
+  "n": 23,
+  "local": {
+    "file": "local_n23_matching.bin.gz",
+    "payload_sha256": "02f2bb9c90f40ab8ee62ac7e1a95734757c6551b1ac8023eccf26c453bff80a7",
+    "compressed_sha256": "8001407c1f2bee7ed3def4e5ccf2fcc6e4d8bfd6de7f22af220210e0177a29be",
+    "matching_rank": 1123722,
+    "hall_source_dimension": 332233,
+    "raw_bytes": 5905996,
+    "compressed_bytes": 2688573
+  },
+  "cyclic": {
+    "file": "cyclic_n23_matching.bin.gz",
+    "payload_sha256": "b8f4555e526becbfaaff678c72c2597d6b886575f70f8348d81930eb82540b79",
+    "compressed_sha256": "b4b0e9abc67c27034fa9b50ae10e43aeb597586308bcd101f212d9f35071555e",
+    "matching_rank": 1144066,
+    "hall_source_dimension": 0,
+    "raw_bytes": 4577135,
+    "compressed_bytes": 2321492
+  }
+}
