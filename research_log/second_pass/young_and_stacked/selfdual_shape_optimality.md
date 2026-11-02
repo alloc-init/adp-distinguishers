@@ -1,6 +1,7 @@
 # Equal-gap optimality among regular self-dual Pieri shapes
 
-2 November 2026. Characteristic zero. Independent review pending.
+2 November 2026. Characteristic zero. Independently reviewed by the quantitative-interface agent; no substantive
+gap was found in the BWB, boundary-density, or optimization arguments.
 
 This extends the actual-five-direction geometric argument to arbitrary
 pairwise-distinct positive self-dual slopes and identifies the scalar
@@ -164,8 +165,11 @@ when L(u)<0, and the secular equation gives
     b_k = w_0/(-L(u)) + O(w_0²)
 
 away from L=0. Equivalently, solving for w_0 as a function of b_k gives
-derivative -L(u) at zero. This derivative is uniformly bounded on the
-simplex, so dominated convergence yields the positive-side boundary density
+derivative -L(u) at zero. For a uniform domination argument, write F_u(x)=sum_i u_i/(x−z_i)
+over the noncentral nodes. Then w_0(x)=−xF_u(x)/(1−xF_u(x)); for
+0<x<c_k/2 both this expression and its derivative are uniformly bounded
+on the simplex. The allowed domain F_u(x)<0 tends to L(u)<0. Thus
+dominated convergence yields the positive-side boundary density
 
     C(c)=2k E[(-L)_+]=k E|L|.                                (8)
 

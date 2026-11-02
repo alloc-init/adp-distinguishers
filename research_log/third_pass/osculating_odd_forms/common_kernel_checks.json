@@ -1,0 +1,68 @@
+[
+  {
+    "n": 9,
+    "q": 5,
+    "k": 2,
+    "prime": 101,
+    "rows": 36,
+    "cols": 36,
+    "stack_rank": 33,
+    "common_kernel_dimension": 3,
+    "seconds": 0.0018
+  },
+  {
+    "n": 9,
+    "q": 5,
+    "k": 2,
+    "prime": 65519,
+    "rows": 36,
+    "cols": 36,
+    "stack_rank": 33,
+    "common_kernel_dimension": 3,
+    "seconds": 0.0012
+  },
+  {
+    "n": 9,
+    "q": 5,
+    "k": 2,
+    "prime": 65521,
+    "rows": 36,
+    "cols": 36,
+    "stack_rank": 33,
+    "common_kernel_dimension": 3,
+    "seconds": 0.0009
+  },
+  {
+    "n": 11,
+    "q": 5,
+    "k": 3,
+    "prime": 101,
+    "rows": 165,
+    "cols": 165,
+    "stack_rank": 150,
+    "common_kernel_dimension": 15,
+    "seconds": 0.0373
+  },
+  {
+    "n": 11,
+    "q": 5,
+    "k": 3,
+    "prime": 65519,
+    "rows": 165,
+    "cols": 165,
+    "stack_rank": 150,
+    "common_kernel_dimension": 15,
+    "seconds": 0.0391
+  },
+  {
+    "n": 11,
+    "q": 5,
+    "k": 3,
+    "prime": 65521,
+    "rows": 165,
+    "cols": 165,
+    "stack_rank": 150,
+    "common_kernel_dimension": 15,
+    "seconds": 0.0314
+  }
+]

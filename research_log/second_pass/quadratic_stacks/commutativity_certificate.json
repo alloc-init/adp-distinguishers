@@ -1,0 +1,12 @@
+{
+  "n": 6,
+  "s": 6,
+  "prime": 65521,
+  "seed": 2701,
+  "kernel_columns": 105,
+  "kernel_rank": 105,
+  "generic_tau_upper": 1155,
+  "retained_sample_tau": 1155,
+  "seconds": 0.13630761300009908,
+  "scope": "Polynomial commutativity syzygies; modular full column rank certifies generic independence over Q."
+}

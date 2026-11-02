@@ -1,6 +1,6 @@
 # A quantitative interface bound at every fixed curve rank
 
-2 November 2026. Independent review pending.
+2 November 2026. Independently reviewed by the parent and audit-extensions agents.
 
 Let F be algebraically closed, of arbitrary characteristic. Generic ranks
 and nc ranks can equivalently be taken after extending an arbitrary base
@@ -28,6 +28,17 @@ The same conclusion holds when the rank-two family is C, by transposing
 and interchanging the families. This gives a dimension-independent
 quantitative result for a new class of correlated interfaces.
 
+If kappa is the four-direction exterior interface response, the existing
+inequality kappa>=2s gives Delta<=3kappa+3. Consequently, with actual
+ranks u,v and min(u,v)<=2, the precise local compensation form is
+
+    Delta <= u+v+3kappa.                                (2a)
+
+Indeed, when the smaller rank is2, u+v>=3; when it is1 the earlier
+one-sided estimate Delta<=kappa+1 is stronger. Positive full nc rank
+excludes actual rank zero on a spanning irreducible curve.
+
+
 For a square full-nc-rank matrix space T of size N, taking B_Y=C_Y=Y
 and writing omega for its maximum commutator rank gives
 
@@ -37,6 +48,8 @@ In particular, for a spanning rank-two curve,
 
     N <= 6omega+3 <= 2r+6omega.                         (3)
 
+When both actual interface ranks are2, the refinement below improves
+6s+3 to4s+3, and thus improves the square bound to N<=4omega+3.
 This has the desired coefficient 2r in the rank-two subclass; it does not
 establish a universal constant independent of r for unrestricted curves.
 
@@ -132,6 +145,69 @@ still has full row nc rank Delta. Induction gives
 No classification of curves in a Grassmannian is needed. Growth defects
 are removed by a fixed quotient, and each quotient lowers the actual
 curve rank. The proof never specializes a moving image or kernel.
+
+
+## A stronger bound when both actual ranks are two
+
+Assume psi(B)=psi(C)=Delta, with both actual curve ranks equal to2.
+Then
+
+    Delta <= 2s+4 floor(s/2)+3 <=4s+3.                   (4)
+
+For a square rank-two curve this yields N<=4omega+3, and for the
+four-direction interface it gives Delta<=2kappa+3.
+
+To prove this, write rational factorizations
+
+    B(t)=U(t)R(t),  C(t)=L(t)V(t),
+
+where U,L have2 columns and R,V have2 rows. Let l be a positive integer
+with l<=Delta. If the image planes of2l B samples are direct and the
+row planes of2l C samples are direct, split those samples into sets S,J
+of size l. The original interface for X=sum_S z(t_i), Z=sum_J z(t_j)
+factors as
+
+    [ U_S U_J ] [ 0       R_S L_J ] [ V_S ]
+                  [ -R_J L_S   0 ] [ V_J ].
+
+The first factor is injective and the last is surjective, so its rank
+is the sum of the two cross-block ranks. Each cross block has generic
+rank at least l: the row maps R(t) span U*, and the image spaces of L(t)
+span U, because B and C have full nc rank. First choose l evaluations
+of R with stack rank at least l; then l evaluations of L reach rank at
+least l after applying that fixed stack. The two cross-block conditions
+and the two outer directness conditions are nonempty open conditions
+on the common irreducible tuple space, so they hold simultaneously.
+Thus s>=2l.
+
+If Delta<=2s+1, (4) already holds. Otherwise take l=floor(s/2)+1.
+Since 2l>s, one of the two outer direct-family capacities is at most
+2l-1=2floor(s/2)+1. Quotient a largest such family on that side. This
+loses at most twice that number in nc rank and reduces its actual curve
+rank to at most1. If it is the C-row side, transpose the entire interface
+first. The rank-one case of (1), which allows partial nc rank on the
+quotiented side, now gives
+
+    Delta <= 2[2floor(s/2)+1]+(2s+1),
+
+proving (4).
+
+## Explicit growth defect handled by the quotient proof
+
+For N>=6, take the correlated block curve
+
+    B(t)=H_3(t) direct-sum H_(N-3)(t),
+
+where H_m(t)=(1,t,...,t^(m-1))^T(1,t,...,t^(m-1)). This has actual rank2
+and full scalar/nc rank N. Its generic q-sample image span has dimension
+
+    min(q,3)+min(q,N-3).
+
+Thus at most3 image planes are direct, although their total span has
+arbitrarily large dimension and there is no common line. The quotient
+proof removes the span of3 generic planes; the residual curve has rank1.
+This example explains why assuming generic2q growth or peeling only a
+common line would be insufficient.
 
 ## Limits and source note
 

@@ -1,0 +1,25 @@
+{
+  "n": 3,
+  "s": 3,
+  "m": 6,
+  "rows": 15,
+  "columns": 18,
+  "prime": 65521,
+  "seed": 2701,
+  "rho": 15,
+  "curve_rank": 6,
+  "gate": 21,
+  "tau": 150,
+  "psi": 15,
+  "scalar_koszul_upper": 15,
+  "tau_over_psi": 10.0,
+  "gate_over_psi": 1.4,
+  "required_ratio": -0.4,
+  "matrix_shape": [
+    150,
+    180
+  ],
+  "rank_seconds": 0.005071483999927295,
+  "total_seconds": 0.012586791000103403,
+  "scope": "Modular sample lower bounds; generic equality not inferred without algebraic upper bounds."
+}

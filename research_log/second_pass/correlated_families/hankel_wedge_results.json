@@ -1,0 +1,266 @@
+[
+  {
+    "s": 3,
+    "k": 1,
+    "prime": 65521,
+    "seed": 20261103,
+    "b": 21,
+    "coefficients": 9,
+    "curve_rank": 6,
+    "rho": 15,
+    "gamma_sample": 21,
+    "gamma_upper": 21,
+    "blowup_ranks": [
+      [
+        2,
+        42
+      ]
+    ],
+    "tau_sample": 189,
+    "surplus_sample": 63,
+    "required_c_sample": 0.0,
+    "seconds": 0.04901
+  },
+  {
+    "s": 3,
+    "k": 2,
+    "prime": 65521,
+    "seed": 20261103,
+    "b": 21,
+    "coefficients": 11,
+    "curve_rank": 6,
+    "rho": 15,
+    "gamma_sample": 21,
+    "gamma_upper": 21,
+    "blowup_ranks": [
+      [
+        2,
+        42
+      ]
+    ],
+    "tau_sample": 195,
+    "surplus_sample": 69,
+    "required_c_sample": 0.0,
+    "seconds": 0.03044
+  },
+  {
+    "s": 3,
+    "k": 3,
+    "prime": 65521,
+    "seed": 20261103,
+    "b": 21,
+    "coefficients": 13,
+    "curve_rank": 6,
+    "rho": 15,
+    "gamma_sample": 21,
+    "gamma_upper": 21,
+    "blowup_ranks": [
+      [
+        2,
+        42
+      ]
+    ],
+    "tau_sample": 195,
+    "surplus_sample": 69,
+    "required_c_sample": 0.0,
+    "seconds": 0.02924
+  },
+  {
+    "s": 4,
+    "k": 1,
+    "prime": 65521,
+    "seed": 20261103,
+    "b": 36,
+    "coefficients": 12,
+    "curve_rank": 8,
+    "rho": 26,
+    "gamma_sample": 34,
+    "gamma_upper": 34,
+    "blowup_ranks": [
+      [
+        2,
+        72
+      ]
+    ],
+    "tau_sample": 325,
+    "surplus_sample": 109,
+    "required_c_sample": 0.07339449541284404,
+    "seconds": 0.13773
+  },
+  {
+    "s": 4,
+    "k": 2,
+    "prime": 65521,
+    "seed": 20261103,
+    "b": 36,
+    "coefficients": 15,
+    "curve_rank": 8,
+    "rho": 26,
+    "gamma_sample": 34,
+    "gamma_upper": 34,
+    "blowup_ranks": [
+      [
+        2,
+        72
+      ]
+    ],
+    "tau_sample": 329,
+    "surplus_sample": 113,
+    "required_c_sample": 0.07079646017699115,
+    "seconds": 0.13939
+  },
+  {
+    "s": 4,
+    "k": 3,
+    "prime": 65521,
+    "seed": 20261103,
+    "b": 36,
+    "coefficients": 18,
+    "curve_rank": 8,
+    "rho": 26,
+    "gamma_sample": 34,
+    "gamma_upper": 34,
+    "blowup_ranks": [
+      [
+        2,
+        72
+      ]
+    ],
+    "tau_sample": 330,
+    "surplus_sample": 114,
+    "required_c_sample": 0.07017543859649122,
+    "seconds": 0.14337
+  },
+  {
+    "s": 5,
+    "k": 1,
+    "prime": 65521,
+    "seed": 20261103,
+    "b": 55,
+    "coefficients": 15,
+    "curve_rank": 10,
+    "rho": 40,
+    "gamma_sample": 50,
+    "gamma_upper": 50,
+    "blowup_ranks": [
+      [
+        2,
+        110
+      ]
+    ],
+    "tau_sample": 494,
+    "surplus_sample": 164,
+    "required_c_sample": 0.12195121951219512,
+    "seconds": 0.67875
+  },
+  {
+    "s": 5,
+    "k": 2,
+    "prime": 65521,
+    "seed": 20261103,
+    "b": 55,
+    "coefficients": 19,
+    "curve_rank": 10,
+    "rho": 40,
+    "gamma_sample": 50,
+    "gamma_upper": 50,
+    "blowup_ranks": [
+      [
+        2,
+        110
+      ]
+    ],
+    "tau_sample": 500,
+    "surplus_sample": 170,
+    "required_c_sample": 0.11764705882352941,
+    "seconds": 0.5521
+  },
+  {
+    "s": 5,
+    "k": 3,
+    "prime": 65521,
+    "seed": 20261103,
+    "b": 55,
+    "coefficients": 23,
+    "curve_rank": 10,
+    "rho": 40,
+    "gamma_sample": 50,
+    "gamma_upper": 50,
+    "blowup_ranks": [
+      [
+        2,
+        110
+      ]
+    ],
+    "tau_sample": 500,
+    "surplus_sample": 170,
+    "required_c_sample": 0.11764705882352941,
+    "seconds": 0.74621
+  },
+  {
+    "s": 6,
+    "k": 1,
+    "prime": 65521,
+    "seed": 20261103,
+    "b": 78,
+    "coefficients": 18,
+    "curve_rank": 12,
+    "rho": 57,
+    "gamma_sample": 69,
+    "gamma_upper": 69,
+    "blowup_ranks": [
+      [
+        2,
+        156
+      ]
+    ],
+    "tau_sample": 700,
+    "surplus_sample": 232,
+    "required_c_sample": 0.15517241379310345,
+    "seconds": 1.33846
+  },
+  {
+    "s": 6,
+    "k": 2,
+    "prime": 65521,
+    "seed": 20261103,
+    "b": 78,
+    "coefficients": 23,
+    "curve_rank": 12,
+    "rho": 57,
+    "gamma_sample": 69,
+    "gamma_upper": 69,
+    "blowup_ranks": [
+      [
+        2,
+        156
+      ]
+    ],
+    "tau_sample": 705,
+    "surplus_sample": 237,
+    "required_c_sample": 0.1518987341772152,
+    "seconds": 1.17877
+  },
+  {
+    "s": 6,
+    "k": 3,
+    "prime": 65521,
+    "seed": 20261103,
+    "b": 78,
+    "coefficients": 28,
+    "curve_rank": 12,
+    "rho": 57,
+    "gamma_sample": 69,
+    "gamma_upper": 69,
+    "blowup_ranks": [
+      [
+        2,
+        156
+      ]
+    ],
+    "tau_sample": 705,
+    "surplus_sample": 237,
+    "required_c_sample": 0.1518987341772152,
+    "seconds": 1.25143
+  }
+]

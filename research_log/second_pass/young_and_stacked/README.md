@@ -15,6 +15,13 @@ The completed main results are:
   is 31250/39197, below the existing obstruction. A uniform positive margin
   at ratio 1 is proved.
 
+`selfdual_shape_optimality.md` proves equal-gap optimality among regular
+self-dual slope profiles via a Laplace expectation and AM–GM.
+`plateau_joint_regimes.md` records the exact growing-dimension response and
+proves the reverse iterated quadratic limit is also 4π; it does not claim
+uniformity over arbitrary simultaneous limits. Its independent review is
+pending.
+
 `stacked_pieri_method.md` records the broader rectangular/nonrectangular
 construction, character upper bounds, calibration, and unsuccessful routes.
 These bounds are not called exact unless backed by a separate actual-map

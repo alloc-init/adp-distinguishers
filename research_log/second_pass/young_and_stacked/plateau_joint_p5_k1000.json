@@ -1,6 +1,6 @@
 {
   "p": 5,
-  "seconds": 2.3717218020001383,
+  "status": "Computation completed; initial serialization exceeded Python decimal-digit limit. Complete earlier rows recovered; last row summary retained from tool output. Script now fixes recording limit.",
   "rows": [
     {
       "k": 3,
@@ -111,8 +111,15 @@
       "euler_surplus": 0.738487702773417,
       "homology_correction_ratio": -0.1498252344389078,
       "seconds": 0.04196115299964731
-    },
-    {
-      "k": 1000,
-      "p": 5,
-      "psi": 
+    }
+  ],
+  "last_row_summary": {
+    "k": 1000,
+    "p": 5,
+    "epsilon_float": 0.22491204227211256,
+    "surplus_float": 0.6112008595391372,
+    "quadratic_ratio_float": 12.082548249535972,
+    "homology_correction_ratio": -0.16954254919975234,
+    "seconds": 2.2833506890001445
+  }
+}

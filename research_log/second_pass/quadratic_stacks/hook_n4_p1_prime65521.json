@@ -1,0 +1,20 @@
+{
+  "n": 4,
+  "p": 1,
+  "s": 5,
+  "psi": 20,
+  "source_component": 4,
+  "curve_rank": 3,
+  "curve_rank_formula": 3,
+  "rho": 20,
+  "gate": 23,
+  "tau": 200,
+  "gate_over_psi": 1.15,
+  "tau_over_psi": 10.0,
+  "required_ratio": -0.15,
+  "rank_seconds": 0.017147260999990976,
+  "total_seconds": 0.03536361599981319,
+  "prime": 65521,
+  "seed": 2701,
+  "scope": "Sampled modular ranks are lower bounds; \u03c8=B by irreducible balance."
+}
