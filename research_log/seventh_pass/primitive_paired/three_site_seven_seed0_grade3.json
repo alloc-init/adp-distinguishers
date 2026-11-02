@@ -1,0 +1,209 @@
+{
+  "coefficients": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "seed": 0,
+  "rows": [
+    {
+      "j": 3,
+      "active_dimension": 7,
+      "quotient": false,
+      "lower_rank": 1028,
+      "modular_rank": 1028,
+      "max_weight_block": 118,
+      "max_squared_hadamard_bound": "4645203967902297917891178050417912454945177600000000000000000",
+      "pivot_stats": {},
+      "rows": [
+        {
+          "weight": -10,
+          "rank": 1,
+          "lower": 1,
+          "rows": 1,
+          "columns": 1,
+          "relations": 0
+        },
+        {
+          "weight": -9,
+          "rank": 3,
+          "lower": 3,
+          "rows": 3,
+          "columns": 3,
+          "relations": 0
+        },
+        {
+          "weight": -8,
+          "rank": 8,
+          "lower": 8,
+          "rows": 8,
+          "columns": 8,
+          "relations": 0
+        },
+        {
+          "weight": -7,
+          "rank": 16,
+          "lower": 16,
+          "rows": 16,
+          "columns": 16,
+          "relations": 0
+        },
+        {
+          "weight": -6,
+          "rank": 29,
+          "lower": 29,
+          "rows": 29,
+          "columns": 29,
+          "relations": 0
+        },
+        {
+          "weight": -5,
+          "rank": 45,
+          "lower": 45,
+          "rows": 45,
+          "columns": 45,
+          "relations": 0
+        },
+        {
+          "weight": -4,
+          "rank": 65,
+          "lower": 65,
+          "rows": 65,
+          "columns": 65,
+          "relations": 0
+        },
+        {
+          "weight": -3,
+          "rank": 81,
+          "lower": 81,
+          "rows": 84,
+          "columns": 84,
+          "relations": 0
+        },
+        {
+          "weight": -2,
+          "rank": 100,
+          "lower": 100,
+          "rows": 102,
+          "columns": 102,
+          "relations": 0
+        },
+        {
+          "weight": -1,
+          "rank": 110,
+          "lower": 110,
+          "rows": 113,
+          "columns": 113,
+          "relations": 0
+        },
+        {
+          "weight": 0,
+          "rank": 112,
+          "lower": 112,
+          "rows": 118,
+          "columns": 118,
+          "relations": 0
+        },
+        {
+          "weight": 1,
+          "rank": 110,
+          "lower": 110,
+          "rows": 113,
+          "columns": 113,
+          "relations": 0
+        },
+        {
+          "weight": 2,
+          "rank": 100,
+          "lower": 100,
+          "rows": 102,
+          "columns": 102,
+          "relations": 0
+        },
+        {
+          "weight": 3,
+          "rank": 81,
+          "lower": 81,
+          "rows": 84,
+          "columns": 84,
+          "relations": 0
+        },
+        {
+          "weight": 4,
+          "rank": 65,
+          "lower": 65,
+          "rows": 65,
+          "columns": 65,
+          "relations": 0
+        },
+        {
+          "weight": 5,
+          "rank": 45,
+          "lower": 45,
+          "rows": 45,
+          "columns": 45,
+          "relations": 0
+        },
+        {
+          "weight": 6,
+          "rank": 29,
+          "lower": 29,
+          "rows": 29,
+          "columns": 29,
+          "relations": 0
+        },
+        {
+          "weight": 7,
+          "rank": 16,
+          "lower": 16,
+          "rows": 16,
+          "columns": 16,
+          "relations": 0
+        },
+        {
+          "weight": 8,
+          "rank": 8,
+          "lower": 8,
+          "rows": 8,
+          "columns": 8,
+          "relations": 0
+        },
+        {
+          "weight": 9,
+          "rank": 3,
+          "lower": 3,
+          "rows": 3,
+          "columns": 3,
+          "relations": 0
+        },
+        {
+          "weight": 10,
+          "rank": 1,
+          "lower": 1,
+          "rows": 1,
+          "columns": 1,
+          "relations": 0
+        }
+      ],
+      "seconds": 0.01887567799894896
+    }
+  ]
+}

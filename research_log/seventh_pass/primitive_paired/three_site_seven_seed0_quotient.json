@@ -1,0 +1,164 @@
+{
+  "coefficients": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "seed": 0,
+  "rows": [
+    {
+      "j": 1,
+      "active_dimension": 8,
+      "quotient": true,
+      "lower_rank": 240,
+      "modular_rank": 240,
+      "max_weight_block": 100,
+      "max_squared_hadamard_bound": "29386561536000000000000000000",
+      "pivot_stats": {
+        "max_numerator": 2,
+        "max_denominator": 2
+      },
+      "rows": [
+        {
+          "weight": -7,
+          "rank": 1,
+          "lower": 1,
+          "rows": 5,
+          "columns": 1,
+          "relations": 0
+        },
+        {
+          "weight": -6,
+          "rank": 3,
+          "lower": 3,
+          "rows": 13,
+          "columns": 3,
+          "relations": 0
+        },
+        {
+          "weight": -5,
+          "rank": 7,
+          "lower": 7,
+          "rows": 25,
+          "columns": 7,
+          "relations": 0
+        },
+        {
+          "weight": -4,
+          "rank": 13,
+          "lower": 13,
+          "rows": 44,
+          "columns": 13,
+          "relations": 1
+        },
+        {
+          "weight": -3,
+          "rank": 20,
+          "lower": 20,
+          "rows": 63,
+          "columns": 20,
+          "relations": 2
+        },
+        {
+          "weight": -2,
+          "rank": 27,
+          "lower": 27,
+          "rows": 80,
+          "columns": 27,
+          "relations": 4
+        },
+        {
+          "weight": -1,
+          "rank": 32,
+          "lower": 32,
+          "rows": 95,
+          "columns": 32,
+          "relations": 5
+        },
+        {
+          "weight": 0,
+          "rank": 34,
+          "lower": 34,
+          "rows": 100,
+          "columns": 34,
+          "relations": 6
+        },
+        {
+          "weight": 1,
+          "rank": 32,
+          "lower": 32,
+          "rows": 95,
+          "columns": 32,
+          "relations": 5
+        },
+        {
+          "weight": 2,
+          "rank": 27,
+          "lower": 27,
+          "rows": 80,
+          "columns": 27,
+          "relations": 4
+        },
+        {
+          "weight": 3,
+          "rank": 20,
+          "lower": 20,
+          "rows": 63,
+          "columns": 20,
+          "relations": 2
+        },
+        {
+          "weight": 4,
+          "rank": 13,
+          "lower": 13,
+          "rows": 44,
+          "columns": 13,
+          "relations": 1
+        },
+        {
+          "weight": 5,
+          "rank": 7,
+          "lower": 7,
+          "rows": 25,
+          "columns": 7,
+          "relations": 0
+        },
+        {
+          "weight": 6,
+          "rank": 3,
+          "lower": 3,
+          "rows": 13,
+          "columns": 3,
+          "relations": 0
+        },
+        {
+          "weight": 7,
+          "rank": 1,
+          "lower": 1,
+          "rows": 5,
+          "columns": 1,
+          "relations": 0
+        }
+      ],
+      "seconds": 0.05808536900076433
+    }
+  ]
+}

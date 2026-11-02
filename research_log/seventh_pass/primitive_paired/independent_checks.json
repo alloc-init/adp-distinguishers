@@ -1,0 +1,266 @@
+{
+  "active_profiles": {
+    "5:1": [
+      10,
+      50,
+      50,
+      0,
+      0,
+      0
+    ],
+    "5:2": [
+      10,
+      50,
+      100,
+      40,
+      0,
+      0
+    ],
+    "5:3": [
+      10,
+      50,
+      100,
+      50,
+      10,
+      0
+    ],
+    "6:1": [
+      10,
+      60,
+      126,
+      0,
+      0,
+      0,
+      0
+    ],
+    "6:2": [
+      10,
+      60,
+      150,
+      140,
+      0,
+      0,
+      0
+    ],
+    "6:3": [
+      10,
+      60,
+      150,
+      150,
+      60,
+      0,
+      0
+    ],
+    "6:4": [
+      10,
+      60,
+      150,
+      150,
+      60,
+      10,
+      0
+    ]
+  },
+  "factors": [
+    {
+      "d": 2,
+      "size": 14,
+      "source_target_dimensions": [
+        14,
+        14
+      ],
+      "exact_padding": 126
+    },
+    {
+      "d": 3,
+      "size": 1001,
+      "source_target_dimensions": [
+        1001,
+        1001
+      ],
+      "exact_padding": 8330
+    },
+    {
+      "d": 4,
+      "size": 326876,
+      "source_target_dimensions": [
+        326876,
+        326876
+      ],
+      "exact_padding": 2526200
+    },
+    {
+      "d": 5,
+      "size": 463991880,
+      "source_target_dimensions": [
+        463991880,
+        463991880
+      ],
+      "exact_padding": 3453726000
+    },
+    {
+      "d": 6,
+      "size": 2789279908316,
+      "source_target_dimensions": [
+        2789279908316,
+        2789279908316
+      ],
+      "exact_padding": 20313575060660
+    },
+    {
+      "d": 7,
+      "size": 69923143311577493,
+      "source_target_dimensions": [
+        69923143311577493,
+        69923143311577493
+      ],
+      "exact_padding": 502218094157088680
+    }
+  ],
+  "count": 1337,
+  "independent_three_site_profile": [
+    30,
+    210,
+    630,
+    1028,
+    630,
+    210,
+    30,
+    0
+  ],
+  "independent_three_site_quotient_rank": 240,
+  "independent_X3": 64253400657180,
+  "excluded_count": 1337,
+  "frontier_count": 0,
+  "base_excluded_count": 1315,
+  "base_frontier_count": 22,
+  "gate_deficit_count": 1278,
+  "frontier": [
+    [
+      6,
+      12,
+      1
+    ],
+    [
+      6,
+      13,
+      1
+    ],
+    [
+      6,
+      14,
+      1
+    ],
+    [
+      6,
+      15,
+      1
+    ],
+    [
+      6,
+      16,
+      1
+    ],
+    [
+      6,
+      17,
+      1
+    ],
+    [
+      6,
+      18,
+      1
+    ],
+    [
+      6,
+      18,
+      2
+    ],
+    [
+      6,
+      19,
+      1
+    ],
+    [
+      6,
+      19,
+      2
+    ],
+    [
+      6,
+      20,
+      1
+    ],
+    [
+      6,
+      20,
+      2
+    ],
+    [
+      6,
+      21,
+      1
+    ],
+    [
+      6,
+      21,
+      2
+    ],
+    [
+      6,
+      22,
+      1
+    ],
+    [
+      6,
+      22,
+      2
+    ],
+    [
+      6,
+      23,
+      1
+    ],
+    [
+      6,
+      23,
+      2
+    ],
+    [
+      6,
+      24,
+      1
+    ],
+    [
+      6,
+      24,
+      2
+    ],
+    [
+      6,
+      25,
+      1
+    ],
+    [
+      6,
+      25,
+      2
+    ]
+  ],
+  "cubic_source_zero_on_entire_frontier": true,
+  "cubic_only_ceiling_with_proved_gate_lower": "36179/66320",
+  "frontier_cubic_only_ceiling": "25773/58750",
+  "endpoint_profile": [
+    2,
+    8,
+    8,
+    2
+  ],
+  "endpoint_count": 231,
+  "endpoint_worst": [
+    7,
+    22,
+    "24149054/21041647"
+  ],
+  "seconds": 2.1687061109987553
+}
