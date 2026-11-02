@@ -1,12 +1,17 @@
 # ADP distinguisher research
 
-Updated 2 November 2026. The renewed family search produced an odd-form
-amplification that defeats the local joint inequality at **g/k=5**, with an
-explicit finite certificate whose curve degree is **below 2^234**. This
-meets the user's requirement that degree be much smaller than the roughly
-256-bit characteristic. In the unrestricted parameter limit, the required
-ratio grows without bound. These two statements have different scopes;
-arbitrarily large parameters at one fixed finite field are not asserted.
+**Pass paused at the user's request, 2 November 2026.** The main result is
+theoretical: odd-form amplification forces unbounded necessary padding
+ratios when tester size may grow. Exact finite examples respect the field's
+characteristic, but their matrix dimensions are vastly larger than the
+user's practical ceiling of approximately `2^(λ/2)=2^64` for `λ≈128`.
+**No new counterexample at that practical size scale is established here.**
+
+Start with the [short construction guide](third_pass/odd_wedge_amplification/READING_GUIDE.md),
+then the [main proof](third_pass/odd_wedge_amplification/amplification_derivation.md).
+The original single-form example defeats c=5 with curve degree below 2^234;
+the subsequent tensor-product variant certifies c=5.05 below 2^239.
+Degree admissibility and matrix-size feasibility are separate constraints.
 
 ## Main result and its precise scope
 
@@ -122,11 +127,38 @@ separates them from exploratory computations. The most reusable results are:
   versions are in
   [bounded_curve_rank_interface.md](second_pass/shared_interface/bounded_curve_rank_interface.md).
 
-## Continuing work and unsuccessful candidates
+## End-of-pass checkpoint and unsuccessful candidates
 
-Current work optimizes finite degree-admissible parameters and investigates
-shorter spanning curves. The osculating SL2 Cartan restriction is a genuine
-new candidate, but full nc rank is not automatic: common kernels already
+The following extensions are saved for later reading; active investigation
+has stopped at the user's request:
+
+- [Efficient decomposable curve](third_pass/odd_wedge_amplification/efficient_curve.md):
+  degree asymptotic to the coefficient-space dimension, improving the old
+  single-form curve by a factor q!.
+- [Multigraded tensor-product family](third_pass/odd_wedge_amplification/multigraded_family.md):
+  the tester is a product of ordinary central Koszul testers. Its spanning
+  curve has the minimum possible degree for its coefficient space. The
+  retained finite c=5.05 certificate is in
+  [finite_tensor_505_certificate.json](third_pass/odd_wedge_amplification/finite_tensor_505_certificate.json).
+- [Sharper finite error](third_pass/odd_wedge_amplification/weighted_finite_error.md):
+  weights the kernels by exterior degree instead of applying one uniform
+  error. The final saved certificate defeats c=5.0549 with degree below
+  2^240; [the optimization checkpoint](third_pass/odd_wedge_amplification/finite_optimization_summary.md)
+  records its scope. This optimizes the proved bound, not exact tester ranks.
+- [Exact weighted kernel moment](third_pass/odd_wedge_amplification/exact_weighted_kernel.md):
+  a further proved refinement, not reoptimized before the pause.
+- [Rectangular Schur-sector checkpoint](third_pass/odd_wedge_amplification/rectangular_schur_family.md):
+  a related construction with a complete draft derivation, awaiting final
+  independent review. No finite optimization was started.
+
+These improvements address degree and theoretical parameters. They do not
+make the matrices practical. For example, the original c=5 certificate has
+`a=16,005,899,303,121` and `N>=binom(2a,a)>=2^a`, already enormously beyond
+`2^64`. Even the simpler certified q=3,a=1600 example has `N>=2^1600`.
+A useful next pass would impose the matrix-size ceiling from the outset,
+rather than merely a curve-degree ceiling.
+
+ The osculating SL2 Cartan restriction remains a candidate, but full nc rank is not automatic: common kernels already
 obstruct q>=5. Finite-characteristic nilpotence constructions requiring
 curve degree comparable to or larger than the characteristic are excluded
 by the user's clarified model.

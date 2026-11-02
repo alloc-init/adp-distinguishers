@@ -1,0 +1,10 @@
+# Archived proposal: outside the requested model
+
+This provisional route is **not an admissible counterexample** under the
+user's clarified assumptions. It used characteristic-dependent nilpotence
+at degrees incompatible with degree much smaller than the characteristic.
+
+Read [scope_obstruction.md](scope_obstruction.md) for the reason this branch
+was stopped. The characteristic-zero odd-form amplification is a different
+construction; its separate matrix-size limitation is now recorded in
+[the main summary](../../SUMMARY.md).

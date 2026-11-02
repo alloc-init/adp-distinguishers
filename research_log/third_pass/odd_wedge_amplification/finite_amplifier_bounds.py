@@ -7,6 +7,7 @@ sys.path.insert(0,'research_log/second_pass/young_and_stacked')
 from plateau_reverse_limit import one as universal
 from fractions import Fraction as Q
 from math import prod
+from efficient_curve_check import degree as efficient_degree
 import json,time
 sys.set_int_max_str_digits(0)
 
@@ -45,6 +46,7 @@ def certificate(p,q,c,buffer=Q(11,10)):
     amin=hi;a=(amin*buffer.numerator+buffer.denominator-1)//buffer.denominator
     g,t,r,em,eM=bounds(p,q,a,delta,theta);J=4*g+c*t-(4+6*c)
     degree=m*(2*a+q)**q-1
+    improved_degree=m*(efficient_degree(2*a+q,q)+1)-1
     assert J<0
     return dict(p=p,q=q,c=str(c),a=a,smallest_a_for_this_bound=amin,n=2*a+q,m=m,
                 delta=str(delta),theta=str(theta),free_error_scalar=str(em),free_error_padding=str(eM),
@@ -54,6 +56,8 @@ def certificate(p,q,c,buffer=Q(11,10)):
                 normalized_margin_upper=str(J),normalized_margin_upper_decimal=decimal_bound(J,up=True),
                 necessary_c_lower=str(4*(1-g)/(t-6)),necessary_c_lower_decimal=decimal_bound(4*(1-g)/(t-6)),
                 curve_degree_bound=str(degree),curve_degree_bits=degree.bit_length(),
+                improved_curve_degree_bound=str(improved_degree),improved_curve_degree_bits=improved_degree.bit_length(),
+                improved_degree_below_2_240=improved_degree<2**240,
                 degree_below_2_240=degree<2**240,degree_below_2_256=degree<2**256,
                 asymptotic_margin=str(limiting))
 
