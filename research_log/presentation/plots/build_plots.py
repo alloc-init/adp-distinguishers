@@ -210,7 +210,7 @@ def main():
     BUILD.mkdir(parents=True,exist_ok=True)
     fields=['id','family','parameters','matrix_dimension','log2_dimension','curve_degree','degree_kind','c_lower','c_upper','c_conjecture','c_lower_exact','c_upper_exact','c_conjecture_exact','field_scope','sources']
     with (HERE/'plot_points.csv').open('w',newline='') as f:
-        writer=csv.DictWriter(f,fieldnames=fields)
+        writer=csv.DictWriter(f,fieldnames=fields,lineterminator='\n')
         writer.writeheader()
         for r in records:
             row={k:r.get(k) for k in fields}
