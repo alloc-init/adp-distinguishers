@@ -54,7 +54,7 @@
 
 \begin{frame}{Families of curve-aware ADP testers}
 \par\vspace{2mm}
-{\Large Seven research passes: what works, what is excluded, what remains open.}
+{\Large Seven research passes: large-scale profiles, finite evidence, and proof gaps.}
 \par\vspace{5mm}
 \begin{columns}[T,onlytextwidth]
 \column{.48\textwidth}
@@ -70,10 +70,9 @@ families are excluded; small-coefficient quotient and cubic families remain.
 \end{columns}
 \par\vspace{4mm}
 \[
-\boxed{\max\{\text{matrix sides}\}\le 2^{64},\qquad
- \deg P\le29{,}999,\qquad \operatorname{char}\F\text{ is about }2^{256}.}
+\boxed{\text{Theoretical view: characteristic zero, or sufficiently large at each scale.}}
 \]
-\smallnote{Reference value $c_0\approx1.244374632$: the older concatenated-Koszul asymptotic benchmark,
+\smallnote{The finite comparison retains $N\le2^{64}$ and degree $\le29{,}999$. Reference value $c_0\approx1.244374632$: the older concatenated-Koszul asymptotic benchmark,
 not a universal barrier or a proved optimum under these caps.}
 \source{\local{../SUMMARY.md}{research summary}; \local{../pass_007/RESEARCH_FRONTIER.md}{current frontier}}
 \end{frame}
@@ -133,15 +132,60 @@ Symmetric stacks; mixed tensor gradings & $(\Sym^dV)^s\to\Sym^{d+1}V$;
 or insert vectors in tensor factors & Same benchmark recovered; symmetric padding is an \emph{upper bound} & No stronger regular-limit certificate; ideal quotients and characters.\\
 Single-cell Young/Pieri plateaux & $S_\lambda V\to S_{\lambda+\square}V$, vector coefficients & $x\to1$, $y=2x$;
 $z-6\sim A(1-x)^2$ & $A:16,128/9,\ldots\to4\pi$; padding result, not an adverse gate.\\
-Odd forms; multigraded / rectangular sectors & Wedge by odd degree $Q$;
+Odd forms; multigraded / rectangular sectors; odd primitive products & Odd wedge maps or quotient products;
 decomposable or pure-power curve & $(x,y,z)\to(\frac12,\frac12+2^{-Q},\frac{55}{8})$ & \status{Exact limits}; $c_*\to\frac{16}{7}$ as $Q\to\infty$.\\
 Central odd-form amplification & $\K_{p;2p+1}\otimes\W_{a,Q}$ & $1-y\gtrsim p^{-1/2}$;
-$z-6\sim4/p$ & Necessary ratios unbounded; free modules + Kostant cohomology.\\
+$z-6\sim4/p$ & Explicit path: $c_*\sim\sqrt{p/\pi}$; free modules + Kostant cohomology.\\
 \bottomrule
 \end{tabularx}
 \par\vspace{2mm}
-\smallnote{Formal limits use characteristic zero or suitably growing fields, in the specified order (slides 9--11). None asserts an infinite sequence at fixed 256-bit characteristic, or attainment below both finite caps.}
+\smallnote{Formal limits use characteristic zero or suitably growing fields, in the specified order (slides 14--16). None asserts an infinite sequence at fixed 256-bit characteristic, or attainment below both finite caps.}
 \source{\local{asymptotic_brief.md}{asymptotic source map}; \local{../pass_004/rectangular_sectors/exact_limit.md}{exact-limit theorem}}
+\end{frame}
+
+\begin{frame}{Large-scale stacks: keep the order of limits explicit}
+\centering
+\includegraphics[width=.95\textwidth]{plots/generated/large_stacks.pdf}
+\smallnote{At each fixed row count $s$, the exterior degree $p$ or symmetric degree grows.
+Exterior dots are exact; symmetric triangles are lower certificates.
+Only after that inner limit does $s\to\infty$ yield $c_0$: exact for exterior stacks, a certificate limit for symmetric stacks.}
+\source{\local{plots/large_scale_limits.md}{finite formulas and ordered limits}; \local{plots/large_scale_points.csv}{all uncapped coordinates}}
+\end{frame}
+
+\begin{frame}{Odd forms and primitive products: matching limit profiles}
+\centering
+\includegraphics[width=.95\textwidth]{plots/generated/large_odd_profiles.pdf}
+\smallnote{Both bounds converge to $c_q=16/7-2^{5-q}/7$: $12/7$, $15/7$, $255/112$ for $q=3,5,9$.
+For fixed odd $q$, identical balanced primitive factors $T_d^{\otimes q}$ have the same exact limit as even $d\to\infty$.
+The brown finite samples use 64 free sites; the limit proof allows that proof parameter to grow.}
+\source{\local{plots/large_scale_limits.md}{odd-form intervals}; \local{plots/primitive_large_scale.md}{primitive gate lemma and exact limit}}
+\end{frame}
+
+\begin{frame}{Amplification: a proved growth law for the actual threshold}
+\centering
+\includegraphics[width=.95\textwidth]{plots/generated/large_amplification.pdf}
+\smallnote{Take $m=2p+1$, $q=$ least odd integer $\ge\log_2p$, and $a=10^4m^4q^2$.
+The finite bounds squeeze $c_*\sim\sqrt{p/\pi}$; the dashed guide is not a finite bound.
+At $p=16384$, the interval is $[71.9593,72.2094]$. Fixed-$(p,q)$ gate equality remains open.}
+\source{\local{plots/large_scale_limits.md}{finite sandwich, explicit path, and cost}; \local{../pass_004/rectangular_sectors/exact_limit.md}{rank sandwich}}
+\end{frame}
+
+\begin{frame}{Classical factors: limits of bounds are not actual thresholds}
+\centering
+\includegraphics[width=.95\textwidth]{plots/generated/large_classical.pdf}
+\smallnote{The central Koszul parameter grows while each displayed factor stays fixed.
+An upper curve above $c_0$ leaves a proof gap. The derivative-Hankel size-five upper limit is $1.24369952$;
+Clifford and Jordan upper limits are $10/7$ and $75/49$. Retained modular witnesses strengthen the characteristic-zero bounds.}
+\source{\local{plots/classical_large_scale.md}{exact bound limits and witness provenance}}
+\end{frame}
+
+\begin{frame}{Primitive rows and mixed factors have different proof gaps}
+\centering
+\includegraphics[width=.95\textwidth]{plots/generated/large_primitive.pdf}
+\smallnote{Row stacks have exact limit $0.9243230571$ on the displayed ray.
+The matrix-factor sufficient bounds tend to $8/7$ and $10/7$; the mixed Koszul ray retains only the bracket $[1/6,16/7]$.
+These are specified parameter paths, not optimized envelopes over a whole family.}
+\source{\local{plots/primitive_large_scale.md}{definitions, pass map, bounds, and missing ranks}}
 \end{frame}
 
 \begin{frame}{Comparison II: families excluded in the finite range}
@@ -343,13 +387,13 @@ Choose $Q$ so the curve term is small:
 \small
 \textbf{Method.} Free modules reduce to a fixed canonical operator. Particle--hole duality identifies the actual padding complex with a GL$_6$ parabolic complex. Kostant cohomology and hook-content identities reduce it to a $5\times5$ determinant.
 \par\vspace{3mm}
-\textbf{Status.} Scalar and padding limits are exact when the canonical ranks survive in the characteristic. The amplified gate equality is \open; its upper bound suffices.
+\textbf{Status.} Scalar and padding limits are exact when the canonical ranks survive in the characteristic. The fixed-$(p,q)$ amplified gate equality is \open. The new joint path has a proved actual-threshold growth law.
 \par\vspace{3mm}
 \textbf{Scale.} A finite certificate defeats $c=5.0549$, but its curve degree and matrix size exceed both practical caps.
 \end{columns}
 \par\vspace{2mm}
 \smallnote{Unbounded ratios allow the field to grow. The free-module top-product method already requires $N\ge10\binom{25}{12}^3>2^{64}$ for the core $p\ge2$, odd auxiliary degree $\ge3$ family. This limits the method, not every possible restricted amplifier. No single tester with $\tau<6b$ is proved.}
-\source{\local{../pass_003/odd_wedge_amplification/amplification_derivation.md}{amplification}; \local{../pass_004/amplification_size_barrier/README.md}{size obstruction}; Kostant (1961), Thm.~5.14}
+\source{\local{../pass_003/odd_wedge_amplification/amplification_derivation.md}{amplification}; \local{plots/large_scale_limits.md}{joint growth law}; \local{../pass_004/amplification_size_barrier/README.md}{size obstruction}; Kostant (1961), Thm.~5.14}
 \end{frame}
 
 \begin{frame}{A reusable finite method: three sites plus Catalan spectators}
@@ -397,11 +441,12 @@ Then $b=P(N,a)=P(N,a+1)$ and the displayed vector mark has rank $r=P(N-1,a)$.
 \toprule
 \textbf{How the primitive factor is used} & \textbf{Performance} & \textbf{Proof / unresolved step}\\
 \midrule
-Row stacks $(A_a)^s\to A_{a+1}$; general even $N$, $1\le a<N/2$ & 986,661 of 992,064 capped tuples excluded;
+Row stacks $(A_a)^s\to A_{a+1}$; general even $N$, $1\le a<N/2$ (passes 005--006) & 986,661 of 992,064 capped tuples excluded;
 5,403 remain & Exact gate, quotient Casimir bounds; remaining $a=1,2$, $N<5s$.\\
-$T_d\otimes$ complementary ordinary Koszul pair & All 1,337 excluded at $1.209475$;
+$T_d\otimes$ complementary ordinary Koszul pair (pass 007) & All 1,337 excluded at $1.209475$;
 1,278 displayed gate deficits & Exact primitive padding on active dimension 5 or 6; Catalan gain.\\
-Odd products $\bigotimes_iT_{d_i}$ & 22 of 24 remain open;
+$T_d\otimes\Mat_n$ (pass 007) & All 231 capped pairs excluded at $1.147679$ & Marked corner and scalar blowup.\\
+Odd products $\bigotimes_iT_{d_i}$ (pass 007) & 22 of 24 remain open;
 ten proved gate deficits & Full nc rank + flat relation degeneration; padding upper bound too weak.\\
 \bottomrule
 \end{tabularx}
@@ -409,7 +454,7 @@ ten proved gate deficits & Full nc rank + flat relation degeneration; padding up
 \textbf{A failed shortcut has a proof:} same-parity primitive pairs are scalar-singular.
 For $T_2\otimes T_2$, the generic scalar rank is exactly $169<196$.
 A residual product of SL$_2$ groups forces a missing target summand.
-\smallnote{For larger identical pairs, common-isotypic dimensions give upper bounds only; maximal rank on multiplicity spaces remains open. No asymptotic joint profile for the unresolved quotient-product family is claimed.}
+\smallnote{For larger identical pairs, common-isotypic dimensions give upper bounds only; maximal rank on multiplicity spaces remains open. For fixed odd $q$, $T_d^{\otimes q}$ now has exact limit $c_q$ as even $d\to\infty$; the capped cases remain unresolved. See the \local{plots/primitive_large_scale.md}{new corollary and pass map}.}
 \source{\local{../pass_007/primitive_paired/README.md}{mixed family}; \local{../pass_007/quotient_exterior_families/even_pair_obstruction.md}{pair obstruction}; \local{../pass_006/small_coefficient_families/README.md}{row-stack scope}}
 \end{frame}
 
@@ -442,7 +487,7 @@ P(t)=u(t)v(t)^T-v(t)u(t)^T.
 \textbf{Bounds.} Overlap-skew has an explicit $2\times2$ nc-full blowup; derivative-Hankel uses its support graph. Convex Hankel degenerations and core padding exclude all capped amplifications.
 \end{columns}
 \par\vspace{3mm}
-\smallnote{The finite constants are on slide 4. These are exclusions of the full coefficient spaces, not claims that all small-rank curves or all proper subspaces are covered. Unrestricted joint limits were not optimized in this branch.}
+\smallnote{The finite constants are on slide 9. These are exclusions of the full coefficient spaces, not claims that all small-rank curves or all proper subspaces are covered. Unrestricted joint limits were not optimized in this branch.}
 \source{\local{../pass_007/lie_orbit_families/README.md}{Lie families}; \local{../pass_007/overlap_skew_curves/README.md}{overlap-skew}; \local{../pass_006/derivative_hankel/README.md}{derivative-Hankel}; Ivanyos--Mittal--Qiao (background)}
 \end{frame}
 
@@ -512,61 +557,44 @@ The unrestricted five-coefficient padding question remains open.}
 \source{\local{../pass_002/curve_geometry/coefficient_dimension_bound.md}{coefficient bound}; \local{../pass_002/small_coefficients/strict_passive_rank_and_gate.md}{strict gate}; \local{../pass_006/model_audit/README.md}{model audit}; Derksen--Makam}
 \end{frame}
 
-\begin{frame}{Approximate conclusions, with their limits}
+\begin{frame}{Large-scale conclusions: what is known and what to prove}
 \begin{columns}[T,onlytextwidth]
-\column{.49\textwidth}
-\textbf{What the examples support}
+\column{.48\textwidth}
+\textbf{Established behavior}
 \begin{tightitems}
-\item A low-rank spanning curve is useful only if its deficit survives the generic mask.
-\item Even a proved gate deficit can be harmless: the mixed primitive family has 1,278 such examples, all excluded.
-\item Small local padding blocks can settle enormous finite testers without constructing them.
+\item Exterior stacks approach $c_0$ in the specified iterated limit.
+\item Odd forms and odd primitive products share $c_q$, approaching $16/7$ as odd $q$ grows.
+\item An explicit amplified path has actual threshold $c_*\sim\sqrt{p/\pi}$.
 \end{tightitems}
-\column{.47\textwidth}
-\textbf{Where a new result is needed}
+\column{.48\textwidth}
+\textbf{Concrete theorem targets}
 \begin{tightitems}
-\item Quantitative images of nonfree syzygies in quotient / isotypic modules.
-\item Generic padding quotients for the 5,403 remaining primitive stacks.
-\item Finite responses of short cubic restrictions and their amplifications.
+\item Prove generic padding equality for symmetric stacks and the Hankel/Sylvester ansatz.
+\item Close the classical and mixed-primitive intervals: sharper gates or actual padding ranks.
+\item Quantify faster convergence and cheaper curves for odd/primitive amplification.
 \end{tightitems}
 \end{columns}
 \par\vspace{4mm}
-\begin{block}{Current position}
-Unrestricted necessary ratios are unbounded. Under both practical caps,
-no stronger obstruction is certified than the historical comparison value.
-The surviving cases are concrete rank problems, not established counterexamples.
+\begin{block}{Interpretation for the next pass}
+Upper-bound plateaux above $c_0$ identify gaps in a proof method.
+Lower-bound plateaux above $c_0$ prove obstructions on that path.
+Joint growth laws require an explicit parameter path; finite capped maxima do not supply them.
 \end{block}
-\smallnote{The cubic-only kernel certificate has a proved ceiling $1.122443$ on the 24 quotient products;
-another parameter sweep of that certificate cannot reach $c_0$. This limits that method, not the actual family.}
-\source{\local{../pass_007/RESEARCH_FRONTIER.md}{precise remaining gaps}; \local{../pass_006/README.md}{older unresolved cases}}
+\smallnote{The original practical frontier is unchanged: no stronger obstruction is certified within both caps.
+The new amplifier and primitive-product limit statements are direct consequences of retained estimates, with independent checks.}
+\source{\local{plots/large_scale_limits.md}{amplified growth proof}; \local{plots/primitive_large_scale.md}{primitive corollary}; \local{plots/classical_large_scale.md}{remaining bound gaps}}
 \end{frame}
 
 \pdfstringdefDisableCommands{\def\translate#1{#1}}
 \appendix
-\begin{frame}{Beyond the caps: finite theoretical certificates}
+\begin{frame}{Hankel and Sylvester: the large-scale conjecture}
 \centering
-\includegraphics[width=.97\textwidth]{plots/generated/theoretical_bounds.pdf}
-\smallnote{Every mark is a finite lower-bound certificate; no limiting constant is plotted as a finite tester.
-The left axis displays $\log_2N$ on a logarithmic scale; the right displays $\log_2D$.
-All entries exceed both practical caps (dotted lines), while their displayed degree bounds remain below the field-characteristic scale.}
-\source{\local{plots/obstruction_data.md}{exact finite certificates and large-size coordinates}}
-\end{frame}
-
-\begin{frame}{Simple ansatz predictions (characteristic zero)}
-\centering
-\includegraphics[width=.97\textwidth]{plots/generated/conjectural_profiles.pdf}
+\includegraphics[width=.97\textwidth]{plots/generated/large_ansatz.pdf}
 \smallnote{Padding ansatz: Hankel $\tau\stackrel{?}{=}5a(7a-5)/2$; Sylvester $\tau\stackrel{?}{=}35s^2$.
 At four sampled parameters, a proved upper threshold coincides with the conjectured value (diamond around downward triangle).
-Larger predictions are unproved. These characteristic-zero witnesses are separate from the intended-prime results.}
-\source{\local{plots/obstruction_data.md}{ansatz, sampled witnesses, and field scope}}
-\end{frame}
-
-\begin{frame}{Exterior and symmetric stacks (characteristic zero)}
-\centering
-\includegraphics[width=.97\textwidth]{plots/generated/stack_variants.pdf}
-\smallnote{The symmetric-stack points are proved necessary-ratio certificates from the retained characteristic-zero theorem;
-no upper threshold or conjectural equality is assigned. Their degree and matrix size meet the numerical caps.
-Exterior-stack dots are exact finite thresholds, repeated for comparison. Neither sample is a finite optimization.}
-\source{\local{plots/obstruction_data.md}{symmetric-stack formula and scope}; \local{../pass_001/koszul_families/symmetric_family.md}{original theorem}}
+The proved lower certificates tend to $1/4$; the conjectured actual thresholds tend to $4/11$.
+The missing theorem is the generic padding formula, not field-size transfer.}
+\source{\local{plots/classical_large_scale.md}{ansatz, witnesses, and limit derivations}}
 \end{frame}
 
 \begin{frame}{Additional families and conjectural profiles}
@@ -605,7 +633,7 @@ The linked notes contain exact hypotheses, derivations, certificates, and indepe
 \textbf{Question} & \textbf{Primary internal note}\\
 \midrule
 Why can the formal ratio grow without bound? & \local{../pass_003/odd_wedge_amplification/READING_GUIDE.md}{Odd-form amplification: reading guide}, then \local{../pass_003/odd_wedge_amplification/amplification_derivation.md}{derivation}.\\
-Which limiting profiles are equalities? & \local{../pass_004/rectangular_sectors/exact_limit.md}{Exact scalar, gate and padding limits}.\\
+Which limiting profiles are equalities? & \local{../pass_004/rectangular_sectors/exact_limit.md}{Odd-form limits}; \local{plots/primitive_large_scale.md}{primitive-product limit and pass map}; \local{plots/large_scale_limits.md}{amplified growth law}.\\
 Why does the size cap change the problem? & \local{../pass_004/amplification_size_barrier/README.md}{Free-module size obstruction}; \local{../pass_006/model_audit/README.md}{coefficient/degree audit}.\\
 How are nonfree kernels certified? & \local{../pass_005/nonfree_syzygies/README.md}{Universal cubic-syzygy maps}; \local{../pass_005/new_group_families/row_casimir_exact.md}{actual row Casimir calculation}.\\
 How do small witnesses close whole families? & \local{../pass_006/boolean_padding/README.md}{Catalan spectator proof}; \local{../pass_007/primitive_paired/three_site_gain.md}{seven-direction primitive gain}.\\

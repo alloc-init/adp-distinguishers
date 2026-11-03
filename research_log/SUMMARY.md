@@ -3,11 +3,24 @@
 [Pass index and naming convention](README.md): `pass_001` through `pass_007`;
 the next investigation will use `pass_008`.
 
-**Presentation:** [23-slide PDF](presentation/adp_families.pdf) — family constructions,
+**Presentation:** [26-slide PDF](presentation/adp_families.pdf) — family constructions,
 practical and asymptotic comparisons, proof methods, and remaining gaps.
-Six new graph slides compare parameter-matched bounds against degree and
-log-dimension; [plot data and conventions](presentation/plots/README.md).
+Theoretical profiles now lead: five main graph slides and an appendix
+conjecture plot compare uncapped parameter paths against degree and
+log-dimension. Three further graphs retain the practical comparison;
+[plot data and conventions](presentation/plots/README.md).
 [LaTeX source, build instructions, and source map](presentation/README.md).
+
+**Large-scale presentation update (3 November):** with characteristic zero
+or fields growing with scale, the retained estimates yield an explicit
+amplified path with actual threshold
+[$c_*\sim\sqrt{p/\pi}$](presentation/plots/large_scale_limits.md).
+A new gate lemma also proves that fixed odd products $T_d^{\otimes q}$ of
+identical balanced primitive factors, as even $d\to\infty$, have exact
+profile $(1/2,1/2+2^{-q},55/8)$ and threshold $16/7-2^{5-q}/7$;
+see the [proof and primitive-family pass map](presentation/plots/primitive_large_scale.md).
+Both deductions received independent checks. The finite frontier below is
+unchanged; the presentation update does not start a new numbered pass.
 
 **Seventh-pass update:** the [new-family search](pass_007/README.md)
 constructs 24 balanced products of quotient exterior maps, ten with proved

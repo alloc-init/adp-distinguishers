@@ -175,6 +175,19 @@ best rectangle certificate0.483510020811; best nonrectangle0.481243458972,
 the latter with degree8772. These are lower bounds on necessary c, not
 exclusions of actual responses.
 
+### Odd primitive products: 3 November follow-up
+
+The balanced quotient maps from pass 007 also have this exact limiting
+profile: for fixed odd `q>=3`, take `T_d` on `Lambda(V)/(omega)`, with
+`dim V=d²+2d−2`, and let even `d` grow in `T_d^{tensor q}`. Then
+`(rho,gamma,tau)/b -> (1/2,1/2+2^(-q),55/8)` and `c_* -> c_q`.
+Flat relation degeneration leaves free exterior sites. The first-site
+marked-gate lemma gives `gamma>=R_diag+r`, with marked rank preserved;
+binomial occupancy weights then squeeze all three actual limits.
+The [proof and source map](plots/primitive_large_scale.md) distinguish this
+uncapped corollary from the 22 still-open capped products. No generic
+maximal-rank assumption on multiplicity spaces is made.
+
 ## 5. Central Koszul amplification of odd forms
 
 Construction: `K_(p;2p+1) tensor W_(a,q)` (or the preceding multigraded /
@@ -188,7 +201,7 @@ For fixed p,q and a -> infinity:
     gamma/b <= 1-delta_p+alpha_p 2^(-q)+o(1).
 
 Scalar and padding limits are exact in the characteristic range preserving
-the canonical ranks. **The amplified gate equality is not proved.**
+the canonical ranks. **The amplified gate equality at fixed `(p,q)` is not proved.**
 The characteristic-zero canonical ranks always give valid upper bounds
 after reduction of the integer matrix, so the adverse-family theorem
 does not need an unrestricted modular Kostant theorem.
@@ -197,6 +210,13 @@ Choose p for the desired c, then odd q making alpha_p2^-q small relative to
 delta_p, then sufficiently large a. This yields necessary ratios with
 lower bound asymptotic to `sqrt(p/pi)`, hence no fixed finite c works for
 the unrestricted family. This does **not** give one tester with tau<6b.
+
+**3 November refinement:** the finite sandwiches plus `gamma>=rho` prove
+the actual threshold's growth, not only a lower certificate, on the explicit
+path `m=2p+1`, `q=least odd integer >=log2 p`, `a=10^4 m^4 q²`:
+`c_*~sqrt(p/pi)`. The field grows with the scale. See the
+[finite bounds, proof and construction costs](plots/large_scale_limits.md).
+No fixed-`(p,q)` gate equality is used.
 
 Methods: free-module reduction + particle-hole duality identifies the
 actual padding differential with a GL6 parabolic cohomology complex;

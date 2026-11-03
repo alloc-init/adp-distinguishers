@@ -1,0 +1,2400 @@
+{
+  "description": "Primitive-family large-scale curves with growing characteristic.",
+  "records": [
+    {
+      "family": "primitive_rows",
+      "series": "primitive_rows_a8",
+      "id": "primitive_rows_a8__N26_a8_s2",
+      "parameters": {
+        "N": 26,
+        "a": 8,
+        "s": 2
+      },
+      "matrix_dimension": "2664090",
+      "log2_dimension": 21.34521139060739,
+      "curve_degree": "51",
+      "log2_degree": 5.672425341971495,
+      "degree_kind": "exact",
+      "c_lower": 0.04702136095554344,
+      "c_upper": 0.04702136095554344,
+      "c_conjecture": null,
+      "c_lower_exact": "3795/80708",
+      "c_upper_exact": "3795/80708",
+      "exact_threshold": true,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "gate_over_nc": 0.9769230769230769,
+      "padding_over_nc": 7.963101246579507,
+      "notes": "Exact pure-curve threshold in the spectator-Lefschetz range; matrix side is max(source,target), not nc rank."
+    },
+    {
+      "family": "primitive_rows",
+      "series": "primitive_rows_a8",
+      "id": "primitive_rows_a8__N44_a8_s4",
+      "parameters": {
+        "N": 44,
+        "a": 8,
+        "s": 4
+      },
+      "matrix_dimension": "680694300",
+      "log2_dimension": 29.342431788036766,
+      "curve_degree": "175",
+      "log2_degree": 7.451211111832329,
+      "degree_kind": "exact",
+      "c_lower": 0.4222847678605469,
+      "c_upper": 0.4222847678605469,
+      "c_conjecture": null,
+      "c_lower_exact": "8914097/21109208",
+      "c_upper_exact": "8914097/21109208",
+      "exact_threshold": true,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "gate_over_nc": 0.8271972213832679,
+      "padding_over_nc": 7.636836483515291,
+      "notes": "Exact pure-curve threshold in the spectator-Lefschetz range; matrix side is max(source,target), not nc rank."
+    },
+    {
+      "family": "primitive_rows",
+      "series": "primitive_rows_a8",
+      "id": "primitive_rows_a8__N80_a8_s8",
+      "parameters": {
+        "N": 80,
+        "a": 8,
+        "s": 8
+      },
+      "matrix_dimension": "229496295600",
+      "log2_dimension": 37.73967991041688,
+      "curve_degree": "639",
+      "log2_degree": 9.319672120946995,
+      "degree_kind": "exact",
+      "c_lower": 0.6493380174652815,
+      "c_upper": 0.6493380174652815,
+      "c_conjecture": null,
+      "c_lower_exact": "876198101/1349371325",
+      "c_upper_exact": "876198101/1349371325",
+      "exact_threshold": true,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "gate_over_nc": 0.7471661012662845,
+      "padding_over_nc": 7.557487114157667,
+      "notes": "Exact pure-curve threshold in the spectator-Lefschetz range; matrix side is max(source,target), not nc rank."
+    },
+    {
+      "family": "primitive_rows",
+      "series": "primitive_rows_a8",
+      "id": "primitive_rows_a8__N152_a8_s16",
+      "parameters": {
+        "N": 152,
+        "a": 8,
+        "s": 16
+      },
+      "matrix_dimension": "93507638520240",
+      "log2_dimension": 46.410149455275565,
+      "curve_degree": "2431",
+      "log2_degree": 11.247334178028728,
+      "degree_kind": "exact",
+      "c_lower": 0.7791037107109477,
+      "c_upper": 0.7791037107109477,
+      "c_conjecture": null,
+      "c_lower_exact": "292500185039/375431641536",
+      "c_upper_exact": "292500185039/375431641536",
+      "exact_threshold": true,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "gate_over_nc": 0.7025921170748944,
+      "padding_over_nc": 7.5269232007826785,
+      "notes": "Exact pure-curve threshold in the spectator-Lefschetz range; matrix side is max(source,target), not nc rank."
+    },
+    {
+      "family": "primitive_rows",
+      "series": "primitive_rows_a8",
+      "id": "primitive_rows_a8__N296_a8_s32",
+      "parameters": {
+        "N": 296,
+        "a": 8,
+        "s": 32
+      },
+      "matrix_dimension": "42485382319498272",
+      "log2_dimension": 55.23781606573735,
+      "curve_degree": "9471",
+      "log2_degree": 13.209301046034142,
+      "degree_kind": "exact",
+      "c_lower": 0.8494957330346629,
+      "c_upper": 0.8494957330346629,
+      "c_conjecture": null,
+      "c_lower_exact": "2729494275122487/3213075909600964",
+      "c_upper_exact": "2729494275122487/3213075909600964",
+      "exact_threshold": true,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "gate_over_nc": 0.6787092456910968,
+      "padding_over_nc": 7.512853999448132,
+      "notes": "Exact pure-curve threshold in the spectator-Lefschetz range; matrix side is max(source,target), not nc rank."
+    },
+    {
+      "family": "primitive_rows",
+      "series": "primitive_rows_a8",
+      "id": "primitive_rows_a8__N584_a8_s64",
+      "parameters": {
+        "N": 584,
+        "a": 8,
+        "s": 64
+      },
+      "matrix_dimension": "20463374319104059200",
+      "log2_dimension": 64.14967786153309,
+      "curve_degree": "37375",
+      "log2_degree": 15.189785958860192,
+      "degree_kind": "exact",
+      "c_lower": 0.8863136573085987,
+      "c_upper": 0.8863136573085987,
+      "c_conjecture": null,
+      "c_lower_exact": "620747819899558677/700370365254820052",
+      "c_upper_exact": "620747819899558677/700370365254820052",
+      "exact_threshold": true,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "gate_over_nc": 0.6663033824148001,
+      "padding_over_nc": 7.5059978590356415,
+      "notes": "Exact pure-curve threshold in the spectator-Lefschetz range; matrix side is max(source,target), not nc rank."
+    },
+    {
+      "family": "primitive_rows",
+      "series": "primitive_rows_a8",
+      "id": "primitive_rows_a8__N1160_a8_s128",
+      "parameters": {
+        "N": 1160,
+        "a": 8,
+        "s": 128
+      },
+      "matrix_dimension": "10158496736800315812480",
+      "log2_dimension": 73.10510501415743,
+      "curve_degree": "148479",
+      "log2_degree": 17.179899373555486,
+      "degree_kind": "exact",
+      "c_lower": 0.9051638549795652,
+      "c_upper": 0.9051638549795652,
+      "c_conjecture": null,
+      "c_lower_exact": "265699734831108383563/293537720678325981660",
+      "c_upper_exact": "265699734831108383563/293537720678325981660",
+      "exact_threshold": true,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "gate_over_nc": 0.6599754368629398,
+      "padding_over_nc": 7.50259894389944,
+      "notes": "Exact pure-curve threshold in the spectator-Lefschetz range; matrix side is max(source,target), not nc rank."
+    },
+    {
+      "family": "primitive_rows",
+      "series": "primitive_rows_a8",
+      "id": "primitive_rows_a8__N2312_a8_s256",
+      "parameters": {
+        "N": 2312,
+        "a": 8,
+        "s": 256
+      },
+      "matrix_dimension": "5120969462419257352832256",
+      "log2_dimension": 82.08269123326933,
+      "curve_degree": "591871",
+      "log2_degree": 19.174923244986722,
+      "degree_kind": "exact",
+      "c_lower": 0.9147041074111555,
+      "c_upper": 0.9147041074111555,
+      "c_conjecture": null,
+      "c_lower_exact": "1757618719597007869243807/1921516155176688154519628",
+      "c_upper_exact": "1757618719597007869243807/1921516155176688154519628",
+      "exact_threshold": true,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "gate_over_nc": 0.656779044680894,
+      "padding_over_nc": 7.500904839229413,
+      "notes": "Exact pure-curve threshold in the spectator-Lefschetz range; matrix side is max(source,target), not nc rank."
+    },
+    {
+      "family": "primitive_rows",
+      "series": "primitive_rows_a8",
+      "id": "primitive_rows_a8__N4616_a8_s512",
+      "parameters": {
+        "N": 4616,
+        "a": 8,
+        "s": 512
+      },
+      "matrix_dimension": "2601590257541443175031458304",
+      "log2_dimension": 91.07145232187713,
+      "curve_degree": "2363391",
+      "log2_degree": 21.172426898211263,
+      "degree_kind": "exact",
+      "c_lower": 0.9195036529397046,
+      "c_upper": 0.9195036529397046,
+      "c_conjecture": null,
+      "c_lower_exact": "179419788382202815523970419/195126781507161746181189660",
+      "c_upper_exact": "179419788382202815523970419/195126781507161746181189660",
+      "exact_threshold": true,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "gate_over_nc": 0.6551725944641906,
+      "padding_over_nc": 7.5000588825650745,
+      "notes": "Exact pure-curve threshold in the spectator-Lefschetz range; matrix side is max(source,target), not nc rank."
+    },
+    {
+      "family": "primitive_rows",
+      "series": "primitive_rows_a8",
+      "id": "primitive_rows_a8__N9224_a8_s1024",
+      "parameters": {
+        "N": 9224,
+        "a": 8,
+        "s": 1024
+      },
+      "matrix_dimension": "1326828578173087093365769344000",
+      "log2_dimension": 100.06582483798107,
+      "curve_degree": "9445375",
+      "log2_degree": 23.171176644910883,
+      "degree_kind": "exact",
+      "c_lower": 0.9219108610431628,
+      "c_upper": 0.9219108610431628,
+      "c_conjecture": null,
+      "c_lower_exact": "13896826509032962525079409311/15073937292926989669813907340",
+      "c_upper_exact": "13896826509032962525079409311/15073937292926989669813907340",
+      "exact_threshold": true,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "gate_over_nc": 0.6543672869361509,
+      "padding_over_nc": 7.499636147784431,
+      "notes": "Exact pure-curve threshold in the spectator-Lefschetz range; matrix side is max(source,target), not nc rank."
+    },
+    {
+      "family": "primitive_rows",
+      "series": "primitive_rows_a8",
+      "id": "primitive_rows_a8__N18440_a8_s2048",
+      "parameters": {
+        "N": 18440,
+        "a": 8,
+        "s": 2048
+      },
+      "matrix_dimension": "678011643834481423713797326448640",
+      "log2_dimension": 109.06300908609647,
+      "curve_degree": "37765119",
+      "log2_degree": 25.170550997114912,
+      "degree_kind": "exact",
+      "c_lower": 0.9231163340985723,
+      "c_upper": 0.9231163340985723,
+      "c_conjecture": null,
+      "c_lower_exact": "234616351421858091164744188153087/254156862743591374422943958286860",
+      "c_upper_exact": "234616351421858091164744188153087/254156862743591374422943958286860",
+      "exact_threshold": true,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "gate_over_nc": 0.6539641101916008,
+      "padding_over_nc": 7.4994248374829375,
+      "notes": "Exact pure-curve threshold in the spectator-Lefschetz range; matrix side is max(source,target), not nc rank."
+    },
+    {
+      "family": "primitive_rows",
+      "series": "primitive_rows_a8",
+      "id": "primitive_rows_a8__N36872_a8_s4096",
+      "parameters": {
+        "N": 36872,
+        "a": 8,
+        "s": 4096
+      },
+      "matrix_dimension": "346803242232690148482375695386693632",
+      "log2_dimension": 118.0616007073082,
+      "curve_degree": "151027711",
+      "log2_degree": 27.17023804278413,
+      "degree_kind": "exact",
+      "c_lower": 0.9237195391549377,
+      "c_upper": 0.9237195391549377,
+      "c_conjecture": null,
+      "c_lower_exact": "9236640311360517221939682141352763/9999399081468638262791932628714812",
+      "c_upper_exact": "9236640311360517221939682141352763/9999399081468638262791932628714812",
+      "exact_threshold": true,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "gate_over_nc": 0.653762390776323,
+      "padding_over_nc": 7.499319196129299,
+      "notes": "Exact pure-curve threshold in the spectator-Lefschetz range; matrix side is max(source,target), not nc rank."
+    },
+    {
+      "family": "primitive_rows",
+      "series": "primitive_rows_a8",
+      "id": "primitive_rows_a8__N73736_a8_s8192",
+      "parameters": {
+        "N": 73736,
+        "a": 8,
+        "s": 8192
+      },
+      "matrix_dimension": "177476595850314779867327655748482932736",
+      "log2_dimension": 127.06089639215728,
+      "curve_degree": "604045311",
+      "log2_degree": 29.17008153299222,
+      "degree_kind": "exact",
+      "c_lower": 0.9240212589754194,
+      "c_upper": 0.9240212589754194,
+      "c_conjecture": null,
+      "c_lower_exact": "1117581420325195884934264690193774201/1209475874575008589028445690140932692",
+      "c_upper_exact": "1117581420325195884934264690193774201/1209475874575008589028445690140932692",
+      "exact_threshold": true,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "gate_over_nc": 0.653661498270642,
+      "padding_over_nc": 7.499266378842356,
+      "notes": "Exact pure-curve threshold in the spectator-Lefschetz range; matrix side is max(source,target), not nc rank."
+    },
+    {
+      "family": "primitive_rows",
+      "series": "primitive_rows_a8",
+      "id": "primitive_rows_a8__N147464_a8_s16384",
+      "parameters": {
+        "N": 147464,
+        "a": 8,
+        "s": 16384
+      },
+      "matrix_dimension": "90845837189043777067033690879235475456000",
+      "log2_dimension": 136.06054420313694,
+      "curve_degree": "2416050175",
+      "log2_degree": 31.170003269937343,
+      "degree_kind": "exact",
+      "c_lower": 0.9241721482287779,
+      "c_upper": 0.9241721482287779,
+      "c_conjecture": null,
+      "c_lower_exact": "127400788237381324119835356729247799097/137853957708584162625439847821931936084",
+      "c_upper_exact": "127400788237381324119835356729247799097/137853957708584162625439847821931936084",
+      "exact_threshold": true,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "gate_over_nc": 0.6536110438136259,
+      "padding_over_nc": 7.499239971038928,
+      "notes": "Exact pure-curve threshold in the spectator-Lefschetz range; matrix side is max(source,target), not nc rank."
+    },
+    {
+      "family": "primitive_rows",
+      "series": "primitive_rows_a8",
+      "id": "primitive_rows_a8__N294920_a8_s32768",
+      "parameters": {
+        "N": 294920,
+        "a": 8,
+        "s": 32768
+      },
+      "matrix_dimension": "46507391375957252209797103256779330122055680",
+      "log2_dimension": 145.06036810076486,
+      "curve_degree": "9663938559",
+      "log2_degree": 33.169964136369884,
+      "degree_kind": "exact",
+      "c_lower": 0.9242476001937435,
+      "c_upper": 0.9242476001937435,
+      "c_conjecture": null,
+      "c_lower_exact": "3222164019742102208451554113163035576484659/3486256300872907319199453970929252560746908",
+      "c_upper_exact": "3222164019742102208451554113163035576484659/3486256300872907319199453970929252560746908",
+      "exact_threshold": true,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "gate_over_nc": 0.6535858145334905,
+      "padding_over_nc": 7.499226767346296,
+      "notes": "Exact pure-curve threshold in the spectator-Lefschetz range; matrix side is max(source,target), not nc rank."
+    },
+    {
+      "family": "primitive_rows",
+      "series": "primitive_rows_a8",
+      "id": "primitive_rows_a8__N589832_a8_s65536",
+      "parameters": {
+        "N": 589832,
+        "a": 8,
+        "s": 65536
+      },
+      "matrix_dimension": "23810331105302477773239013801448185862017056768",
+      "log2_dimension": 154.06028004761325,
+      "curve_degree": "38655229951",
+      "log2_degree": 35.16994456907612,
+      "degree_kind": "exact",
+      "c_lower": 0.9242853280111114,
+      "c_upper": 0.9242853280111114,
+      "c_conjecture": null,
+      "c_lower_exact": "749866984192990004426524874664889324679615581/811293830452294428205466537726489512783072164",
+      "c_upper_exact": "749866984192990004426524874664889324679615581/811293830452294428205466537726489512783072164",
+      "exact_threshold": true,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "gate_over_nc": 0.6535731993804431,
+      "padding_over_nc": 7.499220165552135,
+      "notes": "Exact pure-curve threshold in the spectator-Lefschetz range; matrix side is max(source,target), not nc rank."
+    },
+    {
+      "family": "primitive_rows",
+      "series": "primitive_rows_a8",
+      "id": "primitive_rows_a8__N1179656_a8_s131072",
+      "parameters": {
+        "N": 1179656,
+        "a": 8,
+        "s": 131072
+      },
+      "matrix_dimension": "12190517499320450508557293592875883380259850682368",
+      "log2_dimension": 163.06023602054603,
+      "curve_degree": "154619871231",
+      "log2_degree": 37.16993478530172,
+      "degree_kind": "exact",
+      "c_lower": 0.9243041923785559,
+      "c_upper": 0.9243041923785559,
+      "c_conjecture": null,
+      "c_lower_exact": "844639773864644120368975386170091324221800936243/913811471190120300354627076195151543338049477020",
+      "c_upper_exact": "844639773864644120368975386170091324221800936243/913811471190120300354627076195151543338049477020",
+      "exact_threshold": true,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "gate_over_nc": 0.6535668916756654,
+      "padding_over_nc": 7.499216864668078,
+      "notes": "Exact pure-curve threshold in the spectator-Lefschetz range; matrix side is max(source,target), not nc rank."
+    },
+    {
+      "family": "primitive_rows",
+      "series": "primitive_rows_a8",
+      "id": "primitive_rows_a8__N2359304_a8_s262144",
+      "parameters": {
+        "N": 2359304,
+        "a": 8,
+        "s": 262144
+      },
+      "matrix_dimension": "6241449722492207713705426549704741616259558572032000",
+      "log2_dimension": 172.06021400688957,
+      "curve_degree": "618477387775",
+      "log2_degree": 39.169929893382644,
+      "degree_kind": "exact",
+      "c_lower": 0.9243136246769731,
+      "c_upper": 0.9243136246769731,
+      "c_conjecture": null,
+      "c_lower_exact": "308894930374009023680924062315393266977705730642505/334188442242167406595878534421618768536741812905108",
+      "c_upper_exact": "308894930374009023680924062315393266977705730642505/334188442242167406595878534421618768536741812905108",
+      "exact_threshold": true,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "gate_over_nc": 0.6535637377912118,
+      "padding_over_nc": 7.499215214229304,
+      "notes": "Exact pure-curve threshold in the spectator-Lefschetz range; matrix side is max(source,target), not nc rank."
+    },
+    {
+      "family": "primitive_rows",
+      "series": "primitive_rows_a8",
+      "id": "primitive_rows_a8__N4718600_a8_s524288",
+      "parameters": {
+        "N": 4718600,
+        "a": 8,
+        "s": 524288
+      },
+      "matrix_dimension": "3195597877414067153611423973606563145551937583985459200",
+      "log2_dimension": 181.06020300003064,
+      "curve_degree": "2473905356799",
+      "log2_degree": 41.169927447415134,
+      "degree_kind": "exact",
+      "c_lower": 0.9243183408548561,
+      "c_upper": 0.9243183408548561,
+      "c_conjecture": null,
+      "c_lower_exact": "28386564704403092580690304049068206098937441741279337/30710809739153039626678664794360963121121840691362580",
+      "c_upper_exact": "28386564704403092580690304049068206098937441741279337/30710809739153039626678664794360963121121840691362580",
+      "exact_threshold": true,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "gate_over_nc": 0.6535621608409687,
+      "padding_over_nc": 7.499214389010731,
+      "notes": "Exact pure-curve threshold in the spectator-Lefschetz range; matrix side is max(source,target), not nc rank."
+    },
+    {
+      "family": "primitive_rows",
+      "series": "primitive_rows_a8",
+      "id": "primitive_rows_a8__N9437192_a8_s1048576",
+      "parameters": {
+        "N": 9437192,
+        "a": 8,
+        "s": 1048576
+      },
+      "matrix_dimension": "1636139871854510474611058596587222057449334321002723672064",
+      "log2_dimension": 190.06019749659347,
+      "curve_degree": "9895613038591",
+      "log2_degree": 43.16992622442939,
+      "degree_kind": "exact",
+      "c_lower": 0.9243206989509662,
+      "c_upper": 0.9243206989509662,
+      "c_conjecture": null,
+      "c_lower_exact": "51529277438724755772424821577569805752299867266760012893/55748267346178194771930106443302435220338342455850732452",
+      "c_upper_exact": "51529277438724755772424821577569805752299867266760012893/55748267346178194771930106443302435220338342455850732452",
+      "exact_threshold": true,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "gate_over_nc": 0.6535613723638432,
+      "padding_over_nc": 7.499213976401647,
+      "notes": "Exact pure-curve threshold in the spectator-Lefschetz range; matrix side is max(source,target), not nc rank."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n2",
+      "id": "primitive_matrix_n2__d2_n2",
+      "parameters": {
+        "d": 2,
+        "n": 2
+      },
+      "matrix_dimension": "28",
+      "log2_dimension": 4.807354922057604,
+      "curve_degree": "23",
+      "log2_degree": 4.523561956057013,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.047619047619047616,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "1/21",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.9642857142857143,
+      "padding_lower_over_nc": 9.0,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n4",
+      "id": "primitive_matrix_n4__d2_n4",
+      "parameters": {
+        "d": 2,
+        "n": 4
+      },
+      "matrix_dimension": "56",
+      "log2_dimension": 5.807354922057604,
+      "curve_degree": "95",
+      "log2_degree": 6.569855608330948,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.11904761904761904,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "5/42",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.9107142857142857,
+      "padding_lower_over_nc": 9.0,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_pair",
+      "series": "primitive_pair_a1_n_dplus1",
+      "id": "primitive_pair_a1_n_dplus1__d2_n3_a1",
+      "parameters": {
+        "d": 2,
+        "n": 3,
+        "a": 1
+      },
+      "matrix_dimension": "126",
+      "log2_dimension": 6.977279923499917,
+      "curve_degree": "53",
+      "log2_degree": 5.727920454563199,
+      "degree_kind": "exact",
+      "c_lower": 0.0,
+      "c_upper": 0.09523809523809523,
+      "c_conjecture": null,
+      "c_lower_exact": "0",
+      "c_upper_exact": "2/21",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "gate_lower_over_nc": 0.9285714285714286,
+      "gate_upper_over_nc": 1.253968253968254,
+      "padding_lower_over_nc": 9.0,
+      "padding_upper_over_nc": 10.0,
+      "notes": "Only elementary product and preceding-differential bounds are used, uniformly beyond the old finite screen. The cubic source vanishes at a=1. Stronger certificates can improve this bracket."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n2",
+      "id": "primitive_matrix_n2__d4_n2",
+      "parameters": {
+        "d": 4,
+        "n": 2
+      },
+      "matrix_dimension": "653752",
+      "log2_dimension": 19.318383929388236,
+      "curve_degree": "87",
+      "log2_degree": 6.442943495848728,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.4276600866634569,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "3553/8308",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.8152173913043478,
+      "padding_lower_over_nc": 7.728312877054296,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n4",
+      "id": "primitive_matrix_n4__d4_n4",
+      "parameters": {
+        "d": 4,
+        "n": 4
+      },
+      "matrix_dimension": "1307504",
+      "log2_dimension": 20.318383929388236,
+      "curve_degree": "351",
+      "log2_degree": 8.45532722030456,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.5705946076071257,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "9481/16616",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.7534584980237155,
+      "padding_lower_over_nc": 7.728312877054296,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_pair",
+      "series": "primitive_pair_a1_n_dplus1",
+      "id": "primitive_pair_a1_n_dplus1__d4_n5_a1",
+      "parameters": {
+        "d": 4,
+        "n": 5,
+        "a": 1
+      },
+      "matrix_dimension": "16343800",
+      "log2_dimension": 23.96224011916296,
+      "curve_degree": "549",
+      "log2_degree": 9.100662339005199,
+      "degree_kind": "exact",
+      "c_lower": 0.0,
+      "c_upper": 0.6540683678382282,
+      "c_conjecture": null,
+      "c_lower_exact": "0",
+      "c_upper_exact": "2717/4154",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "gate_lower_over_nc": 0.717391304347826,
+      "gate_upper_over_nc": 1.0989129822929795,
+      "padding_lower_over_nc": 7.728312877054296,
+      "padding_upper_over_nc": 10.0,
+      "notes": "Only elementary product and preceding-differential bounds are used, uniformly beyond the old finite screen. The cubic source vanishes at a=1. Stronger certificates can improve this bracket."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n2",
+      "id": "primitive_matrix_n2__d6_n2",
+      "parameters": {
+        "d": 6,
+        "n": 2
+      },
+      "matrix_dimension": "5578559816632",
+      "log2_dimension": 42.34302985683553,
+      "curve_degree": "183",
+      "log2_degree": 7.515699838284043,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.6800650121897855,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "10879/15997",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.7819148936170213,
+      "padding_lower_over_nc": 7.282730929978311,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n4",
+      "id": "primitive_matrix_n4__d6_n4",
+      "parameters": {
+        "d": 6,
+        "n": 4
+      },
+      "matrix_dimension": "11157119633264",
+      "log2_dimension": 43.34302985683553,
+      "curve_degree": "735",
+      "log2_degree": 9.521600439723727,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.8744208136586585,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "1147025/1311754",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.7195883441258094,
+      "padding_lower_over_nc": 7.282730929978311,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_pair",
+      "series": "primitive_pair_a1_n_dplus1",
+      "id": "primitive_pair_a1_n_dplus1__d6_n7_a1",
+      "parameters": {
+        "d": 6,
+        "n": 7,
+        "a": 1
+      },
+      "matrix_dimension": "410024146522452",
+      "log2_dimension": 48.542702201671894,
+      "curve_degree": "2253",
+      "log2_degree": 11.137631598235428,
+      "degree_kind": "exact",
+      "c_lower": 0.0,
+      "c_upper": 1.0947388001103866,
+      "c_conjecture": null,
+      "c_lower_exact": "0",
+      "c_upper_exact": "718014/655877",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "gate_lower_over_nc": 0.648936170212766,
+      "gate_upper_over_nc": 1.025032316668411,
+      "padding_lower_over_nc": 7.282730929978311,
+      "padding_upper_over_nc": 10.0,
+      "notes": "Only elementary product and preceding-differential bounds are used, uniformly beyond the old finite screen. The cubic source vanishes at a=1. Stronger certificates can improve this bracket."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n2",
+      "id": "primitive_matrix_n2__d8_n2",
+      "parameters": {
+        "d": 8,
+        "n": 2
+      },
+      "matrix_dimension": "14475154961863401620360",
+      "log2_dimension": 73.61599688040074,
+      "curve_degree": "311",
+      "log2_degree": 8.280770770130603,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.8284401562141052,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "18031/21765",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.7689873417721519,
+      "padding_lower_over_nc": 7.115410239327628,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n4",
+      "id": "primitive_matrix_n4__d8_n4",
+      "parameters": {
+        "d": 8,
+        "n": 4
+      },
+      "matrix_dimension": "28950309923726803240720",
+      "log2_dimension": 74.61599688040074,
+      "curve_degree": "1247",
+      "log2_degree": 10.28424574982967,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.0523546979094878,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "45809/43530",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.7065481986368062,
+      "padding_lower_over_nc": 7.115410239327628,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_pair",
+      "series": "primitive_pair_a1_n_dplus1",
+      "id": "primitive_pair_a1_n_dplus1__d8_n9_a1",
+      "parameters": {
+        "d": 8,
+        "n": 9,
+        "a": 1
+      },
+      "matrix_dimension": "2344975103821871062498320",
+      "log2_dimension": 80.95584688328537,
+      "curve_degree": "6317",
+      "log2_degree": 12.625023856880407,
+      "degree_kind": "exact",
+      "c_lower": 0.017091665137895187,
+      "c_upper": 1.3845164254537101,
+      "c_conjecture": null,
+      "c_lower_exact": "40079529231224421327481/2344975103821871062498320",
+      "c_upper_exact": "30134/21765",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "gate_lower_over_nc": 0.6139240506329114,
+      "gate_upper_over_nc": 0.9829083348621048,
+      "padding_lower_over_nc": 7.115410239327628,
+      "padding_upper_over_nc": 10.0,
+      "notes": "Only elementary product and preceding-differential bounds are used, uniformly beyond the old finite screen. The cubic source vanishes at a=1. Stronger certificates can improve this bracket."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n2",
+      "id": "primitive_matrix_n2__d10_n2",
+      "parameters": {
+        "d": 10,
+        "n": 2
+      },
+      "matrix_dimension": "10647107321764943438317679130226524",
+      "log2_dimension": 113.03601674869635,
+      "curve_degree": "471",
+      "log2_degree": 8.879583249612784,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.918439427748592,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "4446889/4841788",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.7626050420168067,
+      "padding_lower_over_nc": 7.033905778915129,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n4",
+      "id": "primitive_matrix_n4__d10_n4",
+      "parameters": {
+        "d": 10,
+        "n": 4
+      },
+      "matrix_dimension": "21294214643529886876635358260453048",
+      "log2_dimension": 114.03601674869635,
+      "curve_degree": "1887",
+      "log2_degree": 10.881878707600446,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.1601376392357534,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "11234281/9683576",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.7001317476143,
+      "padding_lower_over_nc": 7.033905778915129,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_pair",
+      "series": "primitive_pair_a1_n_dplus1",
+      "id": "primitive_pair_a1_n_dplus1__d10_n11_a1",
+      "parameters": {
+        "d": 10,
+        "n": 11,
+        "a": 1
+      },
+      "matrix_dimension": "3220749964833895390091097936893523510",
+      "log2_dimension": 121.27680808085832,
+      "curve_degree": "14277",
+      "log2_degree": 13.801405239881648,
+      "degree_kind": "exact",
+      "c_lower": 0.04418891029953365,
+      "c_upper": 1.5767898140108572,
+      "c_conjecture": null,
+      "c_lower_exact": "71160715646635585922363260404038918/1610374982416947695045548968446761755",
+      "c_upper_exact": "3817241/2420894",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "gate_lower_over_nc": 0.592436974789916,
+      "gate_upper_over_nc": 0.9558110897004664,
+      "padding_lower_over_nc": 7.033905778915129,
+      "padding_upper_over_nc": 10.0,
+      "notes": "Only elementary product and preceding-differential bounds are used, uniformly beyond the old finite screen. The cubic source vanishes at a=1. Stronger certificates can improve this bracket."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n2",
+      "id": "primitive_matrix_n2__d12_n2",
+      "parameters": {
+        "d": 12,
+        "n": 2
+      },
+      "matrix_dimension": "2144874542409691863075492758119161211479583016160",
+      "log2_dimension": 160.55344181894446,
+      "curve_degree": "663",
+      "log2_degree": 9.372865060112588,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.975826164448207,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "89304929/91517252",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.7589820359281437,
+      "padding_lower_over_nc": 6.987954506049314,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n4",
+      "id": "primitive_matrix_n4__d12_n4",
+      "parameters": {
+        "d": 12,
+        "n": 4
+      },
+      "matrix_dimension": "4289749084819383726150985516238322422959166032320",
+      "log2_dimension": 161.55344181894446,
+      "curve_degree": "2655",
+      "log2_degree": 11.374496145691516,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.2288194853140915,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "224916365/183034504",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.696495563090686,
+      "padding_lower_over_nc": 6.987954506049314,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_pair",
+      "series": "primitive_pair_a1_n_dplus1",
+      "id": "primitive_pair_a1_n_dplus1__d12_n13_a1",
+      "parameters": {
+        "d": 12,
+        "n": 13,
+        "a": 1
+      },
+      "matrix_dimension": "1087451393001713774579274828366414734220148589193120",
+      "log2_dimension": 169.5392837559478,
+      "curve_degree": "28053",
+      "log2_degree": 14.77586744106768,
+      "degree_kind": "exact",
+      "c_lower": 0.06303780399068085,
+      "c_upper": 1.7092110458036918,
+      "c_conjecture": null,
+      "c_lower_exact": "68550547761434877224494771021595967498053145399841/1087451393001713774579274828366414734220148589193120",
+      "c_upper_exact": "78211149/45758626",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "gate_lower_over_nc": 0.5778443113772455,
+      "gate_upper_over_nc": 0.9369621960093192,
+      "padding_lower_over_nc": 6.987954506049314,
+      "padding_upper_over_nc": 10.0,
+      "notes": "Only elementary product and preceding-differential bounds are used, uniformly beyond the old finite screen. The cubic source vanishes at a=1. Stronger certificates can improve this bracket."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n2",
+      "id": "primitive_matrix_n2__d16_n2",
+      "parameters": {
+        "d": 16,
+        "n": 2
+      },
+      "matrix_dimension": "1666531679307047116657749491911689115528955680893941820377117254081888622016356846184",
+      "log2_dimension": 279.77880871261596,
+      "curve_degree": "1143",
+      "log2_degree": 10.158609688214478,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.0409693233214268,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "807397019/775620377",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.7552264808362369,
+      "padding_lower_over_nc": 6.940559971096027,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n4",
+      "id": "primitive_matrix_n4__d16_n4",
+      "parameters": {
+        "d": 16,
+        "n": 4
+      },
+      "matrix_dimension": "3333063358614094233315498983823378231057911361787883640754234508163777244032713692368",
+      "log2_dimension": 280.77880871261596,
+      "curve_degree": "4575",
+      "log2_degree": 12.159556028058768,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.3067490006132214,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "2027082305/1551240754",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.6927310494383665,
+      "padding_lower_over_nc": 6.940559971096027,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_pair",
+      "series": "primitive_pair_a1_n_dplus1",
+      "id": "primitive_pair_a1_n_dplus1__d16_n17_a1",
+      "parameters": {
+        "d": 16,
+        "n": 17,
+        "a": 1
+      },
+      "matrix_dimension": "1926510621278946466856358412649912617551472767113396744355947545718663247050908514188704",
+      "log2_dimension": 289.9537343951166,
+      "curve_degree": "82653",
+      "log2_degree": 16.33477956454284,
+      "degree_kind": "exact",
+      "c_lower": 0.0874899849074885,
+      "c_upper": 1.8744856854115373,
+      "c_conjecture": null,
+      "c_lower_exact": "168550385179811308858447724507586589944156596507871479124324129402857949217006855510129/1926510621278946466856358412649912617551472767113396744355947545718663247050908514188704",
+      "c_upper_exact": "1453889294/775620377",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "gate_lower_over_nc": 0.5592334494773519,
+      "gate_upper_over_nc": 0.9125100150925115,
+      "padding_lower_over_nc": 6.940559971096027,
+      "padding_upper_over_nc": 10.0,
+      "notes": "Only elementary product and preceding-differential bounds are used, uniformly beyond the old finite screen. The cubic source vanishes at a=1. Stronger certificates can improve this bracket."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n2",
+      "id": "primitive_matrix_n2__d20_n2",
+      "parameters": {
+        "d": 20,
+        "n": 2
+      },
+      "matrix_dimension": "6233704195395936069327098169924104107554274939030341590720730595916875699387732675277719640043138029304326438895946713334609235280",
+      "log2_dimension": 431.16881393762736,
+      "curve_degree": "1751",
+      "log2_degree": 10.773963368433558,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.0746606908637795,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "99916049/92974508",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.7534168564920274,
+      "padding_lower_over_nc": 6.917808367252278,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n4",
+      "id": "primitive_matrix_n4__d20_n4",
+      "parameters": {
+        "d": 20,
+        "n": 4
+      },
+      "matrix_dimension": "12467408390791872138654196339848208215108549878060683181441461191833751398775465350555439280086276058608652877791893426669218470560",
+      "log2_dimension": 432.16881393762736,
+      "curve_degree": "7007",
+      "log2_degree": 12.774581180893598,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.3470402069780245,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "250480801/185949016",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.6909188067525821,
+      "padding_lower_over_nc": 6.917808367252278,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_pair",
+      "series": "primitive_pair_a1_n_dplus1",
+      "id": "primitive_pair_a1_n_dplus1__d20_n21_a1",
+      "parameters": {
+        "d": 20,
+        "n": 21,
+        "a": 1
+      },
+      "matrix_dimension": "13745317750848039032866251464682649557157176240561903207539210963996710917149950548987371806295119354616039797765562502902813363792400",
+      "log2_dimension": 442.2753768780722,
+      "curve_degree": "193157",
+      "log2_degree": 17.559414436150032,
+      "degree_kind": "exact",
+      "c_lower": 0.10263567370236132,
+      "c_upper": 1.9706249158102562,
+      "c_conjecture": null,
+      "c_lower_exact": "1410759947611314261222481769763441068804693555464383838246627332792204810862369527611926776117487876652136996086558844698645125692901/13745317750848039032866251464682649557157176240561903207539210963996710917149950548987371806295119354616039797765562502902813363792400",
+      "c_upper_exact": "91608941/46487254",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "gate_lower_over_nc": 0.5478359908883826,
+      "gate_upper_over_nc": 0.8973643262976387,
+      "padding_lower_over_nc": 6.917808367252278,
+      "padding_upper_over_nc": 10.0,
+      "notes": "Only elementary product and preceding-differential bounds are used, uniformly beyond the old finite screen. The cubic source vanishes at a=1. Stronger certificates can improve this bracket."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n2",
+      "id": "primitive_matrix_n2__d24_n2",
+      "parameters": {
+        "d": 24,
+        "n": 2
+      },
+      "matrix_dimension": "107838980908781488432245621973666209576022420027131313807744789126829740643130118947093366791661616295795722559383138158032130560419972992073450820158089191496744240463768593154092945512",
+      "log2_dimension": 614.6655763222188,
+      "curve_degree": "2487",
+      "log2_degree": 11.280190792216906,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.094155587178649,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "3682119643/3365261473",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.7524077046548957,
+      "padding_lower_over_nc": 6.9051447463099365,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n4",
+      "id": "primitive_matrix_n4__d24_n4",
+      "parameters": {
+        "d": 24,
+        "n": 4
+      },
+      "matrix_dimension": "215677961817562976864491243947332419152044840054262627615489578253659481286260237894186733583323232591591445118766276316064261120839945984146901640316178382993488480927537186308185891024",
+      "log2_dimension": 615.6655763222188,
+      "curve_degree": "9951",
+      "log2_degree": 13.280625797509177,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.3703502290979337,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "9223173661/6730522946",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.6899086723818469,
+      "padding_lower_over_nc": 6.9051447463099365,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_pair",
+      "series": "primitive_pair_a1_n_dplus1",
+      "id": "primitive_pair_a1_n_dplus1__d24_n25_a1",
+      "parameters": {
+        "d": 24,
+        "n": 25,
+        "a": 1
+      },
+      "matrix_dimension": "404396178407930581620921082401248285910084075101742426779042959225611527411737946051600125468731061109233959597686768092620489601574898720275440575592834468112790901739132224327848545670000",
+      "log2_dimension": 626.5382512024894,
+      "curve_degree": "388749",
+      "log2_degree": 18.568479438562633,
+      "degree_kind": "exact",
+      "c_lower": 0.11292866826195563,
+      "c_upper": 2.032256568730521,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "6839074734/3365261473",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "gate_lower_over_nc": 0.5401284109149278,
+      "gate_upper_over_nc": 0.8870713317380443,
+      "padding_lower_over_nc": 6.9051447463099365,
+      "padding_upper_over_nc": 10.0,
+      "notes": "Only elementary product and preceding-differential bounds are used, uniformly beyond the old finite screen. The cubic source vanishes at a=1. Stronger certificates can improve this bracket."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n2",
+      "id": "primitive_matrix_n2__d32_n2",
+      "parameters": {
+        "d": 32,
+        "n": 2
+      },
+      "matrix_dimension": "2947790690367120713623659314446913245862490195362337401916403192954037652556006987381342939373308159852457714317993828665623501776272431644688910033223519641422356078598573707615629190409316536998678754717337761665420649785529130502089431455742312478613447384316798018520091759325715542596359689445553059554020331349709725480",
+      "log2_dimension": 1077.8643368321548,
+      "curve_degree": "4343",
+      "log2_degree": 12.084476237453893,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.114556767789744,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "19141711291/17174281153",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.7513799448022079,
+      "padding_lower_over_nc": 6.89226520311146,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n4",
+      "id": "primitive_matrix_n4__d32_n4",
+      "parameters": {
+        "d": 32,
+        "n": 4
+      },
+      "matrix_dimension": "5895581380734241427247318628893826491724980390724674803832806385908075305112013974762685878746616319704915428635987657331247003552544863289377820066447039282844712157197147415231258380818633073997357509434675523330841299571058261004178862911484624957226894768633596037040183518651431085192719378891106119108040662699419450960",
+      "log2_dimension": 1078.8643368321548,
+      "curve_degree": "17375",
+      "log2_degree": 14.084725357385594,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.394741099153124,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "47907351545/34348562306",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.6888802624690592,
+      "padding_lower_over_nc": 6.89226520311146,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_pair",
+      "series": "primitive_pair_a1_n_dplus1",
+      "id": "primitive_pair_a1_n_dplus1__d32_n33_a1",
+      "parameters": {
+        "d": 32,
+        "n": 33,
+        "a": 1
+      },
+      "matrix_dimension": "25681152494478355657089319947461508197954014581996683445495704617015576029067932874066259687820260688634611607138362235334911947474885424488529784209443303116071566156750774140747361506845965670332489311097446579629144700931529784934203126842427026313680353612167944337347039407245633807099485614449658254834625126718671128381760",
+      "log2_dimension": 1090.9531250708717,
+      "curve_degree": "1182653",
+      "log2_degree": 20.17359540664153,
+      "degree_kind": "exact",
+      "c_lower": 0.1260124878084786,
+      "c_upper": 2.1053884549737814,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "36158533262/17174281153",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "gate_lower_over_nc": 0.5303587856485741,
+      "gate_upper_over_nc": 0.8739875121915214,
+      "padding_lower_over_nc": 6.89226520311146,
+      "padding_upper_over_nc": 10.0,
+      "notes": "Only elementary product and preceding-differential bounds are used, uniformly beyond the old finite screen. The cubic source vanishes at a=1. Stronger certificates can improve this bracket."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n2",
+      "id": "primitive_matrix_n2__d40_n2",
+      "parameters": {
+        "d": 40,
+        "n": 2
+      },
+      "matrix_dimension": "30952152711839574967915437438529206544677160848496426358610888054269768519209434412232890038572248601404473919964748159843281587230283030372808868654065513072640848036279095110502880952846759983232725530131211416632872313163010901019027824985189488477738420079498452276118336441492760968030572837747138373540891504462628964360670590050746376405312623191767252850282142776939445641976739580315592047810584211554461659575831185709559397338613793815070558441392724711242774940616484892830802978844265686400",
+      "log2_dimension": 1669.2379433853412,
+      "curve_degree": "6711",
+      "log2_degree": 12.712312041780274,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.1244139667585134,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "39404582231/35044550669",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.7508933889219773,
+      "padding_lower_over_nc": 6.88617401932903,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n4",
+      "id": "primitive_matrix_n4__d40_n4",
+      "parameters": {
+        "d": 40,
+        "n": 4
+      },
+      "matrix_dimension": "61904305423679149935830874877058413089354321696992852717221776108539537038418868824465780077144497202808947839929496319686563174460566060745617737308131026145281696072558190221005761905693519966465451060262422833265744626326021802038055649970378976955476840158996904552236672882985521936061145675494276747081783008925257928721341180101492752810625246383534505700564285553878891283953479160631184095621168423108923319151662371419118794677227587630141116882785449422485549881232969785661605957688531372800",
+      "log2_dimension": 1670.2379433853412,
+      "curve_degree": "26847",
+      "log2_degree": 14.712473263777525,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.406524999280481,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "98582073209/70089101338",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.6883935220252136,
+      "padding_lower_over_nc": 6.88617401932903,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_pair",
+      "series": "primitive_pair_a1_n_dplus1",
+      "id": "primitive_pair_a1_n_dplus1__d40_n41_a1",
+      "parameters": {
+        "d": 40,
+        "n": 41,
+        "a": 1
+      },
+      "matrix_dimension": "520305687086023255210658503341675962016023073863224927088249028192274808807910592469634881548399498989609206594607416566965563481341057740566917082074841274751092655489851588807553428817354035318142116161505663913598583584270213246129857738001035301310782841536368982761549235581493311872593929402529396059222386190016792890902872618753046587373305195853607520413242820080352081241628992345105102323695920596230500497469722231777693469262097874031336087399811702395991046751763111048485798074372106188384000",
+      "log2_dimension": 1683.2749754894646,
+      "curve_degree": "2820717",
+      "log2_degree": 21.42763049821214,
+      "degree_kind": "exact",
+      "c_lower": 0.1339772121702042,
+      "c_upper": 2.1466695814863668,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "75229070918/35044550669",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "gate_lower_over_nc": 0.5244192972007147,
+      "gate_upper_over_nc": 0.8660227878297958,
+      "padding_lower_over_nc": 6.88617401932903,
+      "padding_upper_over_nc": 10.0,
+      "notes": "Only elementary product and preceding-differential bounds are used, uniformly beyond the old finite screen. The cubic source vanishes at a=1. Stronger certificates can improve this bracket."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n2",
+      "id": "primitive_matrix_n2__d48_n2",
+      "parameters": {
+        "d": 48,
+        "n": 2
+      },
+      "matrix_dimension": "119522697922024589411685734233732569568473959858764220790662619378665276185029546760242283134103528613840067139217028645017792792647608750449834445873660580192833148464692360819212680506536141867410386081394150087802480803847922009393524653903487876881325083051734804131236798250247023480826372855802160960925581810883039621349169767757771951551495363064209891664049663138511653306099586123537767513689390157505862430670732065113708023015418894497306704522261984003757903142936359708587091484090167339438029047286738789942494716254860414842366810286514441846815874295254961317963975034767785749548734387326415116288156118963881816724346351197114425700316423249775394699551504924409603583509440952845272463880380211258800",
+      "log2_dimension": 2388.7235848428054,
+      "curve_degree": "9591",
+      "log2_degree": 13.227465529501677,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.1299019832725636,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "823235741647/728590403269",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.7506252605252188,
+      "padding_lower_over_nc": 6.88281901675227,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n4",
+      "id": "primitive_matrix_n4__d48_n4",
+      "parameters": {
+        "d": 48,
+        "n": 4
+      },
+      "matrix_dimension": "239045395844049178823371468467465139136947919717528441581325238757330552370059093520484566268207057227680134278434057290035585585295217500899668891747321160385666296929384721638425361013072283734820772162788300175604961607695844018787049307806975753762650166103469608262473596500494046961652745711604321921851163621766079242698339535515543903102990726128419783328099326277023306612199172247075535027378780315011724861341464130227416046030837788994613409044523968007515806285872719417174182968180334678876058094573477579884989432509720829684733620573028883693631748590509922635927950069535571499097468774652830232576312237927763633448692702394228851400632846499550789399103009848819207167018881905690544927760760422517600",
+      "log2_dimension": 2389.7235848428054,
+      "curve_degree": "38367",
+      "log2_degree": 15.227578341406248,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.4130854382203275,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "2059120978573/1457180806538",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.688125325710845,
+      "padding_lower_over_nc": 6.88281901675227,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_pair",
+      "series": "primitive_pair_a1_n_dplus1",
+      "id": "primitive_pair_a1_n_dplus1__d48_n49_a1",
+      "parameters": {
+        "d": 48,
+        "n": 49,
+        "a": 1
+      },
+      "matrix_dimension": "3443687972529372470129489374742302794406871731450714729420571389538103937443071301256100661659790866421960014415121029320252645941762903317960630054511908636515908673564716299923155750754319319483828043777128252329765076920466328934646232328267292708704738292886583176629194631186117240529569454721371861606187863135162137570312279348636925468101684400606015398624598894346797755055341275391370157604418709218058908352485132260056155559120249188256400770695412283116272705354282395923811279839605901383888492910425518015823157764735038272438272537975054098490458970194885945493178048701729443015998135167648672330494354099587362903461867070691260833277516786672528672083477959882089498448074012733377990229321514646788545600",
+      "log2_dimension": 2403.537967031757,
+      "curve_degree": "5757597",
+      "log2_degree": 22.457035381072238,
+      "degree_kind": "exact",
+      "c_lower": 0.1393340298297007,
+      "c_upper": 2.17292475011297,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "1583172119958/728590403269",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "gate_lower_over_nc": 0.5204251771571489,
+      "gate_upper_over_nc": 0.8606659701702993,
+      "padding_lower_over_nc": 6.88281901675227,
+      "padding_upper_over_nc": 10.0,
+      "notes": "Only elementary product and preceding-differential bounds are used, uniformly beyond the old finite screen. The cubic source vanishes at a=1. Stronger certificates can improve this bracket."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n2",
+      "id": "primitive_matrix_n2__d56_n2",
+      "parameters": {
+        "d": 56,
+        "n": 2
+      },
+      "matrix_dimension": "165775862075350899160554664833531712519196742948970080146401667778671634365249562822414166338742299270924175128085345797367047775450026143742107505345016691558292844133715474542397808039253626815723167351062863872417933522345314198101053521745778368214606974533933480299474270513508324099284032020034185951217032490799331064423696723443268088242079718118076966650947246124794075892371780103171424425609364246159404852252888118041866773168148165548589032563012162149816333881741253816211578833719092830377192623210543750580142839249835744591100484557868302019657846723879204317742551307145615989753469931442298703474773497016003653854008664713894051487007046025459279600574610550464108587601335016964288724163251768405867100288779944527329337519392834029471448634861804972799824587969832910205139594340081143229824520208172275471150373598062678045036273033172049402416890882992875425764966496800803565610989421818116907145712121689596554153573313271924400434465597876209398400",
+      "log2_dimension": 3236.2871983776713,
+      "curve_degree": "12983",
+      "log2_degree": 13.664336166972465,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.1332640246645485,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "1537173342271/1356412370653",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.7504619648906683,
+      "padding_lower_over_nc": 6.880776340476161,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n4",
+      "id": "primitive_matrix_n4__d56_n4",
+      "parameters": {
+        "d": 56,
+        "n": 4
+      },
+      "matrix_dimension": "331551724150701798321109329667063425038393485897940160292803335557343268730499125644828332677484598541848350256170691594734095550900052287484215010690033383116585688267430949084795616078507253631446334702125727744835867044690628396202107043491556736429213949067866960598948541027016648198568064040068371902434064981598662128847393446886536176484159436236153933301894492249588151784743560206342848851218728492318809704505776236083733546336296331097178065126024324299632667763482507632423157667438185660754385246421087501160285678499671489182200969115736604039315693447758408635485102614291231979506939862884597406949546994032007307708017329427788102974014092050918559201149221100928217175202670033928577448326503536811734200577559889054658675038785668058942897269723609945599649175939665820410279188680162286459649040416344550942300747196125356090072546066344098804833781765985750851529932993601607131221978843636233814291424243379193108307146626543848800868931195752418796800",
+      "log2_dimension": 3237.2871983776713,
+      "curve_degree": "51935",
+      "log2_degree": 15.664419505956431,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.4171043666367706,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "3844355786825/2712824741306",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.6879620004702194,
+      "padding_lower_over_nc": 6.880776340476161,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_pair",
+      "series": "primitive_pair_a1_n_dplus1",
+      "id": "primitive_pair_a1_n_dplus1__d56_n57_a1",
+      "parameters": {
+        "d": 56,
+        "n": 57,
+        "a": 1
+      },
+      "matrix_dimension": "7540480862359410999216989484618023475648183049776853065539226260580657960737741614540330770084032224637257029876090038939037535114119889174253501988123429232220508308266182075035506696473490469339983990130445426100802124197398961614824520490128474856609612843650498284901886668577439629980033480463274982177057939876498372796376269162540492261779238058318848905084986437232383336040422789772855411423267542100806689109574868937252352044326387458143120735161171207546545762944882671084199874830546656482536983659354793038888377186118028678470796640599197585666156816082369487596837688756825488909926333301584398826253547285269942199203438123176184825938002495514040791911736735498410443215634324581637636907289669937709270923735444556770102246407102448664538312605324060992772821208395819753590979588152930880951798126188924122080745893481478973556519915186863839118334698703813931616345266073481350985381464840818865638429861567172988862229435727486753278162102184997260695622400",
+      "log2_dimension": 3251.7603333280586,
+      "curve_degree": "10546253",
+      "log2_degree": 23.33022717608053,
+      "degree_kind": "exact",
+      "c_lower": 0.1431831034890013,
+      "c_upper": 2.1910004253465165,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "2971900081046/1356412370653",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "gate_lower_over_nc": 0.5175546658453958,
+      "gate_upper_over_nc": 0.8568168965109987,
+      "padding_lower_over_nc": 6.880776340476161,
+      "padding_upper_over_nc": 10.0,
+      "notes": "Only elementary product and preceding-differential bounds are used, uniformly beyond the old finite screen. The cubic source vanishes at a=1. Stronger certificates can improve this bracket."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n2",
+      "id": "primitive_matrix_n2__d64_n2",
+      "parameters": {
+        "d": 64,
+        "n": 2
+      },
+      "matrix_dimension": "81416966427953023209586746364442312487959967202529028282573059932099015621229259721925943460477769739472216150098580692416630025511043238906351021372087873534596529027222713181616770701261475032101003462106885353146922570399291009255836812518628200245492527084061213065788017166311979104874012514494769679622884872118938052532255475196932178647159753107943586946911069701028514387013953178819132211073815014580252200638856502276309800124348786204386400663973016993674083220185408964501493451986551841373161475716248620105959475272683102616980812167044360483774932365905752765944716657426737331035768895165442693667278914432596846898883143546320798319641286524663912158410126760608594650024553755054526584936007759421773001858484770840777286056393041440769777213690507831726148990145473779482459316181742857681940781960627346785403433038668734552168757413831632390198706131815641741505525977068187147001800986403331551825904722337375374921132944669845406793521821775827569499714156762549790055494197115416497439858579513816184089996936248513867568361144997834309213428779278586819082423515088839386197456947431167063816410567079654830997542458592928898996032300609397364301116801049921949192093600652072805179769257156943030973704355828927352847476585990500662624474280",
+      "log2_dimension": 4211.908225690378,
+      "curve_degree": "16887",
+      "log2_degree": 14.043625433588973,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.1354703528130985,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "7924717966183/6979238116213",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.7503551977267345,
+      "padding_lower_over_nc": 6.879441023377764,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_matrix",
+      "series": "primitive_matrix_n4",
+      "id": "primitive_matrix_n4__d64_n4",
+      "parameters": {
+        "d": 64,
+        "n": 4
+      },
+      "matrix_dimension": "162833932855906046419173492728884624975919934405058056565146119864198031242458519443851886920955539478944432300197161384833260051022086477812702042744175747069193058054445426363233541402522950064202006924213770706293845140798582018511673625037256400490985054168122426131576034332623958209748025028989539359245769744237876105064510950393864357294319506215887173893822139402057028774027906357638264422147630029160504401277713004552619600248697572408772801327946033987348166440370817929002986903973103682746322951432497240211918950545366205233961624334088720967549864731811505531889433314853474662071537790330885387334557828865193693797766287092641596639282573049327824316820253521217189300049107510109053169872015518843546003716969541681554572112786082881539554427381015663452297980290947558964918632363485715363881563921254693570806866077337469104337514827663264780397412263631283483011051954136374294003601972806663103651809444674750749842265889339690813587043643551655138999428313525099580110988394230832994879717159027632368179993872497027735136722289995668618426857558557173638164847030177678772394913894862334127632821134159309661995084917185857797992064601218794728602233602099843898384187201304145610359538514313886061947408711657854705694953171981001325248948560",
+      "log2_dimension": 4212.908225690378,
+      "curve_degree": "67551",
+      "log2_degree": 16.043689506381863,
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.4197417356849062,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "19817431273741/13958476232426",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "gate_lower_over_nc": 0.6878552187592859,
+      "padding_lower_over_nc": 6.879441023377764,
+      "notes": "Upper threshold from two-by-two scalar blowup and marked-corner gate; not an exact profile."
+    },
+    {
+      "family": "primitive_pair",
+      "series": "primitive_pair_a1_n_dplus1",
+      "id": "primitive_pair_a1_n_dplus1__d64_n65_a1",
+      "parameters": {
+        "d": 64,
+        "n": 65,
+        "a": 1
+      },
+      "matrix_dimension": "5503786930529624368968064054236300324186093782890962311901938851409893455995097957202193777928297234388321811746664054807364189724546522950069329044753140250938725362240255411077293699405275712170027834038425449872731965758992072225694568526259266336595294830882538003247269960442689787489483245979846430342507017355240212351180470123312615276547999310096986477611188311789527572562143234888173337468589894985625048763186699553878542488405977947416520684884575948772368025684533646000300957354290904476825715758418406719162860528433377736907902902492198768703185427935228886977862846042047443578017977313183926091908054615643546850364500503731285966407750969067280461908524569017140998341659833841685997141674124536911854925633570508836544537412169601396036939645478329424687671733834027493014249773885817179299196860538408642693272073414006455726608001175018349577432534510737381725773556049809451137321746680865212903431159230006575344668587059681549499242075152045943698180676997148365807751407725002155226934439975133974044483792890399537447621213401853599302827785479232468969971829620005542506948089646346893513989354334584666575433870200881993572131783521195261826755495750974723765385527404080121630152401783809348893822414454035489052489417212957844793414461328000",
+      "log2_dimension": 4227.952961316435,
+      "curve_degree": "17837949",
+      "log2_degree": 24.088446408526213,
+      "degree_kind": "exact",
+      "c_lower": 0.1460822616782998,
+      "c_upper": 2.20416417076785,
+      "c_conjecture": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "15383386595014/6979238116213",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "gate_lower_over_nc": 0.5153919014918305,
+      "gate_upper_over_nc": 0.8539177383217003,
+      "padding_lower_over_nc": 6.879441023377764,
+      "padding_upper_over_nc": 10.0,
+      "notes": "Only elementary product and preceding-differential bounds are used, uniformly beyond the old finite screen. The cubic source vanishes at a=1. Stronger certificates can improve this bracket."
+    },
+    {
+      "family": "primitive_odd_product",
+      "series": "primitive_triple_uniform_f64",
+      "id": "primitive_triple_uniform_f64__d64_q3_f64",
+      "parameters": {
+        "d": 64,
+        "q": 3,
+        "f": 64
+      },
+      "matrix_dimension": null,
+      "log2_dimension": 12632.72467707113,
+      "curve_degree": "75258349047",
+      "log2_degree": 36.1311325900223,
+      "degree_kind": "exact",
+      "c_lower": 0.372072245919,
+      "c_upper": null,
+      "c_conjecture": null,
+      "c_lower_exact": "372072245919/1000000000000",
+      "c_upper_exact": null,
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/quotient_exterior_families/README.md",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "log2_dimension_decimal": "12632.72467707113053833327568812850137318516795957728276865872845653304",
+      "log2_dimension_decimal_absolute_error_bound": "2.719261866872833901893672592717710879354844980192362096592368301627342E-12",
+      "matrix_dimension_formula": "(binom(4222,2079)-binom(4222,2077))^3",
+      "gate_lower_over_nc": 0.5,
+      "gate_upper_over_nc": 0.6279683742036581,
+      "padding_lower_over_nc": 0.0009607353468401614,
+      "padding_upper_over_nc": 9.999563309293023,
+      "uniform_spectator_min": 2.8131459055234803e-21,
+      "notes": "New elementary corollary of the existing flat-degeneration blocks. Bounds exported outward to12decimalplaces. Exact rational products recompute them. Gate lower uses the proved first-site contractible-block identity."
+    },
+    {
+      "family": "primitive_odd_product",
+      "series": "primitive_triple_uniform_f64",
+      "id": "primitive_triple_uniform_f64__d80_q3_f64",
+      "parameters": {
+        "d": 80,
+        "q": 3,
+        "f": 64
+      },
+      "matrix_dimension": null,
+      "log2_dimension": 19638.81972316017,
+      "curve_degree": "282042293111",
+      "log2_degree": 38.03712055917407,
+      "degree_kind": "exact",
+      "c_lower": 0.38752852381,
+      "c_upper": null,
+      "c_conjecture": null,
+      "c_lower_exact": "38752852381/100000000000",
+      "c_upper_exact": null,
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/quotient_exterior_families/README.md",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "log2_dimension_decimal": "19638.81972316016976989165000825338918808668069581082005027968029401659",
+      "log2_dimension_decimal_absolute_error_bound": "7.252586520491881172837845059478597714697327287535999857145295457850848E-13",
+      "matrix_dimension_formula": "(binom(6558,3239)-binom(6558,3237))^3",
+      "gate_lower_over_nc": 0.5,
+      "gate_upper_over_nc": 0.6269183485584613,
+      "padding_lower_over_nc": 0.32806505515682605,
+      "padding_upper_over_nc": 9.850881971458474,
+      "uniform_spectator_min": 1.966275307954371e-20,
+      "notes": "New elementary corollary of the existing flat-degeneration blocks. Bounds exported outward to12decimalplaces. Exact rational products recompute them. Gate lower uses the proved first-site contractible-block identity."
+    },
+    {
+      "family": "primitive_odd_product",
+      "series": "primitive_triple_uniform_f64",
+      "id": "primitive_triple_uniform_f64__d100_q3_f64",
+      "parameters": {
+        "d": 100,
+        "q": 3,
+        "f": 64
+      },
+      "matrix_dimension": null,
+      "log2_dimension": 30556.909515056508,
+      "curve_degree": "1060583882391",
+      "log2_degree": 39.947995867884316,
+      "degree_kind": "exact",
+      "c_lower": 0.442307258821,
+      "c_upper": null,
+      "c_conjecture": null,
+      "c_lower_exact": "442307258821/1000000000000",
+      "c_upper_exact": null,
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/quotient_exterior_families/README.md",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "log2_dimension_decimal": "30556.90951505650660428258651146222641992239133123174621082245494260026",
+      "log2_dimension_decimal_absolute_error_bound": "1.928115304480453112705673978160819231628841496321463570939098856143278E-13",
+      "matrix_dimension_formula": "(binom(10198,5049)-binom(10198,5047))^3",
+      "gate_lower_over_nc": 0.5,
+      "gate_upper_over_nc": 0.6262372433601814,
+      "padding_lower_over_nc": 1.3637613263560224,
+      "padding_upper_over_nc": 9.380118677101486,
+      "uniform_spectator_min": 3.161577203416003e-20,
+      "notes": "New elementary corollary of the existing flat-degeneration blocks. Bounds exported outward to12decimalplaces. Exact rational products recompute them. Gate lower uses the proved first-site contractible-block identity."
+    },
+    {
+      "family": "primitive_odd_product",
+      "series": "primitive_triple_uniform_f64",
+      "id": "primitive_triple_uniform_f64__d128_q3_f64",
+      "parameters": {
+        "d": 128,
+        "q": 3,
+        "f": 64
+      },
+      "matrix_dimension": null,
+      "log2_dimension": 49874.791393057705,
+      "curve_degree": "4605781806071",
+      "log2_degree": 42.06658320528159,
+      "degree_kind": "exact",
+      "c_lower": 0.551771127323,
+      "c_upper": null,
+      "c_conjecture": null,
+      "c_lower_exact": "551771127323/1000000000000",
+      "c_upper_exact": null,
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/quotient_exterior_families/README.md",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "log2_dimension_decimal": "49874.79139305770151185133608889080701172226298913623549541240075635269",
+      "log2_dimension_decimal_absolute_error_bound": "4.438988337967817078797394502888816517198489760861528379146503489116007E-14",
+      "matrix_dimension_formula": "(binom(16638,8255)-binom(16638,8253))^3",
+      "gate_lower_over_nc": 0.5,
+      "gate_upper_over_nc": 0.6257602172018922,
+      "padding_lower_over_nc": 2.8314303409899804,
+      "padding_upper_over_nc": 8.713007363130298,
+      "uniform_spectator_min": 4.0332916609376857e-20,
+      "notes": "New elementary corollary of the existing flat-degeneration blocks. Bounds exported outward to12decimalplaces. Exact rational products recompute them. Gate lower uses the proved first-site contractible-block identity."
+    },
+    {
+      "family": "primitive_odd_product",
+      "series": "primitive_triple_uniform_f64",
+      "id": "primitive_triple_uniform_f64__d160_q3_f64",
+      "parameters": {
+        "d": 160,
+        "q": 3,
+        "f": 64
+      },
+      "matrix_dimension": null,
+      "log2_dimension": 77712.87323980371,
+      "curve_degree": "17410227920631",
+      "log2_degree": 43.98500032324567,
+      "degree_kind": "exact",
+      "c_lower": 0.690277723747,
+      "c_upper": null,
+      "c_conjecture": null,
+      "c_lower_exact": "690277723747/1000000000000",
+      "c_upper_exact": null,
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/quotient_exterior_families/README.md",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "log2_dimension_decimal": "77712.87323980371062293053265410313310353066622015123563779535082947767",
+      "log2_dimension_decimal_absolute_error_bound": "1.174170649979779518078890145851285619661491749349198833880619350413610E-14",
+      "matrix_dimension_formula": "(binom(25918,12879)-binom(25918,12877))^3",
+      "gate_lower_over_nc": 0.5,
+      "gate_upper_over_nc": 0.625488849589458,
+      "padding_lower_over_nc": 4.025613784747134,
+      "padding_upper_over_nc": 8.170205628989878,
+      "uniform_spectator_min": 4.535254923259831e-20,
+      "notes": "New elementary corollary of the existing flat-degeneration blocks. Bounds exported outward to12decimalplaces. Exact rational products recompute them. Gate lower uses the proved first-site contractible-block identity."
+    },
+    {
+      "family": "primitive_odd_product",
+      "series": "primitive_triple_uniform_f64",
+      "id": "primitive_triple_uniform_f64__d256_q3_f64",
+      "parameters": {
+        "d": 256,
+        "q": 3,
+        "f": 64
+      },
+      "matrix_dimension": null,
+      "log2_dimension": 198092.8249768706,
+      "curve_degree": "288097547065335",
+      "log2_degree": 48.03355070550627,
+      "degree_kind": "exact",
+      "c_lower": 1.049733078345,
+      "c_upper": null,
+      "c_conjecture": null,
+      "c_lower_exact": "209946615669/200000000000",
+      "c_upper_exact": null,
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/quotient_exterior_families/README.md",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "log2_dimension_decimal": "198092.8249768705786319039063135152957110171717280881672190848935492049",
+      "log2_dimension_decimal_absolute_error_bound": "7.094789257507311787094410645006751328206133283370729877483050500709863E-16",
+      "matrix_dimension_formula": "(binom(66046,32895)-binom(66046,32893))^3",
+      "gate_lower_over_nc": 0.5365104305307968,
+      "gate_upper_over_nc": 0.6251923076984482,
+      "padding_lower_over_nc": 5.658048836966855,
+      "padding_upper_over_nc": 7.428201892588501,
+      "uniform_spectator_min": 5.080189335788025e-20,
+      "notes": "New elementary corollary of the existing flat-degeneration blocks. Bounds exported outward to12decimalplaces. Exact rational products recompute them. Gate lower uses the proved first-site contractible-block identity."
+    },
+    {
+      "family": "primitive_odd_product",
+      "series": "primitive_triple_uniform_f64",
+      "id": "primitive_triple_uniform_f64__d512_q3_f64",
+      "parameters": {
+        "d": 512,
+        "q": 3,
+        "f": 64
+      },
+      "matrix_dimension": null,
+      "log2_dimension": 789446.8418258919,
+      "curve_degree": "18225914908258295",
+      "log2_degree": 54.016840755272774,
+      "degree_kind": "exact",
+      "c_lower": 1.474807681173,
+      "c_upper": 2.826470283505,
+      "c_conjecture": null,
+      "c_lower_exact": "1474807681173/1000000000000",
+      "c_upper_exact": "565294056701/200000000000",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/quotient_exterior_families/README.md",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "log2_dimension_decimal": "789446.8418258918133689357092074460515819421032659757381987641669305239",
+      "log2_dimension_decimal_absolute_error_bound": "1.121404149836289105515553545091567965008307903152982389940125944238184E-17",
+      "matrix_dimension_formula": "(binom(263166,131327)-binom(263166,131325))^3",
+      "gate_lower_over_nc": 0.6023039492557175,
+      "gate_upper_over_nc": 0.6250483575607225,
+      "padding_lower_over_nc": 6.562816532075726,
+      "padding_upper_over_nc": 7.016950609155705,
+      "uniform_spectator_min": 5.337703212063039e-20,
+      "notes": "New elementary corollary of the existing flat-degeneration blocks. Bounds exported outward to12decimalplaces. Exact rational products recompute them. Gate lower uses the proved first-site contractible-block identity."
+    },
+    {
+      "family": "primitive_odd_product",
+      "series": "primitive_triple_uniform_f64",
+      "id": "primitive_triple_uniform_f64__d1024_q3_f64",
+      "parameters": {
+        "d": 1024,
+        "q": 3,
+        "f": 64
+      },
+      "matrix_dimension": null,
+      "log2_dimension": 3151808.850264765,
+      "curve_degree": "1159683483925241847",
+      "log2_degree": 60.00843680773802,
+      "degree_kind": "exact",
+      "c_lower": 1.645998001154,
+      "c_upper": 1.915164042841,
+      "c_conjecture": null,
+      "c_lower_exact": "822999000577/500000000000",
+      "c_upper_exact": "1915164042841/1000000000000",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/quotient_exterior_families/README.md",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "log2_dimension_decimal": "3151808.850264764689723521087248344303697236503457583831956011391423332",
+      "log2_dimension_decimal_absolute_error_bound": "1.762402385659795196058823903903573097994157597128522978297238328530860E-19",
+      "matrix_dimension_formula": "(binom(1050622,524799)-binom(1050622,524797))^3",
+      "gate_lower_over_nc": 0.6192108959011973,
+      "gate_upper_over_nc": 0.6250121243954355,
+      "padding_lower_over_nc": 6.79531381245885,
+      "padding_upper_over_nc": 6.911271764222268,
+      "uniform_spectator_min": 5.400005147110213e-20,
+      "notes": "New elementary corollary of the existing flat-degeneration blocks. Bounds exported outward to12decimalplaces. Exact rational products recompute them. Gate lower uses the proved first-site contractible-block identity."
+    },
+    {
+      "family": "primitive_odd_product",
+      "series": "primitive_triple_uniform_f64",
+      "id": "primitive_triple_uniform_f64__d2048_q3_f64",
+      "parameters": {
+        "d": 2048,
+        "q": 3,
+        "f": 64
+      },
+      "matrix_dimension": null,
+      "log2_dimension": 12595130.854487803,
+      "curve_degree": "74003254492579020791",
+      "log2_degree": 66.00422252139958,
+      "degree_kind": "exact",
+      "c_lower": 1.696302479208,
+      "c_upper": 1.761834526132,
+      "c_conjecture": null,
+      "c_lower_exact": "212037809901/125000000000",
+      "c_upper_exact": "440458631533/250000000000",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/quotient_exterior_families/README.md",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "log2_dimension_decimal": "12595130.85448780220539017248965624706586947730020354787940730410853598",
+      "log2_dimension_decimal_absolute_error_bound": "2.761798430307844715516260513514293699841763712365241773125268511906318E-21",
+      "matrix_dimension_formula": "(binom(4198398,2098175)-binom(4198398,2098173))^3",
+      "gate_lower_over_nc": 0.6235309072120634,
+      "gate_upper_over_nc": 0.6250030354695756,
+      "padding_lower_over_nc": 6.854720661229253,
+      "padding_upper_over_nc": 6.884269094991701,
+      "uniform_spectator_min": 5.415695713377483e-20,
+      "notes": "New elementary corollary of the existing flat-degeneration blocks. Bounds exported outward to12decimalplaces. Exact rational products recompute them. Gate lower uses the proved first-site contractible-block identity."
+    },
+    {
+      "family": "primitive_odd_product",
+      "series": "primitive_triple_uniform_f64",
+      "id": "primitive_triple_uniform_f64__d4096_q3_f64",
+      "parameters": {
+        "d": 4096,
+        "q": 3,
+        "f": 64
+      },
+      "matrix_dimension": null,
+      "log2_dimension": 50356148.856600225,
+      "curve_degree": "4729285699647433703415",
+      "log2_degree": 72.00211229133757,
+      "degree_kind": "exact",
+      "c_lower": 1.709598521736,
+      "c_upper": 1.726156970363,
+      "c_conjecture": null,
+      "c_lower_exact": "213699815217/125000000000",
+      "c_upper_exact": "1726156970363/1000000000000",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/quotient_exterior_families/README.md",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "log2_dimension_decimal": "50356148.85660022255094516178864711557879322058356947152859404561603266",
+      "log2_dimension_decimal_absolute_error_bound": "4.321622316039434941716561698753988339327615295450255050092238260999590E-23",
+      "matrix_dimension_formula": "(binom(16785406,8390655)-binom(16785406,8390653))^3",
+      "gate_lower_over_nc": 0.6246303062685892,
+      "gate_upper_over_nc": 0.6250007594134153,
+      "padding_lower_over_nc": 6.869839070667142,
+      "padding_upper_over_nc": 6.877397203656052,
+      "uniform_spectator_min": 5.4196743138469927e-20,
+      "notes": "New elementary corollary of the existing flat-degeneration blocks. Bounds exported outward to12decimalplaces. Exact rational products recompute them. Gate lower uses the proved first-site contractible-block identity."
+    },
+    {
+      "family": "primitive_odd_product",
+      "series": "primitive_triple_uniform_f64",
+      "id": "primitive_triple_uniform_f64__d10000_q3_f64",
+      "parameters": {
+        "d": 10000,
+        "q": 3,
+        "f": 64
+      },
+      "matrix_dimension": null,
+      "log2_dimension": 300059917.1315734,
+      "curve_degree": "1000600059983998800239991",
+      "log2_degree": 79.72713972122668,
+      "degree_kind": "exact",
+      "c_lower": 1.713354033221,
+      "c_upper": 1.716400710895,
+      "c_conjecture": null,
+      "c_lower_exact": "1713354033221/1000000000000",
+      "c_upper_exact": "343280142179/200000000000",
+      "exact_threshold": false,
+      "field_scope": "Characteristic zero, or characteristic sufficiently large relative to the displayed scale.",
+      "sources": [
+        "research_log/presentation/plots/primitive_large_scale.md",
+        "research_log/pass_007/quotient_exterior_families/README.md",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "log2_dimension_decimal": "300059917.1315734006268456932423806677933068540019889274798453080533787",
+      "log2_dimension_decimal_absolute_error_bound": "2.042592411992100482750695113551564571942402318380063386399956745318907E-25",
+      "matrix_dimension_formula": "(binom(100019998,50004999)-binom(100019998,50004997))^3",
+      "gate_lower_over_nc": 0.6249377491223057,
+      "gate_upper_over_nc": 0.6250001274624969,
+      "padding_lower_over_nc": 6.874066873771323,
+      "padding_upper_over_nc": 6.875475506559554,
+      "uniform_spectator_min": 5.4207858690987645e-20,
+      "notes": "New elementary corollary of the existing flat-degeneration blocks. Bounds exported outward to12decimalplaces. Exact rational products recompute them. Gate lower uses the proved first-site contractible-block identity."
+    }
+  ],
+  "exact_row_limit": {
+    "a": 8,
+    "N": "9s+8",
+    "value": "134217728/145206513",
+    "decimal": 0.9243230570518555
+  },
+  "asymptotic_bounds": {
+    "matrix_n2_sufficient": "8/7",
+    "matrix_n4_sufficient": "10/7",
+    "mixed_a1_n_dplus1_necessary": "1/6",
+    "mixed_a1_n_dplus1_sufficient": "16/7"
+  },
+  "primitive_triple_iterated_bound_curves": [
+    {
+      "f": 4,
+      "scalar_lower": 0.341796875,
+      "padding_lower": 2.4970703125,
+      "kernel_lower": 0.068359375,
+      "gate_lower": 0.5,
+      "gate_upper": 0.625,
+      "c_lower": 0.38152011922503726,
+      "c_upper": null,
+      "c_lower_exact": "256/671",
+      "c_upper_exact": null
+    },
+    {
+      "f": 8,
+      "scalar_lower": 0.44994354248046875,
+      "padding_lower": 4.072919845581055,
+      "kernel_lower": 0.5611515045166016,
+      "gate_lower": 0.5749435424804688,
+      "gate_upper": 0.625,
+      "c_lower": 0.4361925225755388,
+      "c_upper": null,
+      "c_lower_exact": "786432/1802947",
+      "c_upper_exact": null
+    },
+    {
+      "f": 12,
+      "scalar_lower": 0.4841618239879608,
+      "padding_lower": 5.13866662979126,
+      "kernel_lower": 1.2992102652788162,
+      "gate_lower": 0.6091618239879608,
+      "gate_upper": 0.625,
+      "c_lower": 0.5553931062148578,
+      "c_upper": null,
+      "c_lower_exact": "100663296/181246931",
+      "c_upper_exact": null
+    },
+    {
+      "f": 16,
+      "scalar_lower": 0.4949887021211907,
+      "padding_lower": 5.85499981106841,
+      "kernel_lower": 1.9785109405347612,
+      "gate_lower": 0.6199887021211907,
+      "gate_upper": 0.625,
+      "c_lower": 0.7420272659782821,
+      "c_upper": null,
+      "c_lower_exact": "51539607552/69457835197",
+      "c_upper_exact": null
+    },
+    {
+      "f": 20,
+      "scalar_lower": 0.498414394030533,
+      "padding_lower": 6.309614019590981,
+      "kernel_lower": 2.4702034607571477,
+      "gate_lower": 0.623414394030533,
+      "gate_upper": 0.625,
+      "c_lower": 0.9805225476208754,
+      "c_upper": 4.8652267938894935,
+      "c_lower_exact": "1649267441664/1682029083029",
+      "c_upper_exact": "6624964041864/1361696858651"
+    },
+    {
+      "f": 24,
+      "scalar_lower": 0.49949830436122333,
+      "padding_lower": 6.578223803013659,
+      "kernel_lower": 2.777320276997781,
+      "gate_lower": 0.6244983043612233,
+      "gate_upper": 0.625,
+      "c_lower": 1.226813507888098,
+      "c_upper": 2.5976218459474727,
+      "c_lower_exact": "3377699720527872/2753229972453127",
+      "c_upper_exact": "3382218593111568/1302044251894531"
+    },
+    {
+      "f": 32,
+      "scalar_lower": 0.4999497737871397,
+      "padding_lower": 6.803763263188995,
+      "kernel_lower": 3.041564804269309,
+      "gate_lower": 0.6249497737871397,
+      "gate_upper": 0.625,
+      "c_lower": 1.5650510401555435,
+      "c_upper": 1.866471103567578,
+      "c_lower_exact": "221360928884514619392/141440070135038245537",
+      "c_upper_exact": "221390577207536248848/118614521695176358177"
+    },
+    {
+      "f": 40,
+      "scalar_lower": 0.4999949717074192,
+      "padding_lower": 6.860189738421796,
+      "kernel_lower": 3.1078343558137993,
+      "gate_lower": 0.6249949717074191,
+      "gate_upper": 0.625,
+      "c_lower": 1.6813021323727861,
+      "c_upper": 1.7438247007252552,
+      "c_lower_exact": "14507109835375550096474112/8628496661038532525703307",
+      "c_upper_exact": "14507304358022895007334928/8319244676365301476777327"
+    },
+    {
+      "f": 48,
+      "scalar_lower": 0.49999949660297205,
+      "padding_lower": 6.872232579500011,
+      "kernel_lower": 3.1218313254579106,
+      "gate_lower": 0.624999496602972,
+      "gate_upper": 0.625,
+      "c_lower": 1.708100099086496,
+      "c_upper": 1.719727110454825,
+      "c_lower_exact": "950737950171172051122527404032/556605523692454218165650643397",
+      "c_upper_exact": "950739226434261281082685217808/552843076470902643213746042605"
+    },
+    {
+      "f": 64,
+      "scalar_lower": 0.4999999949546551,
+      "padding_lower": 6.874922847473143,
+      "kernel_lower": 3.1249135660005747,
+      "gate_lower": 0.6249999949546551,
+      "gate_upper": 0.625,
+      "c_lower": 1.7141163909312587,
+      "c_upper": 1.7144369066524177,
+      "c_lower_exact": "4083388403051261561560495289181218537472/2382211864173824285174605641988886452777",
+      "c_upper_exact": "583341208284314669462956434815257709424/340252362755849373361040614432009576063"
+    },
+    {
+      "f": 80,
+      "scalar_lower": 0.49999999994943256,
+      "padding_lower": 6.874998247158073,
+      "kernel_lower": 3.1249980690529506,
+      "gate_lower": 0.6249999999494326,
+      "gate_upper": 0.625,
+      "c_lower": 1.7142819312141295,
+      "c_upper": 1.7142891486630438,
+      "c_lower_exact": "17538019647970835018444217992595396235871190515712/10230534037974513241803034656124932676479871402957",
+      "c_upper_exact": "17538019650335776289073752765652727599173323277328/10230490967065558017605803750232375169301057326277"
+    },
+    {
+      "f": 100,
+      "scalar_lower": 0.49999999999983963,
+      "padding_lower": 6.874999987192558,
+      "kernel_lower": 3.1249999861091027,
+      "gate_lower": 0.6249999999998397,
+      "gate_upper": 0.625,
+      "c_lower": 1.7142856870708951,
+      "c_upper": 1.7142857393785795,
+      "c_lower_exact": "4820814132776970826625886277023487807566608981348378505904128/2812141622096856312792744821276708696046417206805318022665883",
+      "c_upper_exact": "1377375466508294953345375520670752472024477561839767695997752/803469010369057316074567667595423932166814443896619531811943"
+    },
+    {
+      "f": 128,
+      "scalar_lower": 0.49999999999999994,
+      "padding_lower": 6.874999999989613,
+      "kernel_lower": 3.1249999999889035,
+      "gate_lower": 0.625,
+      "gate_upper": 0.625,
+      "c_lower": 1.714285714263974,
+      "c_upper": 1.7142857143060657,
+      "c_lower_exact": "1389505070847794345082851820104254894239239815987686768473491008094957555679232/810544624671492537770825102185311557332478232912159703187013069577370661898297",
+      "c_upper_exact": "198500724406827790532257866274512234081886514083997917046410926358345043032944/115792089235941570380202894650204959069512023410230722219188326334140594414415"
+    }
+  ],
+  "primitive_odd_product_exact_limit": {
+    "q": "odd q>=3 fixed",
+    "profile": [
+      "1/2",
+      "1/2+2^(-q)",
+      "55/8"
+    ],
+    "threshold": "16/7-2^(5-q)/7",
+    "limit_order": "Actual family limit d\u2192infinity at fixed q, with d even. For each fixed auxiliary free-site count f take d\u2192infinity in the bounds, then let f grow to squeeze the actual single limit.",
+    "status": "New corollary of retained flat-degeneration certificates and the first-site gate lemma; proof in primitive_large_scale.md"
+  }
+}

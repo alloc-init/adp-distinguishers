@@ -1,1 +1,6 @@
 /build/
+/plots/generated/*.aux
+/plots/generated/*.fdb_latexmk
+/plots/generated/*.fls
+/plots/generated/*.log
+/plots/generated/*.synctex.gz

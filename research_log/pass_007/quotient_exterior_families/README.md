@@ -1,5 +1,14 @@
 # Products of vector maps modulo quadratic alternating relations
 
+**Large-scale follow-up (3 November):** the
+[presentation supplement](../../presentation/plots/primitive_large_scale.md)
+adds a marked-gate lower bound and proves the exact profile
+$(\rho/B,\gamma/B,\tau/B)\to(1/2,1/2+2^{-q},55/8)$ for fixed odd $q$ identical
+balanced factors $T_d^{\otimes q}$ as even $d\to\infty$. Its threshold tends
+to $16/7-2^{5-q}/7$. This uncapped corollary uses characteristic zero or
+sufficiently growing characteristic; it does not settle the 22 capped
+products below.
+
 2 November 2026. This gives a new source of valid testers within this
 investigation: odd tensor products of balanced vector multiplication maps
 in exterior algebras modulo one quadratic relation in each factor. The

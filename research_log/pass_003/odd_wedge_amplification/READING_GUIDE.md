@@ -1,5 +1,13 @@
 # A short guide to odd-form amplification
 
+**Large-scale follow-up (3 November):** the
+[presentation supplement](../../presentation/plots/large_scale_limits.md)
+combines the finite rank sandwiches with $\gamma\ge\rho$ to prove the
+actual-threshold growth law $c_*\sim\sqrt{p/\pi}$ on an explicit joint
+parameter path. It records both finite bounds and the curve/dimension cost,
+assuming characteristic zero or a field growing with scale. This does not
+assume the unresolved gate equality at fixed amplifier parameters.
+
 **Later scope clarification:** the original construction has at most about
 30,000 dense coefficient slots. The displayed amplifier curves exceed this
 bound as well as the practical matrix-size ceiling. The formal theorem
