@@ -1,0 +1,47 @@
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,pgfplots}
+\usepgfplotslibrary{groupplots}
+\pgfplotsset{compat=1.18}
+\renewcommand{\familydefault}{\sfdefault}
+\definecolor{ink}{HTML}{16324F}
+\definecolor{odd_forms}{HTML}{157F5A}
+\definecolor{odd_amplification}{HTML}{733D9A}
+\begin{document}
+\begin{minipage}{180mm}
+\color{ink}
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[
+ group style={group size=2 by 1,horizontal sep=12mm},
+ width=83mm,height=56mm,
+ tick label style={font=\footnotesize},label style={font=\footnotesize},
+ title style={font=\small},
+ grid=major,grid style={gray!18},
+ axis line style={gray!60},tick style={gray!60},
+ scaled y ticks=false,yticklabel style={/pgf/number format/fixed},
+ clip marker paths=false,
+ymin=-0.308,ymax=5.6
+]
+\nextgroupplot[title={Matrix scale},ylabel={Forced $g/k$},xlabel={$\log_2 N$ (logarithmic axis)},xmode=log,xmin=32,xmax=1e15,xtick={64,1e3,1e6,1e9,1e12,1e15},xticklabels={$64$,$10^3$,$10^6$,$10^9$,$10^{12}$,$10^{15}$}]
+\addplot[gray,densely dashed,line width=.7pt] coordinates {(32,1.2443746324617)(1e+15,1.2443746324617)};
+\addplot[gray!65,dotted,line width=.7pt] coordinates {(64,0)(64,5.6)};
+\addplot[only marks,color=odd_forms,mark=triangle*,mark size=2.4pt] coordinates {(1997.18685893,1.0902167972131) (3196.8495090316,1.2560941101746) (9996.0294943639,1.531427864678) (3998.6858669452,1.2130883292427) (19997.529295988,1.8419557622037) (59996.737547843,2.0310321961778) (100000.36877894,2.0581573045338)};
+\addplot[only marks,color=odd_amplification,mark=triangle*,mark size=2.4pt] coordinates {(27259370932.676,3.0131901048415) (1765020709465.2,4.0022502194258) (434367610811.69,4.0621285957542) (32011798606820,5.0041760199641) (3.8450033480032e+14,5.0549673031634)};
+\nextgroupplot[title={Curve scale},xlabel={$\log_2 D$, certified curve degree budget},xmin=0,xmax=242,xtick={0,50,100,150,200,240}]
+\addplot[gray,densely dashed,line width=.7pt] coordinates {(0,1.2443746324617)(242,1.2443746324617)};
+\addplot[gray!65,dotted,line width=.7pt] coordinates {(14.872626789634,0)(14.872626789634,5.6)};
+\addplot[only marks,color=odd_forms,mark=triangle*,mark size=2.4pt] coordinates {(32.903840117259,1.0902167972131) (34.93562424828,1.2560941101746) (39.864435369459,1.531427864678) (59.83793263648,1.2130883292427) (71.440365041165,1.8419557622037) (79.363975499241,2.0310321961778) (149.48793280033,2.0581573045338)};
+\addplot[only marks,color=odd_amplification,mark=triangle*,mark size=2.4pt] coordinates {(173.08148695854,3.0131901048415) (204.15827234375,4.0022502194258) (195.04119569706,4.0621285957542) (226.64267544295,5.0041760199641) (240,5.0549673031634)};
+\end{groupplot}
+\end{tikzpicture}
+\par\vspace{1mm}
+{\footnotesize\begin{tabular}{@{}p{.31\linewidth}p{.31\linewidth}p{.31\linewidth}@{}}
+\textcolor{odd_forms}{\rule{3mm}{1.2mm}}\; Odd exterior forms & \textcolor{odd_amplification}{\rule{3mm}{1.2mm}}\; Amplified odd forms & \\[1mm]\end{tabular}}
+\par\vspace{1mm}{\footnotesize
+$\blacktriangle$ lower bound\quad $\blacktriangledown$ upper bound\quad
+$\bullet$ exact (both bounds)\quad $\Diamond$ conjecture
+\quad\textcolor{gray}{-- --} $c_0\approx1.24437$
+}
+\end{minipage}
+\end{document}

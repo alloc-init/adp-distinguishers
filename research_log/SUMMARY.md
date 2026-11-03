@@ -3,8 +3,10 @@
 [Pass index and naming convention](README.md): `pass_001` through `pass_007`;
 the next investigation will use `pass_008`.
 
-**Presentation:** [17-slide PDF](presentation/adp_families.pdf) — family constructions,
+**Presentation:** [23-slide PDF](presentation/adp_families.pdf) — family constructions,
 practical and asymptotic comparisons, proof methods, and remaining gaps.
+Six new graph slides compare parameter-matched bounds against degree and
+log-dimension; [plot data and conventions](presentation/plots/README.md).
 [LaTeX source, build instructions, and source map](presentation/README.md).
 
 **Seventh-pass update:** the [new-family search](pass_007/README.md)

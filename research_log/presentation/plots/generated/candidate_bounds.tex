@@ -1,0 +1,57 @@
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,pgfplots}
+\usepgfplotslibrary{groupplots}
+\pgfplotsset{compat=1.18}
+\renewcommand{\familydefault}{\sfdefault}
+\definecolor{ink}{HTML}{16324F}
+\definecolor{cubic_rectangular}{HTML}{DE6F9E}
+\definecolor{cubic_isotypic}{HTML}{BE3E27}
+\definecolor{primitive_odd_product}{HTML}{71612A}
+\definecolor{cyclic_cubic}{HTML}{0887BA}
+\definecolor{osculating_cubic}{HTML}{5C4FA3}
+\begin{document}
+\begin{minipage}{180mm}
+\color{ink}
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[
+ group style={group size=2 by 1,horizontal sep=12mm},
+ width=83mm,height=56mm,
+ tick label style={font=\footnotesize},label style={font=\footnotesize},
+ title style={font=\small},
+ grid=major,grid style={gray!18},
+ axis line style={gray!60},tick style={gray!60},
+ scaled y ticks=false,yticklabel style={/pgf/number format/fixed},
+ clip marker paths=false,
+ymin=-0.0297,ymax=0.54
+]
+\nextgroupplot[title={Matrix scale},ylabel={Forced $g/k$},xlabel={$\log_2 N$, $N=\max(\text{matrix sides})$},xmin=0,xmax=66,xtick={0,16,32,48,64},ytick={0,.1,.2,.3,.4,.5}]
+\addplot[gray!65,dotted,line width=.7pt] coordinates {(64,0)(64,0.54)};
+\addplot[only marks,color=cubic_rectangular,mark=triangle*,mark size=3.7pt,mark options={fill=white,line width=.75pt}] coordinates {(16.829028964916,0.10537172024403) (26.971467106665,0.21121509944683) (37.530498428892,0.30089258000471) (48.352677222594,0.39190072893907) (59.356422408132,0.48351002081122)};
+\addplot[only marks,color=cubic_isotypic,mark=triangle*,mark size=2.4pt] coordinates {(18.343602137746,0.10724426647252) (28.871931433114,0.21120774906755) (39.656029310976,0.29912121605224) (50.62624229592,0.38944716186747) (61.734934031386,0.48124345897226)};
+\addplot[only marks,color=primitive_odd_product,mark=triangle*,mark size=2.4pt] coordinates {(50.915263168513,0.0093780801066616) (63.468768708281,0.017587958161849) (61.386403556193,0.023441033080562) (29.901678776508,0.025500599845796) (38.25283644706,0.056549139504914) (48.72397683474,0.072496186917602) (61.277482374508,0.081824471724299) (46.603994117612,0.087579870569915) (57.075134505292,0.10347454366184) (54.955151788165,0.13866278010456)};
+\addplot[only marks,color=cyclic_cubic,mark=triangle*,mark size=2.4pt] coordinates {(18.16511308978,0.014680990413977) (20.125738851446,0.043174443303489)};
+\addplot[only marks,color=osculating_cubic,mark=triangle*,mark size=2.4pt] coordinates {(20.125738851446,0.024728038835233)};
+\node[anchor=west,font=\scriptsize,text=cyclic_cubic,xshift=4pt,yshift=8pt] at (axis cs:20.12573885,0.0431744433) {cyclic: 0.0432};
+\node[anchor=west,font=\scriptsize,text=osculating_cubic,xshift=4pt,yshift=-6pt] at (axis cs:20.12573885,0.02472803884) {osculating: 0.0247};
+\nextgroupplot[title={Curve scale},xlabel={Certified degree budget $D$ (log scale)},xmode=log,xmin=8,xmax=45000,xtick={10,100,1000,10000,29999},xticklabels={$10$,$10^2$,$10^3$,$10^4$,$29999$},minor x tick num=0,ytick={0,.1,.2,.3,.4,.5}]
+\addplot[gray!65,dotted,line width=.7pt] coordinates {(29999,0)(29999,0.54)};
+\addplot[only marks,color=cubic_rectangular,mark=triangle*,mark size=3.7pt,mark options={fill=white,line width=.75pt}] coordinates {(492,0.10537172024403) (1362,0.21121509944683) (2904,0.30089258000471) (5310,0.39190072893907) (8772,0.48351002081122)};
+\addplot[only marks,color=cubic_isotypic,mark=triangle*,mark size=2.4pt] coordinates {(492,0.10724426647252) (1362,0.21120774906755) (2904,0.29912121605224) (5310,0.38944716186747) (8772,0.48124345897226)};
+\addplot[only marks,color=primitive_odd_product,mark=triangle*,mark size=2.4pt] coordinates {(4355,0.0093780801066616) (6071,0.017587958161849) (6533,0.023441033080562) (2196,0.025500599845796) (3717,0.056549139504914) (5576,0.072496186917602) (7773,0.081824471724299) (6291,0.087579870569915) (9437,0.10347454366184) (10647,0.13866278010456)};
+\addplot[only marks,color=cyclic_cubic,mark=triangle*,mark size=2.4pt] coordinates {(186,0.014680990413977) (204,0.043174443303489)};
+\addplot[only marks,color=osculating_cubic,mark=triangle*,mark size=2.4pt] coordinates {(60,0.024728038835233)};
+\end{groupplot}
+\end{tikzpicture}
+\par\vspace{1mm}
+{\footnotesize\begin{tabular}{@{}p{.31\linewidth}p{.31\linewidth}p{.31\linewidth}@{}}
+\textcolor{cubic_rectangular}{\rule{3mm}{1.2mm}}\; Rectangular cubic sector & \textcolor{cubic_isotypic}{\rule{3mm}{1.2mm}}\; Other cubic Schur sector & \textcolor{primitive_odd_product}{\rule{3mm}{1.2mm}}\; Odd primitive products\\[1mm]
+\textcolor{cyclic_cubic}{\rule{3mm}{1.2mm}}\; Short cyclic cubic & \textcolor{osculating_cubic}{\rule{3mm}{1.2mm}}\; Osculating cubic & \\[1mm]\end{tabular}}
+\par\vspace{1mm}{\footnotesize
+$\blacktriangle$ lower bound\quad $\blacktriangledown$ upper bound\quad
+$\bullet$ exact (both bounds)\quad $\Diamond$ conjecture
+
+}
+\end{minipage}
+\end{document}

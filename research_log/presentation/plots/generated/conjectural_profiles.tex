@@ -1,0 +1,59 @@
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,pgfplots}
+\usepgfplotslibrary{groupplots}
+\pgfplotsset{compat=1.18}
+\renewcommand{\familydefault}{\sfdefault}
+\definecolor{ink}{HTML}{16324F}
+\definecolor{symmetric_hankel}{HTML}{DB6D00}
+\definecolor{bigraded_sylvester}{HTML}{4077A4}
+\begin{document}
+\begin{minipage}{180mm}
+\color{ink}
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[
+ group style={group size=2 by 1,horizontal sep=12mm},
+ width=83mm,height=56mm,
+ tick label style={font=\footnotesize},label style={font=\footnotesize},
+ title style={font=\small},
+ grid=major,grid style={gray!18},
+ axis line style={gray!60},tick style={gray!60},
+ scaled y ticks=false,yticklabel style={/pgf/number format/fixed},
+ clip marker paths=false,
+ymin=-0.022,ymax=0.4
+]
+\nextgroupplot[title={Matrix scale},ylabel={Forced $g/k$},xlabel={$\log_2 N$, $N=\max(\text{matrix sides})$},xmin=5,xmax=15.2,xtick={5,7,9,11,13,15},ytick={0,.1,.2,.3,.4}]
+\addplot[color=symmetric_hankel,opacity=.32,line width=.55pt] coordinates {(5.4918530963297,0.022222222222222)(5.4918530963297,0.038095238095238)};
+\addplot[color=symmetric_hankel,opacity=.32,line width=.55pt] coordinates {(6.0443941193585,0.060606060606061)(6.0443941193585,0.10062893081761)};
+\addplot[only marks,color=symmetric_hankel,mark=triangle*,mark size=2.4pt] coordinates {(5.4918530963297,0.022222222222222) (6.0443941193585,0.060606060606061) (6.9068905956085,0.10833333333333) (8.1085244567782,0.15579710144928) (9.6073303137496,0.19358974358974) (12.273212809854,0.22747474747475) (14.280480810318,0.23874371859296)};
+\addplot[only marks,color=symmetric_hankel,mark=triangle*,mark size=2.4pt,mark options={rotate=180}] coordinates {(5.4918530963297,0.038095238095238) (6.0443941193585,0.10062893081761)};
+\addplot[only marks,color=symmetric_hankel,mark=diamond,mark size=4.3pt,mark options={line width=.8pt}] coordinates {(5.4918530963297,0.038095238095238) (6.0443941193585,0.10062893081761) (6.9068905956085,0.17333333333333) (8.1085244567782,0.24089635854342) (9.6073303137496,0.29178743961353) (12.273212809854,0.33549348230912) (14.280480810318,0.34965961361546)};
+\addplot[color=bigraded_sylvester,opacity=.32,line width=.55pt] coordinates {(6,0.015625)(6,0.022727272727273)};
+\addplot[color=bigraded_sylvester,opacity=.32,line width=.55pt] coordinates {(6.6438561897747,0.06)(6.6438561897747,0.087272727272727)};
+\addplot[only marks,color=bigraded_sylvester,mark=triangle*,mark size=2.4pt] coordinates {(6,0.015625) (6.6438561897747,0.06) (8,0.12890625) (9.1699250014423,0.16840277777778) (10.643856189775,0.200625) (13.287712379549,0.2301) (14.643856189775,0.2375390625)};
+\addplot[only marks,color=bigraded_sylvester,mark=triangle*,mark size=2.4pt,mark options={rotate=180}] coordinates {(6,0.022727272727273) (6.6438561897747,0.087272727272727)};
+\addplot[only marks,color=bigraded_sylvester,mark=diamond,mark size=4.3pt,mark options={line width=.8pt}] coordinates {(6,0.022727272727273) (6.6438561897747,0.087272727272727) (8,0.1875) (9.1699250014423,0.24494949494949) (10.643856189775,0.29181818181818) (13.287712379549,0.33469090909091) (14.643856189775,0.34551136363636)};
+\nextgroupplot[title={Curve scale},xlabel={Certified degree budget $D$ (log scale)},xmode=log,xmin=8,xmax=45000,xtick={10,100,1000,10000,29999},xticklabels={$10$,$10^2$,$10^3$,$10^4$,$29999$},minor x tick num=0,ytick={0,.1,.2,.3,.4}]
+\addplot[color=symmetric_hankel,opacity=.32,line width=.55pt] coordinates {(12,0.022222222222222)(12,0.038095238095238)};
+\addplot[color=symmetric_hankel,opacity=.32,line width=.55pt] coordinates {(15,0.060606060606061)(15,0.10062893081761)};
+\addplot[only marks,color=symmetric_hankel,mark=triangle*,mark size=2.4pt] coordinates {(12,0.022222222222222) (15,0.060606060606061) (21,0.10833333333333) (33,0.15579710144928) (57,0.19358974358974) (147,0.22747474747475) (297,0.23874371859296)};
+\addplot[only marks,color=symmetric_hankel,mark=triangle*,mark size=2.4pt,mark options={rotate=180}] coordinates {(12,0.038095238095238) (15,0.10062893081761)};
+\addplot[only marks,color=symmetric_hankel,mark=diamond,mark size=4.3pt,mark options={line width=.8pt}] coordinates {(12,0.038095238095238) (15,0.10062893081761) (21,0.17333333333333) (33,0.24089635854342) (57,0.29178743961353) (147,0.33549348230912) (297,0.34965961361546)};
+\addplot[color=bigraded_sylvester,opacity=.32,line width=.55pt] coordinates {(63,0.015625)(63,0.022727272727273)};
+\addplot[color=bigraded_sylvester,opacity=.32,line width=.55pt] coordinates {(99,0.06)(99,0.087272727272727)};
+\addplot[only marks,color=bigraded_sylvester,mark=triangle*,mark size=2.4pt] coordinates {(63,0.015625) (99,0.06) (255,0.12890625) (575,0.16840277777778) (1599,0.200625) (9999,0.2301) (25599,0.2375390625)};
+\addplot[only marks,color=bigraded_sylvester,mark=triangle*,mark size=2.4pt,mark options={rotate=180}] coordinates {(63,0.022727272727273) (99,0.087272727272727)};
+\addplot[only marks,color=bigraded_sylvester,mark=diamond,mark size=4.3pt,mark options={line width=.8pt}] coordinates {(63,0.022727272727273) (99,0.087272727272727) (255,0.1875) (575,0.24494949494949) (1599,0.29181818181818) (9999,0.33469090909091) (25599,0.34551136363636)};
+\end{groupplot}
+\end{tikzpicture}
+\par\vspace{1mm}
+{\footnotesize\begin{tabular}{@{}p{.31\linewidth}p{.31\linewidth}p{.31\linewidth}@{}}
+\textcolor{symmetric_hankel}{\rule{3mm}{1.2mm}}\; Symmetric-source Hankel & \textcolor{bigraded_sylvester}{\rule{3mm}{1.2mm}}\; Bigraded Sylvester & \\[1mm]\end{tabular}}
+\par\vspace{1mm}{\footnotesize
+$\blacktriangle$ lower bound\quad $\blacktriangledown$ upper bound\quad
+$\bullet$ exact (both bounds)\quad $\Diamond$ conjecture
+
+}
+\end{minipage}
+\end{document}

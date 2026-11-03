@@ -1,0 +1,84 @@
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,pgfplots}
+\usepgfplotslibrary{groupplots}
+\pgfplotsset{compat=1.18}
+\renewcommand{\familydefault}{\sfdefault}
+\definecolor{ink}{HTML}{16324F}
+\definecolor{sl2}{HTML}{0072B2}
+\definecolor{adjoint}{HTML}{56A6D9}
+\definecolor{two_form}{HTML}{008443}
+\definecolor{overlap_skew}{HTML}{009E9B}
+\definecolor{jordan}{HTML}{A66B00}
+\definecolor{derivative_hankel}{HTML}{4D676D}
+\definecolor{clifford}{HTML}{958300}
+\begin{document}
+\begin{minipage}{180mm}
+\color{ink}
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[
+ group style={group size=2 by 1,horizontal sep=12mm},
+ width=83mm,height=56mm,
+ tick label style={font=\footnotesize},label style={font=\footnotesize},
+ title style={font=\small},
+ grid=major,grid style={gray!18},
+ axis line style={gray!60},tick style={gray!60},
+ scaled y ticks=false,yticklabel style={/pgf/number format/fixed},
+ clip marker paths=false,
+ymin=-0.0737,ymax=1.34
+]
+\nextgroupplot[title={Matrix scale},ylabel={Forced $g/k$},xlabel={$\log_2 N$, $N=\max(\text{matrix sides})$},xmin=0,xmax=66,xtick={0,16,32,48,64}]
+\addplot[gray,densely dashed,line width=.7pt] coordinates {(0,1.2443746324617)(66,1.2443746324617)};
+\addplot[gray!65,dotted,line width=.7pt] coordinates {(64,0)(64,1.34)};
+\addplot[color=sl2,opacity=.32,line width=.55pt] coordinates {(7.9772799234999,0.0079365079365079)(7.9772799234999,0.015151515151515)};
+\addplot[color=sl2,opacity=.32,line width=.55pt] coordinates {(15.569262272916,0.064705882352941)(15.569262272916,0.17654320987654)};
+\addplot[color=sl2,opacity=.32,line width=.55pt] coordinates {(23.310163422583,0.084347826086957)(23.310163422583,0.26627450980392)};
+\addplot[color=sl2,opacity=.32,line width=.55pt] coordinates {(31.119913990703,0.094330400782014)(31.119913990703,0.3228914272528)};
+\addplot[color=sl2,opacity=.32,line width=.55pt] coordinates {(38.969506564205,0.10037523452158)(38.969506564205,0.36181685249497)};
+\addplot[color=sl2,opacity=.32,line width=.55pt] coordinates {(46.84511084584,0.10442900564481)(46.84511084584,0.39021092482423)};
+\addplot[color=sl2,opacity=.32,line width=.55pt] coordinates {(54.739043232574,0.107336523126)(54.739043232574,0.41183466112458)};
+\addplot[color=sl2,opacity=.32,line width=.55pt] coordinates {(62.646590330673,0.10952380952381)(62.646590330673,0.42885022337174)};
+\addplot[only marks,color=sl2,mark=triangle*,mark size=2.4pt] coordinates {(7.9772799234999,0.0079365079365079) (15.569262272916,0.064705882352941) (23.310163422583,0.084347826086957) (31.119913990703,0.094330400782014) (38.969506564205,0.10037523452158) (46.84511084584,0.10442900564481) (54.739043232574,0.107336523126) (62.646590330673,0.10952380952381)};
+\addplot[only marks,color=sl2,mark=triangle*,mark size=2.4pt,mark options={rotate=180}] coordinates {(7.9772799234999,0.015151515151515) (15.569262272916,0.17654320987654) (23.310163422583,0.26627450980392) (31.119913990703,0.3228914272528) (38.969506564205,0.36181685249497) (46.84511084584,0.39021092482423) (54.739043232574,0.41183466112458) (62.646590330673,0.42885022337174)};
+\addplot[only marks,color=sl2,mark=*,mark size=2.4pt] coordinates {(4.3219280948874,0)};
+\addplot[only marks,color=adjoint,mark=triangle*,mark size=2.4pt,mark options={rotate=180}] coordinates {(8.9068905956085,0.088888888888889) (12.562242424221,0.32834580216126) (20.154224773637,0.40937587749417) (27.895125923304,0.52147188362115) (35.704876491424,0.5955179519019) (43.554469064927,0.64616175817373) (51.430073346561,0.68290870299171) (59.324005733295,0.71077773993248) (63.276299214225,0.72233022364856)};
+\addplot[only marks,color=two_form,mark=triangle*,mark size=2.4pt,mark options={rotate=180}] coordinates {(7.129283016945,0.22222222222222) (14.651724433108,0.58994413407821) (22.30261661353,0.81668773704172) (31.912520870943,0.91150442477876) (39.698509910139,0.93274336283186) (47.532713521984,0.94368463395012) (55.278659710412,0.97344512916586) (61.162432311504,1.0137854539733)};
+\addplot[only marks,color=overlap_skew,mark=triangle*,mark size=2.4pt,mark options={rotate=180}] coordinates {(4.9068905956085,0.26666666666667) (8.5622424242211,0.5427135678392) (16.154224773637,0.73989436240164) (23.895125923304,0.90910669328935) (33.820353708844,1.01723388249) (41.669946282346,1.0956101532587) (49.545550563981,1.1522264380669) (57.439482950715,1.1950738496405) (63.369056355145,1.220950858163) (63.231552831395,1.2043408567667)};
+\addplot[only marks,color=jordan,mark=triangle*,mark size=2.4pt,mark options={rotate=180}] coordinates {(9.9366379390026,0.27619047619048) (11.784634845558,0.42207792207792) (19.376617194974,0.76225749559083) (27.117518344641,0.94067226890756) (34.927268912761,1.0515749394254) (42.776861486263,1.1273076220069) (50.652465767897,1.1823379432898) (58.546398154632,1.2241427086941) (62.498691635561,1.2414922579547)};
+\addplot[only marks,color=derivative_hankel,mark=triangle*,mark size=2.4pt,mark options={rotate=180}] coordinates {(9.2992080183873,0.36253776435045) (16.891190367803,0.61245389196552) (32.441842085591,0.87091815014098) (48.167038940727,0.98635197268436) (56.060971327462,1.0230261130751) (63.968518425561,1.0517622452756)};
+\addplot[only marks,color=clifford,mark=triangle*,mark size=2.4pt,mark options={rotate=180}] coordinates {(8.9772799234999,0.36363636363636) (16.569262272916,0.69135802469136) (32.119913990703,0.96919349255798) (47.84511084584,1.0946457544619) (55.739043232574,1.1347419466574) (63.646590330673,1.1662355984011)};
+\nextgroupplot[title={Curve scale},xlabel={Certified degree budget $D$ (log scale)},xmode=log,xmin=8,xmax=45000,xtick={10,100,1000,10000,29999},xticklabels={$10$,$10^2$,$10^3$,$10^4$,$29999$},minor x tick num=0]
+\addplot[gray,densely dashed,line width=.7pt] coordinates {(8,1.2443746324617)(45000,1.2443746324617)};
+\addplot[gray!65,dotted,line width=.7pt] coordinates {(29999,0)(29999,1.34)};
+\addplot[color=sl2,opacity=.32,line width=.55pt] coordinates {(26,0.0079365079365079)(26,0.015151515151515)};
+\addplot[color=sl2,opacity=.32,line width=.55pt] coordinates {(50,0.064705882352941)(50,0.17654320987654)};
+\addplot[color=sl2,opacity=.32,line width=.55pt] coordinates {(74,0.084347826086957)(74,0.26627450980392)};
+\addplot[color=sl2,opacity=.32,line width=.55pt] coordinates {(98,0.094330400782014)(98,0.3228914272528)};
+\addplot[color=sl2,opacity=.32,line width=.55pt] coordinates {(122,0.10037523452158)(122,0.36181685249497)};
+\addplot[color=sl2,opacity=.32,line width=.55pt] coordinates {(146,0.10442900564481)(146,0.39021092482423)};
+\addplot[color=sl2,opacity=.32,line width=.55pt] coordinates {(170,0.107336523126)(170,0.41183466112458)};
+\addplot[color=sl2,opacity=.32,line width=.55pt] coordinates {(194,0.10952380952381)(194,0.42885022337174)};
+\addplot[only marks,color=sl2,mark=triangle*,mark size=2.4pt] coordinates {(26,0.0079365079365079) (50,0.064705882352941) (74,0.084347826086957) (98,0.094330400782014) (122,0.10037523452158) (146,0.10442900564481) (170,0.107336523126) (194,0.10952380952381)};
+\addplot[only marks,color=sl2,mark=triangle*,mark size=2.4pt,mark options={rotate=180}] coordinates {(26,0.015151515151515) (50,0.17654320987654) (74,0.26627450980392) (98,0.3228914272528) (122,0.36181685249497) (146,0.39021092482423) (170,0.41183466112458) (194,0.42885022337174)};
+\addplot[only marks,color=sl2,mark=*,mark size=2.4pt] coordinates {(14,0)};
+\addplot[only marks,color=adjoint,mark=triangle*,mark size=2.4pt,mark options={rotate=180}] coordinates {(239,0.088888888888889) (431,0.32834580216126) (815,0.40937587749417) (1199,0.52147188362115) (1583,0.5955179519019) (1967,0.64616175817373) (2351,0.68290870299171) (2735,0.71077773993248) (2927,0.72233022364856)};
+\addplot[only marks,color=two_form,mark=triangle*,mark size=2.4pt,mark options={rotate=180}] coordinates {(76,0.22222222222222) (376,0.58994413407821) (1044,0.81668773704172) (5794,0.91150442477876) (12330,0.93274336283186) (21298,0.94368463395012) (26938,0.97344512916586) (29444,1.0137854539733)};
+\addplot[only marks,color=overlap_skew,mark=triangle*,mark size=2.4pt,mark options={rotate=180}] coordinates {(14,0.26666666666667) (26,0.5427135678392) (50,0.73989436240164) (74,0.90910669328935) (428,1.01723388249) (532,1.0956101532587) (636,1.1522264380669) (740,1.1950738496405) (818,1.220950858163) (194,1.2043408567667)};
+\addplot[only marks,color=jordan,mark=triangle*,mark size=2.4pt,mark options={rotate=180}] coordinates {(585,0.27619047619048) (753,0.42207792207792) (1425,0.76225749559083) (2097,0.94067226890756) (2769,1.0515749394254) (3441,1.1273076220069) (4113,1.1823379432898) (4785,1.2241427086941) (5121,1.2414922579547)};
+\addplot[only marks,color=derivative_hankel,mark=triangle*,mark size=2.4pt,mark options={rotate=180}] coordinates {(62,0.36253776435045) (118,0.61245389196552) (230,0.87091815014098) (342,0.98635197268436) (398,1.0230261130751) (454,1.0517622452756)};
+\addplot[only marks,color=clifford,mark=triangle*,mark size=2.4pt,mark options={rotate=180}] coordinates {(116,0.36363636363636) (220,0.69135802469136) (428,0.96919349255798) (636,1.0946457544619) (740,1.1347419466574) (844,1.1662355984011)};
+\end{groupplot}
+\end{tikzpicture}
+\par\vspace{1mm}
+{\footnotesize\begin{tabular}{@{}p{.31\linewidth}p{.31\linewidth}p{.31\linewidth}@{}}
+\textcolor{sl2}{\rule{3mm}{1.2mm}}\; $K_p\otimes\mathfrak{sl}_2$ irreps & \textcolor{adjoint}{\rule{3mm}{1.2mm}}\; Adjoint amplification & \textcolor{two_form}{\rule{3mm}{1.2mm}}\; Two-form amplification\\[1mm]
+\textcolor{overlap_skew}{\rule{3mm}{1.2mm}}\; Overlap-skew amplification & \textcolor{jordan}{\rule{3mm}{1.2mm}}\; Jordan amplification & \textcolor{derivative_hankel}{\rule{3mm}{1.2mm}}\; Derivative-Hankel\\[1mm]
+\textcolor{clifford}{\rule{3mm}{1.2mm}}\; Clifford middle form ($n=q=3$) &  & \\[1mm]\end{tabular}}
+\par\vspace{1mm}{\footnotesize
+$\blacktriangle$ lower bound\quad $\blacktriangledown$ upper bound\quad
+$\bullet$ exact (both bounds)\quad $\Diamond$ conjecture
+\quad\textcolor{gray}{-- --} $c_0\approx1.24437$
+}
+\end{minipage}
+\end{document}

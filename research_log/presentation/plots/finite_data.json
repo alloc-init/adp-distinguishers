@@ -1,0 +1,2759 @@
+{
+  "description": "Parameter-matched finite samples for threshold-vs-scale plots.",
+  "threshold": "c_* is the smallest nonnegative c satisfying 4 gamma+c tau >= (4+6c)b for the displayed actual curve.",
+  "dimension": "max(matrix source dimension, matrix target dimension), before multiplying by the 10-by-10 padding.",
+  "missing_bounds": "null means unknown/unplotted; a missing lower bound is not set to zero.",
+  "sampling": "Representative fixed-parameter sequences and explicitly labeled bins; not an optimized frontier.",
+  "field": "prime characteristic >2^250, degree below characteristic",
+  "records": [
+    {
+      "family": "sl2",
+      "family_label": "Koszul \u00d7 sl2",
+      "id": "sl2__p2_ell1",
+      "parameters": {
+        "p": 2,
+        "ell": 1
+      },
+      "matrix_dimension": "20",
+      "log2_dimension": 4.321928094887363,
+      "curve_degree": "14",
+      "degree_kind": "exact",
+      "c_lower": 0.0,
+      "c_upper": 0.0,
+      "c_conjecture": null,
+      "c_exact": 0.0,
+      "c_lower_exact": "0",
+      "c_upper_exact": "0",
+      "sources": [
+        "research_log/pass_007/lie_orbit_families/finite_screen.json",
+        "research_log/pass_007/lie_orbit_families/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "Lower threshold uses the exact pure-curve gate and trivial dimension upper bound tau<=10b; it is not a sampled generic rank.",
+      "bound_ingredients": {
+        "b": "20",
+        "gamma_exact": "22",
+        "tau_lower": "200",
+        "tau_upper": "200"
+      }
+    },
+    {
+      "family": "sl2",
+      "family_label": "Koszul \u00d7 sl2",
+      "id": "sl2__p4_ell1",
+      "parameters": {
+        "p": 4,
+        "ell": 1
+      },
+      "matrix_dimension": "252",
+      "log2_dimension": 7.977279923499917,
+      "curve_degree": "26",
+      "degree_kind": "exact",
+      "c_lower": 0.007936507936507936,
+      "c_upper": 0.015151515151515152,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": "1/126",
+      "c_upper_exact": "1/66",
+      "sources": [
+        "research_log/pass_007/lie_orbit_families/finite_screen.json",
+        "research_log/pass_007/lie_orbit_families/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "Lower threshold uses the exact pure-curve gate and trivial dimension upper bound tau<=10b; it is not a sampled generic rank.",
+      "bound_ingredients": {
+        "b": "252",
+        "gamma_exact": "250",
+        "tau_lower": "2040",
+        "tau_upper": "2520"
+      }
+    },
+    {
+      "family": "sl2",
+      "family_label": "Koszul \u00d7 sl2",
+      "id": "sl2__p8_ell1",
+      "parameters": {
+        "p": 8,
+        "ell": 1
+      },
+      "matrix_dimension": "48620",
+      "log2_dimension": 15.569262272916092,
+      "curve_degree": "50",
+      "degree_kind": "exact",
+      "c_lower": 0.06470588235294118,
+      "c_upper": 0.1765432098765432,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": "11/170",
+      "c_upper_exact": "143/810",
+      "sources": [
+        "research_log/pass_007/lie_orbit_families/finite_screen.json",
+        "research_log/pass_007/lie_orbit_families/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "Lower threshold uses the exact pure-curve gate and trivial dimension upper bound tau<=10b; it is not a sampled generic rank.",
+      "bound_ingredients": {
+        "b": "48620",
+        "gamma_exact": "45474",
+        "tau_lower": "363000",
+        "tau_upper": "486200"
+      }
+    },
+    {
+      "family": "sl2",
+      "family_label": "Koszul \u00d7 sl2",
+      "id": "sl2__p12_ell1",
+      "parameters": {
+        "p": 12,
+        "ell": 1
+      },
+      "matrix_dimension": "10400600",
+      "log2_dimension": 23.310163422583265,
+      "curve_degree": "74",
+      "degree_kind": "exact",
+      "c_lower": 0.08434782608695653,
+      "c_upper": 0.2662745098039216,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": "97/1150",
+      "c_upper_exact": "679/2550",
+      "sources": [
+        "research_log/pass_007/lie_orbit_families/finite_screen.json",
+        "research_log/pass_007/lie_orbit_families/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "Lower threshold uses the exact pure-curve gate and trivial dimension upper bound tau<=10b; it is not a sampled generic rank.",
+      "bound_ingredients": {
+        "b": "10400600",
+        "gamma_exact": "9523332",
+        "tau_lower": "75582000",
+        "tau_upper": "104006000"
+      }
+    },
+    {
+      "family": "sl2",
+      "family_label": "Koszul \u00d7 sl2",
+      "id": "sl2__p16_ell1",
+      "parameters": {
+        "p": 16,
+        "ell": 1
+      },
+      "matrix_dimension": "2333606220",
+      "log2_dimension": 31.119913990703175,
+      "curve_degree": "98",
+      "degree_kind": "exact",
+      "c_lower": 0.09433040078201368,
+      "c_upper": 0.32289142725279796,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": "193/2046",
+      "c_upper_exact": "5597/17334",
+      "sources": [
+        "research_log/pass_007/lie_orbit_families/finite_screen.json",
+        "research_log/pass_007/lie_orbit_families/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "Lower threshold uses the exact pure-curve gate and trivial dimension upper bound tau<=10b; it is not a sampled generic rank.",
+      "bound_ingredients": {
+        "b": "2333606220",
+        "gamma_exact": "2113476210",
+        "tau_lower": "16728622200",
+        "tau_upper": "23336062200"
+      }
+    },
+    {
+      "family": "sl2",
+      "family_label": "Koszul \u00d7 sl2",
+      "id": "sl2__p20_ell1",
+      "parameters": {
+        "p": 20,
+        "ell": 1
+      },
+      "matrix_dimension": "538257874440",
+      "log2_dimension": 38.9695065642054,
+      "curve_degree": "122",
+      "degree_kind": "exact",
+      "c_lower": 0.10037523452157598,
+      "c_upper": 0.3618168524949735,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": "107/1066",
+      "c_upper_exact": "3959/10942",
+      "sources": [
+        "research_log/pass_007/lie_orbit_families/finite_screen.json",
+        "research_log/pass_007/lie_orbit_families/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "Lower threshold uses the exact pure-curve gate and trivial dimension upper bound tau<=10b; it is not a sampled generic rank.",
+      "bound_ingredients": {
+        "b": "538257874440",
+        "gamma_exact": "484230114060",
+        "tau_lower": "3826841264400",
+        "tau_upper": "5382578744400"
+      }
+    },
+    {
+      "family": "sl2",
+      "family_label": "Koszul \u00d7 sl2",
+      "id": "sl2__p24_ell1",
+      "parameters": {
+        "p": 24,
+        "ell": 1
+      },
+      "matrix_dimension": "126410606437752",
+      "log2_dimension": 46.84511084583983,
+      "curve_degree": "146",
+      "degree_kind": "exact",
+      "c_lower": 0.10442900564481111,
+      "c_upper": 0.3902109248242293,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": "481/4606",
+      "c_upper_exact": "1443/3698",
+      "sources": [
+        "research_log/pass_007/lie_orbit_families/finite_screen.json",
+        "research_log/pass_007/lie_orbit_families/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "Lower threshold uses the exact pure-curve gate and trivial dimension upper bound tau<=10b; it is not a sampled generic rank.",
+      "bound_ingredients": {
+        "b": "126410606437752",
+        "gamma_exact": "113209672504500",
+        "tau_lower": "893784646762800",
+        "tau_upper": "1264106064377520"
+      }
+    },
+    {
+      "family": "sl2",
+      "family_label": "Koszul \u00d7 sl2",
+      "id": "sl2__p28_ell1",
+      "parameters": {
+        "p": 28,
+        "ell": 1
+      },
+      "matrix_dimension": "30067266499541040",
+      "log2_dimension": 54.73904323257419,
+      "curve_degree": "170",
+      "degree_kind": "exact",
+      "c_lower": 0.10733652312599681,
+      "c_upper": 0.41183466112458145,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": "673/6270",
+      "c_upper_exact": "35669/86610",
+      "sources": [
+        "research_log/pass_007/lie_orbit_families/finite_screen.json",
+        "research_log/pass_007/lie_orbit_families/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "Lower threshold uses the exact pure-curve gate and trivial dimension upper bound tau<=10b; it is not a sampled generic rank.",
+      "bound_ingredients": {
+        "b": "30067266499541040",
+        "gamma_exact": "26839950653577544",
+        "tau_lower": "211749341846095200",
+        "tau_upper": "300672664995410400"
+      }
+    },
+    {
+      "family": "sl2",
+      "family_label": "Koszul \u00d7 sl2",
+      "id": "sl2__p32_ell1",
+      "parameters": {
+        "p": 32,
+        "ell": 1
+      },
+      "matrix_dimension": "7219428434016265740",
+      "log2_dimension": 62.64659033067344,
+      "curve_degree": "194",
+      "degree_kind": "exact",
+      "c_lower": 0.10952380952380952,
+      "c_upper": 0.4288502233717376,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": "23/210",
+      "c_upper_exact": "18239/42530",
+      "sources": [
+        "research_log/pass_007/lie_orbit_families/finite_screen.json",
+        "research_log/pass_007/lie_orbit_families/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "Lower threshold uses the exact pure-curve gate and trivial dimension upper bound tau<=10b; it is not a sampled generic rank.",
+      "bound_ingredients": {
+        "b": "7219428434016265740",
+        "gamma_exact": "6428729129338293778",
+        "tau_lower": "50691633146551489400",
+        "tau_upper": "72194284340162657400"
+      }
+    },
+    {
+      "family": "adjoint",
+      "family_label": "Koszul \u00d7 adjoint sl7",
+      "id": "adjoint__p2_n7",
+      "parameters": {
+        "p": 2,
+        "n": 7
+      },
+      "matrix_dimension": "480",
+      "log2_dimension": 8.906890595608518,
+      "curve_degree": "239",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.08888888888888889,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "4/45",
+      "sources": [
+        "research_log/pass_007/lie_orbit_families/adjoint_blocks/block_screen.json",
+        "research_log/pass_007/lie_orbit_families/adjoint_sl_n.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "",
+      "bound_ingredients": {
+        "b": "480",
+        "gamma_lower": "446",
+        "tau_lower": "4410"
+      }
+    },
+    {
+      "family": "adjoint",
+      "family_label": "Koszul \u00d7 adjoint sl7",
+      "id": "adjoint__p4_n7",
+      "parameters": {
+        "p": 4,
+        "n": 7
+      },
+      "matrix_dimension": "6048",
+      "log2_dimension": 12.562242424221072,
+      "curve_degree": "431",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.3283458021612635,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "395/1203",
+      "sources": [
+        "research_log/pass_007/lie_orbit_families/adjoint_blocks/block_screen.json",
+        "research_log/pass_007/lie_orbit_families/adjoint_sl_n.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "",
+      "bound_ingredients": {
+        "b": "6048",
+        "gamma_lower": "5258",
+        "tau_lower": "45912"
+      }
+    },
+    {
+      "family": "adjoint",
+      "family_label": "Koszul \u00d7 adjoint sl7",
+      "id": "adjoint__p8_n7",
+      "parameters": {
+        "p": 8,
+        "n": 7
+      },
+      "matrix_dimension": "1166880",
+      "log2_dimension": 20.154224773637246,
+      "curve_degree": "815",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.4093758774941686,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "147248/359689",
+      "sources": [
+        "research_log/pass_007/lie_orbit_families/adjoint_blocks/block_screen.json",
+        "research_log/pass_007/lie_orbit_families/adjoint_sl_n.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "",
+      "bound_ingredients": {
+        "b": "1166880",
+        "gamma_lower": "946008",
+        "tau_lower": "9159414"
+      }
+    },
+    {
+      "family": "adjoint",
+      "family_label": "Koszul \u00d7 adjoint sl7",
+      "id": "adjoint__p12_n7",
+      "parameters": {
+        "p": 12,
+        "n": 7
+      },
+      "matrix_dimension": "249614400",
+      "log2_dimension": 27.895125923304423,
+      "curve_degree": "1199",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.5214718836211464,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "52034212/99783351",
+      "sources": [
+        "research_log/pass_007/lie_orbit_families/adjoint_blocks/block_screen.json",
+        "research_log/pass_007/lie_orbit_families/adjoint_sl_n.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "",
+      "bound_ingredients": {
+        "b": "249614400",
+        "gamma_lower": "197580188",
+        "tau_lower": "1896819804"
+      }
+    },
+    {
+      "family": "adjoint",
+      "family_label": "Koszul \u00d7 adjoint sl7",
+      "id": "adjoint__p16_n7",
+      "parameters": {
+        "p": 16,
+        "n": 7
+      },
+      "matrix_dimension": "56006549280",
+      "log2_dimension": 35.70487649142433,
+      "curve_degree": "1583",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.5955179519018983,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "64277594/107935611",
+      "sources": [
+        "research_log/pass_007/lie_orbit_families/adjoint_blocks/block_screen.json",
+        "research_log/pass_007/lie_orbit_families/adjoint_sl_n.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "",
+      "bound_ingredients": {
+        "b": "56006549280",
+        "gamma_lower": "43793806420",
+        "tau_lower": "418070360040"
+      }
+    },
+    {
+      "family": "adjoint",
+      "family_label": "Koszul \u00d7 adjoint sl7",
+      "id": "adjoint__p20_n7",
+      "parameters": {
+        "p": 20,
+        "n": 7
+      },
+      "matrix_dimension": "12918188986560",
+      "log2_dimension": 43.55446906492656,
+      "curve_degree": "1967",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.6461617581737326,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "4190582418/6485345759",
+      "sources": [
+        "research_log/pass_007/lie_orbit_families/adjoint_blocks/block_screen.json",
+        "research_log/pass_007/lie_orbit_families/adjoint_sl_n.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "",
+      "bound_ingredients": {
+        "b": "12918188986560",
+        "gamma_lower": "10026687118140",
+        "tau_lower": "95408688214200"
+      }
+    },
+    {
+      "family": "adjoint",
+      "family_label": "Koszul \u00d7 adjoint sl7",
+      "id": "adjoint__p24_n7",
+      "parameters": {
+        "p": 24,
+        "n": 7
+      },
+      "matrix_dimension": "3033854554506048",
+      "log2_dimension": 51.43007334656099,
+      "curve_degree": "2351",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.6829087029917101,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "256124988704/375050116629",
+      "sources": [
+        "research_log/pass_007/lie_orbit_families/adjoint_blocks/block_screen.json",
+        "research_log/pass_007/lie_orbit_families/adjoint_sl_n.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "",
+      "bound_ingredients": {
+        "b": "3033854554506048",
+        "gamma_lower": "2343085459971360",
+        "tau_lower": "22249167985229940"
+      }
+    },
+    {
+      "family": "adjoint",
+      "family_label": "Koszul \u00d7 adjoint sl7",
+      "id": "adjoint__p28_n7",
+      "parameters": {
+        "p": 28,
+        "n": 7
+      },
+      "matrix_dimension": "721614395988984960",
+      "log2_dimension": 59.324005733295344,
+      "curve_degree": "2735",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.7107777399324785,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "1768047977948/2487483609315",
+      "sources": [
+        "research_log/pass_007/lie_orbit_families/adjoint_blocks/block_screen.json",
+        "research_log/pass_007/lie_orbit_families/adjoint_sl_n.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "",
+      "bound_ingredients": {
+        "b": "721614395988984960",
+        "gamma_lower": "555322411471063768",
+        "tau_lower": "5265517509495961800"
+      }
+    },
+    {
+      "family": "adjoint",
+      "family_label": "Koszul \u00d7 adjoint sl7",
+      "id": "adjoint__p30_n7",
+      "parameters": {
+        "p": 30,
+        "n": 7
+      },
+      "matrix_dimension": "11170280478126266112",
+      "log2_dimension": 63.27629921422468,
+      "curve_degree": "2927",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.7223302236485626,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "291549796097/403623974952",
+      "sources": [
+        "research_log/pass_007/lie_orbit_families/adjoint_blocks/block_screen.json",
+        "research_log/pass_007/lie_orbit_families/adjoint_sl_n.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "",
+      "bound_ingredients": {
+        "b": "11170280478126266112",
+        "gamma_lower": "8583820952234602760",
+        "tau_lower": "81344547626248684800"
+      }
+    },
+    {
+      "family": "two_form",
+      "family_label": "Koszul \u00d7 two-forms",
+      "id": "two_form__p3_a1",
+      "parameters": {
+        "p": 3,
+        "a": 1
+      },
+      "matrix_dimension": "140",
+      "log2_dimension": 7.129283016944966,
+      "curve_degree": "76",
+      "degree_kind": "explicit_upper",
+      "c_lower": null,
+      "c_upper": 0.2222222222222222,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "2/9",
+      "sources": [
+        "research_log/pass_007/even_wedge_amplification/screen.json",
+        "research_log/pass_007/even_wedge_amplification/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Largest sufficient certificate in each occupied eight-bit dimension bin, among displayed curves of degree bound<=29999.",
+      "notes": "Degree is an explicit interpolation upper bound, not proved minimal or exact. Global 1.0504599 certificate occurs at a degree-bound-inadmissible row, and is not assigned to a different size.",
+      "bound_ingredients": {
+        "b": "140",
+        "gamma_lower": "120",
+        "tau_lower": "1200"
+      }
+    },
+    {
+      "family": "two_form",
+      "family_label": "Koszul \u00d7 two-forms",
+      "id": "two_form__p6_a2",
+      "parameters": {
+        "p": 6,
+        "a": 2
+      },
+      "matrix_dimension": "25740",
+      "log2_dimension": 14.651724433108065,
+      "curve_degree": "376",
+      "degree_kind": "explicit_upper",
+      "c_lower": null,
+      "c_upper": 0.5899441340782123,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "528/895",
+      "sources": [
+        "research_log/pass_007/even_wedge_amplification/screen.json",
+        "research_log/pass_007/even_wedge_amplification/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Largest sufficient certificate in each occupied eight-bit dimension bin, among displayed curves of degree bound<=29999.",
+      "notes": "Degree is an explicit interpolation upper bound, not proved minimal or exact. Global 1.0504599 certificate occurs at a degree-bound-inadmissible row, and is not assigned to a different size.",
+      "bound_ingredients": {
+        "b": "25740",
+        "gamma_lower": "19404",
+        "tau_lower": "197400"
+      }
+    },
+    {
+      "family": "two_form",
+      "family_label": "Koszul \u00d7 two-forms",
+      "id": "two_form__p9_a3",
+      "parameters": {
+        "p": 9,
+        "a": 3
+      },
+      "matrix_dimension": "5173168",
+      "log2_dimension": 22.302616613529917,
+      "curve_degree": "1044",
+      "degree_kind": "explicit_upper",
+      "c_lower": null,
+      "c_upper": 0.8166877370417194,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "646/791",
+      "sources": [
+        "research_log/pass_007/even_wedge_amplification/screen.json",
+        "research_log/pass_007/even_wedge_amplification/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Largest sufficient certificate in each occupied eight-bit dimension bin, among displayed curves of degree bound<=29999.",
+      "notes": "Degree is an explicit interpolation upper bound, not proved minimal or exact. Global 1.0504599 certificate occurs at a degree-bound-inadmissible row, and is not assigned to a different size.",
+      "bound_ingredients": {
+        "b": "5173168",
+        "gamma_lower": "3695120",
+        "tau_lower": "38278240"
+      }
+    },
+    {
+      "family": "two_form",
+      "family_label": "Koszul \u00d7 two-forms",
+      "id": "two_form__p9_a8",
+      "parameters": {
+        "p": 9,
+        "a": 8
+      },
+      "matrix_dimension": "4042276524",
+      "log2_dimension": 31.912520870943357,
+      "curve_degree": "5794",
+      "degree_kind": "explicit_upper",
+      "c_lower": null,
+      "c_upper": 0.911504424778761,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "103/113",
+      "sources": [
+        "research_log/pass_007/even_wedge_amplification/screen.json",
+        "research_log/pass_007/even_wedge_amplification/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Largest sufficient certificate in each occupied eight-bit dimension bin, among displayed curves of degree bound<=29999.",
+      "notes": "Degree is an explicit interpolation upper bound, not proved minimal or exact. Global 1.0504599 certificate occurs at a degree-bound-inadmissible row, and is not assigned to a different size.",
+      "bound_ingredients": {
+        "b": "4042276524",
+        "gamma_lower": "2753253360",
+        "tau_lower": "29910343320"
+      }
+    },
+    {
+      "family": "two_form",
+      "family_label": "Koszul \u00d7 two-forms",
+      "id": "two_form__p9_a12",
+      "parameters": {
+        "p": 9,
+        "a": 12
+      },
+      "matrix_dimension": "892159010600",
+      "log2_dimension": 39.698509910139066,
+      "curve_degree": "12330",
+      "degree_kind": "explicit_upper",
+      "c_lower": null,
+      "c_upper": 0.9327433628318584,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "527/565",
+      "sources": [
+        "research_log/pass_007/even_wedge_amplification/screen.json",
+        "research_log/pass_007/even_wedge_amplification/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Largest sufficient certificate in each occupied eight-bit dimension bin, among displayed curves of degree bound<=29999.",
+      "notes": "Degree is an explicit interpolation upper bound, not proved minimal or exact. Global 1.0504599 certificate occurs at a degree-bound-inadmissible row, and is not assigned to a different size.",
+      "bound_ingredients": {
+        "b": "892159010600",
+        "gamma_lower": "601033438720",
+        "tau_lower": "6601424258000"
+      }
+    },
+    {
+      "family": "two_form",
+      "family_label": "Koszul \u00d7 two-forms",
+      "id": "two_form__p9_a16",
+      "parameters": {
+        "p": 9,
+        "a": 16
+      },
+      "matrix_dimension": "203597548980540",
+      "log2_dimension": 47.53271352198352,
+      "curve_degree": "21298",
+      "degree_kind": "explicit_upper",
+      "c_lower": null,
+      "c_upper": 0.9436846339501207,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "1173/1243",
+      "sources": [
+        "research_log/pass_007/even_wedge_amplification/screen.json",
+        "research_log/pass_007/even_wedge_amplification/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Largest sufficient certificate in each occupied eight-bit dimension bin, among displayed curves of degree bound<=29999.",
+      "notes": "Degree is an explicit interpolation upper bound, not proved minimal or exact. Global 1.0504599 certificate occurs at a degree-bound-inadmissible row, and is not assigned to a different size.",
+      "bound_ingredients": {
+        "b": "203597548980540",
+        "gamma_lower": "136381133288400",
+        "tau_lower": "1506495795862200"
+      }
+    },
+    {
+      "family": "two_form",
+      "family_label": "Koszul \u00d7 two-forms",
+      "id": "two_form__p15_a14",
+      "parameters": {
+        "p": 15,
+        "a": 14
+      },
+      "matrix_dimension": "43705359101921625",
+      "log2_dimension": 55.278659710411766,
+      "curve_degree": "26938",
+      "degree_kind": "explicit_upper",
+      "c_lower": null,
+      "c_upper": 0.9734451291658588,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "1989995586843150/2044281210332183",
+      "sources": [
+        "research_log/pass_007/even_wedge_amplification/screen.json",
+        "research_log/pass_007/even_wedge_amplification/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Largest sufficient certificate in each occupied eight-bit dimension bin, among displayed curves of degree bound<=29999.",
+      "notes": "Degree is an explicit interpolation upper bound, not proved minimal or exact. Global 1.0504599 certificate occurs at a degree-bound-inadmissible row, and is not assigned to a different size.",
+      "bound_ingredients": {
+        "b": "43705359101921625",
+        "gamma_lower": "28780392200598000",
+        "tau_lower": "323560590921495240"
+      }
+    },
+    {
+      "family": "two_form",
+      "family_label": "Koszul \u00d7 two-forms",
+      "id": "two_form__p19_a13",
+      "parameters": {
+        "p": 19,
+        "a": 13
+      },
+      "matrix_dimension": "2580635893761525600",
+      "log2_dimension": 61.1624323115043,
+      "curve_degree": "29444",
+      "degree_kind": "explicit_upper",
+      "c_lower": null,
+      "c_upper": 1.0137854539732651,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "1247393268275/1230431215388",
+      "sources": [
+        "research_log/pass_007/even_wedge_amplification/screen.json",
+        "research_log/pass_007/even_wedge_amplification/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Largest sufficient certificate in each occupied eight-bit dimension bin, among displayed curves of degree bound<=29999.",
+      "notes": "Degree is an explicit interpolation upper bound, not proved minimal or exact. Global 1.0504599 certificate occurs at a degree-bound-inadmissible row, and is not assigned to a different size.",
+      "bound_ingredients": {
+        "b": "2580635893761525600",
+        "gamma_lower": "1691014973120088000",
+        "tau_lower": "18993910786230255168"
+      }
+    },
+    {
+      "family": "overlap_skew",
+      "family_label": "Koszul \u00d7 overlap-skew",
+      "id": "overlap_skew__p2_n1",
+      "parameters": {
+        "p": 2,
+        "n": 1
+      },
+      "matrix_dimension": "30",
+      "log2_dimension": 4.906890595608519,
+      "curve_degree": "14",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.26666666666666666,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "4/15",
+      "sources": [
+        "research_log/pass_007/overlap_skew_curves/exclusion_scan.json",
+        "research_log/pass_007/overlap_skew_curves/exclusion.md",
+        "research_log/pass_007/overlap_skew_curves/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Per-p worst sufficient-certificate parameter from the complete retained screen; plotted as individual entries, not a connected one-parameter family.",
+      "notes": "Uses gamma>=rho. Generic-curve gate may be strictly larger, as small-size observations show.",
+      "bound_ingredients": {
+        "b": "30",
+        "gamma_lower": "24",
+        "tau_lower": "270"
+      }
+    },
+    {
+      "family": "overlap_skew",
+      "family_label": "Koszul \u00d7 overlap-skew",
+      "id": "overlap_skew__p4_n1",
+      "parameters": {
+        "p": 4,
+        "n": 1
+      },
+      "matrix_dimension": "378",
+      "log2_dimension": 8.562242424221072,
+      "curve_degree": "26",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.542713567839196,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "108/199",
+      "sources": [
+        "research_log/pass_007/overlap_skew_curves/exclusion_scan.json",
+        "research_log/pass_007/overlap_skew_curves/exclusion.md",
+        "research_log/pass_007/overlap_skew_curves/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Per-p worst sufficient-certificate parameter from the complete retained screen; plotted as individual entries, not a connected one-parameter family.",
+      "notes": "Uses gamma>=rho. Generic-curve gate may be strictly larger, as small-size observations show.",
+      "bound_ingredients": {
+        "b": "378",
+        "gamma_lower": "270",
+        "tau_lower": "3064"
+      }
+    },
+    {
+      "family": "overlap_skew",
+      "family_label": "Koszul \u00d7 overlap-skew",
+      "id": "overlap_skew__p8_n1",
+      "parameters": {
+        "p": 8,
+        "n": 1
+      },
+      "matrix_dimension": "72930",
+      "log2_dimension": 16.154224773637246,
+      "curve_degree": "50",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.7398943624016384,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "6864/9277",
+      "sources": [
+        "research_log/pass_007/overlap_skew_curves/exclusion_scan.json",
+        "research_log/pass_007/overlap_skew_curves/exclusion.md",
+        "research_log/pass_007/overlap_skew_curves/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Per-p worst sufficient-certificate parameter from the complete retained screen; plotted as individual entries, not a connected one-parameter family.",
+      "notes": "Uses gamma>=rho. Generic-curve gate may be strictly larger, as small-size observations show.",
+      "bound_ingredients": {
+        "b": "72930",
+        "gamma_lower": "48906",
+        "tau_lower": "567458"
+      }
+    },
+    {
+      "family": "overlap_skew",
+      "family_label": "Koszul \u00d7 overlap-skew",
+      "id": "overlap_skew__p12_n1",
+      "parameters": {
+        "p": 12,
+        "n": 1
+      },
+      "matrix_dimension": "15600900",
+      "log2_dimension": 23.895125923304423,
+      "curve_degree": "74",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.909106693289348,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "10472/11519",
+      "sources": [
+        "research_log/pass_007/overlap_skew_curves/exclusion_scan.json",
+        "research_log/pass_007/overlap_skew_curves/exclusion.md",
+        "research_log/pass_007/overlap_skew_curves/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Per-p worst sufficient-certificate parameter from the complete retained screen; plotted as individual entries, not a connected one-parameter family.",
+      "notes": "Uses gamma>=rho. Generic-curve gate may be strictly larger, as small-size observations show.",
+      "bound_ingredients": {
+        "b": "15600900",
+        "gamma_lower": "10228764",
+        "tau_lower": "117242388"
+      }
+    },
+    {
+      "family": "overlap_skew",
+      "family_label": "Koszul \u00d7 overlap-skew",
+      "id": "overlap_skew__p16_n6",
+      "parameters": {
+        "p": 16,
+        "n": 6
+      },
+      "matrix_dimension": "15168440430",
+      "log2_dimension": 33.820353708844266,
+      "curve_degree": "428",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.0172338824900107,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "940671342/924734575",
+      "sources": [
+        "research_log/pass_007/overlap_skew_curves/exclusion_scan.json",
+        "research_log/pass_007/overlap_skew_curves/exclusion.md",
+        "research_log/pass_007/overlap_skew_curves/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Per-p worst sufficient-certificate parameter from the complete retained screen; plotted as individual entries, not a connected one-parameter family.",
+      "notes": "Uses gamma>=rho. Generic-curve gate may be strictly larger, as small-size observations show.",
+      "bound_ingredients": {
+        "b": "15168440430",
+        "gamma_lower": "10465083720",
+        "tau_lower": "109505334080"
+      }
+    },
+    {
+      "family": "overlap_skew",
+      "family_label": "Koszul \u00d7 overlap-skew",
+      "id": "overlap_skew__p20_n6",
+      "parameters": {
+        "p": 20,
+        "n": 6
+      },
+      "matrix_dimension": "3498676183860",
+      "log2_dimension": 41.669946282346494,
+      "curve_degree": "532",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.095610153258733,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "2410284627/2199947326",
+      "sources": [
+        "research_log/pass_007/overlap_skew_curves/exclusion_scan.json",
+        "research_log/pass_007/overlap_skew_curves/exclusion.md",
+        "research_log/pass_007/overlap_skew_curves/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Per-p worst sufficient-certificate parameter from the complete retained screen; plotted as individual entries, not a connected one-parameter family.",
+      "notes": "Uses gamma>=rho. Generic-curve gate may be strictly larger, as small-size observations show.",
+      "bound_ingredients": {
+        "b": "3498676183860",
+        "gamma_lower": "2389945255440",
+        "tau_lower": "25039960183000"
+      }
+    },
+    {
+      "family": "overlap_skew",
+      "family_label": "Koszul \u00d7 overlap-skew",
+      "id": "overlap_skew__p24_n6",
+      "parameters": {
+        "p": 24,
+        "n": 6
+      },
+      "matrix_dimension": "821668941845388",
+      "log2_dimension": 49.54555056398092,
+      "curve_degree": "636",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.15222643806688,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "97912496604/84976783529",
+      "sources": [
+        "research_log/pass_007/overlap_skew_curves/exclusion_scan.json",
+        "research_log/pass_007/overlap_skew_curves/exclusion.md",
+        "research_log/pass_007/overlap_skew_curves/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Per-p worst sufficient-certificate parameter from the complete retained screen; plotted as individual entries, not a connected one-parameter family.",
+      "notes": "Uses gamma>=rho. Generic-curve gate may be strictly larger, as small-size observations show.",
+      "bound_ingredients": {
+        "b": "821668941845388",
+        "gamma_lower": "557598938504400",
+        "tau_lower": "5846743191783180"
+      }
+    },
+    {
+      "family": "overlap_skew",
+      "family_label": "Koszul \u00d7 overlap-skew",
+      "id": "overlap_skew__p28_n6",
+      "parameters": {
+        "p": 28,
+        "n": 6
+      },
+      "matrix_dimension": "195437232247016760",
+      "log2_dimension": 57.43948295071528,
+      "curve_degree": "740",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.1950738496404714,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "134879931284/112863260563",
+      "sources": [
+        "research_log/pass_007/overlap_skew_curves/exclusion_scan.json",
+        "research_log/pass_007/overlap_skew_curves/exclusion.md",
+        "research_log/pass_007/overlap_skew_curves/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Per-p worst sufficient-certificate parameter from the complete retained screen; plotted as individual entries, not a connected one-parameter family.",
+      "notes": "Uses gamma>=rho. Generic-curve gate may be strictly larger, as small-size observations show.",
+      "bound_ingredients": {
+        "b": "195437232247016760",
+        "gamma_lower": "132007246962090080",
+        "tau_lower": "1384928215661948600"
+      }
+    },
+    {
+      "family": "overlap_skew",
+      "family_label": "Koszul \u00d7 overlap-skew",
+      "id": "overlap_skew__p31_n6",
+      "parameters": {
+        "p": 31,
+        "n": 6
+      },
+      "matrix_dimension": "11912056916126838471",
+      "log2_dimension": 63.36905635514453,
+      "curve_degree": "818",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.2209508581630462,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "2536269292270/2077290232701",
+      "sources": [
+        "research_log/pass_007/overlap_skew_curves/exclusion_scan.json",
+        "research_log/pass_007/overlap_skew_curves/exclusion.md",
+        "research_log/pass_007/overlap_skew_curves/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Per-p worst sufficient-certificate parameter from the complete retained screen; plotted as individual entries, not a connected one-parameter family.",
+      "notes": "Uses gamma>=rho. Generic-curve gate may be strictly larger, as small-size observations show.",
+      "bound_ingredients": {
+        "b": "11912056916126838471",
+        "gamma_lower": "8024137434331325776",
+        "tau_lower": "84209691098677010340"
+      }
+    },
+    {
+      "family": "overlap_skew",
+      "family_label": "Koszul \u00d7 overlap-skew",
+      "id": "overlap_skew__p32_n1",
+      "parameters": {
+        "p": 32,
+        "n": 1
+      },
+      "matrix_dimension": "10829142651024398610",
+      "log2_dimension": 63.231552831394595,
+      "curve_degree": "194",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.2043408567666625,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "492890248/409261419",
+      "sources": [
+        "research_log/pass_007/overlap_skew_curves/exclusion_scan.json",
+        "research_log/pass_007/overlap_skew_curves/exclusion.md",
+        "research_log/pass_007/overlap_skew_curves/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Per-p worst sufficient-certificate parameter from the complete retained screen; plotted as individual entries, not a connected one-parameter family.",
+      "notes": "Uses gamma>=rho. Generic-curve gate may be strictly larger, as small-size observations show.",
+      "bound_ingredients": {
+        "b": "10829142651024398610",
+        "gamma_lower": "6894157482593554866",
+        "tau_lower": "78044196355145992188"
+      }
+    },
+    {
+      "family": "jordan",
+      "family_label": "Koszul \u00d7 Jordan Sym7",
+      "id": "jordan__p3_n7",
+      "parameters": {
+        "p": 3,
+        "n": 7
+      },
+      "matrix_dimension": "980",
+      "log2_dimension": 9.936637939002571,
+      "curve_degree": "585",
+      "degree_kind": "explicit_upper",
+      "c_lower": null,
+      "c_upper": 0.2761904761904762,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "29/105",
+      "sources": [
+        "research_log/pass_005/new_group_families/jordan_bounds.json",
+        "research_log/pass_005/new_group_families/jordan_exclusion.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "Rank-one symmetric interpolation gives degree <=3((2p+1)n(n+1)/2-1). Uses the explicit n=7 family, including its stored largest sufficient certificate.",
+      "bound_ingredients": {}
+    },
+    {
+      "family": "jordan",
+      "family_label": "Koszul \u00d7 Jordan Sym7",
+      "id": "jordan__p4_n7",
+      "parameters": {
+        "p": 4,
+        "n": 7
+      },
+      "matrix_dimension": "3528",
+      "log2_dimension": 11.784634845557521,
+      "curve_degree": "753",
+      "degree_kind": "explicit_upper",
+      "c_lower": null,
+      "c_upper": 0.42207792207792205,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "65/154",
+      "sources": [
+        "research_log/pass_005/new_group_families/jordan_bounds.json",
+        "research_log/pass_005/new_group_families/jordan_exclusion.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "Rank-one symmetric interpolation gives degree <=3((2p+1)n(n+1)/2-1). Uses the explicit n=7 family, including its stored largest sufficient certificate.",
+      "bound_ingredients": {}
+    },
+    {
+      "family": "jordan",
+      "family_label": "Koszul \u00d7 Jordan Sym7",
+      "id": "jordan__p8_n7",
+      "parameters": {
+        "p": 8,
+        "n": 7
+      },
+      "matrix_dimension": "680680",
+      "log2_dimension": 19.376617194973694,
+      "curve_degree": "1425",
+      "degree_kind": "explicit_upper",
+      "c_lower": null,
+      "c_upper": 0.7622574955908289,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "2161/2835",
+      "sources": [
+        "research_log/pass_005/new_group_families/jordan_bounds.json",
+        "research_log/pass_005/new_group_families/jordan_exclusion.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "Rank-one symmetric interpolation gives degree <=3((2p+1)n(n+1)/2-1). Uses the explicit n=7 family, including its stored largest sufficient certificate.",
+      "bound_ingredients": {}
+    },
+    {
+      "family": "jordan",
+      "family_label": "Koszul \u00d7 Jordan Sym7",
+      "id": "jordan__p12_n7",
+      "parameters": {
+        "p": 12,
+        "n": 7
+      },
+      "matrix_dimension": "145608400",
+      "log2_dimension": 27.11751834464087,
+      "curve_degree": "2097",
+      "degree_kind": "explicit_upper",
+      "c_lower": null,
+      "c_upper": 0.9406722689075631,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "5597/5950",
+      "sources": [
+        "research_log/pass_005/new_group_families/jordan_bounds.json",
+        "research_log/pass_005/new_group_families/jordan_exclusion.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "Rank-one symmetric interpolation gives degree <=3((2p+1)n(n+1)/2-1). Uses the explicit n=7 family, including its stored largest sufficient certificate.",
+      "bound_ingredients": {}
+    },
+    {
+      "family": "jordan",
+      "family_label": "Koszul \u00d7 Jordan Sym7",
+      "id": "jordan__p16_n7",
+      "parameters": {
+        "p": 16,
+        "n": 7
+      },
+      "matrix_dimension": "32670487080",
+      "log2_dimension": 34.92726891276078,
+      "curve_degree": "2769",
+      "degree_kind": "explicit_upper",
+      "c_lower": null,
+      "c_upper": 1.0515749394254068,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "3038/2889",
+      "sources": [
+        "research_log/pass_005/new_group_families/jordan_bounds.json",
+        "research_log/pass_005/new_group_families/jordan_exclusion.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "Rank-one symmetric interpolation gives degree <=3((2p+1)n(n+1)/2-1). Uses the explicit n=7 family, including its stored largest sufficient certificate.",
+      "bound_ingredients": {}
+    },
+    {
+      "family": "jordan",
+      "family_label": "Koszul \u00d7 Jordan Sym7",
+      "id": "jordan__p20_n7",
+      "parameters": {
+        "p": 20,
+        "n": 7
+      },
+      "matrix_dimension": "7535610242160",
+      "log2_dimension": 42.77686148626301,
+      "curve_degree": "3441",
+      "degree_kind": "explicit_upper",
+      "c_lower": null,
+      "c_upper": 1.1273076220069458,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "12335/10942",
+      "sources": [
+        "research_log/pass_005/new_group_families/jordan_bounds.json",
+        "research_log/pass_005/new_group_families/jordan_exclusion.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "Rank-one symmetric interpolation gives degree <=3((2p+1)n(n+1)/2-1). Uses the explicit n=7 family, including its stored largest sufficient certificate.",
+      "bound_ingredients": {}
+    },
+    {
+      "family": "jordan",
+      "family_label": "Koszul \u00d7 Jordan Sym7",
+      "id": "jordan__p24_n7",
+      "parameters": {
+        "p": 24,
+        "n": 7
+      },
+      "matrix_dimension": "1769748490128528",
+      "log2_dimension": 50.65246576789743,
+      "curve_degree": "4113",
+      "degree_kind": "explicit_upper",
+      "c_lower": null,
+      "c_upper": 1.1823379432898091,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "15303/12943",
+      "sources": [
+        "research_log/pass_005/new_group_families/jordan_bounds.json",
+        "research_log/pass_005/new_group_families/jordan_exclusion.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "Rank-one symmetric interpolation gives degree <=3((2p+1)n(n+1)/2-1). Uses the explicit n=7 family, including its stored largest sufficient certificate.",
+      "bound_ingredients": {}
+    },
+    {
+      "family": "jordan",
+      "family_label": "Koszul \u00d7 Jordan Sym7",
+      "id": "jordan__p28_n7",
+      "parameters": {
+        "p": 28,
+        "n": 7
+      },
+      "matrix_dimension": "420941730993574560",
+      "log2_dimension": 58.546398154631795,
+      "curve_degree": "4785",
+      "degree_kind": "explicit_upper",
+      "c_lower": null,
+      "c_upper": 1.224142708694146,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "35341/28870",
+      "sources": [
+        "research_log/pass_005/new_group_families/jordan_bounds.json",
+        "research_log/pass_005/new_group_families/jordan_exclusion.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "Rank-one symmetric interpolation gives degree <=3((2p+1)n(n+1)/2-1). Uses the explicit n=7 family, including its stored largest sufficient certificate.",
+      "bound_ingredients": {}
+    },
+    {
+      "family": "jordan",
+      "family_label": "Koszul \u00d7 Jordan Sym7",
+      "id": "jordan__p30_n7",
+      "parameters": {
+        "p": 30,
+        "n": 7
+      },
+      "matrix_dimension": "6515996945573655232",
+      "log2_dimension": 62.49869163556112,
+      "curve_degree": "5121",
+      "degree_kind": "explicit_upper",
+      "c_lower": null,
+      "c_upper": 1.2414922579547387,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "29185/23508",
+      "sources": [
+        "research_log/pass_005/new_group_families/jordan_bounds.json",
+        "research_log/pass_005/new_group_families/jordan_exclusion.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "Rank-one symmetric interpolation gives degree <=3((2p+1)n(n+1)/2-1). Uses the explicit n=7 family, including its stored largest sufficient certificate.",
+      "bound_ingredients": {}
+    },
+    {
+      "family": "primitive_pair",
+      "family_label": "Primitive \u00d7 Koszul pair",
+      "id": "primitive_pair__d2_n3_a1",
+      "parameters": {
+        "d": 2,
+        "n": 3,
+        "a": 1
+      },
+      "matrix_dimension": "126",
+      "log2_dimension": 6.977279923499917,
+      "curve_degree": "53",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.09523809523809523,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "2/21",
+      "sources": [
+        "research_log/pass_007/primitive_paired/scan.json",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Largest sufficient certificate in each occupied eight-bit dimension bin.",
+      "notes": "Lower and upper thresholds refer to the same displayed pure product curve. Lower bounds use universal kernels; upper bounds include the seven-direction Catalan improvement where applicable.",
+      "bound_ingredients": {
+        "b": "126",
+        "gamma_lower": "117",
+        "gamma_upper": "156",
+        "tau_lower": "1134",
+        "tau_upper": "1260"
+      }
+    },
+    {
+      "family": "primitive_pair",
+      "family_label": "Primitive \u00d7 Koszul pair",
+      "id": "primitive_pair__d3_n5_a1",
+      "parameters": {
+        "d": 3,
+        "n": 5,
+        "a": 1
+      },
+      "matrix_dimension": "50050",
+      "log2_dimension": 15.611082448610718,
+      "curve_degree": "324",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.42333907056798625,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "6149/14525",
+      "sources": [
+        "research_log/pass_007/primitive_paired/scan.json",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Largest sufficient certificate in each occupied eight-bit dimension bin.",
+      "notes": "Lower and upper thresholds refer to the same displayed pure product curve. Lower bounds use universal kernels; upper bounds include the seven-direction Catalan improvement where applicable.",
+      "bound_ingredients": {
+        "b": "50050",
+        "gamma_lower": "37752",
+        "gamma_upper": "52932",
+        "tau_lower": "416500",
+        "tau_upper": "500500"
+      }
+    },
+    {
+      "family": "primitive_pair",
+      "family_label": "Primitive \u00d7 Koszul pair",
+      "id": "primitive_pair__d3_n32_a1",
+      "parameters": {
+        "d": 3,
+        "n": 32,
+        "a": 1
+      },
+      "matrix_dimension": "15887872",
+      "log2_dimension": 23.92142256922287,
+      "curve_degree": "13311",
+      "degree_kind": "exact",
+      "c_lower": 0.06483366683719506,
+      "c_upper": 0.6787731282271945,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": "1030069/15887872",
+      "c_upper_exact": "50479/74368",
+      "sources": [
+        "research_log/pass_007/primitive_paired/scan.json",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Largest sufficient certificate in each occupied eight-bit dimension bin.",
+      "notes": "Lower and upper thresholds refer to the same displayed pure product curve. Lower bounds use universal kernels; upper bounds include the seven-direction Catalan improvement where applicable.",
+      "bound_ingredients": {
+        "b": "15887872",
+        "gamma_lower": "9628476",
+        "gamma_upper": "14857803",
+        "tau_lower": "132213760",
+        "tau_upper": "158878720"
+      }
+    },
+    {
+      "family": "primitive_pair",
+      "family_label": "Primitive \u00d7 Koszul pair",
+      "id": "primitive_pair__d4_n30_a1",
+      "parameters": {
+        "d": 4,
+        "n": 30,
+        "a": 1
+      },
+      "matrix_dimension": "4265731800",
+      "log2_dimension": 31.990146115732845,
+      "curve_degree": "19799",
+      "degree_kind": "exact",
+      "c_lower": 0.08164251231172105,
+      "c_upper": 0.975512223827101,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": "348265061/4265731800",
+      "c_upper_exact": "72941/74772",
+      "sources": [
+        "research_log/pass_007/primitive_paired/scan.json",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Largest sufficient certificate in each occupied eight-bit dimension bin.",
+      "notes": "Lower and upper thresholds refer to the same displayed pure product curve. Lower bounds use universal kernels; upper bounds include the seven-direction Catalan improvement where applicable.",
+      "bound_ingredients": {
+        "b": "4265731800",
+        "gamma_lower": "2467736150",
+        "gamma_upper": "3917466739",
+        "tau_lower": "32966910000",
+        "tau_upper": "42657318000"
+      }
+    },
+    {
+      "family": "primitive_pair",
+      "family_label": "Primitive \u00d7 Koszul pair",
+      "id": "primitive_pair__d5_n17_a1",
+      "parameters": {
+        "d": 5,
+        "n": 17,
+        "a": 1
+      },
+      "matrix_dimension": "1072749226560",
+      "log2_dimension": 39.964449999568295,
+      "curve_degree": "9536",
+      "degree_kind": "exact",
+      "c_lower": 0.07877928223821772,
+      "c_upper": 1.14157740477813,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": "136239/1729376",
+      "c_upper_exact": "172546/151147",
+      "sources": [
+        "research_log/pass_007/primitive_paired/scan.json",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Largest sufficient certificate in each occupied eight-bit dimension bin.",
+      "notes": "Lower and upper thresholds refer to the same displayed pure product curve. Lower bounds use universal kernels; upper bounds include the seven-direction Catalan improvement where applicable.",
+      "bound_ingredients": {
+        "b": "1072749226560",
+        "gamma_lower": "630810607680",
+        "gamma_upper": "988238812470",
+        "tau_lower": "7985014512000",
+        "tau_upper": "10727492265600"
+      }
+    },
+    {
+      "family": "primitive_pair",
+      "family_label": "Primitive \u00d7 Koszul pair",
+      "id": "primitive_pair__d5_n30_a1",
+      "parameters": {
+        "d": 5,
+        "n": 30,
+        "a": 1
+      },
+      "matrix_dimension": "6055094034000",
+      "log2_dimension": 42.461286503412225,
+      "curve_degree": "29699",
+      "degree_kind": "exact",
+      "c_lower": 0.09315508021406889,
+      "c_upper": 1.209474187380497,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": "564062770441/6055094034000",
+      "c_upper_exact": "126511/104600",
+      "sources": [
+        "research_log/pass_007/primitive_paired/scan.json",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Largest sufficient certificate in each occupied eight-bit dimension bin.",
+      "notes": "Lower and upper thresholds refer to the same displayed pure product curve. Lower bounds use universal kernels; upper bounds include the seven-direction Catalan improvement where applicable.",
+      "bound_ingredients": {
+        "b": "6055094034000",
+        "gamma_lower": "3412223579160",
+        "gamma_upper": "5491031263559",
+        "tau_lower": "45071124300000",
+        "tau_upper": "60550940340000"
+      }
+    },
+    {
+      "family": "primitive_pair",
+      "family_label": "Primitive \u00d7 Koszul pair",
+      "id": "primitive_pair__d5_n30_a2",
+      "parameters": {
+        "d": 5,
+        "n": 30,
+        "a": 2
+      },
+      "matrix_dimension": "819456059268000",
+      "log2_dimension": 49.541659919876246,
+      "curve_degree": "29699",
+      "degree_kind": "exact",
+      "c_lower": 0.1410271067674731,
+      "c_upper": 1.167093690248566,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": "115565517161641/819456059268000",
+      "c_upper_exact": "61039/52300",
+      "sources": [
+        "research_log/pass_007/primitive_paired/scan.json",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Largest sufficient certificate in each occupied eight-bit dimension bin.",
+      "notes": "Lower and upper thresholds refer to the same displayed pure product curve. Lower bounds use universal kernels; upper bounds include the seven-direction Catalan improvement where applicable.",
+      "bound_ingredients": {
+        "b": "819456059268000",
+        "gamma_lower": "474320448423360",
+        "gamma_upper": "703890542106359",
+        "tau_lower": "6099625488600000",
+        "tau_upper": "8194560592680000"
+      }
+    },
+    {
+      "family": "primitive_pair",
+      "family_label": "Primitive \u00d7 Koszul pair",
+      "id": "primitive_pair__d7_n8_a1",
+      "parameters": {
+        "d": 7,
+        "n": 8,
+        "a": 1
+      },
+      "matrix_dimension": "15662784101793358432",
+      "log2_dimension": 63.76397448118794,
+      "curve_degree": "3903",
+      "degree_kind": "exact",
+      "c_lower": 0.09056054997355896,
+      "c_upper": 1.1686174803711895,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": "685/7564",
+      "c_upper_exact": "4470843/3825754",
+      "sources": [
+        "research_log/pass_007/primitive_paired/scan.json",
+        "research_log/pass_007/primitive_paired/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Largest sufficient certificate in each occupied eight-bit dimension bin.",
+      "notes": "Lower and upper thresholds refer to the same displayed pure product curve. Lower bounds use universal kernels; upper bounds include the seven-direction Catalan improvement where applicable.",
+      "bound_ingredients": {
+        "b": "15662784101793358432",
+        "gamma_lower": "10252041788468920888",
+        "gamma_upper": "14244353759417836152",
+        "tau_lower": "112496853091187864320",
+        "tau_upper": "156627841017933584320"
+      }
+    },
+    {
+      "family": "primitive_matrix",
+      "family_label": "Primitive \u00d7 full matrix",
+      "id": "primitive_matrix__d2_n18",
+      "parameters": {
+        "d": 2,
+        "n": 18
+      },
+      "matrix_dimension": "252",
+      "log2_dimension": 7.977279923499917,
+      "curve_degree": "1943",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.1746031746031746,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "11/63",
+      "sources": [
+        "research_log/pass_007/primitive_paired/matrix_endpoint.json",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Largest sufficient certificate in each occupied eight-bit dimension bin.",
+      "notes": "",
+      "bound_ingredients": {
+        "b": "252",
+        "gamma_lower": "219",
+        "tau_lower": "2268"
+      }
+    },
+    {
+      "family": "primitive_matrix",
+      "family_label": "Primitive \u00d7 full matrix",
+      "id": "primitive_matrix__d3_n48",
+      "parameters": {
+        "d": 3,
+        "n": 48
+      },
+      "matrix_dimension": "48048",
+      "log2_dimension": 15.552188759557149,
+      "curve_degree": "29951",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.4457114170969593,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "6215/13944",
+      "sources": [
+        "research_log/pass_007/primitive_paired/matrix_endpoint.json",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Largest sufficient certificate in each occupied eight-bit dimension bin.",
+      "notes": "",
+      "bound_ingredients": {
+        "b": "48048",
+        "gamma_lower": "35618",
+        "tau_lower": "399840"
+      }
+    },
+    {
+      "family": "primitive_matrix",
+      "family_label": "Primitive \u00d7 full matrix",
+      "id": "primitive_matrix__d4_n36",
+      "parameters": {
+        "d": 4,
+        "n": 36
+      },
+      "matrix_dimension": "11767536",
+      "log2_dimension": 23.48830893083055,
+      "curve_degree": "28511",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.697647515112609,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "104329/149544",
+      "sources": [
+        "research_log/pass_007/primitive_paired/matrix_endpoint.json",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Largest sufficient certificate in each occupied eight-bit dimension bin.",
+      "notes": "",
+      "bound_ingredients": {
+        "b": "11767536",
+        "gamma_lower": "8220350",
+        "tau_lower": "90943200"
+      }
+    },
+    {
+      "family": "primitive_matrix",
+      "family_label": "Primitive \u00d7 full matrix",
+      "id": "primitive_matrix__d5_n8",
+      "parameters": {
+        "d": 5,
+        "n": 8
+      },
+      "matrix_dimension": "3711935040",
+      "log2_dimension": 31.789524317067617,
+      "curve_degree": "2111",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.8289017686424475,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "27745/33472",
+      "sources": [
+        "research_log/pass_007/primitive_paired/matrix_endpoint.json",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Largest sufficient certificate in each occupied eight-bit dimension bin.",
+      "notes": "",
+      "bound_ingredients": {
+        "b": "3711935040",
+        "gamma_lower": "2601580140",
+        "tau_lower": "27629808000"
+      }
+    },
+    {
+      "family": "primitive_matrix",
+      "family_label": "Primitive \u00d7 full matrix",
+      "id": "primitive_matrix__d5_n30",
+      "parameters": {
+        "d": 5,
+        "n": 30
+      },
+      "matrix_dimension": "13919756400",
+      "log2_dimension": 33.69641491267613,
+      "curve_degree": "29699",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.8920650095602295,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "9331/10460",
+      "sources": [
+        "research_log/pass_007/primitive_paired/matrix_endpoint.json",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Largest sufficient certificate in each occupied eight-bit dimension bin.",
+      "notes": "",
+      "bound_ingredients": {
+        "b": "13919756400",
+        "gamma_lower": "9438636960",
+        "tau_lower": "103611780000"
+      }
+    },
+    {
+      "family": "primitive_matrix",
+      "family_label": "Primitive \u00d7 full matrix",
+      "id": "primitive_matrix__d6_n24",
+      "parameters": {
+        "d": 6,
+        "n": 24
+      },
+      "matrix_dimension": "66942717799584",
+      "log2_dimension": 45.92799235755668,
+      "curve_degree": "26495",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.036383981549386,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "8156885/7870524",
+      "sources": [
+        "research_log/pass_007/primitive_paired/matrix_endpoint.json",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Largest sufficient certificate in each occupied eight-bit dimension bin.",
+      "notes": "",
+      "bound_ingredients": {
+        "b": "66942717799584",
+        "gamma_lower": "44694275607674",
+        "tau_lower": "487525801455840"
+      }
+    },
+    {
+      "family": "primitive_matrix",
+      "family_label": "Primitive \u00d7 full matrix",
+      "id": "primitive_matrix__d7_n1",
+      "parameters": {
+        "d": 7,
+        "n": 1
+      },
+      "matrix_dimension": "69923143311577493",
+      "log2_dimension": 55.95661955913033,
+      "curve_degree": "60",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.0,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "0",
+      "sources": [
+        "research_log/pass_007/primitive_paired/matrix_endpoint.json",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Largest sufficient certificate in each occupied eight-bit dimension bin.",
+      "notes": "",
+      "bound_ingredients": {
+        "b": "69923143311577493",
+        "gamma_lower": "72178728579692896",
+        "tau_lower": "502218094157088680"
+      }
+    },
+    {
+      "family": "primitive_matrix",
+      "family_label": "Primitive \u00d7 full matrix",
+      "id": "primitive_matrix__d7_n22",
+      "parameters": {
+        "d": 7,
+        "n": 22
+      },
+      "matrix_dimension": "1538309152854704846",
+      "log2_dimension": 60.41605117776763,
+      "curve_degree": "29523",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.1476788865434346,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "24149054/21041647",
+      "sources": [
+        "research_log/pass_007/primitive_paired/matrix_endpoint.json",
+        "research_log/pass_007/primitive_paired/matrix_endpoint.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Largest sufficient certificate in each occupied eight-bit dimension bin.",
+      "notes": "",
+      "bound_ingredients": {
+        "b": "1538309152854704846",
+        "gamma_lower": "1016418489343544224",
+        "tau_lower": "11048798071455950960"
+      }
+    },
+    {
+      "family": "ordinary_pair",
+      "family_label": "Koszul \u00d7 Koszul pair",
+      "id": "ordinary_pair__p20_a2_n25",
+      "parameters": {
+        "p": 20,
+        "a": 2,
+        "n": 25
+      },
+      "matrix_dimension": "185698966681800000",
+      "log2_dimension": 57.36574340053302,
+      "curve_degree": "25624",
+      "degree_kind": "exact",
+      "c_lower": 0.2889302232814428,
+      "c_upper": 0.8916157466178277,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": "42734947/147907500",
+      "c_upper_exact": "137963745834/154734532625",
+      "sources": [
+        "research_log/pass_006/coefficient_cap_screen/screen.json",
+        "research_log/pass_006/boolean_padding/README.md",
+        "research_log/pass_005/new_graded_families/noncentral_paired_family.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Spaced rows and bound extrema among the 20 full-coefficient-space frontier members satisfying both caps.",
+      "notes": "Full tensor pure curve has degree (2p+1)n^2-1. No Hankel-compressed coordinate is mixed with a full-space upper-response certificate.",
+      "bound_ingredients": {
+        "b": "185698966681800000",
+        "gamma_lower": "121474083721156320",
+        "gamma_upper": "132044922775294320",
+        "tau_lower": "1402321878601160000",
+        "tau_upper": "1856989666818000000"
+      }
+    },
+    {
+      "family": "ordinary_pair",
+      "family_label": "Koszul \u00d7 Koszul pair",
+      "id": "ordinary_pair__p21_a2_n26",
+      "parameters": {
+        "p": 21,
+        "a": 2,
+        "n": 26
+      },
+      "matrix_dimension": "888981812171700000",
+      "log2_dimension": 59.62493151610184,
+      "curve_degree": "29067",
+      "degree_kind": "exact",
+      "c_lower": 0.29279475879938377,
+      "c_upper": 0.9099611967346702,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": "2180933/7448675",
+      "c_upper_exact": "15886234456/17458144933",
+      "sources": [
+        "research_log/pass_006/coefficient_cap_screen/screen.json",
+        "research_log/pass_006/boolean_padding/README.md",
+        "research_log/pass_005/new_graded_families/noncentral_paired_family.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Spaced rows and bound extrema among the 20 full-coefficient-space frontier members satisfying both caps.",
+      "notes": "Full tensor pure curve has degree (2p+1)n^2-1. No Hankel-compressed coordinate is mixed with a full-space upper-response certificate.",
+      "bound_ingredients": {
+        "b": "888981812171700000",
+        "gamma_lower": "579045349493754000",
+        "gamma_upper": "628692596899848000",
+        "tau_lower": "6696307045456587000",
+        "tau_upper": "8889818121717000000"
+      }
+    },
+    {
+      "family": "ordinary_pair",
+      "family_label": "Koszul \u00d7 Koszul pair",
+      "id": "ordinary_pair__p23_a2_n22",
+      "parameters": {
+        "p": 23,
+        "a": 2,
+        "n": 22
+      },
+      "matrix_dimension": "5735881267112997000",
+      "log2_dimension": 62.314720868497666,
+      "curve_degree": "22747",
+      "degree_kind": "exact",
+      "c_lower": 0.28072024277683044,
+      "c_upper": 0.8924395739473296,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": "15445712/55021725",
+      "c_upper_exact": "20748989309672/23249741400303",
+      "sources": [
+        "research_log/pass_006/coefficient_cap_screen/screen.json",
+        "research_log/pass_006/boolean_padding/README.md",
+        "research_log/pass_005/new_graded_families/noncentral_paired_family.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Spaced rows and bound extrema among the 20 full-coefficient-space frontier members satisfying both caps.",
+      "notes": "Full tensor pure curve has degree (2p+1)n^2-1. No Hankel-compressed coordinate is mixed with a full-space upper-response certificate.",
+      "bound_ingredients": {
+        "b": "5735881267112997000",
+        "gamma_lower": "3777280421226508560",
+        "gamma_upper": "4125703285269962760",
+        "tau_lower": "43193924960604388740",
+        "tau_upper": "57358812671129970000"
+      }
+    },
+    {
+      "family": "ordinary_pair",
+      "family_label": "Koszul \u00d7 Koszul pair",
+      "id": "ordinary_pair__p24_a2_n21",
+      "parameters": {
+        "p": 24,
+        "a": 2,
+        "n": 21
+      },
+      "matrix_dimension": "17653241189032066800",
+      "log2_dimension": 63.9365668938945,
+      "curve_degree": "21608",
+      "degree_kind": "exact",
+      "c_lower": 0.27721634897988723,
+      "c_upper": 0.8897042106984113,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": "938491/3385410",
+      "c_upper_exact": "105371844344/118434692201",
+      "sources": [
+        "research_log/pass_006/coefficient_cap_screen/screen.json",
+        "research_log/pass_006/boolean_padding/README.md",
+        "research_log/pass_005/new_graded_families/noncentral_paired_family.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Spaced rows and bound extrema among the 20 full-coefficient-space frontier members satisfying both caps.",
+      "notes": "Full tensor pure curve has degree (2p+1)n^2-1. No Hankel-compressed coordinate is mixed with a full-space upper-response certificate.",
+      "bound_ingredients": {
+        "b": "17653241189032066800",
+        "gamma_lower": "11659719133143319680",
+        "gamma_upper": "12759474118947234120",
+        "tau_lower": "132865580394296343720",
+        "tau_upper": "176532411890320668000"
+      }
+    },
+    {
+      "family": "ordinary_pair",
+      "family_label": "Koszul \u00d7 Koszul pair",
+      "id": "ordinary_pair__p23_a2_n25",
+      "parameters": {
+        "p": 23,
+        "a": 2,
+        "n": 25
+      },
+      "matrix_dimension": "11125423270669500000",
+      "log2_dimension": 63.27049402782696,
+      "curve_degree": "29374",
+      "degree_kind": "exact",
+      "c_lower": 0.2912927813513662,
+      "c_upper": 0.9203258059761726,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": "13245811/45472500",
+      "c_upper_exact": "60924560528/66198904923",
+      "sources": [
+        "research_log/pass_006/coefficient_cap_screen/screen.json",
+        "research_log/pass_006/boolean_padding/README.md",
+        "research_log/pass_005/new_graded_families/noncentral_paired_family.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Spaced rows and bound extrema among the 20 full-coefficient-space frontier members satisfying both caps.",
+      "notes": "Full tensor pure curve has degree (2p+1)n^2-1. No Hankel-compressed coordinate is mixed with a full-space upper-response certificate.",
+      "bound_ingredients": {
+        "b": "11125423270669500000",
+        "gamma_lower": "7251731571204322800",
+        "gamma_upper": "7884667782444967800",
+        "tau_lower": "83588715136259313300",
+        "tau_upper": "111254232706695000000"
+      }
+    },
+    {
+      "family": "ordinary_pair",
+      "family_label": "Koszul \u00d7 Koszul pair",
+      "id": "ordinary_pair__p20_a2_n27",
+      "parameters": {
+        "p": 20,
+        "a": 2,
+        "n": 27
+      },
+      "matrix_dimension": "276307951620343500",
+      "log2_dimension": 57.939054693868094,
+      "curve_degree": "29888",
+      "degree_kind": "exact",
+      "c_lower": 0.2947241752745192,
+      "c_upper": 0.906999425926691,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": "6120305/20766213",
+      "c_upper_exact": "71794070777/79155585687",
+      "sources": [
+        "research_log/pass_006/coefficient_cap_screen/screen.json",
+        "research_log/pass_006/boolean_padding/README.md",
+        "research_log/pass_005/new_graded_families/noncentral_paired_family.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "Spaced rows and bound extrema among the 20 full-coefficient-space frontier members satisfying both caps.",
+      "notes": "Full tensor pure curve has degree (2p+1)n^2-1. No Hankel-compressed coordinate is mixed with a full-space upper-response certificate.",
+      "bound_ingredients": {
+        "b": "276307951620343500",
+        "gamma_lower": "179709029389890000",
+        "gamma_upper": "194873318457246000",
+        "tau_lower": "2083863071889495000",
+        "tau_upper": "2763079516203435000"
+      }
+    },
+    {
+      "family": "primitive_rows",
+      "family_label": "Primitive row stacks (exact)",
+      "id": "primitive_rows__N26_a8_s2",
+      "parameters": {
+        "N": 26,
+        "a": 8,
+        "s": 2
+      },
+      "matrix_dimension": "2664090",
+      "log2_dimension": 21.34521139060739,
+      "curve_degree": "51",
+      "degree_kind": "exact",
+      "c_lower": 0.04702136095554344,
+      "c_upper": 0.04702136095554344,
+      "c_conjecture": null,
+      "c_exact": 0.04702136095554344,
+      "c_lower_exact": "3795/80708",
+      "c_upper_exact": "3795/80708",
+      "sources": [
+        "research_log/pass_005/new_group_families/primitive_vector_scan.py",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "scope": "Exact threshold for the displayed pure rank-one coefficient-tensor curve, in prime characteristic >2^250. Other spanning curves can have larger gate rank.",
+      "selection": "fixed parameter sequence",
+      "notes": "The horizontal dimension is max(source,target), not min(source,target)=nc rank. Degree sN-1 is exact; both threshold bounds coincide by the exact spectator-Lefschetz condition 2a<=N-5s.",
+      "bound_ingredients": {
+        "source": "2664090",
+        "target": "2466750",
+        "b": "2466750",
+        "gamma_exact": "2409825",
+        "tau_exact": "19642980"
+      }
+    },
+    {
+      "family": "primitive_rows",
+      "family_label": "Primitive row stacks (exact)",
+      "id": "primitive_rows__N44_a8_s4",
+      "parameters": {
+        "N": 44,
+        "a": 8,
+        "s": 4
+      },
+      "matrix_dimension": "680694300",
+      "log2_dimension": 29.342431788036766,
+      "curve_degree": "175",
+      "degree_kind": "exact",
+      "c_lower": 0.4222847678605469,
+      "c_upper": 0.4222847678605469,
+      "c_conjecture": null,
+      "c_exact": 0.4222847678605469,
+      "c_lower_exact": "8914097/21109208",
+      "c_upper_exact": "8914097/21109208",
+      "sources": [
+        "research_log/pass_005/new_group_families/primitive_vector_scan.py",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "scope": "Exact threshold for the displayed pure rank-one coefficient-tensor curve, in prime characteristic >2^250. Other spanning curves can have larger gate rank.",
+      "selection": "fixed parameter sequence",
+      "notes": "The horizontal dimension is max(source,target), not min(source,target)=nc rank. Degree sN-1 is exact; both threshold bounds coincide by the exact spectator-Lefschetz condition 2a<=N-5s.",
+      "bound_ingredients": {
+        "source": "680694300",
+        "target": "670609940",
+        "b": "670609940",
+        "gamma_exact": "554726679",
+        "tau_exact": "5121338456"
+      }
+    },
+    {
+      "family": "primitive_rows",
+      "family_label": "Primitive row stacks (exact)",
+      "id": "primitive_rows__N80_a8_s8",
+      "parameters": {
+        "N": 80,
+        "a": 8,
+        "s": 8
+      },
+      "matrix_dimension": "229496295600",
+      "log2_dimension": 37.73967991041688,
+      "curve_degree": "639",
+      "degree_kind": "exact",
+      "c_lower": 0.6493380174652815,
+      "c_upper": 0.6493380174652815,
+      "c_conjecture": null,
+      "c_exact": 0.6493380174652815,
+      "c_lower_exact": "876198101/1349371325",
+      "c_upper_exact": "876198101/1349371325",
+      "sources": [
+        "research_log/pass_005/new_group_families/primitive_vector_scan.py",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "scope": "Exact threshold for the displayed pure rank-one coefficient-tensor curve, in prime characteristic >2^250. Other spanning curves can have larger gate rank.",
+      "selection": "fixed parameter sequence",
+      "notes": "The horizontal dimension is max(source,target), not min(source,target)=nc rank. Degree sN-1 is exact; both threshold bounds coincide by the exact spectator-Lefschetz condition 2a<=N-5s.",
+      "bound_ingredients": {
+        "source": "229496295600",
+        "target": "228723580800",
+        "b": "228723580800",
+        "gamma_exact": "170894506134",
+        "tau_exact": "1728575514600"
+      }
+    },
+    {
+      "family": "primitive_rows",
+      "family_label": "Primitive row stacks (exact)",
+      "id": "primitive_rows__N152_a8_s16",
+      "parameters": {
+        "N": 152,
+        "a": 8,
+        "s": 16
+      },
+      "matrix_dimension": "93507638520240",
+      "log2_dimension": 46.410149455275565,
+      "curve_degree": "2431",
+      "degree_kind": "exact",
+      "c_lower": 0.7791037107109477,
+      "c_upper": 0.7791037107109477,
+      "c_conjecture": null,
+      "c_exact": 0.7791037107109477,
+      "c_lower_exact": "292500185039/375431641536",
+      "c_upper_exact": "292500185039/375431641536",
+      "sources": [
+        "research_log/pass_005/new_group_families/primitive_vector_scan.py",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "scope": "Exact threshold for the displayed pure rank-one coefficient-tensor curve, in prime characteristic >2^250. Other spanning curves can have larger gate rank.",
+      "selection": "fixed parameter sequence",
+      "notes": "The horizontal dimension is max(source,target), not min(source,target)=nc rank. Degree sN-1 is exact; both threshold bounds coincide by the exact spectator-Lefschetz condition 2a<=N-5s.",
+      "bound_ingredients": {
+        "source": "93507638520240",
+        "target": "93432350566520",
+        "b": "93432350566520",
+        "gamma_exact": "65644832987815",
+        "tau_exact": "703258127182800"
+      }
+    },
+    {
+      "family": "primitive_rows",
+      "family_label": "Primitive row stacks (exact)",
+      "id": "primitive_rows__N296_a8_s32",
+      "parameters": {
+        "N": 296,
+        "a": 8,
+        "s": 32
+      },
+      "matrix_dimension": "42485382319498272",
+      "log2_dimension": 55.23781606573735,
+      "curve_degree": "9471",
+      "degree_kind": "exact",
+      "c_lower": 0.8494957330346629,
+      "c_upper": 0.8494957330346629,
+      "c_conjecture": null,
+      "c_exact": 0.8494957330346629,
+      "c_lower_exact": "2729494275122487/3213075909600964",
+      "c_upper_exact": "2729494275122487/3213075909600964",
+      "sources": [
+        "research_log/pass_005/new_group_families/primitive_vector_scan.py",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "scope": "Exact threshold for the displayed pure rank-one coefficient-tensor curve, in prime characteristic >2^250. Other spanning curves can have larger gate rank.",
+      "selection": "fixed parameter sequence",
+      "notes": "The horizontal dimension is max(source,target), not min(source,target)=nc rank. Degree sN-1 is exact; both threshold bounds coincide by the exact spectator-Lefschetz condition 2a<=N-5s.",
+      "bound_ingredients": {
+        "source": "42485382319498272",
+        "target": "42477012464825400",
+        "b": "42477012464825400",
+        "gamma_exact": "28829541089212965",
+        "tau_exact": "319123592980971680"
+      }
+    },
+    {
+      "family": "primitive_rows",
+      "family_label": "Primitive row stacks (exact)",
+      "id": "primitive_rows__N440_a8_s48",
+      "parameters": {
+        "N": 440,
+        "a": 8,
+        "s": 48
+      },
+      "matrix_dimension": "1568257571354498640",
+      "log2_dimension": 60.443868235792046,
+      "curve_degree": "21119",
+      "degree_kind": "exact",
+      "c_lower": 0.8739129492155358,
+      "c_upper": 0.8739129492155358,
+      "c_conjecture": null,
+      "c_exact": 0.8739129492155358,
+      "c_lower_exact": "516735048888580037/591288925690396360",
+      "c_upper_exact": "516735048888580037/591288925690396360",
+      "sources": [
+        "research_log/pass_005/new_group_families/primitive_vector_scan.py",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "scope": "Exact threshold for the displayed pure rank-one coefficient-tensor curve, in prime characteristic >2^250. Other spanning curves can have larger gate rank.",
+      "selection": "fixed parameter sequence",
+      "notes": "The horizontal dimension is max(source,target), not min(source,target)=nc rank. Degree sN-1 is exact; both threshold bounds coincide by the exact spectator-Lefschetz condition 2a<=N-5s.",
+      "bound_ingredients": {
+        "source": "1568257571354498640",
+        "target": "1568121224843339320",
+        "b": "1568121224843339320",
+        "gamma_exact": "1051386175954759283",
+        "tau_exact": "11773883051821621360"
+      }
+    },
+    {
+      "family": "primitive_rows",
+      "family_label": "Primitive row stacks (exact)",
+      "id": "primitive_rows__N512_a8_s56",
+      "parameters": {
+        "N": 512,
+        "a": 8,
+        "s": 56
+      },
+      "matrix_dimension": "6206756426847115776",
+      "log2_dimension": 62.42854523899314,
+      "curve_degree": "28671",
+      "degree_kind": "exact",
+      "c_lower": 0.8809830549688995,
+      "c_upper": 0.8809830549688995,
+      "c_conjecture": null,
+      "c_exact": 0.8809830549688995,
+      "c_lower_exact": "2400836029233484/2725178442073711",
+      "c_upper_exact": "2400836029233484/2725178442073711",
+      "sources": [
+        "research_log/pass_005/new_group_families/primitive_vector_scan.py",
+        "research_log/pass_005/new_group_families/primitive_vector_result.md",
+        "research_log/pass_006/model_audit/primitive_vector_padding_audit.md"
+      ],
+      "scope": "Exact threshold for the displayed pure rank-one coefficient-tensor curve, in prime characteristic >2^250. Other spanning curves can have larger gate rank.",
+      "selection": "fixed parameter sequence",
+      "notes": "The horizontal dimension is max(source,target), not min(source,target)=nc rank. Degree sN-1 is exact; both threshold bounds coincide by the exact spectator-Lefschetz condition 2a<=N-5s.",
+      "bound_ingredients": {
+        "source": "6206756426847115776",
+        "target": "6206360764424291328",
+        "b": "6206360764424291328",
+        "gamma_exact": "4146443451341962056",
+        "tau_exact": "46590976999742724120"
+      }
+    },
+    {
+      "family": "derivative_hankel",
+      "family_label": "Koszul \u00d7 derivative-Hankel5",
+      "id": "derivative_hankel__p4_N5",
+      "parameters": {
+        "p": 4,
+        "N": 5
+      },
+      "matrix_dimension": "630",
+      "log2_dimension": 9.29920801838728,
+      "curve_degree": "62",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.36253776435045315,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "120/331",
+      "sources": [
+        "research_log/pass_006/derivative_hankel/closure_scan.json",
+        "research_log/pass_006/derivative_hankel/README.md",
+        "research_log/pass_005/new_quiver_families/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "Uses equation (7) for the specified odd factor N=5. Exact full spanning curve degree is (2p+1)(2N-3)-1; its generic rank is 2*binom(2p,p).",
+      "bound_ingredients": {
+        "b": "630",
+        "gamma_lower": "510",
+        "tau_lower": "5104"
+      }
+    },
+    {
+      "family": "derivative_hankel",
+      "family_label": "Koszul \u00d7 derivative-Hankel5",
+      "id": "derivative_hankel__p8_N5",
+      "parameters": {
+        "p": 8,
+        "N": 5
+      },
+      "matrix_dimension": "121550",
+      "log2_dimension": 16.891190367803453,
+      "curve_degree": "118",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.6124538919655197,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "61600/100579",
+      "sources": [
+        "research_log/pass_006/derivative_hankel/closure_scan.json",
+        "research_log/pass_006/derivative_hankel/README.md",
+        "research_log/pass_005/new_quiver_families/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "Uses equation (7) for the specified odd factor N=5. Exact full spanning curve degree is (2p+1)(2N-3)-1; its generic rank is 2*binom(2p,p).",
+      "bound_ingredients": {
+        "b": "121550",
+        "gamma_lower": "90750",
+        "tau_lower": "930458"
+      }
+    },
+    {
+      "family": "derivative_hankel",
+      "family_label": "Koszul \u00d7 derivative-Hankel5",
+      "id": "derivative_hankel__p16_N5",
+      "parameters": {
+        "p": 16,
+        "N": 5
+      },
+      "matrix_dimension": "5834015550",
+      "log2_dimension": 32.44184208559054,
+      "curve_degree": "230",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.8709181501409777,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "330372000/379337599",
+      "sources": [
+        "research_log/pass_006/derivative_hankel/closure_scan.json",
+        "research_log/pass_006/derivative_hankel/README.md",
+        "research_log/pass_005/new_quiver_families/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "Uses equation (7) for the specified odd factor N=5. Exact full spanning curve degree is (2p+1)(2N-3)-1; its generic rank is 2*binom(2p,p).",
+      "bound_ingredients": {
+        "b": "5834015550",
+        "gamma_lower": "4182155550",
+        "tau_lower": "42590845280"
+      }
+    },
+    {
+      "family": "derivative_hankel",
+      "family_label": "Koszul \u00d7 derivative-Hankel5",
+      "id": "derivative_hankel__p24_N5",
+      "parameters": {
+        "p": 24,
+        "N": 5
+      },
+      "matrix_dimension": "316026516094380",
+      "log2_dimension": 48.16703894072719,
+      "curve_degree": "342",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.9863519726843595,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "6865432288/6960428405",
+      "sources": [
+        "research_log/pass_006/derivative_hankel/closure_scan.json",
+        "research_log/pass_006/derivative_hankel/README.md",
+        "research_log/pass_005/new_quiver_families/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "Uses equation (7) for the specified odd factor N=5. Exact full spanning curve degree is (2p+1)(2N-3)-1; its generic rank is 2*binom(2p,p).",
+      "bound_ingredients": {
+        "b": "316026516094380",
+        "gamma_lower": "223446161690700",
+        "tau_lower": "2271604604731980"
+      }
+    },
+    {
+      "family": "derivative_hankel",
+      "family_label": "Koszul \u00d7 derivative-Hankel5",
+      "id": "derivative_hankel__p28_N5",
+      "parameters": {
+        "p": 28,
+        "N": 5
+      },
+      "matrix_dimension": "75168166248852600",
+      "log2_dimension": 56.06097132746155,
+      "curve_degree": "398",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.0230261130751372,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "9454496688/9241696343",
+      "sources": [
+        "research_log/pass_006/derivative_hankel/closure_scan.json",
+        "research_log/pass_006/derivative_hankel/README.md",
+        "research_log/pass_005/new_quiver_families/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "Uses equation (7) for the specified odd factor N=5. Exact full spanning curve degree is (2p+1)(2N-3)-1; its generic rank is 2*binom(2p,p).",
+      "bound_ingredients": {
+        "b": "75168166248852600",
+        "gamma_lower": "52937335461523800",
+        "tau_lower": "537930848277567800"
+      }
+    },
+    {
+      "family": "derivative_hankel",
+      "family_label": "Koszul \u00d7 derivative-Hankel5",
+      "id": "derivative_hankel__p32_N5",
+      "parameters": {
+        "p": 32,
+        "N": 5
+      },
+      "matrix_dimension": "18048571085040664350",
+      "log2_dimension": 63.9685184255608,
+      "curve_degree": "454",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.0517622452756414,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "15655325500/14884852133",
+      "sources": [
+        "research_log/pass_006/derivative_hankel/closure_scan.json",
+        "research_log/pass_006/derivative_hankel/README.md",
+        "research_log/pass_005/new_quiver_families/README.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "Uses equation (7) for the specified odd factor N=5. Exact full spanning curve degree is (2p+1)(2N-3)-1; its generic rank is 2*binom(2p,p).",
+      "bound_ingredients": {
+        "b": "18048571085040664350",
+        "gamma_lower": "12672908286637872350",
+        "tau_lower": "128735829501697481588"
+      }
+    },
+    {
+      "family": "clifford",
+      "family_label": "Koszul \u00d7 Clifford (n=q=3)",
+      "id": "clifford__p4_n3_q3",
+      "parameters": {
+        "p": 4,
+        "n": 3,
+        "q": 3
+      },
+      "matrix_dimension": "504",
+      "log2_dimension": 8.977279923499916,
+      "curve_degree": "116",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.36363636363636365,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "4/11",
+      "sources": [
+        "research_log/pass_005/new_group_families/five_direction_bounds.json",
+        "research_log/pass_005/new_group_families/clifford_forms.md",
+        "research_log/pass_005/new_group_families/five_direction_exclusion.md",
+        "research_log/presentation/plots/finite_data_notes.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "The n=q=3 middle Clifford image is Sym4 after target duality. The explicit rank-one curve u*u^T with u=(1,t,t^4,t^6) spans this ten-dimensional space in degree12; outer exponents13i give exact amplified degree13(2p+1)-1. This avoids the general Cayley curve extension-field issue.",
+      "bound_ingredients": {
+        "b": "504",
+        "gamma_lower": "408",
+        "tau_lower": "4080"
+      }
+    },
+    {
+      "family": "clifford",
+      "family_label": "Koszul \u00d7 Clifford (n=q=3)",
+      "id": "clifford__p8_n3_q3",
+      "parameters": {
+        "p": 8,
+        "n": 3,
+        "q": 3
+      },
+      "matrix_dimension": "97240",
+      "log2_dimension": 16.56926227291609,
+      "curve_degree": "220",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.691358024691358,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "56/81",
+      "sources": [
+        "research_log/pass_005/new_group_families/five_direction_bounds.json",
+        "research_log/pass_005/new_group_families/clifford_forms.md",
+        "research_log/pass_005/new_group_families/five_direction_exclusion.md",
+        "research_log/presentation/plots/finite_data_notes.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "The n=q=3 middle Clifford image is Sym4 after target duality. The explicit rank-one curve u*u^T with u=(1,t,t^4,t^6) spans this ten-dimensional space in degree12; outer exponents13i give exact amplified degree13(2p+1)-1. This avoids the general Cayley curve extension-field issue.",
+      "bound_ingredients": {
+        "b": "97240",
+        "gamma_lower": "72600",
+        "tau_lower": "726000"
+      }
+    },
+    {
+      "family": "clifford",
+      "family_label": "Koszul \u00d7 Clifford (n=q=3)",
+      "id": "clifford__p16_n3_q3",
+      "parameters": {
+        "p": 16,
+        "n": 3,
+        "q": 3
+      },
+      "matrix_dimension": "4667212440",
+      "log2_dimension": 32.119913990703175,
+      "curve_degree": "428",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 0.9691934925579785,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "2800/2889",
+      "sources": [
+        "research_log/pass_005/new_group_families/five_direction_bounds.json",
+        "research_log/pass_005/new_group_families/clifford_forms.md",
+        "research_log/pass_005/new_group_families/five_direction_exclusion.md",
+        "research_log/presentation/plots/finite_data_notes.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "The n=q=3 middle Clifford image is Sym4 after target duality. The explicit rank-one curve u*u^T with u=(1,t,t^4,t^6) spans this ten-dimensional space in degree12; outer exponents13i give exact amplified degree13(2p+1)-1. This avoids the general Cayley curve extension-field issue.",
+      "bound_ingredients": {
+        "b": "4667212440",
+        "gamma_lower": "3345724440",
+        "tau_lower": "33457244400"
+      }
+    },
+    {
+      "family": "clifford",
+      "family_label": "Koszul \u00d7 Clifford (n=q=3)",
+      "id": "clifford__p24_n3_q3",
+      "parameters": {
+        "p": 24,
+        "n": 3,
+        "q": 3
+      },
+      "matrix_dimension": "252821212875504",
+      "log2_dimension": 47.84511084583983,
+      "curve_degree": "636",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.0946457544618713,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "2024/1849",
+      "sources": [
+        "research_log/pass_005/new_group_families/five_direction_bounds.json",
+        "research_log/pass_005/new_group_families/clifford_forms.md",
+        "research_log/pass_005/new_group_families/five_direction_exclusion.md",
+        "research_log/presentation/plots/finite_data_notes.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "The n=q=3 middle Clifford image is Sym4 after target duality. The explicit rank-one curve u*u^T with u=(1,t,t^4,t^6) spans this ten-dimensional space in degree12; outer exponents13i give exact amplified degree13(2p+1)-1. This avoids the general Cayley curve extension-field issue.",
+      "bound_ingredients": {
+        "b": "252821212875504",
+        "gamma_lower": "178756929352560",
+        "tau_lower": "1787569293525600"
+      }
+    },
+    {
+      "family": "clifford",
+      "family_label": "Koszul \u00d7 Clifford (n=q=3)",
+      "id": "clifford__p28_n3_q3",
+      "parameters": {
+        "p": 28,
+        "n": 3,
+        "q": 3
+      },
+      "matrix_dimension": "60134532999082080",
+      "log2_dimension": 55.73904323257419,
+      "curve_degree": "740",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.1347419466574298,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "3276/2887",
+      "sources": [
+        "research_log/pass_005/new_group_families/five_direction_bounds.json",
+        "research_log/pass_005/new_group_families/clifford_forms.md",
+        "research_log/pass_005/new_group_families/five_direction_exclusion.md",
+        "research_log/presentation/plots/finite_data_notes.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "The n=q=3 middle Clifford image is Sym4 after target duality. The explicit rank-one curve u*u^T with u=(1,t,t^4,t^6) spans this ten-dimensional space in degree12; outer exponents13i give exact amplified degree13(2p+1)-1. This avoids the general Cayley curve extension-field issue.",
+      "bound_ingredients": {
+        "b": "60134532999082080",
+        "gamma_lower": "42349868369219040",
+        "tau_lower": "423498683692190400"
+      }
+    },
+    {
+      "family": "clifford",
+      "family_label": "Koszul \u00d7 Clifford (n=q=3)",
+      "id": "clifford__p32_n3_q3",
+      "parameters": {
+        "p": 32,
+        "n": 3,
+        "q": 3
+      },
+      "matrix_dimension": "14438856868032531480",
+      "log2_dimension": 63.64659033067344,
+      "curve_degree": "844",
+      "degree_kind": "exact",
+      "c_lower": null,
+      "c_upper": 1.1662355984011286,
+      "c_conjecture": null,
+      "c_exact": null,
+      "c_lower_exact": null,
+      "c_upper_exact": "4960/4253",
+      "sources": [
+        "research_log/pass_005/new_group_families/five_direction_bounds.json",
+        "research_log/pass_005/new_group_families/clifford_forms.md",
+        "research_log/pass_005/new_group_families/five_direction_exclusion.md",
+        "research_log/presentation/plots/finite_data_notes.md"
+      ],
+      "scope": "Prime characteristic >2^250; displayed spanning curve; upper certificate also holds for every spanning curve of the full space.",
+      "selection": "fixed parameter sequence",
+      "notes": "The n=q=3 middle Clifford image is Sym4 after target duality. The explicit rank-one curve u*u^T with u=(1,t,t^4,t^6) spans this ten-dimensional space in degree12; outer exponents13i give exact amplified degree13(2p+1)-1. This avoids the general Cayley curve extension-field issue.",
+      "bound_ingredients": {
+        "b": "14438856868032531480",
+        "gamma_lower": "10138326629310297880",
+        "tau_lower": "101383266293102978800"
+      }
+    }
+  ]
+}

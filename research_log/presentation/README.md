@@ -2,11 +2,13 @@
 
 This presentation compares the families investigated across seven research
 passes: their constructions, finite and asymptotic performance, proof
-methods, and remaining gaps. It has 14 main slides and 3 appendix slides;
-the appendix contains additional families, a reading map, and references.
+methods, and remaining gaps. It has 17 main slides and 6 appendix slides;
+the appendix contains theoretical-scale and conjectural plots, additional families,
+a reading map, and references.
 
 - [Compiled presentation](adp_families.pdf)
 - [LaTeX source](adp_families.tex)
+- [Plot guide, standalone figures, and parameter-level data](plots/README.md)
 - Supporting briefs: [asymptotic families](asymptotic_brief.md),
   [practical families and scope](practical_brief.md),
   [methods and references](methods_brief.md)
@@ -70,13 +72,14 @@ papers. New tester bounds are sourced to the research notes above.
 
 ## Rebuild
 
-From this directory, with `pdflatex` installed:
+From this directory, with Python 3 and `pdflatex`/PGFPlots installed:
 
 ```sh
 ./build.sh
 ```
 
-The script runs `pdflatex` twice with shell escape disabled. Build intermediates
+The script rebuilds the six vector plots from the retained data, then runs
+`pdflatex` twice with shell escape disabled. Build intermediates
 stay in the ignored `build/` directory; no extra packages were installed.
 The output is `adp_families.pdf` beside the source. Keep the surrounding
 repository directories when using the PDF's relative links to proof notes.

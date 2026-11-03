@@ -2,6 +2,7 @@
 set -eu
 cd "$(dirname "$0")"
 mkdir -p build
+python3 plots/build_plots.py
 for pass in 1 2; do
     if ! pdflatex -no-shell-escape -interaction=nonstopmode -halt-on-error \
         -file-line-error -output-directory=build adp_families.tex \

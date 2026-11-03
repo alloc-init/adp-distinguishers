@@ -21,7 +21,7 @@
 \setbeamertemplate{navigation symbols}{}
 \setbeamertemplate{itemize items}[circle]
 \setbeamersize{text margin left=7mm,text margin right=7mm}
-\setbeamertemplate{footline}{\hspace{7mm}\color{muted}\scriptsize ADP tester families\hfill 2 November 2026\hspace{6mm}\insertframenumber/\inserttotalframenumber\hspace{7mm}\vspace{3mm}}
+\setbeamertemplate{footline}{\hspace{7mm}\color{muted}\scriptsize ADP tester families\hfill 3 November 2026\hspace{6mm}\insertframenumber/\inserttotalframenumber\hspace{7mm}\vspace{3mm}}
 \setbeamertemplate{frametitle}{\par\vspace{3mm}\insertframetitle\par\par\vspace{1mm}{\color{teal}\rule{\textwidth}{0.6pt}}}
 \hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={ADP tester families: constructions, profiles, and proof methods},pdfauthor={ADP research notes}}
 \newcommand{\K}{\mathcal K}
@@ -48,7 +48,7 @@
 \newenvironment{tightitems}{\begin{itemize}\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}}{\end{itemize}}
 \title{Families of curve-aware ADP testers}
 \subtitle{Constructions, performance profiles, and proof methods}
-\date{2 November 2026}
+\date{3 November 2026}
 
 \begin{document}
 
@@ -140,7 +140,7 @@ $z-6\sim4/p$ & Necessary ratios unbounded; free modules + Kostant cohomology.\\
 \bottomrule
 \end{tabularx}
 \par\vspace{2mm}
-\smallnote{Formal limits use characteristic zero or suitably growing fields, in the specified order (slides 6--8). None asserts an infinite sequence at fixed 256-bit characteristic, or attainment below both finite caps.}
+\smallnote{Formal limits use characteristic zero or suitably growing fields, in the specified order (slides 9--11). None asserts an infinite sequence at fixed 256-bit characteristic, or attainment below both finite caps.}
 \source{\local{asymptotic_brief.md}{asymptotic source map}; \local{../pass_004/rectangular_sectors/exact_limit.md}{exact-limit theorem}}
 \end{frame}
 
@@ -198,6 +198,33 @@ no adverse response certificate & Finite scalar, gate and padding ranks.\\
 \par\vspace{2mm}
 \smallnote{All rows are \open. A lower bound $\cneed\ge0.48$ neither proves safety at $1.24437$ nor proves a breach. No larger-parameter asymptotic profile is established for these particular restrictions.}
 \source{\local{../pass_006/small_coefficient_families/README.md}{capped older families}; \local{../pass_007/RESEARCH_FRONTIER.md}{new surviving sources}}
+\end{frame}
+
+\begin{frame}{Practical profiles: classical and low-rank sources}
+\centering
+\includegraphics[width=.97\textwidth]{plots/generated/classical_bounds.pdf}
+\smallnote{The same finite entries appear in both panels. $D$ certifies a spanning curve of degree $\le D$;
+$N$ is the larger matrix side. Dotted vertical lines mark the practical caps.
+Segments join bounds for one entry; no interpolation between entries is asserted.}
+\source{\local{plots/finite_data_notes.md}{finite data and curve scope}; \local{plots/plot_points.csv}{all plotted coordinates}}
+\end{frame}
+
+\begin{frame}{Practical profiles: Koszul and primitive constructions}
+\centering
+\includegraphics[width=.97\textwidth]{plots/generated/quotient_bounds.pdf}
+\smallnote{Dots merge proved lower and upper bounds. The strongest selected concatenated-Koszul point is
+$c_*=0.8867395$, with degree $14{,}022$ and size $<2^{64}$. Neither it nor the primitive-row maximum
+is asserted to optimize all capped testers. The dashed line is the formal comparison value $c_0$.}
+\source{\local{plots/obstruction_data.md}{exact finite Koszul formulas}; \local{plots/finite_data_notes.md}{primitive and paired bounds}}
+\end{frame}
+
+\begin{frame}{Open families: current lower bounds at practical scale}
+\centering
+\includegraphics[width=.97\textwidth]{plots/generated/candidate_bounds.pdf}
+\smallnote{Vertical zoom: $c_0\approx1.24437$ lies above this range. Missing upper markers mean unknown bounds;
+these lower certificates are not exclusions. Outlined rectangular-sector triangles distinguish overlapping degree projections.
+The amplified short cubic has no informative response bound to plot.}
+\source{\local{plots/obstruction_data.md}{construction and bound provenance}; \local{plots/plot_points.csv}{coordinates and parameters}}
 \end{frame}
 
 \begin{frame}{The baseline and the Young families answer different questions}
@@ -515,6 +542,33 @@ another parameter sweep of that certificate cannot reach $c_0$. This limits that
 
 \pdfstringdefDisableCommands{\def\translate#1{#1}}
 \appendix
+\begin{frame}{Beyond the caps: finite theoretical certificates}
+\centering
+\includegraphics[width=.97\textwidth]{plots/generated/theoretical_bounds.pdf}
+\smallnote{Every mark is a finite lower-bound certificate; no limiting constant is plotted as a finite tester.
+The left axis displays $\log_2N$ on a logarithmic scale; the right displays $\log_2D$.
+All entries exceed both practical caps (dotted lines), while their displayed degree bounds remain below the field-characteristic scale.}
+\source{\local{plots/obstruction_data.md}{exact finite certificates and large-size coordinates}}
+\end{frame}
+
+\begin{frame}{Simple ansatz predictions (characteristic zero)}
+\centering
+\includegraphics[width=.97\textwidth]{plots/generated/conjectural_profiles.pdf}
+\smallnote{Padding ansatz: Hankel $\tau\stackrel{?}{=}5a(7a-5)/2$; Sylvester $\tau\stackrel{?}{=}35s^2$.
+At four sampled parameters, a proved upper threshold coincides with the conjectured value (diamond around downward triangle).
+Larger predictions are unproved. These characteristic-zero witnesses are separate from the intended-prime results.}
+\source{\local{plots/obstruction_data.md}{ansatz, sampled witnesses, and field scope}}
+\end{frame}
+
+\begin{frame}{Exterior and symmetric stacks (characteristic zero)}
+\centering
+\includegraphics[width=.97\textwidth]{plots/generated/stack_variants.pdf}
+\smallnote{The symmetric-stack points are proved necessary-ratio certificates from the retained characteristic-zero theorem;
+no upper threshold or conjectural equality is assigned. Their degree and matrix size meet the numerical caps.
+Exterior-stack dots are exact finite thresholds, repeated for comparison. Neither sample is a finite optimization.}
+\source{\local{plots/obstruction_data.md}{symmetric-stack formula and scope}; \local{../pass_001/koszul_families/symmetric_family.md}{original theorem}}
+\end{frame}
+
 \begin{frame}{Additional families and conjectural profiles}
 \scriptsize
 These branches were considered as well; no omitted row below supplies a stronger proved capped obstruction.

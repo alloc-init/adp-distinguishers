@@ -1,0 +1,85 @@
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,pgfplots}
+\usepgfplotslibrary{groupplots}
+\pgfplotsset{compat=1.18}
+\renewcommand{\familydefault}{\sfdefault}
+\definecolor{ink}{HTML}{16324F}
+\definecolor{concatenated_koszul}{HTML}{16324F}
+\definecolor{primitive_rows}{HTML}{8B2635}
+\definecolor{ordinary_pair}{HTML}{D55E00}
+\definecolor{primitive_pair}{HTML}{7C3DA8}
+\definecolor{primitive_matrix}{HTML}{BB4AA0}
+\begin{document}
+\begin{minipage}{180mm}
+\color{ink}
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[
+ group style={group size=2 by 1,horizontal sep=12mm},
+ width=83mm,height=56mm,
+ tick label style={font=\footnotesize},label style={font=\footnotesize},
+ title style={font=\small},
+ grid=major,grid style={gray!18},
+ axis line style={gray!60},tick style={gray!60},
+ scaled y ticks=false,yticklabel style={/pgf/number format/fixed},
+ clip marker paths=false,
+ymin=-0.0737,ymax=1.34
+]
+\nextgroupplot[title={Matrix scale},ylabel={Forced $g/k$},xlabel={$\log_2 N$, $N=\max(\text{matrix sides})$},xmin=0,xmax=66,xtick={0,16,32,48,64}]
+\addplot[gray,densely dashed,line width=.7pt] coordinates {(0,1.2443746324617)(66,1.2443746324617)};
+\addplot[gray!65,dotted,line width=.7pt] coordinates {(64,0)(64,1.34)};
+\addplot[only marks,color=concatenated_koszul,mark=*,mark size=2.4pt] coordinates {(10.967226258836,0.074975657254138) (19.135100520714,0.46503853417037) (27.746311390564,0.64154409199786) (35.858315886931,0.72591408489511) (43.934458738536,0.78757640217042) (51.958671231212,0.8348248691978) (59.89685145071,0.87215576129726) (63.696733626393,0.88673950618076)};
+\addplot[only marks,color=primitive_rows,mark=*,mark size=2.4pt] coordinates {(21.345211390607,0.047021360955543) (29.342431788037,0.42228476786055) (37.739679910417,0.64933801746528) (46.410149455276,0.77910371071095) (55.237816065737,0.84949573303466) (60.443868235792,0.87391294921554) (62.428545238993,0.8809830549689)};
+\addplot[color=ordinary_pair,opacity=.32,line width=.55pt] coordinates {(57.365743400533,0.28893022328144)(57.365743400533,0.89161574661783)};
+\addplot[color=ordinary_pair,opacity=.32,line width=.55pt] coordinates {(59.624931516102,0.29279475879938)(59.624931516102,0.90996119673467)};
+\addplot[color=ordinary_pair,opacity=.32,line width=.55pt] coordinates {(62.314720868498,0.28072024277683)(62.314720868498,0.89243957394733)};
+\addplot[color=ordinary_pair,opacity=.32,line width=.55pt] coordinates {(63.936566893895,0.27721634897989)(63.936566893895,0.88970421069841)};
+\addplot[color=ordinary_pair,opacity=.32,line width=.55pt] coordinates {(63.270494027827,0.29129278135137)(63.270494027827,0.92032580597617)};
+\addplot[color=ordinary_pair,opacity=.32,line width=.55pt] coordinates {(57.939054693868,0.29472417527452)(57.939054693868,0.90699942592669)};
+\addplot[only marks,color=ordinary_pair,mark=triangle*,mark size=2.4pt] coordinates {(57.365743400533,0.28893022328144) (59.624931516102,0.29279475879938) (62.314720868498,0.28072024277683) (63.936566893895,0.27721634897989) (63.270494027827,0.29129278135137) (57.939054693868,0.29472417527452)};
+\addplot[only marks,color=ordinary_pair,mark=triangle*,mark size=2.4pt,mark options={rotate=180}] coordinates {(57.365743400533,0.89161574661783) (59.624931516102,0.90996119673467) (62.314720868498,0.89243957394733) (63.936566893895,0.88970421069841) (63.270494027827,0.92032580597617) (57.939054693868,0.90699942592669)};
+\addplot[color=primitive_pair,opacity=.32,line width=.55pt] coordinates {(23.921422569223,0.064833666837195)(23.921422569223,0.67877312822719)};
+\addplot[color=primitive_pair,opacity=.32,line width=.55pt] coordinates {(31.990146115733,0.081642512311721)(31.990146115733,0.9755122238271)};
+\addplot[color=primitive_pair,opacity=.32,line width=.55pt] coordinates {(39.964449999568,0.078779282238218)(39.964449999568,1.1415774047781)};
+\addplot[color=primitive_pair,opacity=.32,line width=.55pt] coordinates {(42.461286503412,0.093155080214069)(42.461286503412,1.2094741873805)};
+\addplot[color=primitive_pair,opacity=.32,line width=.55pt] coordinates {(49.541659919876,0.14102710676747)(49.541659919876,1.1670936902486)};
+\addplot[color=primitive_pair,opacity=.32,line width=.55pt] coordinates {(63.763974481188,0.090560549973559)(63.763974481188,1.1686174803712)};
+\addplot[only marks,color=primitive_pair,mark=triangle*,mark size=2.4pt] coordinates {(23.921422569223,0.064833666837195) (31.990146115733,0.081642512311721) (39.964449999568,0.078779282238218) (42.461286503412,0.093155080214069) (49.541659919876,0.14102710676747) (63.763974481188,0.090560549973559)};
+\addplot[only marks,color=primitive_pair,mark=triangle*,mark size=2.4pt,mark options={rotate=180}] coordinates {(6.9772799234999,0.095238095238095) (15.611082448611,0.42333907056799) (23.921422569223,0.67877312822719) (31.990146115733,0.9755122238271) (39.964449999568,1.1415774047781) (42.461286503412,1.2094741873805) (49.541659919876,1.1670936902486) (63.763974481188,1.1686174803712)};
+\addplot[only marks,color=primitive_matrix,mark=triangle*,mark size=2.4pt,mark options={rotate=180}] coordinates {(7.9772799234999,0.17460317460317) (15.552188759557,0.44571141709696) (23.488308930831,0.69764751511261) (31.789524317068,0.82890176864245) (33.696414912676,0.89206500956023) (45.927992357557,1.0363839815494) (55.95661955913,0) (60.416051177768,1.1476788865434)};
+\nextgroupplot[title={Curve scale},xlabel={Certified degree budget $D$ (log scale)},xmode=log,xmin=8,xmax=45000,xtick={10,100,1000,10000,29999},xticklabels={$10$,$10^2$,$10^3$,$10^4$,$29999$},minor x tick num=0]
+\addplot[gray,densely dashed,line width=.7pt] coordinates {(8,1.2443746324617)(45000,1.2443746324617)};
+\addplot[gray!65,dotted,line width=.7pt] coordinates {(29999,0)(29999,1.34)};
+\addplot[only marks,color=concatenated_koszul,mark=*,mark size=2.4pt] coordinates {(27,0.074975657254138) (272,0.46503853417037) (2975,0.64154409199786) (5920,0.72591408489511) (9804,0.78757640217042) (14405,0.8348248691978) (19411,0.87215576129726) (14022,0.88673950618076)};
+\addplot[only marks,color=primitive_rows,mark=*,mark size=2.4pt] coordinates {(51,0.047021360955543) (175,0.42228476786055) (639,0.64933801746528) (2431,0.77910371071095) (9471,0.84949573303466) (21119,0.87391294921554) (28671,0.8809830549689)};
+\addplot[color=ordinary_pair,opacity=.32,line width=.55pt] coordinates {(25624,0.28893022328144)(25624,0.89161574661783)};
+\addplot[color=ordinary_pair,opacity=.32,line width=.55pt] coordinates {(29067,0.29279475879938)(29067,0.90996119673467)};
+\addplot[color=ordinary_pair,opacity=.32,line width=.55pt] coordinates {(22747,0.28072024277683)(22747,0.89243957394733)};
+\addplot[color=ordinary_pair,opacity=.32,line width=.55pt] coordinates {(21608,0.27721634897989)(21608,0.88970421069841)};
+\addplot[color=ordinary_pair,opacity=.32,line width=.55pt] coordinates {(29374,0.29129278135137)(29374,0.92032580597617)};
+\addplot[color=ordinary_pair,opacity=.32,line width=.55pt] coordinates {(29888,0.29472417527452)(29888,0.90699942592669)};
+\addplot[only marks,color=ordinary_pair,mark=triangle*,mark size=2.4pt] coordinates {(25624,0.28893022328144) (29067,0.29279475879938) (22747,0.28072024277683) (21608,0.27721634897989) (29374,0.29129278135137) (29888,0.29472417527452)};
+\addplot[only marks,color=ordinary_pair,mark=triangle*,mark size=2.4pt,mark options={rotate=180}] coordinates {(25624,0.89161574661783) (29067,0.90996119673467) (22747,0.89243957394733) (21608,0.88970421069841) (29374,0.92032580597617) (29888,0.90699942592669)};
+\addplot[color=primitive_pair,opacity=.32,line width=.55pt] coordinates {(13311,0.064833666837195)(13311,0.67877312822719)};
+\addplot[color=primitive_pair,opacity=.32,line width=.55pt] coordinates {(19799,0.081642512311721)(19799,0.9755122238271)};
+\addplot[color=primitive_pair,opacity=.32,line width=.55pt] coordinates {(9536,0.078779282238218)(9536,1.1415774047781)};
+\addplot[color=primitive_pair,opacity=.32,line width=.55pt] coordinates {(29699,0.093155080214069)(29699,1.2094741873805)};
+\addplot[color=primitive_pair,opacity=.32,line width=.55pt] coordinates {(29699,0.14102710676747)(29699,1.1670936902486)};
+\addplot[color=primitive_pair,opacity=.32,line width=.55pt] coordinates {(3903,0.090560549973559)(3903,1.1686174803712)};
+\addplot[only marks,color=primitive_pair,mark=triangle*,mark size=2.4pt] coordinates {(13311,0.064833666837195) (19799,0.081642512311721) (9536,0.078779282238218) (29699,0.093155080214069) (29699,0.14102710676747) (3903,0.090560549973559)};
+\addplot[only marks,color=primitive_pair,mark=triangle*,mark size=2.4pt,mark options={rotate=180}] coordinates {(53,0.095238095238095) (324,0.42333907056799) (13311,0.67877312822719) (19799,0.9755122238271) (9536,1.1415774047781) (29699,1.2094741873805) (29699,1.1670936902486) (3903,1.1686174803712)};
+\addplot[only marks,color=primitive_matrix,mark=triangle*,mark size=2.4pt,mark options={rotate=180}] coordinates {(1943,0.17460317460317) (29951,0.44571141709696) (28511,0.69764751511261) (2111,0.82890176864245) (29699,0.89206500956023) (26495,1.0363839815494) (60,0) (29523,1.1476788865434)};
+\end{groupplot}
+\end{tikzpicture}
+\par\vspace{1mm}
+{\footnotesize\begin{tabular}{@{}p{.31\linewidth}p{.31\linewidth}p{.31\linewidth}@{}}
+\textcolor{concatenated_koszul}{\rule{3mm}{1.2mm}}\; Concatenated Koszul & \textcolor{primitive_rows}{\rule{3mm}{1.2mm}}\; Primitive row stacks & \textcolor{ordinary_pair}{\rule{3mm}{1.2mm}}\; Ordinary Koszul pair\\[1mm]
+\textcolor{primitive_pair}{\rule{3mm}{1.2mm}}\; Primitive $\otimes$ Koszul pair & \textcolor{primitive_matrix}{\rule{3mm}{1.2mm}}\; Primitive $\otimes\mathrm{Mat}_n$ & \\[1mm]\end{tabular}}
+\par\vspace{1mm}{\footnotesize
+$\blacktriangle$ lower bound\quad $\blacktriangledown$ upper bound\quad
+$\bullet$ exact (both bounds)\quad $\Diamond$ conjecture
+\quad\textcolor{gray}{-- --} $c_0\approx1.24437$
+}
+\end{minipage}
+\end{document}
