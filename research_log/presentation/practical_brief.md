@@ -45,7 +45,7 @@ Petersen-adjacency block has determinant 48. The baseline gives
 `τ≥t_p L`; a product-mark estimate gives
 `γ≥C(2p,p)(L+r_R)`. Small active blocks plus spectator Lefschetz strings
 or Catalan multiplicities are the recurring way to strengthen these bounds.
-See `fourth_pass/small_size_families/full_scalar_factor.md` and
+See `pass_004/small_size_families/full_scalar_factor.md` and
 `product_mark_full_scalar.md`.
 
 ## Settled practical sources: compact table
@@ -91,17 +91,17 @@ The displayed constants are **sufficient**, not exact necessary thresholds.
 
 ### References for table rows
 
-* Paired Koszul: `fifth_pass/new_graded_families/noncentral_paired_family.md`;
-  `sixth_pass/boolean_padding/README.md`;
-  `sixth_pass/model_audit/hankel_pieri_compression.md`.
-* Derivative-Hankel: `sixth_pass/derivative_hankel/README.md`.
-* Overlap-skew: `seventh_pass/overlap_skew_curves/README.md`, `exclusion.md`.
-* Lie: `seventh_pass/lie_orbit_families/README.md`, `adjoint_sl_n.md`,
+* Paired Koszul: `pass_005/new_graded_families/noncentral_paired_family.md`;
+  `pass_006/boolean_padding/README.md`;
+  `pass_006/model_audit/hankel_pieri_compression.md`.
+* Derivative-Hankel: `pass_006/derivative_hankel/README.md`.
+* Overlap-skew: `pass_007/overlap_skew_curves/README.md`, `exclusion.md`.
+* Lie: `pass_007/lie_orbit_families/README.md`, `adjoint_sl_n.md`,
   `adjoint_blocks/README.md`.
-* Two-forms: `seventh_pass/even_wedge_amplification/README.md`.
-* Clifford/Jordan: `fifth_pass/new_group_families/clifford_forms.md`,
+* Two-forms: `pass_007/even_wedge_amplification/README.md`.
+* Clifford/Jordan: `pass_005/new_group_families/clifford_forms.md`,
   `five_direction_exclusion.md`, `jordan_exclusion.md`.
-* Primitive mixed cases: `seventh_pass/primitive_paired/README.md`,
+* Primitive mixed cases: `pass_007/primitive_paired/README.md`,
   `three_site_gain.md`, `matrix_endpoint.md`.
 
 ## Exact Lie profiles worth retaining in an appendix
@@ -155,8 +155,8 @@ degree 83, `b=84`, exact pure `γ=76`, and `τ≥522`.
 The largest capped exact-region necessary threshold is **0.880983055**
 at `N=512,a=8,s=56`, degree 28,671. The old 0.885108 example misses
 the coefficient cap. References:
-`sixth_pass/small_coefficient_families/README.md` and
-`sixth_pass/model_audit/primitive_vector_padding_audit.md`.
+`pass_006/small_coefficient_families/README.md` and
+`pass_006/model_audit/primitive_vector_padding_audit.md`.
 
 ### Several primitive relations: what the method ceiling means
 
@@ -173,7 +173,7 @@ Two same-parity primitive factors do not form a scalar-invertible factor:
 residual `SL_2` branching exhibits missing target types. The smallest
 pair has exact scalar rank **169 in size 196**; that calculation excludes
 two of the 24 products. Larger branching upper bounds need not be attained.
-Reference: `seventh_pass/quotient_exterior_families/README.md`,
+Reference: `pass_007/quotient_exterior_families/README.md`,
 `even_pair_obstruction.md`, `even_pair_consequences.md`.
 
 ### Restricted cubic methods and finite scope
@@ -189,7 +189,7 @@ Small original osculating cases 5,7,9,11,13 are excluded for all spanning
 curves using exact rational homogeneous masks. Full-space upper-response
 identities transfer to restrictions, while full-space lower witnesses
 generally do not. Reference:
-`seventh_pass/restricted_curve_families/README.md`.
+`pass_007/restricted_curve_families/README.md`.
 
 ## Additional grouped sources to acknowledge
 
@@ -198,8 +198,8 @@ generally do not. Reference:
   Their nonrectangular variants add determinant-twisted Schur sectors.
   Methods are skew Howe duality, diagonal empty/full-row blocks, and
   universal cubic kernels. See
-  `fifth_pass/new_graded_families/README.md` and
-  `sixth_pass/small_coefficient_families/README.md`.
+  `pass_005/new_graded_families/README.md` and
+  `pass_006/small_coefficient_families/README.md`.
 * Full odd-form spaces and odd-form row stacks can pass the coefficient-
   dimension cap while their currently supplied curves exceed degree 29,999.
   In particular, the cubic full-space certificate 0.326338 at ambient 57

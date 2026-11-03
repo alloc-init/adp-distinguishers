@@ -23,10 +23,10 @@ approximately **1.24437** obstruction. This is a necessary bound, not a
 sufficiency claim. A uniformly negative family for every c has not yet
 been established.
 
-[Full proof](../third_pass/odd_exterior_forms/theorem.md) ·
-[product-rank audit](../third_pass/odd_exterior_forms/product_rank_audit.md) ·
-[curve and field audit](../third_pass/odd_form_curve_and_field_audit.md) ·
-[exact finite certificates](../third_pass/odd_exterior_forms/finite_bounds.json).
+[Full proof](../pass_003/odd_exterior_forms/theorem.md) ·
+[product-rank audit](../pass_003/odd_exterior_forms/product_rank_audit.md) ·
+[curve and field audit](../pass_003/odd_form_curve_and_field_audit.md) ·
+[exact finite certificates](../pass_003/odd_exterior_forms/finite_bounds.json).
 
 The proof holds in every characteristic for algebraic generic ranks. It
 retains the actual low-rank curve, rather than replacing its mark by a
@@ -67,7 +67,7 @@ No claim of priority over the literature is made.
 
 ## Continued investigation: strongest new conclusions
 
-The [second-pass index](../second_pass/README.md) distinguishes final proofs,
+The [second-pass index](../pass_002/README.md) distinguishes final proofs,
 superseded intermediate bounds, exact certificates, and unsuccessful probes.
 
 1. **Coefficient dimension controls actual curve rank.** In characteristic
@@ -75,7 +75,7 @@ superseded intermediate bounds, exact certificates, and unsuccessful probes.
    spanning polynomial curve of rank `r` with `m` coefficient directions has
    `psi <= r floor((m+1)/2)`. This is sharp. The proof preserves coefficient
    dimension in an affine fixed-point replacement; the replacement has degree
-   at most `m-1`. [Proof and field scope](../second_pass/curve_geometry/coefficient_dimension_bound.md).
+   at most `m-1`. [Proof and field scope](../pass_002/curve_geometry/coefficient_dimension_bound.md).
 2. **All nonzero curves of degree at most four satisfy `gamma>=psi+1`, in every
    characteristic.** Retaining the gate upper bound in the replacement proves
    the same for every curve with at most five coefficient directions, under
@@ -83,16 +83,16 @@ superseded intermediate bounds, exact certificates, and unsuccessful probes.
    Koszul theorem, this settles the entire leading joint inequality for
    `m<=4` and every `c>=0`, with additive margin at least `4` when
    `psi>0`. The five-direction padding bound remains open.
-   [Degree-four proof](../second_pass/small_coefficients/degree_four_gate_theorem.md);
-   [strict passive rank and gate margin](../second_pass/small_coefficients/strict_passive_rank_and_gate.md);
-   [general degree-sensitive gate bound](../second_pass/small_coefficients/general_degree_gate_bound.md).
+   [Degree-four proof](../pass_002/small_coefficients/degree_four_gate_theorem.md);
+   [strict passive rank and gate margin](../pass_002/small_coefficients/strict_passive_rank_and_gate.md);
+   [general degree-sensitive gate bound](../pass_002/small_coefficients/general_degree_gate_bound.md).
 3. **A GL_5 single-cell family improves the quadratic comparison.** For
    `S_(2p+1,2p+1,p,0,0) -> S_(2p+1,2p+1,p+1,0,0)`, write
    `epsilon=1-rho/psi`. Then `(tau/psi-6)/epsilon^2 -> 128/9`.
    It lies below the whole GL_3 envelope for `p>=2`. Its actual gate remains
    favorable; this is not a larger necessary padding ratio. Characteristic
    zero; exceptional primes are not bounded uniformly.
-   [Exact formula and proof](../second_pass/young_and_stacked/gl5_plateau_family.md).
+   [Exact formula and proof](../pass_002/young_and_stacked/gl5_plateau_family.md).
 4. **Rank-one actual curves force large shared interfaces.** If both flank
    curves have rank one and middle dimension `Delta`, then
    `s>=2 floor(Delta/2)` and `kappa>=4 floor(Delta/2)`. If only one curve has
@@ -101,22 +101,22 @@ superseded intermediate bounds, exact certificates, and unsuccessful probes.
    has sharp commutator bound `omega>=2 floor(N/2)`. A common triangular
    filtration with rank-one diagonal curves gives `N<=r+omega`, without an
    algebra-closure assumption.
-   [Sharp direct argument](../second_pass/shared_interface/rank_one_direct_bound.txt);
-   [one-sided argument](../second_pass/shared_interface/one_sided_rank_one_interface.txt).
+   [Sharp direct argument](../pass_002/shared_interface/rank_one_direct_bound.txt);
+   [one-sided argument](../pass_002/shared_interface/one_sided_rank_one_interface.txt).
 5. **An exact infinite stacked Schur family is ruled out as an improvement.**
    The square stack `(S_(3,2) C^(6s-1))^s -> S_(3,3) C^(6s-1)` has exact
    gate and padding formulas. Its optimal uniform leading ratio is
    `31250/39197`, approximately `0.797255`. The all-size conclusion is
    certified by the actual maps on all 223 common representation types,
    not by extrapolating a finite size scan.
-   [Proof and reproducible certificate](../second_pass/young_and_stacked/area6_exact_family.md).
+   [Proof and reproducible certificate](../pass_002/young_and_stacked/area6_exact_family.md).
 
 An important obstruction to a simpler proof is now explicit: even with
 three coefficient directions, no positive universal constant can bound the
 Koszul surplus below by that constant times scalar corank. The central GL_3
 family has surplus linear in its parameter and corank quadratic. Thus the
 actual curve information cannot be discarded in a joint-budget argument.
-[Exact counterexamples to proposed kernel bounds](../second_pass/small_coefficients/kernel_bound_obstructions.md).
+[Exact counterexamples to proposed kernel bounds](../pass_002/small_coefficients/kernel_bound_obstructions.md).
 
 ## Further results after the second checkpoint
 
@@ -128,13 +128,13 @@ actual curve information cannot be discarded in a joint-budget argument.
   it does not substitute a larger exterior tester. Independent review
   checked the cohomology and map identification. The limits are iterated,
   and the characteristic-zero scope remains essential.
-  [Proof, including an exact GL_7 correction](../second_pass/young_and_stacked/higher_plateau_asymptotic.md).
+  [Proof, including an exact GL_7 correction](../pass_002/young_and_stacked/higher_plateau_asymptotic.md).
 - **Every GL_5 single-cell Pieri space has `tau>=6psi`.** For the three
   inner rows, the stronger `tau>=6psi+5` follows from 72 exact positive
   polynomial certificates covering all legal partitions. The entire
   certificate reconstructs in approximately 1.2 seconds. This replaces
   the earlier finite scan with a universal result for this class.
-  [Proof and certificate](../second_pass/young_and_stacked/gl5_all_pieri_theorem.md).
+  [Proof and certificate](../pass_002/young_and_stacked/gl5_all_pieri_theorem.md).
 - **The low-degree gate bound is strict:** `gamma>=psi+1` for a nonzero
   curve of degree at most four, or at most five coefficient directions
   under the affine-replacement field condition. The new general input is
@@ -142,17 +142,17 @@ actual curve information cannot be discarded in a joint-budget argument.
   For coefficient dimension at most four, the joint margin is therefore
   at least **4 for every `c>=0`**, leaving **`4k-psi`** after the extra
   finite determinant coordinate.
-  [Strict passive inequality and equality exclusion](../second_pass/small_coefficients/strict_passive_rank_and_gate.md).
+  [Strict passive inequality and equality exclusion](../pass_002/small_coefficients/strict_passive_rank_and_gate.md).
 
 The shape comparison has also advanced. The equal-gap plateau minimizes the
 leading quadratic coefficient among the analyzed fixed regular self-dual
 profiles in every odd dimension. In GL_5, an exact formula proves the
 uniform bound `(tau/psi-6) > (128/9) epsilon^2` for the entire self-dual
 middle-cell family, including unequal gaps and boundary scalings.
-[General shape proof](../second_pass/young_and_stacked/selfdual_shape_optimality.md);
-[exact GL_5 envelope](../second_pass/shared_interface/gl5_slope_optimization/theorem.md).
+[General shape proof](../pass_002/young_and_stacked/selfdual_shape_optimality.md);
+[exact GL_5 envelope](../pass_002/shared_interface/gl5_slope_optimization/theorem.md).
 
-A new [bounded-curve-rank interface theorem](../second_pass/shared_interface/bounded_curve_rank_interface.md)
+A new [bounded-curve-rank interface theorem](../pass_002/shared_interface/bounded_curve_rank_interface.md)
 gives `Delta <= r(r+1)(2s+1)/2` when one full-nc flank curve has actual
 rank `r`. In particular, **if either actual flank rank is at most two**,
 `kappa >= (Delta-u-v)/3`. This handles a further shared-coefficient class
@@ -164,7 +164,7 @@ the unrestricted dimension-independent target.
 
 ### 1. No K_{2;5} deficit with at most four coefficient directions
 
-[Proof](../audit_extensions/four_coefficient_koszul.md).
+[Proof](../pass_001/audit_extensions/four_coefficient_koszul.md).
 For **every** rectangular matrix space of coefficient dimension at most four,
 over every characteristic,
 
@@ -196,7 +196,7 @@ automatically.
 
 ### 2. Improved independent-chain estimates
 
-[Proof and field audit](../audit_extensions/chain_improvement.md).
+[Proof and field audit](../pass_001/audit_extensions/chain_improvement.md).
 For an independent chain of `m>=2` square bases of common scalar corank
 `Delta`, with invertible passive bridges, the new odd-characteristic bound is
 
@@ -232,7 +232,7 @@ generic ranks interpreted algebraically.
 
 ### 3. A sharp envelope for the GL_3 middle-row Pieri family
 
-[Exact formulas and proof](../koszul_families/gl3_pieri_theorem.md).
+[Exact formulas and proof](../pass_001/koszul_families/gl3_pieri_theorem.md).
 For all middle-row single-cell maps, after a determinant twist,
 
 \[
@@ -262,7 +262,7 @@ No uniform positive-characteristic claim is made for unbounded partitions.
 
 ### 4. The reduced square problem for algebra-closed classes
 
-[Proofs and conditional interface consequences](../quantitative_interface/algebra_and_lie_bounds.txt).
+[Proofs and conditional interface consequences](../pass_001/quantitative_interface/algebra_and_lie_bounds.txt).
 For an `N` by `N` coefficient space with full nc rank, an irreducible
 spanning curve of generic rank `r`, and maximum commutator rank `omega`,
 
@@ -288,7 +288,7 @@ resulting interface constants explicitly.
 
 ### 5. The scalar-full gate margin in all characteristics
 
-[Short proof](../curve_degree/scalar_full_gate_any_characteristic.md).
+[Short proof](../pass_001/curve_degree/scalar_full_gate_any_characteristic.md).
 If `rho(T)=psi(T)=b>0`, then every spanning polynomial curve gives
 `gamma>=b+1` in every characteristic. The proof uses invariance of the
 determinant under translations if the triangular residual vanished.
@@ -299,15 +299,15 @@ not to divide `b`.
 
 - Exact rational checks cover **1,600** Pieri parameter pairs and verify the
   positive polynomial identity proving the sharp envelope. Run
-  `python research_log/koszul_families/gl3_pieri_check.py` from the repo root.
+  `python research_log/pass_001/koszul_families/gl3_pieri_check.py` from the repo root.
 - **18** modular chain checks use primes `2,101,65521`, two seeds per
   case, and matrices of size at most `300`. They check the explicit
   two-direction transfer and full pairing lower bounds. The initial
   calibration and retained checks each took less than a second.
-  See [results](../audit_extensions/verification_results.json) and
-  [setup/reproduction](../audit_extensions/setup.txt).
+  See [results](../pass_001/audit_extensions/verification_results.json) and
+  [setup/reproduction](../pass_001/audit_extensions/setup.txt).
 - NumPy was installed only into the ignored local environment
-  `research_log/audit_extensions/.venv`; no global packages were changed.
+  `research_log/pass_001/audit_extensions/.venv`; no global packages were changed.
   The Pieri algebra checks use the Python standard library.
 - The main conclusions are proofs. Sampled ranks are lower certificates;
   repeated samples are not promoted to generic upper-bound proofs.
@@ -324,7 +324,7 @@ groups; the algebra/Lie estimates need closure; neither hypothesis follows
 from the general tester model. Exact zero-interface rigidity alone does not
 bound small, nonzero residuals proportionally to `Delta`.
 
-An earlier lead was a [stacked symmetric-power family](../koszul_families/symmetric_family.md).
+An earlier lead was a [stacked symmetric-power family](../pass_001/koszul_families/symmetric_family.md).
 A proved one-sided response bound recovers the known stacked-Koszul
 limiting necessary ratio, approximately `1.24437`, rather than improving it.
 The exact response in general remains open. Finite canonical graded maps

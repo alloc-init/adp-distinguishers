@@ -18,3 +18,8 @@ Objects of interest, in an order of importance:
 Frequently commit your results and try to keep research log organized (say, it would be useful to have and update summary file explaining what is were and where we stand currently).
 
 This computer has Rust and Python, but if you want to use C, or need to setup anything feel free to; just leave a note on what was set up.
+
+Research-log naming: use `research_log/pass_001`, `pass_002`, and so on,
+with three zero-padded digits. The next pass is `pass_008`. Keep per-pass
+topics inside that directory and shared indexes or presentations outside
+the pass directories. See [the research-log index](research_log/README.md).

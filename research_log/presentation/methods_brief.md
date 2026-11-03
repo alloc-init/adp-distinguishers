@@ -46,9 +46,9 @@ to preserve full nc rank under products. For torus-invariant monomial
 spaces with distinct source weights, nc rank reduces to a support matching.
 
 References: DM16; the local arguments and proofs are in
-`third_pass/odd_exterior_forms/theorem.md`,
-`seventh_pass/quotient_exterior_families/README.md` §§1–2, and
-`seventh_pass/restricted_curve_families/README.md` §1. The two largest
+`pass_003/odd_exterior_forms/theorem.md`,
+`pass_007/quotient_exterior_families/README.md` §§1–2, and
+`pass_007/restricted_curve_families/README.md` §1. The two largest
 support results have actual matching/Hall artifacts and an independent
 verifier; they are finite theorems, not extrapolations to all dimensions.
 
@@ -63,13 +63,13 @@ space. A full coefficient restriction may destroy the available masks.
 
 References: these identities are elementary; cite the project rather
 than a background paper. Examples are
-`fourth_pass/small_size_families/product_mark_full_scalar.md`,
-`seventh_pass/lie_orbit_families/adjoint_blocks/README.md` §1, and
-`seventh_pass/primitive_paired/independent_audit.md`.
+`pass_004/small_size_families/product_mark_full_scalar.md`,
+`pass_007/lie_orbit_families/adjoint_blocks/README.md` §1, and
+`pass_007/primitive_paired/independent_audit.md`.
 The sharp general coefficient theorem is
 `psi <= r floor((m+1)/2)` for coefficient dimension m and characteristic
 zero or above the actual curve degree; see
-`second_pass/curve_geometry/coefficient_dimension_bound.md`.
+`pass_002/curve_geometry/coefficient_dimension_bound.md`.
 
 ### 3. Small active spaces plus spectator Lefschetz strings
 
@@ -83,10 +83,10 @@ block. Nonempty rank-open conditions justify simultaneous choices of
 shared mask variables.
 
 Reference: TY12 is background; the actual new bounds are proved in
-`sixth_pass/boolean_padding/README.md`,
-`seventh_pass/primitive_paired/README.md` §§3–4,
-`seventh_pass/primitive_paired/three_site_gain.md`, and
-`seventh_pass/even_wedge_amplification/README.md`.
+`pass_006/boolean_padding/README.md`,
+`pass_007/primitive_paired/README.md` §§3–4,
+`pass_007/primitive_paired/three_site_gain.md`, and
+`pass_007/even_wedge_amplification/README.md`.
 The last mixed primitive cases need seven directions; the six-direction
 failure is a dimension obstruction, not an empirical rank observation.
 
@@ -102,9 +102,9 @@ images embed many free exterior modules by injectivity on their socles.
 
 References: LN18 and optional Eisenbud–Weyman are background. The actual
 identities, finite syzygy image bounds, and free-module embedding proof
-are in `fifth_pass/nonfree_syzygies/README.md`,
-`third_pass/odd_exterior_forms/theorem.md`, and
-`third_pass/odd_wedge_amplification/amplification_derivation.md` §3.
+are in `pass_005/nonfree_syzygies/README.md`,
+`pass_003/odd_exterior_forms/theorem.md`, and
+`pass_003/odd_wedge_amplification/amplification_derivation.md` §3.
 The current cubic-source dimension ceiling is a limit of this certificate,
 not an upper bound on all possible padding-kernel contributions.
 
@@ -120,9 +120,9 @@ Kostant computes its cohomology, and a hook-content identity reduces the
 answer to a small moment determinant.
 
 References: SW11 and K61; local proofs in
-`third_pass/odd_wedge_amplification/amplification_derivation.md` §§5–8,
-`second_pass/young_and_stacked/gl5_all_pieri_theorem.md`, and
-`seventh_pass/quotient_exterior_families/even_pair_obstruction.md`.
+`pass_003/odd_wedge_amplification/amplification_derivation.md` §§5–8,
+`pass_002/young_and_stacked/gl5_all_pieri_theorem.md`, and
+`pass_007/quotient_exterior_families/even_pair_obstruction.md`.
 The smallest primitive pair has exact generic scalar rank 169 in size
 196 because a structural upper bound and a matching exact lower witness
 agree. Larger branching bounds are upper bounds only.
@@ -164,12 +164,12 @@ positive-characteristic Kostant theorem.
 To keep slides readable, use `[K61; OWA §§5–8]`, `[TY12; CATALAN]`, and
 similar short labels, with a small closing map:
 
-- **OWA:** `third_pass/odd_wedge_amplification/amplification_derivation.md`.
-- **CATALAN:** `sixth_pass/boolean_padding/README.md`.
-- **SYZ:** `fifth_pass/nonfree_syzygies/README.md`.
-- **MIXED:** `seventh_pass/primitive_paired/README.md`.
-- **CURVES:** `seventh_pass/restricted_curve_families/README.md`.
-- **PAIR:** `seventh_pass/quotient_exterior_families/even_pair_obstruction.md`.
+- **OWA:** `pass_003/odd_wedge_amplification/amplification_derivation.md`.
+- **CATALAN:** `pass_006/boolean_padding/README.md`.
+- **SYZ:** `pass_005/nonfree_syzygies/README.md`.
+- **MIXED:** `pass_007/primitive_paired/README.md`.
+- **CURVES:** `pass_007/restricted_curve_families/README.md`.
+- **PAIR:** `pass_007/quotient_exterior_families/even_pair_obstruction.md`.
 
 All cited papers already exist under `literature/`; no new PDF was downloaded
 for this brief. Primary arXiv metadata confirms Sam–Weyman's 2011 journal

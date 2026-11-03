@@ -51,7 +51,7 @@ Methods: generic image is the exterior ideal of an s-plane; actual gate by
 kernel-to-cokernel calculation; canonical five-color exterior/Pieri image.
 Source: `adp_curve_rank_progress_2026-10-31/source_context/prior_adp_conversation.txt`
 lines 883–910 and 1455 onward. The exact canonical row-stack image is also
-proved independently in `research_log/fifth_pass/new_group_families/row_casimir_exact.md`.
+proved independently in `research_log/pass_005/new_group_families/row_casimir_exact.md`.
 
 ## 2. Symmetric stacks and mixed tensor gradings
 
@@ -67,7 +67,7 @@ The original symmetric-padding derivation is an **upper rank bound**;
 do not present its generic equality as proved merely from characters.
 Methods: polynomial ideal quotient; Cauchy / Pieri missing target modules;
 Jacobi–Trudi generating function.
-Source: `research_log/koszul_families/symmetric_family.md`.
+Source: `research_log/pass_001/koszul_families/symmetric_family.md`.
 
 Mixed tensor-grading construction: target `Z=tensor_i V_i`, source
 `direct_sum_i S_i tensor (tensor_(j!=i)V_j)`, with
@@ -79,7 +79,7 @@ threshold is strictly below 1.244374632, approaching it as all shares
 become small. No theorem for lambda_i>1/5 is asserted there.
 Method: actual antisymmetrizer / symmetric-group Casimir kernel,
 Schur–Weyl decomposition; this is stronger than a character-only guess.
-Source: `research_log/second_pass/correlated_families/multisegre_theorem.md`.
+Source: `research_log/pass_002/correlated_families/multisegre_theorem.md`.
 
 ## 3. Constant-rank single-cell Young / Pieri plateaux
 
@@ -111,8 +111,8 @@ cohomology growth estimates.
 Scope: general higher-plateau asymptotics are proved in characteristic zero.
 GL5 formulas have the explicit valid range characteristic ell>5p+5 for p>=2.
 Do not silently transfer all higher-plateau asymptotics to the fixed prime.
-Sources: `research_log/koszul_families/gl3_pieri_theorem.md`;
-`research_log/second_pass/young_and_stacked/{gl5_plateau_family.md,
+Sources: `research_log/pass_001/koszul_families/gl3_pieri_theorem.md`;
+`research_log/pass_002/young_and_stacked/{gl5_plateau_family.md,
 gl5_plateau_positive_characteristic.md,higher_plateau_asymptotic.md,
 plateau_joint_regimes.md}`.
 Primary reference: Derek Wu, arXiv:2405.05895, Theorem 1 / Section 2.2;
@@ -156,9 +156,9 @@ from occupancy-triangular kernel-to-cokernel blocks. Rectangular sectors use
 exterior Cauchy / skew Howe duality and determinant-isotypic components.
 No conjectural generic exterior-ideal Hilbert series is assumed.
 
-Sources: `research_log/third_pass/odd_exterior_forms/theorem.md`;
-`research_log/fourth_pass/rectangular_sectors/exact_limit.md` (supersedes
-older limsup-only claims); `research_log/third_pass/odd_wedge_amplification/
+Sources: `research_log/pass_003/odd_exterior_forms/theorem.md`;
+`research_log/pass_004/rectangular_sectors/exact_limit.md` (supersedes
+older limsup-only claims); `research_log/pass_003/odd_wedge_amplification/
 {multigraded_family.md,rectangular_schur_family.md}`.
 Primary background: Lundqvist–Nicklasson arXiv:1803.03563 (not assumed);
 Doty arXiv:math/0610591; Nazarov–Postnova–Scrimshaw, *Skew Howe duality and
@@ -166,7 +166,7 @@ limit shapes of Young diagrams*, Section2.2.
 
 Practical comparisons need the later coefficient-model audit. E.g. the old
 174-case size-only odd-form scan is superseded by nonfree syzygy improvements
-and the dense-slot restriction. `research_log/sixth_pass/small_coefficient_families/README.md`
+and the dense-slot restriction. `research_log/pass_006/small_coefficient_families/README.md`
 Section 3 retains 29 full-space odd-form cases by **coefficient dimension**,
 best certificate0.326337983134, but the available degree bound for that best
 case exceeds29999. Thus that row is not a proved original-degree-admissible
@@ -214,10 +214,10 @@ method obstruction already requires
 `N >= 10 binom(25,12)^3 > 2^64` for p>=2 and odd auxiliary degree>=3.
 This is a limitation of that proof mechanism, not exclusion of every
 proper restricted amplifier.
-Sources: `research_log/third_pass/odd_wedge_amplification/
+Sources: `research_log/pass_003/odd_wedge_amplification/
 {amplification_derivation.md,finite_amplifier_bounds.md,
 finite_optimization_summary.md,weighted_finite_error.md}`;
-`research_log/fourth_pass/amplification_size_barrier/README.md`.
+`research_log/pass_004/amplification_size_barrier/README.md`.
 
 ## Suggested compact slide grouping
 

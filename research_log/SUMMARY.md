@@ -1,10 +1,13 @@
 # ADP distinguisher research
 
+[Pass index and naming convention](README.md): `pass_001` through `pass_007`;
+the next investigation will use `pass_008`.
+
 **Presentation:** [17-slide PDF](presentation/adp_families.pdf) — family constructions,
 practical and asymptotic comparisons, proof methods, and remaining gaps.
 [LaTeX source, build instructions, and source map](presentation/README.md).
 
-**Seventh-pass update:** the [new-family search](seventh_pass/README.md)
+**Seventh-pass update:** the [new-family search](pass_007/README.md)
 constructs 24 balanced products of quotient exterior maps, ten with proved
 actual-curve gate deficits; 22 remain unresolved after two exclusions.
 It also constructs short cubic restrictions with certified
@@ -24,8 +27,8 @@ The prior exclusions below remain in force.
 about 30,000 original coefficient slots prompted a stronger padding proof:
 all **1,185** cases left by the fifth pass are now excluded below the supplied
 1.24437 ratio, even without that coefficient cap. Start with the
-[sixth-pass index](sixth_pass/README.md) and the
-[Catalan spectator proof](sixth_pass/boolean_padding/README.md).
+[sixth-pass index](pass_006/README.md) and the
+[Catalan spectator proof](pass_006/boolean_padding/README.md).
 
 The cap alone leaves only 20 full paired spaces. An explicit Hankel
 restriction puts all 1,185 cases back under 21,897 coefficient slots while
@@ -35,24 +38,24 @@ ratio on the old frontier is 1.098072537717; on its 20 full-space cases below
 the coefficient cap it is 0.920325805976. These constants describe those
 frontier subsets, not the uniform bound for all parameters removed earlier.
 
-The [coefficient-model audit](sixth_pass/model_audit/README.md) distinguishes
+The [coefficient-model audit](pass_006/model_audit/README.md) distinguishes
 original degree, dense coefficient slots, coefficient dimension, and proper
 subspace restrictions. The source uses consecutive slots, so 30,000 slots
 means actual degree at most 29,999. Dimension alone does not imply this
 degree bound. Arbitrary coefficient restrictions remain separate problems.
 
-The [derivative-Hankel family](sixth_pass/derivative_hankel/README.md) is
+The [derivative-Hankel family](pass_006/derivative_hankel/README.md) is
 also fully excluded under the matrix-size cap, for every spanning curve,
 at sufficient ratio 1.204340856767. A certified alternating-core padding
 profile closes all odd sizes left by the fifth pass.
 
 No stronger practical-size necessary ratio is proved. The other fifth-pass
-families are audited in the [coefficient-bounded scan](sixth_pass/small_coefficient_families/README.md).
+families are audited in the [coefficient-bounded scan](pass_006/small_coefficient_families/README.md).
 For primitive vector stacks it excludes 986,661 of 992,064 admissible
 parameters, including every source degree at least three, uniformly over
 spanning curves. The remaining 5,403 cases have source degree one or two
 and fewer than five ambient directions per row. Cubic isotypic
-examples also remain admissible. The [fifth-pass index](fifth_pass/README.md)
+examples also remain admissible. The [fifth-pass index](pass_005/README.md)
 retains their constructions and the nonfree-kernel methods.
 
 The strongest established obstruction is still
@@ -62,8 +65,8 @@ characteristic, but their matrix dimensions are vastly larger than the
 user's practical ceiling of approximately `2^(λ/2)=2^64` for `λ≈128`.
 **No new counterexample at that practical size scale is established here.**
 
-Start with the [short construction guide](third_pass/odd_wedge_amplification/READING_GUIDE.md),
-then the [main proof](third_pass/odd_wedge_amplification/amplification_derivation.md).
+Start with the [short construction guide](pass_003/odd_wedge_amplification/READING_GUIDE.md),
+then the [main proof](pass_003/odd_wedge_amplification/amplification_derivation.md).
 The original single-form example defeats c=5 with curve degree below 2^234;
 the subsequent tensor-product variant certifies c=5.05 below 2^239.
 The new original-curve bound of 29,999 also excludes these displayed
@@ -75,8 +78,8 @@ matrix-size feasibility are separate constraints.
 ## Resumed fourth pass: practical matrix-size constraint
 
 The goal resumed after the checkpoint. This pass enforced `N<=2^64`
-independently of the field-degree condition. Its [index](fourth_pass/README.md)
-records the finite investigations, and the [research frontier](fourth_pass/RESEARCH_FRONTIER.md)
+independently of the field-degree condition. Its [index](pass_004/README.md)
+records the finite investigations, and the [research frontier](pass_004/RESEARCH_FRONTIER.md)
 states the proved method barrier and the unresolved nonfree-kernel step.
 
 A proved size barrier explains why the core amplification proof cannot
@@ -85,11 +88,11 @@ requires
 `N>=10 binom(25,12)^3=1,406,323,374,040,270,000,000>2^64`
 for p>=2 and odd total auxiliary degree at least three. This limits the
 proof method, not the actual family. See the
-[proof and exact central-pair check](fourth_pass/amplification_size_barrier/README.md).
+[proof and exact central-pair check](pass_004/amplification_size_barrier/README.md).
 The rectangular Schur-sector draft has now passed full independent review;
 new finite witnesses for it still fall below the supplied obstruction.
 
-The [exact-limit theorem](fourth_pass/rectangular_sectors/exact_limit.md)
+The [exact-limit theorem](pass_004/rectangular_sectors/exact_limit.md)
 now proves that the unamplified odd-form, multigraded, and rectangular
 families have exact asymptotic responses `rho/B→1/2`,
 `gamma/B→1/2+2^(−Q)`, and `tau/B→55/8` in the stated characteristic range.
@@ -97,10 +100,10 @@ Their normalized asymptotic threshold `16/7−2^(5−Q)/7` is therefore exact.
 For the amplified family the scalar and padding limits are also exact
 when evaluated in the same characteristic; its actual gate remains bounded.
 
-A separate [full-scalar-factor exclusion](fourth_pass/small_size_families/full_scalar_factor.md)
+A separate [full-scalar-factor exclusion](pass_004/small_size_families/full_scalar_factor.md)
 settles K_(p;2p+1) tensor R for every actual curve at explicit sufficient
 ratios. For p<=7 these are below the supplied 1.24437 obstruction.
-With [product marks and at most four factor coefficient directions](fourth_pass/small_size_families/product_mark_full_scalar.md),
+With [product marks and at most four factor coefficient directions](pass_004/small_size_families/product_mark_full_scalar.md),
 c=8/7 suffices for every p. No practical higher-ratio counterexample was
 found by the finite witness scans.
 
@@ -168,14 +171,14 @@ local margin.
 
 Read:
 
-- [Amplification proof](third_pass/odd_wedge_amplification/amplification_derivation.md).
-- [Exact finite bounds and reproduction](third_pass/odd_wedge_amplification/finite_amplifier_bounds.md),
-  [certificate data](third_pass/odd_wedge_amplification/finite_amplifier_bounds.json).
-- [Independent map/cohomology audit](third_pass/odd_wedge_amplification/independent_audit.md)
-  and [independent quantitative audit](third_pass/odd_wedge_amplification/quantitative_independent_audit.md).
-- [Original odd-form theorem](third_pass/odd_exterior_forms/theorem.md),
-  [multilinear product-rank audit](third_pass/odd_exterior_forms/product_rank_audit.md),
-  and [curve/field audit](third_pass/odd_form_curve_and_field_audit.md).
+- [Amplification proof](pass_003/odd_wedge_amplification/amplification_derivation.md).
+- [Exact finite bounds and reproduction](pass_003/odd_wedge_amplification/finite_amplifier_bounds.md),
+  [certificate data](pass_003/odd_wedge_amplification/finite_amplifier_bounds.json).
+- [Independent map/cohomology audit](pass_003/odd_wedge_amplification/independent_audit.md)
+  and [independent quantitative audit](pass_003/odd_wedge_amplification/quantitative_independent_audit.md).
+- [Original odd-form theorem](pass_003/odd_exterior_forms/theorem.md),
+  [multilinear product-rank audit](pass_003/odd_exterior_forms/product_rank_audit.md),
+  and [curve/field audit](pass_003/odd_form_curve_and_field_audit.md).
 
 ## How the new mechanism works
 
@@ -197,7 +200,7 @@ as the strongest obstruction.
 
 ## Other established results
 
-The [second-pass index](second_pass/README.md) links complete proofs and
+The [second-pass index](pass_002/README.md) links complete proofs and
 separates them from exploratory computations. The most reusable results are:
 
 - A spanning curve with m coefficient directions and actual rank r has
@@ -216,28 +219,28 @@ separates them from exploratory computations. The most reusable results are:
 - Rank-one actual flank curves force proportional shared interfaces,
   including the case of only one rank-one flank. Bounded higher-rank
   versions are in
-  [bounded_curve_rank_interface.md](second_pass/shared_interface/bounded_curve_rank_interface.md).
+  [bounded_curve_rank_interface.md](pass_002/shared_interface/bounded_curve_rank_interface.md).
 
 ## End-of-pass checkpoint and unsuccessful candidates
 
 The following extensions were saved at the third-pass pause checkpoint:
 
-- [Efficient decomposable curve](third_pass/odd_wedge_amplification/efficient_curve.md):
+- [Efficient decomposable curve](pass_003/odd_wedge_amplification/efficient_curve.md):
   degree asymptotic to the coefficient-space dimension, improving the old
   single-form curve by a factor q!.
-- [Multigraded tensor-product family](third_pass/odd_wedge_amplification/multigraded_family.md):
+- [Multigraded tensor-product family](pass_003/odd_wedge_amplification/multigraded_family.md):
   the tester is a product of ordinary central Koszul testers. Its spanning
   curve has the minimum possible degree for its coefficient space. The
   retained finite c=5.05 certificate is in
-  [finite_tensor_505_certificate.json](third_pass/odd_wedge_amplification/finite_tensor_505_certificate.json).
-- [Sharper finite error](third_pass/odd_wedge_amplification/weighted_finite_error.md):
+  [finite_tensor_505_certificate.json](pass_003/odd_wedge_amplification/finite_tensor_505_certificate.json).
+- [Sharper finite error](pass_003/odd_wedge_amplification/weighted_finite_error.md):
   weights the kernels by exterior degree instead of applying one uniform
   error. The final saved certificate defeats c=5.0549 with degree below
-  2^240; [the optimization checkpoint](third_pass/odd_wedge_amplification/finite_optimization_summary.md)
+  2^240; [the optimization checkpoint](pass_003/odd_wedge_amplification/finite_optimization_summary.md)
   records its scope. This optimizes the proved bound, not exact tester ranks.
-- [Exact weighted kernel moment](third_pass/odd_wedge_amplification/exact_weighted_kernel.md):
+- [Exact weighted kernel moment](pass_003/odd_wedge_amplification/exact_weighted_kernel.md):
   a further proved refinement, not reoptimized before the pause.
-- [Rectangular Schur-sector checkpoint](third_pass/odd_wedge_amplification/rectangular_schur_family.md):
+- [Rectangular Schur-sector checkpoint](pass_003/odd_wedge_amplification/rectangular_schur_family.md):
   a related construction whose complete derivation has now passed independent
   review in the fourth pass. The finite diagonal-witness scan is linked above.
 
@@ -253,7 +256,7 @@ obstruct q>=5. Finite-characteristic nilpotence constructions requiring
 curve degree comparable to or larger than the characteristic are excluded
 by the user's clarified model.
 
-The [third-pass index](third_pass/README.md) records symmetric Hankel,
+The [third-pass index](pass_003/README.md) records symmetric Hankel,
 bigraded Sylvester, correlated stacks, and quadratic stacks. These produced
 some genuine gate deficits, but no stronger certified necessary ratio.
 Sampled modular ranks are labeled as lower certificates, never generic

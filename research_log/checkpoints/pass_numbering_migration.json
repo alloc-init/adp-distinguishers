@@ -1,0 +1,437 @@
+{
+  "date": "2026-11-03",
+  "mapping": {
+    "research_log/second_pass": "research_log/pass_002",
+    "research_log/third_pass": "research_log/pass_003",
+    "research_log/fourth_pass": "research_log/pass_004",
+    "research_log/fifth_pass": "research_log/pass_005",
+    "research_log/sixth_pass": "research_log/pass_006",
+    "research_log/seventh_pass": "research_log/pass_007",
+    "research_log/audit_extensions": "research_log/pass_001/audit_extensions",
+    "research_log/curve_degree": "research_log/pass_001/curve_degree",
+    "research_log/koszul_families": "research_log/pass_001/koszul_families",
+    "research_log/quantitative_interface": "research_log/pass_001/quantitative_interface"
+  },
+  "tracked_files_moved": 490,
+  "text_files_with_updated_references": 128,
+  "historical_source_hashes": "Hashes in old certificates retain the generating code version; output-path edits are recorded below.",
+  "changed_python_source_hashes": [
+    {
+      "old_path": "research_log/fifth_pass/new_quiver_families/stacked_odd_forms_bounds.py",
+      "new_path": "research_log/pass_005/new_quiver_families/stacked_odd_forms_bounds.py",
+      "before": "e2d3d6f2ea358a14b8732494239a69ce1f8de926735926140c023aba446e8fcc",
+      "after": "28b34fa54739690b5b2d02d38be542af17f070c6ee4c5d1541caa8e7a8ced0a3"
+    },
+    {
+      "old_path": "research_log/fifth_pass/new_quiver_families/transvectant_hankel_probe.py",
+      "new_path": "research_log/pass_005/new_quiver_families/transvectant_hankel_probe.py",
+      "before": "b047d69c5f5ec240285112ff0044e7592339beb4718555536b5fa3ce52e7a223",
+      "after": "bcc1df48a319d0132cb7781b6b4dbf98f9ef7ae6fcdc847354d140853baf1409"
+    },
+    {
+      "old_path": "research_log/fifth_pass/nonfree_syzygies/finite_bounds.py",
+      "new_path": "research_log/pass_005/nonfree_syzygies/finite_bounds.py",
+      "before": "4e709d91dd992f5ba73a91f15156f32ee8e674f585d548bb25e779fac0d8ca66",
+      "after": "5894553ce1a26e48cebdd72f0336795987ccbe37a84241da65394f1e2f8e9b98"
+    },
+    {
+      "old_path": "research_log/fourth_pass/amplification_size_barrier/central_pair_bounds.py",
+      "new_path": "research_log/pass_004/amplification_size_barrier/central_pair_bounds.py",
+      "before": "ac0696f536e7503503338738ebf57fe9de07c2e3382e6c978ebd7e4b01b09caa",
+      "after": "7a55a4f2f99e3a3a57994ab2472c801485fee96bb7200542415e721fd87c0824"
+    },
+    {
+      "old_path": "research_log/fourth_pass/finite_odd_forms/small_amplifier.py",
+      "new_path": "research_log/pass_004/finite_odd_forms/small_amplifier.py",
+      "before": "169a6b2bab69507a598fe55eae52d1630ec3ab632ee6750fd39490e615682e64",
+      "after": "b9e36c1396ebec38b7f5d76879369d88e22329fc1820bebb6b211edb7ffddf1f"
+    },
+    {
+      "old_path": "research_log/koszul_families/gl3_pieri_check.py",
+      "new_path": "research_log/pass_001/koszul_families/gl3_pieri_check.py",
+      "before": "17b4c6a84b804feddcc88e4fb78f27153dce974e5d8844b04034fe0e43065571",
+      "after": "7fe7095118c7c58574066c7183fb3acbebce288731c6b83fca81b635dde72012"
+    },
+    {
+      "old_path": "research_log/koszul_families/symmetric_finite_scan.py",
+      "new_path": "research_log/pass_001/koszul_families/symmetric_finite_scan.py",
+      "before": "f68cfae3bda1a8e5d283b9c6d49da19d1044bcfd344d8774990ce57e533d726f",
+      "after": "54a090f01a695cc177077b8d9536be68e67f7bcd08926cb557303dbb60a9de6a"
+    },
+    {
+      "old_path": "research_log/koszul_families/symmetric_verify.py",
+      "new_path": "research_log/pass_001/koszul_families/symmetric_verify.py",
+      "before": "e9552db1b7afc6952d50fc34303ed9bef5ea761d001ad8e2d1904c091e9d94e3",
+      "after": "20d9d2a761b3991d195134473640996164d17fa6aa0be9ab6cb77695f30aa9db"
+    },
+    {
+      "old_path": "research_log/second_pass/correlated_families/hankel_wedge_probe.py",
+      "new_path": "research_log/pass_002/correlated_families/hankel_wedge_probe.py",
+      "before": "3d4568a3cfdfac05d51028056c97f2a6e3130c5dcc55a525919662c4991bcfe8",
+      "after": "e5572ce128fed1b7eb982667a7580105c49b5249c701e0a001ee55813c94dad5"
+    },
+    {
+      "old_path": "research_log/second_pass/correlated_families/multisegre.py",
+      "new_path": "research_log/pass_002/correlated_families/multisegre.py",
+      "before": "6e4d2a23a71c568c017c1e85aaabb895633cfebb8598bc1c8f776da47a069c38",
+      "after": "6437934585f0361d4af36c67aad0d55584c2d933ea09955408aca727b571eddd"
+    },
+    {
+      "old_path": "research_log/second_pass/quadratic_stacks/commutativity_certificate.py",
+      "new_path": "research_log/pass_002/quadratic_stacks/commutativity_certificate.py",
+      "before": "72d600a5c03f04462c63ed3d020300b5468244d1b2ac2107a55daa6d88eb2479",
+      "after": "963f14a4f55049b662af4dee7ce14f98264dfbe57a6da47d7f55e268ab4a8045"
+    },
+    {
+      "old_path": "research_log/second_pass/quadratic_stacks/hook_probe.py",
+      "new_path": "research_log/pass_002/quadratic_stacks/hook_probe.py",
+      "before": "4c63d4567dc2e37c748375f1c1f77aaa65490bd59517e2dcef8cddd6dde95431",
+      "after": "a560cae63f153e52173f92bac70bb25260fa513f7bdd606c279014a4da9051f4"
+    },
+    {
+      "old_path": "research_log/second_pass/quadratic_stacks/probe.py",
+      "new_path": "research_log/pass_002/quadratic_stacks/probe.py",
+      "before": "0d86a5c30fe820e404df5d33726b385b856795a162a9178c2a84aea5ddc3072b",
+      "after": "e710081bb039319e17a2a453b184e9f97961a789fb6b481d8877aa9dddb31da0"
+    },
+    {
+      "old_path": "research_log/second_pass/young_and_stacked/area6_polynomial.py",
+      "new_path": "research_log/pass_002/young_and_stacked/area6_polynomial.py",
+      "before": "9b520c4442fdf111b9dfe04bb10ee27fab3d40316f3e50f980d69cde5af7932e",
+      "after": "6ea905120e48ed72e5206263fbf22d271b3c5007b704e385082c7ab37a240f81"
+    },
+    {
+      "old_path": "research_log/second_pass/young_and_stacked/area6_weight_certificate.py",
+      "new_path": "research_log/pass_002/young_and_stacked/area6_weight_certificate.py",
+      "before": "6285abe6ab1f6cd0f881710324d6f7046b6e690c61290adffb492b3db0e58b37",
+      "after": "4c45c552444745b1f980839fd418a51c2c74d658322815ccbfb64b532766712b"
+    },
+    {
+      "old_path": "research_log/second_pass/young_and_stacked/general_stacked_scan.py",
+      "new_path": "research_log/pass_002/young_and_stacked/general_stacked_scan.py",
+      "before": "ccf57a5aca79838ff1b84acfda5b7f9aea3ddd2a41ef0663b95f5e6cb80416ba",
+      "after": "7bd8fa885932833a27f36e619ffbc1e15dce5373b4b9261c973cdaca7f3ec75b"
+    },
+    {
+      "old_path": "research_log/second_pass/young_and_stacked/gl5_plateau_check.py",
+      "new_path": "research_log/pass_002/young_and_stacked/gl5_plateau_check.py",
+      "before": "7c516631083499de11d72bf540e1746594bb49d9adee998aadf9e8ec001ee857",
+      "after": "caf1ace382986870d3a5ffbdc1a4eecb4f1893c8010f38e97d762f095a24be82"
+    },
+    {
+      "old_path": "research_log/second_pass/young_and_stacked/gl5_positive_probe.py",
+      "new_path": "research_log/pass_002/young_and_stacked/gl5_positive_probe.py",
+      "before": "598fc5756214472fe05df9ba4ae7314c9f311efb02dd195d038aff3ba166047d",
+      "after": "8a2010f10df10d164c79f6e5f2389f63b1c3fe349f72b252aa612f72b315f915"
+    },
+    {
+      "old_path": "research_log/second_pass/young_and_stacked/higher_plateau_check.py",
+      "new_path": "research_log/pass_002/young_and_stacked/higher_plateau_check.py",
+      "before": "f833003932d1c310d5780cc1c88c1d64e8bbc140acf5df37e154d4327ad526e7",
+      "after": "b97d7fa8256d051f5ce15e8f77f6137406314c5b6763122f1d7dd9348fa01ef8"
+    },
+    {
+      "old_path": "research_log/second_pass/young_and_stacked/pieri_moments.py",
+      "new_path": "research_log/pass_002/young_and_stacked/pieri_moments.py",
+      "before": "4f6c7afb5c857019e4033c3eac055af814b3e87f269fae4bf803fed2ca0c9969",
+      "after": "d43d983e96fc55f32e23057a29b1be10db241fe6a633f65112a46ba4353098f5"
+    },
+    {
+      "old_path": "research_log/second_pass/young_and_stacked/pieri_scan.py",
+      "new_path": "research_log/pass_002/young_and_stacked/pieri_scan.py",
+      "before": "9d40655055544e09e4e19cdd1e62ab0bbed189e3e5a1c11f33c6fa6ccc265db7",
+      "after": "4aec055fbaf16500dc3db4b6ff92cd6554eb3b957ebeb8ebf5b25ba4db9c311c"
+    },
+    {
+      "old_path": "research_log/second_pass/young_and_stacked/plateau_exact_joint.py",
+      "new_path": "research_log/pass_002/young_and_stacked/plateau_exact_joint.py",
+      "before": "8b29fc457276b7ca4d2f5a79e4865ea658b7357d7324f329a92078085557649e",
+      "after": "9d070cf7a718b77ed64b19d9aba6d213b63c4e905ffb52c5070ac98e87801917"
+    },
+    {
+      "old_path": "research_log/second_pass/young_and_stacked/plateau_reverse_limit.py",
+      "new_path": "research_log/pass_002/young_and_stacked/plateau_reverse_limit.py",
+      "before": "27f98e56e92f205b56e895dc486055bc28c18f4aea0f80ff533ed43c8d1b198d",
+      "after": "a577cd9116f67f6a3a3284ef96030a25a46dc0110f0496b4faa055428864e20a"
+    },
+    {
+      "old_path": "research_log/second_pass/young_and_stacked/rectangular_characters.py",
+      "new_path": "research_log/pass_002/young_and_stacked/rectangular_characters.py",
+      "before": "5ae488a63535cec59b435eb7fdfdc7f4edf2d520f06f8f6a3a127109b77d5b21",
+      "after": "b3639d8734052504f586c6e00447d388760684e13a9fd8d50ff1f588d7952208"
+    },
+    {
+      "old_path": "research_log/second_pass/young_and_stacked/rectangular_finite.py",
+      "new_path": "research_log/pass_002/young_and_stacked/rectangular_finite.py",
+      "before": "9d33ccd43033aa9e5b8039185336e0134bf11b27249c0637db933e4bf1bd73a5",
+      "after": "0a9fa3cd0ae67fa88171f5bcb24835c3ce946ee1bcd17105dd62671533705fc3"
+    },
+    {
+      "old_path": "research_log/second_pass/young_and_stacked/restricted_pieri.py",
+      "new_path": "research_log/pass_002/young_and_stacked/restricted_pieri.py",
+      "before": "e02bc8df8dbd043e90298394b073eb2f8cf5e645eed9b71d8113aeda7aeb2b5f",
+      "after": "5ac45972be00c6eb0b51b620c10d8b96c1460d91dfd342a6f0bdba3e148ffcae"
+    },
+    {
+      "old_path": "research_log/second_pass/young_and_stacked/selfdual_shape_check.py",
+      "new_path": "research_log/pass_002/young_and_stacked/selfdual_shape_check.py",
+      "before": "913d98fc180298abe0f1aea880b81d7cda2a39eb8435c48ccde825787cb72e4d",
+      "after": "220c4f25eea5fb068585f6ade93f095119d61c6bc10d3413836f45f5b8296654"
+    },
+    {
+      "old_path": "research_log/second_pass/young_and_stacked/two_row_pieri.py",
+      "new_path": "research_log/pass_002/young_and_stacked/two_row_pieri.py",
+      "before": "91191bc085ef3e1431be436d154a4910f3da866c5782c105814a2249448f16c2",
+      "after": "837c69e8224dcf0f0e94d65a82f9628ee8ee9d02c55f3800867e5d90b78d36bb"
+    },
+    {
+      "old_path": "research_log/second_pass/young_and_stacked/two_row_weight_probe.py",
+      "new_path": "research_log/pass_002/young_and_stacked/two_row_weight_probe.py",
+      "before": "1df688fc7ad8e6da34bcb1ce6c6de10448c59c5df5e5162ba8bb542f088b9fc4",
+      "after": "907f16bcbb79333064d42492b5ccdfe19aed5b2dd673b6016526b3e69790b7ea"
+    },
+    {
+      "old_path": "research_log/seventh_pass/even_wedge_amplification/independent_checks.py",
+      "new_path": "research_log/pass_007/even_wedge_amplification/independent_checks.py",
+      "before": "9ab998a54a4797708ec3ebaf732e20bea50d8b2900da7671800977f4f09cc9e3",
+      "after": "cbc2cd73118a0ee9e4ff9aadd8cd951b39f2efca8ab0bd9641b8e7fd95f6a245"
+    },
+    {
+      "old_path": "research_log/seventh_pass/even_wedge_amplification/screen.py",
+      "new_path": "research_log/pass_007/even_wedge_amplification/screen.py",
+      "before": "6721e17d158eaaf4aacb8a5a2131dcf903d1de966684fb5825fe48da9fa1aa2a",
+      "after": "25c9751315cb672a56004148f12c6536e6be78417d41b7e8f43641d074ed6c55"
+    },
+    {
+      "old_path": "research_log/seventh_pass/lie_orbit_families/adjoint_blocks/block_screen.py",
+      "new_path": "research_log/pass_007/lie_orbit_families/adjoint_blocks/block_screen.py",
+      "before": "030bc94c477a9fb1608734d1268240d615727b7b324a22560c3e5562fca916a0",
+      "after": "41a5021a6d56ffd65d701ab9c15176ba4005bc57c8b85ff88487982898b56149"
+    },
+    {
+      "old_path": "research_log/seventh_pass/lie_orbit_families/adjoint_blocks/skew4_gate.py",
+      "new_path": "research_log/pass_007/lie_orbit_families/adjoint_blocks/skew4_gate.py",
+      "before": "4e2a67206949addd4d56f67672728561ea35cccbcc9dc1436d9e0458d1dfcc99",
+      "after": "4bb6c3ae5110f96afc12a69659e7bc5b7b7859078b265c847701133decbf2190"
+    },
+    {
+      "old_path": "research_log/seventh_pass/lie_orbit_families/adjoint_blocks/skew4_small.py",
+      "new_path": "research_log/pass_007/lie_orbit_families/adjoint_blocks/skew4_small.py",
+      "before": "6958a29e30470fb1af2bf96ec532fb40bd2ad50c3d344497f1bed660f7108a1e",
+      "after": "11bb0b7bf18e0cf8a016120ba90bd5822a6bd4ab3dcad2bb491c5586aff7014b"
+    },
+    {
+      "old_path": "research_log/seventh_pass/lie_orbit_families/adjoint_blocks/sl2_five_color.py",
+      "new_path": "research_log/pass_007/lie_orbit_families/adjoint_blocks/sl2_five_color.py",
+      "before": "ac750f0bdd22bc32fd06e16d358cb68c231c5bf5a2c591d6fade59dc525bbfff",
+      "after": "2b62c6e552a06bea81984123d010641528f79e2657dc9b38617ef58af691befe"
+    },
+    {
+      "old_path": "research_log/seventh_pass/lie_orbit_families/adjoint_blocks/sl3_gate.py",
+      "new_path": "research_log/pass_007/lie_orbit_families/adjoint_blocks/sl3_gate.py",
+      "before": "9506caffec9d8b1fe549d6367468860472ad79976d9c80f5ec56af3f60930f60",
+      "after": "7baae8a054973813fbfbaf3ed11ef630746d2ad92e784dd0f24d305d7e29a9fd"
+    },
+    {
+      "old_path": "research_log/seventh_pass/lie_orbit_families/adjoint_curve_check.py",
+      "new_path": "research_log/pass_007/lie_orbit_families/adjoint_curve_check.py",
+      "before": "223d107e2998462920fd81779d62a7ab19d5d30c3ea05502458ee8925d5423b3",
+      "after": "06abb3d161e9eaa309ac87bff15c0b296d7c0b39bcc905493fca5590dc394781"
+    },
+    {
+      "old_path": "research_log/seventh_pass/lie_orbit_families/finite_screen.py",
+      "new_path": "research_log/pass_007/lie_orbit_families/finite_screen.py",
+      "before": "faef4e25a7c158d02d0c93d9b5da3e78e4dc8e34936b816499421dc7d59207af",
+      "after": "4920aac96e0490928b0b715dc7635bbf67cdaf0d5884d797cd094b4b2d31b602"
+    },
+    {
+      "old_path": "research_log/seventh_pass/lie_orbit_families/overlap_audit/finite_screen.py",
+      "new_path": "research_log/pass_007/lie_orbit_families/overlap_audit/finite_screen.py",
+      "before": "7fdf1d119510a448c0dc6cd1e455b77a3bd1ac78ce2e6560a4ab3fa0cb6c90d5",
+      "after": "0933ca6b0f3b52a444c1679fa39314833236915196e3684ab9375d293d0c1142"
+    },
+    {
+      "old_path": "research_log/seventh_pass/lie_orbit_families/overlap_audit/hankel_profiles.py",
+      "new_path": "research_log/pass_007/lie_orbit_families/overlap_audit/hankel_profiles.py",
+      "before": "0f4d726288df9bccda077a366480197812b90cca6516e32c6c71e61ff4f5f287",
+      "after": "ec9bec92feca43f066a26c8dea585080eceddecfcb8e2c0bef2d2a7ef54588c5"
+    },
+    {
+      "old_path": "research_log/seventh_pass/lie_orbit_families/overlap_audit/local_profiles.py",
+      "new_path": "research_log/pass_007/lie_orbit_families/overlap_audit/local_profiles.py",
+      "before": "2dfc23de262d29f0ab23d84a5c729517744f1983bceb554aece5d2abee3e0c84",
+      "after": "7802edcff633c36559775d975de3bf3d872ea4f9b64b58d246bbac48700b6a6e"
+    },
+    {
+      "old_path": "research_log/seventh_pass/lie_orbit_families/sl2_gate_profile.py",
+      "new_path": "research_log/pass_007/lie_orbit_families/sl2_gate_profile.py",
+      "before": "8fb10fd954fe7264c362801048e69117a5c452bfceadbc43c6b3c26c43842135",
+      "after": "df4b08dfdff18122eeeb5ca39115c082c48b612d90da0cee18c8c1a1fddc0e37"
+    },
+    {
+      "old_path": "research_log/seventh_pass/lie_orbit_families/sl2_padding_profile.py",
+      "new_path": "research_log/pass_007/lie_orbit_families/sl2_padding_profile.py",
+      "before": "293e2a8b2be0e53bef63eee344572bc1c82d7ed678798fb0be9e245695e1a88e",
+      "after": "344970ab327d0245a71ab06160d9d7b96f32ebf234f66a21cb39bc1077308a4b"
+    },
+    {
+      "old_path": "research_log/seventh_pass/overlap_skew_curves/exclusion_scan.py",
+      "new_path": "research_log/pass_007/overlap_skew_curves/exclusion_scan.py",
+      "before": "cd90c54e516a3903fdd7d765cb1c560008414376f0715b080a2f48b6cb2db766",
+      "after": "59d281ddd47ace20bee67ccc8f1000942e43ae2f1d0d378254e11f95d7d01b1d"
+    },
+    {
+      "old_path": "research_log/seventh_pass/overlap_skew_curves/independent_checks.py",
+      "new_path": "research_log/pass_007/overlap_skew_curves/independent_checks.py",
+      "before": "14a2cf0d602cbba57a7b0a17b400f1b54c2e6e21b8007c41e1b6cb6455c7cdc8",
+      "after": "03c5bd52b6398777922b5ba050f14f7b6c3a21ebace3d9cc685b0f97e7d30e51"
+    },
+    {
+      "old_path": "research_log/seventh_pass/overlap_skew_curves/probe.py",
+      "new_path": "research_log/pass_007/overlap_skew_curves/probe.py",
+      "before": "d31775925b071c77be9f3ef259466ee6d5aa0f18126b82b5e05bf0be50fc0f76",
+      "after": "9f9db3a94cb71647b62ce6598d41bc4b431456f5f444849a268c4fe6212a3928"
+    },
+    {
+      "old_path": "research_log/seventh_pass/primitive_paired/matrix_endpoint.py",
+      "new_path": "research_log/pass_007/primitive_paired/matrix_endpoint.py",
+      "before": "fab07a9a1ad957aff7dc2b738e442a6874dad8fe082358d24501cc8132fc96ba",
+      "after": "2920c138af3478d4fa45aa62e5480c98a1287eb4bf09161bc63ac661bf47080f"
+    },
+    {
+      "old_path": "research_log/seventh_pass/primitive_paired/scan.py",
+      "new_path": "research_log/pass_007/primitive_paired/scan.py",
+      "before": "ea84a28266c2abf421c2d914507116b98b3e64e4687ac4d601727261887cb5da",
+      "after": "0739a975ae05261ae1f9161fe7ec9ecafe9d40cc9c381569653444cc5c5e0af4"
+    },
+    {
+      "old_path": "research_log/seventh_pass/primitive_paired/three_site_seven_directions.py",
+      "new_path": "research_log/pass_007/primitive_paired/three_site_seven_directions.py",
+      "before": "955b815b45ea67d3b25e5ff8af37283ed2d132cdc1097dfdaa2cbb282ca809b9",
+      "after": "9b64fa2c2b218e52e2da2880844e35608175abb0ec06061788688dd7426b306f"
+    },
+    {
+      "old_path": "research_log/seventh_pass/quotient_exterior_families/even_pair_probe.py",
+      "new_path": "research_log/pass_007/quotient_exterior_families/even_pair_probe.py",
+      "before": "0fe97435126d0e2bcbf93a1c4d5d094a69b9152043a9eb0d552ac83e883bfbc4",
+      "after": "f65c2781b0cef739cfb49bcc609331fba5e8b6ba2ab17185d71160f4e9a0c44e"
+    },
+    {
+      "old_path": "research_log/seventh_pass/restricted_curve_families/cyclic_family.py",
+      "new_path": "research_log/pass_007/restricted_curve_families/cyclic_family.py",
+      "before": "241aaaa5bb99267dc35f3ed541dd91205035a676a46a9997c2665298df0a61a8",
+      "after": "110910e756ffb0375f6bdef64d26d32510f3de4278dbc4a059b49c5219abbc95"
+    },
+    {
+      "old_path": "research_log/seventh_pass/restricted_curve_families/osculating_deficit.py",
+      "new_path": "research_log/pass_007/restricted_curve_families/osculating_deficit.py",
+      "before": "8f49adcef14ad515d290724bdb6e54f83df053aeb3066dac9e8a8a3193305c1b",
+      "after": "59c5fb6d78048bdd79691c7d865a4756f1b5dd2682f3733bc8ee721c604c0b6b"
+    },
+    {
+      "old_path": "research_log/seventh_pass/restricted_curve_families/osculating_gate_probe.py",
+      "new_path": "research_log/pass_007/restricted_curve_families/osculating_gate_probe.py",
+      "before": "c00c008fdcb0ad972e474480dd1cc5d22685b395e06de214b0f9a97ede742904",
+      "after": "71f72b2bb5b0d6db7e52ccfb7a64793e92453d9edaa3ae922bee7ce298848aca"
+    },
+    {
+      "old_path": "research_log/seventh_pass/restricted_curve_families/osculating_weight_certificate.py",
+      "new_path": "research_log/pass_007/restricted_curve_families/osculating_weight_certificate.py",
+      "before": "e12736093e9421bd9835f3495e7bf566bb1b5d88479c0c7d4c0ba6bfcbff0772",
+      "after": "2c78e9d317f5579a166ca74901f7d716e7c0590ac68ddbe47727acd5eb597f77"
+    },
+    {
+      "old_path": "research_log/sixth_pass/coefficient_cap_screen/screen.py",
+      "new_path": "research_log/pass_006/coefficient_cap_screen/screen.py",
+      "before": "15d7d3107c0012e02001f9b3f98ccbb0da05edb8869a9f89d945a61c8bf5f9e4",
+      "after": "3c015e275507006c9d177690f332f5f390779e54a58bf7d331ae18ce5d539c75"
+    },
+    {
+      "old_path": "research_log/sixth_pass/derivative_hankel/odd_local_profile.py",
+      "new_path": "research_log/pass_006/derivative_hankel/odd_local_profile.py",
+      "before": "1b7f0e44a73b3faf6d4dbdace6ead48255751e86187dcdeff39470b77ce19fd3",
+      "after": "db55aad43b3d0bda111915cadc418e4bdad4d74faab9df0bbee9108423caff5d"
+    },
+    {
+      "old_path": "research_log/sixth_pass/model_audit/audit.py",
+      "new_path": "research_log/pass_006/model_audit/audit.py",
+      "before": "fbe556752d57e8bd4922387d07a011c5f2b56c34c263a29d24c751d6bb248803",
+      "after": "2eb74fc806307d9da14b00ea3444e9b2cade24dca0f2dc46ec6d1d8f854ef266"
+    },
+    {
+      "old_path": "research_log/sixth_pass/small_coefficient_families/coefficient_cap_scan.py",
+      "new_path": "research_log/pass_006/small_coefficient_families/coefficient_cap_scan.py",
+      "before": "135ea9cb570ee9695494b3ba845a36a3fc2ca93c6370c3a13c4ebb24634049e7",
+      "after": "2f4634dbd49015a1162ca0614853a18ac50aa3bf9d463910944733a46ee40610"
+    },
+    {
+      "old_path": "research_log/third_pass/bigraded_sylvester/probe.py",
+      "new_path": "research_log/pass_003/bigraded_sylvester/probe.py",
+      "before": "7af80320152605539525a8bf0ed69ab8fd683de45e73e1b5f14e2f9e173449da",
+      "after": "ac5b92c5a1b3aa30de29235b2a890c27c31d41be8bdf91a990c93a19698447d3"
+    },
+    {
+      "old_path": "research_log/third_pass/odd_exterior_forms/finite_bounds.py",
+      "new_path": "research_log/pass_003/odd_exterior_forms/finite_bounds.py",
+      "before": "8b614f58d5ba585c5c61a2463166f4025957ff71906c1b7b94c16fb027f4ee82",
+      "after": "9d19dc1e4bf568421d2a0096de4a4a49143edd5a223656d03cd3351d570f8a60"
+    },
+    {
+      "old_path": "research_log/third_pass/odd_wedge_amplification/character_probe.py",
+      "new_path": "research_log/pass_003/odd_wedge_amplification/character_probe.py",
+      "before": "6a9f44c0a78b4022a409b659ecfc1621e5603931409bb3c3fb10c75d9954db6a",
+      "after": "d174ef0b3518c64a2fea6cd3526a36d51a4f3d2dd1c786875edbc48b0e8cfbf4"
+    },
+    {
+      "old_path": "research_log/third_pass/odd_wedge_amplification/efficient_curve_check.py",
+      "new_path": "research_log/pass_003/odd_wedge_amplification/efficient_curve_check.py",
+      "before": "6ec9c5b3bc77d891d32805ac115403b043b0bd48d2460bbe012cf3040309cf45",
+      "after": "cec7d55e7d476451a66edc6ff80786fcc357aaaecf3e22ea71578de10a60d959"
+    },
+    {
+      "old_path": "research_log/third_pass/odd_wedge_amplification/exact_weighted_kernel.py",
+      "new_path": "research_log/pass_003/odd_wedge_amplification/exact_weighted_kernel.py",
+      "before": "e7f4a6d674ed0eef534219ccf1bb8a87d5ab186e558668305c0682dd21d73814",
+      "after": "b01d3461c1c047307a97281ed762f00a8db1a04d63d20919cf46b2be567faab4"
+    },
+    {
+      "old_path": "research_log/third_pass/odd_wedge_amplification/finite_amplifier_bounds.py",
+      "new_path": "research_log/pass_003/odd_wedge_amplification/finite_amplifier_bounds.py",
+      "before": "cefe9f0caa12e3e9ef4288c5d360fd183ae7201f7e85e822233ea6ac701c082d",
+      "after": "859ce304c92392d772691c50b40d5cccab7a5de0834991679c39e868fe7e9a29"
+    },
+    {
+      "old_path": "research_log/third_pass/odd_wedge_amplification/finite_optimization.py",
+      "new_path": "research_log/pass_003/odd_wedge_amplification/finite_optimization.py",
+      "before": "2bc7fb2f99d99bdf77fb4051e80a6d1d44b1bdc6cdbe8992a30ce3e593b8c394",
+      "after": "db556ea9920af27b50be7336268c037bf1468408b8e1ca2069b0298f1e249b77"
+    },
+    {
+      "old_path": "research_log/third_pass/odd_wedge_amplification/finite_tensor_optimization.py",
+      "new_path": "research_log/pass_003/odd_wedge_amplification/finite_tensor_optimization.py",
+      "before": "8ebb6e5db20b6c10b9ae892df2cd4f898d14b90faa2d6035d75b2605ab0f696e",
+      "after": "4b642c64ef3db16c77b35daffd54008c3067c64cf3c281ae880f8e738d27c291"
+    },
+    {
+      "old_path": "research_log/third_pass/odd_wedge_amplification/finite_weighted_optimization.py",
+      "new_path": "research_log/pass_003/odd_wedge_amplification/finite_weighted_optimization.py",
+      "before": "e8439916b3483d10cbdff1cc8c4950027d8a1b6b009ce3f3627f29933620c504",
+      "after": "7b15fa77d156924d39312462125c93c55ee6e303304792386bb457f5867f1b4c"
+    },
+    {
+      "old_path": "research_log/third_pass/odd_wedge_amplification/multigraded_bounds.py",
+      "new_path": "research_log/pass_003/odd_wedge_amplification/multigraded_bounds.py",
+      "before": "a9af103a366b56ccd553e5c0b137f7568a13d0a64b32d2a61eda2fc605689438",
+      "after": "eaf81b036f134be7106015259eb629e4693a1cf2386c7d7a8405f1979bd3b896"
+    }
+  ],
+  "validation": {
+    "python_files_parsed": 135,
+    "json_artifacts_with_identical_nonstring_data": 201,
+    "binary_certificate_payloads_with_identical_sha256": 2,
+    "local_markdown_and_tex_links_resolving": 335,
+    "representative_cross_pass_imports_passed": 6,
+    "ignored_virtualenv_launchers_repaired": 8,
+    "mathematical_scans_rerun": false
+  }
+}
